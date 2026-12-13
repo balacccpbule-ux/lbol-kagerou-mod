@@ -1,0 +1,1368 @@
+KgI01:
+  Name: 덮치기
+  Description: 피해를 {Damage} 줍니다.
+  UpgradedDescription: 피해를 {Damage} 줍니다.
+KgI02:
+  Name: 몸 숨기기
+  Description: 방어를 {Block} 얻습니다.
+  UpgradedDescription: 방어를 {Block} 얻습니다.
+KgI03:
+  Name: 발톱 공격
+  Description: 피해를 {Damage}씩 {TextValue1}회 줍니다.
+  UpgradedDescription: 피해를 {Damage}씩 {TextValue1}회 줍니다.
+KgI04:
+  Name: 교차
+  Description: '|명암 전환|.'
+  UpgradedDescription: '|명암 전환|.'
+KgI05:
+  Name: 발톱 갈기
+  Description: '|일시 화력|을 2 얻습니다.
+
+    카드를 1장 뽑습니다.'
+  UpgradedDescription: '|일시 화력|을 3 얻습니다.
+
+    공격 카드를 1장 뽑습니다.'
+KgI06:
+  Name: 달 바라보기
+  Description: '|월상 전환| {TextValue1}.
+
+    방어를 {Block} 얻습니다.'
+  UpgradedDescription: '|월상 전환| {TextValue1}.
+
+    |보호막|을 {Shield} 얻습니다.'
+KgI07:
+  Name: 피의 맛
+  Description: '체력을 1 잃습니다.
+
+    카드를 2장 뽑습니다.'
+  UpgradedDescription: '체력을 1씩 2번 잃습니다.
+
+    카드를 3장 뽑습니다.'
+KgC01:
+  Name: 교차하는 발톱
+  Description: 피해를 {Damage}씩 {TextValue1}번 줍니다.
+  UpgradedDescription: 피해를 {Damage}씩 {TextValue1}번 줍니다.
+KgC02:
+  Name: 휩쓸기
+  Description: '모든 적에게 피해를 {Damage} 줍니다.
+
+    사용할 때 살아 있는 적이 2명 이상이었다면 카드를 1장 뽑습니다.'
+  UpgradedDescription: '모든 적에게 피해를 {Damage} 줍니다.
+
+    사용할 때 살아 있는 적이 2명 이상이었다면 카드를 1장 뽑습니다.'
+KgC03:
+  Name: 송곳니「피를 갈구하는 늑대의 송곳니」
+  Description: '피해를 {Damage}씩 {BloodFangStrikes}회 줍니다.
+
+    이번 전투에서 |늑대화|할 때마다 타격 횟수가 1회 증가합니다.
+
+    타격으로 적의 체력을 감소시킬 때마다 체력을 {RecoveryPerHit} 회복합니다.
+
+    이번 사용으로 실제 회복한 체력이 {TextValue1} 이상이면 공격 카드를 {TextValue2}장 뽑고 비용을 {FreeMana}으로 |일시 변경|하며 |소멸|을 부여합니다.'
+  UpgradedDescription: '피해를 {Damage}씩 {BloodFangStrikes}회 줍니다.
+
+    이번 전투에서 |늑대화|할 때마다 타격 횟수가 1회 증가합니다.
+
+    타격으로 적의 체력을 감소시킬 때마다 체력을 {RecoveryPerHit} 회복합니다.
+
+    이번 사용으로 실제 회복한 체력이 {TextValue1} 이상이면 공격 카드를 {TextValue2}장 뽑고 비용을 {FreeMana}으로 |일시 변경|하며 |소멸|을 부여합니다.'
+KgC04:
+  Name: 천랑「하이스피드 파운스」
+  Description: '피해를 {Damage}씩 {Hits}번 줍니다.
+
+    한 번이라도 적의 체력을 줄였다면 |그레이즈|를 {TextValue1} 얻습니다. 그렇지 않으면 |보호막|을 {Shield} 얻습니다.'
+  UpgradedDescription: '피해를 {Damage}씩 {Hits}번 줍니다.
+
+    한 번이라도 적의 체력을 줄였다면 |그레이즈|를 {TextValue1} 얻습니다. 그렇지 않으면 |보호막|을 {Shield} 얻습니다.'
+KgC05:
+  Name: 포효「스트레인지 로어」
+  Description: '모든 적에게 |허약| {TextValue1}턴과 |일시 화력 저하| {RoarPowerReduction}을 부여합니다.
+
+    화력 감소량은 이번 턴 늑대화 횟수와 같습니다.'
+  UpgradedDescription: '모든 적에게 |허약| {TextValue1}턴과 |일시 화력 저하| {RoarPowerReduction}을 부여합니다.
+
+    화력 감소량은 이번 턴 늑대화 횟수와 같습니다.'
+  NonbattleDescription: '모든 적에게 |허약| {TextValue1}턴을 부여합니다.
+
+    이번 턴에 늑대화한 횟수만큼 모든 적에게 |일시 화력 저하|를 부여합니다.'
+  UpgradedNonbattleDescription: '모든 적에게 |허약| {TextValue1}턴을 부여합니다.
+
+    이번 턴에 늑대화한 횟수만큼 모든 적에게 |일시 화력 저하|를 부여합니다.'
+KgC06:
+  Name: 변신「스타 팽」
+  Description: '피해를 {Damage}씩 {Hits}번 줍니다.
+
+    자신의 |화력|과 |임시 화력|을 모두 잃습니다.'
+  UpgradedDescription: '피해를 {Damage}씩 {Hits}번 줍니다.
+
+    각 공격에 |화력| 효과가 두 배로 적용됩니다.
+
+    자신의 |화력|과 |임시 화력|을 모두 잃습니다.'
+KgC07:
+  Name: 웅크려 막기
+  Description: 방어를 {Block} 얻습니다.
+  UpgradedDescription: 방어를 {Block} 얻습니다.
+KgC08:
+  Name: 나뭇잎 장막
+  Description: 방어를 {Block}, |그레이즈|를 {TextValue1} 얻습니다.
+  UpgradedDescription: 방어를 {Block}, |그레이즈|를 {TextValue1} 얻습니다.
+KgC09:
+  Name: 달의 수호
+  Description: '선택: 현재 월상에 머물러 |그레이즈|를 {TextValue1} 얻고 카드를 1장 뽑습니다. 또는 |월상 전환| 1.
+
+    방어를 {Block}, |월륜|을 2 얻습니다.'
+  UpgradedDescription: '선택: 현재 월상에 머물러 |그레이즈|를 {TextValue1} 얻고 카드를 1장 뽑습니다. 또는 |월상 전환| 1.
+
+    방어를 {Block}, |월륜|을 3 얻습니다.'
+KgC10:
+  Name: 가시덤불 은신처
+  Description: '체력을 {TextValue1} 잃습니다.
+
+    방어를 {Block} 얻습니다.
+
+    카드를 1장 뽑습니다.'
+  UpgradedDescription: '체력을 {TextValue1} 잃습니다.
+
+    방어를 {Block} 얻습니다.
+
+    카드를 1장 뽑습니다.'
+KgC11:
+  Name: 미리 대비하기
+  Description: '방어를 {Block} 얻습니다.
+
+    |늑대화| 중에는 대신 |보호막|을 {Shield} 얻습니다.'
+  UpgradedDescription: '방어를 {Block} 얻습니다.
+
+    |늑대화| 중에는 대신 |보호막|을 {Shield} 얻습니다.'
+KgC12:
+  Name: 뭘 보는 거야?
+  Description: '|일시 화력|을 {TextValue1} 얻습니다.
+
+    뽑을 카드 더미, 버린 카드 더미와 손패의 |늑대털|을 최대 {TextValue2}장 |소멸|시킵니다.
+
+    1장 이상 |소멸|시켰다면 |그레이즈|를 {TextValue3} 얻고 카드를 1장 뽑습니다.'
+  UpgradedDescription: '|일시 화력|을 {TextValue1} 얻습니다.
+
+    뽑을 카드 더미, 버린 카드 더미와 손패의 |늑대털|을 최대 {TextValue2}장 |소멸|시킵니다.
+
+    1장 이상 |소멸|시켰다면 |그레이즈|를 {TextValue3} 얻고 카드를 1장 뽑습니다.'
+KgC13:
+  Name: 바람에 귀 기울이기
+  Description: '|예지| 3.
+
+    카드를 1장 뽑습니다.
+
+    |월륜|을 1 얻습니다.'
+  UpgradedDescription: '|예지| 5.
+
+    카드를 1장 뽑습니다.
+
+    |월륜|을 2 얻습니다.'
+KgC14:
+  Name: 달빛 목욕
+  Description: '|월상 전환| {TextValue1}.
+
+    카드를 {TextValue2}장 뽑습니다.'
+  UpgradedDescription: '|월상 전환| {TextValue1}.
+
+    카드를 {TextValue2}장 뽑습니다.'
+KgC15:
+  Name: 옆걸음
+  Description: '|그레이즈|를 {TextValue1} 얻습니다.
+
+    카드를 {TextValue2}장 뽑습니다.'
+  UpgradedDescription: '|그레이즈|를 {TextValue1} 얻습니다.
+
+    카드를 {TextValue2}장 뽑습니다.'
+KgC16:
+  Name: 봐, 달이야!
+  Description: '|월륜| 3.
+
+    |월상 전환| 1.
+
+    카드를 1장 뽑습니다.'
+  UpgradedDescription: '|월륜| 5.
+
+    |월상 전환| 2.
+
+    카드를 2장 뽑습니다.'
+KgC17:
+  Name: 늑대의 길
+  Description: '|늑대화|할 때마다 추가로 |화력|을 1 얻습니다.'
+  UpgradedDescription: '|늑대화|할 때마다 추가로 |화력|을 1 얻습니다.'
+KgC18:
+  Name: 나의 친구들
+  Description: '방어를 {Block} 얻습니다.
+
+    뽑을 카드 더미, 버린 카드 더미, 손패의 소환되지 않은 동료 카드를 모두 사용합니다.
+
+    해당 영역에서 이미 소환된 동료의 지원도를 {CompanionSupportGain} 올리고 손패로 옮깁니다.
+
+    내 턴 시작 시 무작위로 |영력| 또는 |화력|을 {TextValue1} 얻습니다.
+
+    내 턴 종료 시 |보존|한 동료의 종류마다 |보호막|을 {TextValue2} 얻습니다. 최대 {TextValue3}종류까지 적용되며, 각각 |영력|의 영향을 받습니다.'
+  UpgradedDescription: '방어를 {Block} 얻습니다.
+
+    뽑을 카드 더미, 버린 카드 더미, 손패의 소환되지 않은 동료 카드를 모두 사용합니다.
+
+    해당 영역에서 이미 소환된 동료의 지원도를 {CompanionSupportGain} 올리고 손패로 옮깁니다.
+
+    내 턴 시작 시 무작위로 |영력| 또는 |화력|을 {TextValue1} 얻습니다.
+
+    내 턴 종료 시 |보존|한 동료의 종류마다 |보호막|을 {TextValue2} 얻습니다. 최대 {TextValue3}종류까지 적용되며, 각각 |영력|과 |화력|의 영향을 받습니다.'
+KgU01:
+  Name: 갑옷을 찢는 발톱
+  Description: |-
+    대상의 |방어|와 |보호막|을 모두 제거합니다.
+    피해를 {Damage}씩 {Hits}회 줍니다.
+  UpgradedDescription: |-
+    대상의 |방어|와 |보호막|을 모두 제거합니다.
+    피해를 {Damage}씩 {Hits}회 줍니다.
+KgU02:
+  Name: 상처 다시 벌리기
+  Description: '피해를 {Damage}씩 2번 줍니다.
+
+    {SelfName}로 적의 체력에 피해를 주면 |취약|과 |허약|을 1턴 부여합니다.'
+  UpgradedDescription: '피해를 {Damage}씩 2번 줍니다.
+
+    {SelfName}로 적의 체력에 피해를 주면 |취약|과 |허약|을 2턴 부여합니다.'
+KgU03:
+  Name: 날아드는 추격
+  Description: '|날아다니는 머리|를 {TextValue1}장 손패에 넣습니다.'
+  UpgradedDescription: '|날아다니는 머리|를 {TextValue1}장 손패에 넣습니다.'
+KgU04:
+  Name: 바람의 칼날
+  Description: '모든 적에게 피해를 {Damage} 줍니다.
+
+    |그레이즈|를 {TextValue1} 얻습니다.'
+  UpgradedDescription: '모든 적에게 피해를 {Damage} 줍니다.
+
+    |그레이즈|를 {TextValue1} 얻습니다.'
+KgU05:
+  Name: 낭부「스타 링 파운스」
+  Description: '|월륜| 3.
+
+    |월상 전환| {TextValue1} 또는 {TextValue2}를 선택합니다.
+
+    피해를 {Damage}씩 {TextValue3}번 줍니다.'
+  UpgradedDescription: '|월륜| 5.
+
+    |월상 전환| {TextValue1}, {TextValue2}, {TextValue3} 중 하나를 선택합니다.
+
+    피해를 {Damage}씩 {TextValue4}번 줍니다.'
+KgU06:
+  Name: 산데베이전
+  Description: '|그레이즈|를 {GrazeGain} 얻습니다.
+
+    피해를 {GrazeStrikePreview} 줍니다.
+
+    |그레이즈| 1마다 피해가 {DamagePerGraze} 증가합니다.'
+  UpgradedDescription: '|그레이즈|를 {GrazeGain} 얻습니다.
+
+    피해를 {GrazeStrikePreview} 줍니다.
+
+    |그레이즈| 1마다 피해가 {DamagePerGraze} 증가합니다.'
+  NonbattleDescription: '|그레이즈|를 {GrazeGain} 얻습니다.
+
+    기본 피해는 {ConfigDamage}이며, 획득 후 보유한 |그레이즈| 1마다 피해가 {DamagePerGraze} 증가합니다.'
+  UpgradedNonbattleDescription: '|그레이즈|를 {GrazeGain} 얻습니다.
+
+    기본 피해는 {ConfigDamage}이며, 획득 후 보유한 |그레이즈| 1마다 피해가 {DamagePerGraze} 증가합니다.'
+KgU07:
+  Name: 짐승의 송곳니
+  Description: '체력을 {TextValue1} 잃습니다.
+
+    피해를 {Damage} 줍니다.
+
+    |화력|을 {TextValue2} 얻습니다.'
+  UpgradedDescription: '체력을 {TextValue1} 잃습니다.
+
+    피해를 {Damage} 줍니다.
+
+    |화력|을 {TextValue2} 얻습니다.'
+KgU08:
+  Name: 기회를 엿보다
+  Description: '피해를 {Damage} 줍니다.
+
+    |반사|를 {ReflectionAmount} 얻습니다.'
+  UpgradedDescription: '피해를 {Damage} 줍니다.
+
+    |반사|를 {ReflectionAmount} 얻습니다.'
+KgU09:
+  Name: 야간 순찰
+  Description: '방어를 {Block}, |활기|를 2 얻습니다.
+
+    |월륜| 3.'
+  UpgradedDescription: '방어를 {Block}, |활기|를 3 얻습니다.
+
+    |월륜| 5.'
+KgU10:
+  Name: 수호의 반딧불
+  Description: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  UpgradedDescription: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+KgU11:
+  Name: 본능적인 방어
+  Description: '방어를 {Block} 얻습니다.
+
+    |늑대화| 중이면 |보호막|을 {Shield} 얻습니다.'
+  UpgradedDescription: '방어를 {Block} 얻습니다.
+
+    |늑대화| 중이면 |보호막|을 {Shield} 얻습니다.'
+KgU12:
+  Name: 달이 뜨기를 기다리며
+  Description: '|월상 전환| {TextValue1}.
+
+    |영력 비축| 최대 {TextValue2}.
+
+    방어를 {Block} 얻습니다.'
+  UpgradedDescription: '|월상 전환| {TextValue1}.
+
+    |영력 비축| 최대 {TextValue2}.
+
+    방어를 {Block} 얻습니다.'
+KgU13:
+  Name: 나뭇가지로 버티기
+  Description: '방어를 {Block} 얻습니다.
+
+    |틈새 반격|을 {TextValue1} 얻습니다.'
+  UpgradedDescription: '방어를 {Block} 얻습니다.
+
+    |틈새 반격|을 {TextValue1} 얻습니다.'
+KgU14:
+  Name: 피를 부르는 울부짖음
+  Description: '체력을 {TextValue1}씩 각각 {TextValue2}번 잃습니다.
+
+    |일시 화력|을 {TextValue3} 얻습니다.
+
+    카드를 {TextValue4}장 뽑습니다.'
+  UpgradedDescription: '체력을 {TextValue1}씩 각각 {TextValue2}번 잃습니다.
+
+    |일시 화력|을 {TextValue3} 얻습니다.
+
+    카드를 {TextValue4}장 뽑습니다.'
+KgU15:
+  Name: 소매에 담은 달빛
+  Description: '|일시 영력|을 {TextValue1} 얻습니다.
+
+    |월상 전환| {TextValue2}.'
+  UpgradedDescription: '|일시 영력|을 {TextValue1} 얻습니다.
+
+    |월상 전환| {TextValue2}.'
+KgU16:
+  Name: 달 바라보기
+  Description: '|월륜| {TextValue1}.'
+  UpgradedDescription: '|월륜| {TextValue1}.'
+KgU17:
+  Name: 남겨 기르기
+  Description: '카드를 {TextValue1}장 뽑습니다.
+
+    손패에서 다른 X 코스트가 아닌 카드 1장을 |보존|할 수 있습니다.
+
+    다음 턴에 처음 일반 사용으로 낼 때 비용이 {OneAnyMana} 감소합니다.'
+  UpgradedDescription: '카드를 {TextValue1}장 뽑습니다.
+
+    손패에서 다른 X 코스트가 아닌 카드 1장을 |보존|할 수 있습니다.
+
+    다음 턴에 처음 일반 사용으로 낼 때 비용이 {OneAnyMana} 감소합니다.'
+KgU18:
+  Name: 달을 고르다
+  Description: '|월상 전환| 1 또는 2를 선택합니다.
+
+    |월상 전환| 1을 고르면 청색 마나 1을 돌려받습니다.
+
+    선택한 거리만큼 일시 영력을 얻습니다.'
+  UpgradedDescription: '|월상 전환| 1, 2, 3 중 하나를 선택합니다.
+
+    |월상 전환| 1을 고르면 청색 마나 1을 돌려받습니다.
+
+    선택한 거리만큼 일시 영력을 얻습니다.'
+KgU19:
+  Name: 나뭇잎 털어내기
+  Description: '|활기|를 2 얻습니다.
+
+    카드를 1장 뽑습니다.'
+  UpgradedDescription: '|활기|를 3 얻습니다.
+
+    카드를 1장 뽑습니다.'
+KgU20:
+  Name: 고른 호흡
+  Description: 카드를 3장 뽑은 뒤 손패에서 정확히 2장을 |소멸|시킵니다.
+  UpgradedDescription: 카드를 4장 뽑은 뒤 손패에서 최대 2장을 |소멸|시킵니다.
+KgU21:
+  Name: 달 아래 숨 돌리기
+  Description: '적색 마나 2와 청색 마나 2를 얻습니다.
+
+    |가불| 1.'
+  UpgradedDescription: '적색 마나 3과 청색 마나 3을 얻습니다.
+
+    |가불| 2.'
+KgU22:
+  Name: 맞지?
+  Description: '매 턴 |늑대화|할 때마다 |영력|을 1 얻습니다.
+
+    자신의 턴 시작 드로우 후 손패의 상태 카드 최대 1장을 |소멸|시킵니다.'
+  UpgradedDescription: '매 턴 |늑대화|할 때마다 |영력|을 2 얻습니다.
+
+    자신의 턴 시작 드로우 후 손패의 상태 카드 최대 2장을 |소멸|시킵니다.'
+KgU23:
+  Name: 스치는 그림자의 숨결
+  Description: 매 라운드 처음 {TextValue1}번 적의 공격을 |그레이즈|하면, 다음 내 턴 시작 시 각각 |일시 영력|을 {TextValue2} 얻습니다.
+  UpgradedDescription: 매 라운드 처음 {TextValue1}번 적의 공격을 |그레이즈|하면, 다음 내 턴 시작 시 각각 |일시 영력|을 {TextValue2} 얻습니다.
+KgU24:
+  Name: 달의 일지
+  Description: '내 턴마다 처음으로 능동적인 |월상 전환| 보상을 받으면 카드를 1장 뽑습니다.
+
+    |월상 전환| 1.'
+  UpgradedDescription: '내 턴마다 처음으로 능동적인 |월상 전환| 보상을 받으면 카드를 1장 뽑습니다.
+
+    |월상 전환| 1.'
+KgU25:
+  Name: 아직 남은 혈기
+  Description: 처음 체력을 잃으면 |야성|을 1 얻습니다. 내 턴이 시작될 때마다 초기화됩니다.
+  UpgradedDescription: 처음 체력을 잃으면 |야성|을 2 얻습니다. 내 턴이 시작될 때마다 초기화됩니다.
+KgU26:
+  Name: 숲속 휴식
+  Description: '|늑대화|가 끝날 때마다 |보호막|을 5, |그레이즈|를 1 얻습니다.'
+  UpgradedDescription: '|늑대화|가 끝날 때마다 |보호막|을 8, |그레이즈|를 1 얻습니다.'
+KgU27:
+  Name: 세키반키
+  Description: '{FriendS}피해를 {Damage}씩 {TextValue1}번 줍니다.
+
+    {FriendP}내 턴 종료 시: 무작위 적에게 피해를 {PassiveDamage} 줍니다.'
+  ExtraDescription1: '{FriendA}체력이 가장 낮은 적에게 피해를 {ActiveDamage} 줍니다.{SupportPreview}'
+  ExtraDescription3: '{FriendU}체력이 가장 낮은 적에게 피해를 {UltimateDamage}씩 {TextValue1}번 줍니다. 카드를 {TextValue2}장 뽑습니다.{SupportPreview}'
+  UpgradedDescription: '{FriendS}피해를 {Damage}씩 {TextValue1}번 줍니다.
+
+    {FriendP}내 턴 종료 시: 무작위 적에게 피해를 {PassiveDamage} 줍니다.'
+  UpgradedExtraDescription1: '{FriendA}체력이 가장 낮은 적에게 피해를 {ActiveDamage} 줍니다.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}체력이 가장 낮은 적에게 피해를 {UltimateDamage}씩 {TextValue1}번 줍니다. 카드를 {TextValue2}장 뽑습니다.{SupportPreview}'
+  ExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 주고 |취약|을 1턴 부여합니다.{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 주고 |취약|을 1턴 부여합니다.{SupportPreview}'
+KgU28:
+  Name: 와카사기히메
+  Description: '{FriendS}|보호막|을 {TextValue1} 얻습니다.
+
+    {FriendP}내 턴 종료 시: |보호막|을 {TextValue2} 얻습니다.'
+  ExtraDescription1: '{FriendA}방어를 {TextValue3}, |그레이즈|를 {TextValue4} 얻습니다.{SupportPreview}'
+  ExtraDescription3: '{FriendU}|보호막|을 {TextValue5}, |활기|를 {TextValue6} 얻습니다.{SupportPreview}'
+  UpgradedDescription: '{FriendS}|보호막|을 {TextValue1} 얻습니다.
+
+    {FriendP}내 턴 종료 시: |보호막|을 {TextValue2} 얻습니다.'
+  UpgradedExtraDescription1: '{FriendA}방어를 {TextValue3}, |그레이즈|를 {TextValue4} 얻습니다.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}|보호막|을 {TextValue5}, |활기|를 {TextValue6} 얻습니다.{SupportPreview}'
+  ExtraDescription2: '{FriendA2}|일시 영력|을 {SecondActiveSpirit} 얻습니다. |명암 전환|.{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}|일시 영력|을 {SecondActiveSpirit} 얻습니다. |명암 전환|.{SupportPreview}'
+KgR01:
+  Name: 아부「달 아래의 송곳니」
+  Description: '피해를 {Damage}씩 2회 줍니다.
+
+    늑대화 중, 이번 전투의 단일 턴 최다 늑대화 횟수×6만큼 각 피해가 증가합니다.'
+  UpgradedDescription: '피해를 {Damage}씩 2회 줍니다.
+
+    늑대화 중, 이번 전투의 단일 턴 최다 늑대화 횟수×8만큼 각 피해가 증가합니다.'
+KgR02:
+  Name: 수박씨 탄막!
+  Description: 매번 무작위 적에게 피해를 {Damage}씩, 총 {TextValue1}번 줍니다.
+  UpgradedDescription: 매번 무작위 적에게 피해를 {Damage}씩, 총 {TextValue1}번 줍니다.
+KgR03:
+  Name: 포위 돌파
+  Description: '대상의 방어와 |보호막|을 각각 최대 20 제거합니다.
+
+    제거한 수치의 합만큼 피해를 줍니다.
+
+    |그레이즈|를 1 얻습니다.'
+  UpgradedDescription: '대상의 방어와 |보호막|을 각각 최대 30 제거합니다.
+
+    제거한 수치의 합만큼 피해를 줍니다.
+
+    |그레이즈|를 2 얻습니다.'
+KgR04:
+  Name: 달이 지고 날이 밝다
+  Description: '|사용 가능한 일시 영력|을 전부 소모합니다. 1마다 피해가 {TextValue1} 증가합니다.
+
+    모든 적에게 피해를 {Damage} 줍니다.
+
+    |명중|. |소멸|.'
+  UpgradedDescription: '|사용 가능한 일시 영력|을 전부 소모합니다. 1마다 피해가 {TextValue1} 증가합니다.
+
+    모든 적에게 피해를 {Damage} 줍니다.
+
+    |명중|. |소멸|.'
+KgR05:
+  Name: 대숲에 감춘 자취
+  Description: '|그레이즈|를 {TextValue1}, |보호막|을 {Shield} 얻습니다.'
+  UpgradedDescription: '|그레이즈|를 {TextValue1}, |보호막|을 {Shield} 얻습니다.'
+KgR06:
+  Name: 달빛 안식처
+  Description: '방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+
+    |월륜| {TextValue2}.
+
+    |월상 전환| {TextValue3}.'
+  UpgradedDescription: '방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+
+    |월륜| {TextValue2}.
+
+    |월상 전환| {TextValue3}.'
+KgR07:
+  Name: 포효「만월의 울부짖음」
+  Description: '|보름달|에 진입합니다.
+
+    이미 |보름달|이면 |보름달|을 다시 발동합니다.
+
+    능동적인 |월상 전환| {TextValue1}회로 셉니다.'
+  UpgradedDescription: '|보름달|에 진입합니다.
+
+    이미 |보름달|이면 |보름달|을 다시 발동합니다.
+
+    능동적인 |월상 전환| {TextValue1}회로 셉니다.'
+KgR08:
+  Name: 달에 새기다
+  Description: '현재 또는 대립 월상을 영구적으로 {TextValue1}레벨 올립니다. 최대 {TextValue2}레벨.
+
+    이미 최대라면 |월륜|을 {TextValue3} 얻습니다.'
+  UpgradedDescription: '현재 또는 대립 월상을 영구적으로 {TextValue1}레벨 올립니다. 최대 {TextValue2}레벨.
+
+    이미 최대라면 |월륜|을 {TextValue3} 얻습니다.'
+KgR09:
+  Name: 달그림자의 극의
+  Description: 이번 전투에서 모든 월상의 기본 레벨을 1 올립니다.
+  UpgradedDescription: 이번 전투에서 모든 월상의 기본 레벨을 2 올립니다.
+KgR10:
+  Name: 대나무 사이의 한숨
+  Description: '|영력 비축| 최대 {TextValue1}.
+
+    방어를 {Block} 얻습니다.'
+  UpgradedDescription: '|영력 비축| 최대 {TextValue1}.
+
+    방어를 {Block} 얻습니다.'
+KgR11:
+  Name: 달과 함께 호흡하기
+  Description: 내 턴마다 능동적으로 진입한 서로 다른 월상 중 처음 {TextValue1}개에서 각각 |일시 영력|을 {TextValue2} 얻습니다.
+  UpgradedDescription: 내 턴마다 능동적으로 진입한 서로 다른 월상 중 처음 {TextValue1}개에서 각각 |일시 영력|을 {TextValue2} 얻습니다.
+KgR12:
+  Name: 바람처럼 지나간 일
+  Description: '|늑대화|합니다.
+
+    이번 변신을 포함해 이번 전투의 모든 늑대화가 기본 보상으로 준 일시 화력의 합만큼 |일시 화력|을 얻습니다.
+
+    같은 양의 방어를 얻습니다. |영력|의 영향을 받지 않습니다.'
+  UpgradedDescription: '|늑대화|합니다.
+
+    이번 변신을 포함해 이번 전투의 모든 늑대화가 기본 보상으로 준 일시 화력의 합만큼 |일시 화력|을 얻습니다.
+
+    같은 양의 방어를 얻습니다. |영력|의 영향을 받지 않습니다.'
+KgR13:
+  Name: 끓어오르는 짐승의 피
+  Description: '|늑대화|할 때마다 |일시 화력| {TextValue1} 및 <sprite="ManaSprite" name="R">를 추가로 얻고 카드를 1장 뽑습니다.'
+  UpgradedDescription: '|늑대화|할 때마다 |일시 화력| {TextValue1} 및 <sprite="ManaSprite" name="P">를 추가로 얻고 카드를 1장 뽑습니다.'
+KgR14:
+  Name: 깊이 새긴 달의 흔적
+  Description: '내 턴마다 |대립 월상| 한 쌍을 완성하면 나중에 진입한 월상의 기본 보상을 다시 받습니다.
+
+    각 쌍마다 턴당 1회.'
+  UpgradedDescription: '내 턴마다 |대립 월상| 한 쌍을 완성하면 나중에 진입한 월상의 기본 보상을 다시 받습니다.
+
+    각 쌍마다 턴당 1회.'
+KgR15:
+  Name: 지지 않는 달
+  Description: '|무한 월륜|.'
+  UpgradedDescription: '|무한 월륜|.'
+KgR16:
+  Name: 대숲 너머의 달
+  Description: 매 라운드 처음 2번 적의 공격을 |그레이즈|하면 녹색 마나 1과 |활기| 2를 얻습니다.
+  UpgradedDescription: 매 라운드 처음 3번 적의 공격을 |그레이즈|하면 녹색 마나 1과 |활기| 2를 얻습니다.
+KgR17:
+  Name: 멈출 줄 아는 용기
+  Description: '|보호막|을 {TextValue1} 얻습니다.
+
+    내 턴 종료 시 이번 턴에 공격 카드를 사용하지 않았다면, 다음 턴 처음 사용하는 공격 카드 {TextValue2}장을 한 번씩 더 사용합니다.'
+  UpgradedDescription: '|보호막|을 {TextValue1} 얻습니다.
+
+    내 턴 종료 시 이번 턴에 공격 카드를 사용하지 않았다면, 다음 턴 처음 사용하는 공격 카드 {TextValue2}장을 한 번씩 더 사용합니다.'
+KgT01:
+  Name: 날아다니는 머리
+  Description: 피해를 {Damage} 줍니다.
+  UpgradedDescription: 피해를 {Damage} 줍니다.
+KgC19:
+  Name: 털 다듬기
+  Description: 뽑을 카드 더미, 버린 카드 더미와 손패의 |늑대털|을 최대 {TextValue1}장 |소멸|시킵니다.
+  UpgradedDescription: 뽑을 카드 더미, 버린 카드 더미와 손패의 |늑대털|을 최대 {TextValue1}장 |소멸|시킵니다.
+KgC20:
+  Name: 옷 털기
+  Description: '방어를 {Block} 얻습니다.
+
+    뽑을 카드 더미, 버린 카드 더미와 손패의 |늑대털|을 최대 {TextValue1}장 |소멸|시킵니다.'
+  UpgradedDescription: '방어를 {Block} 얻습니다.
+
+    뽑을 카드 더미, 버린 카드 더미와 손패의 |늑대털|을 최대 {TextValue1}장 |소멸|시킵니다.'
+KgU29:
+  Name: 털 고르기
+  Description: '|늑대털|을 {TextValue1}장 |소멸|시킬 때마다 방어를 {TextValue2} 얻습니다.'
+  UpgradedDescription: '|늑대털|을 {TextValue1}장 |소멸|시킬 때마다 방어를 {TextValue2} 얻습니다.'
+KgU30:
+  Name: 미리 계획하기
+  Description: '버린 카드 더미의 X 코스트가 아닌 카드 1장을 뽑을 카드 더미 맨 위에 놓습니다.
+
+    다음에 일반 사용으로 내면 비용이 {PreparedMana}이 됩니다.'
+  UpgradedDescription: '버린 카드 더미의 X 코스트가 아닌 카드 1장을 뽑을 카드 더미 맨 위에 놓습니다.
+
+    다음에 일반 사용으로 내면 비용이 {PreparedMana}이 됩니다.'
+KgR18:
+  Name: 카자미 유카
+  Description: '{FriendS}소멸 더미를 포함한 이번 전투와 덱의 모든 |늑대 털|을 영구적으로 제거합니다.
+
+    손패, 뽑을 카드 더미, 버린 카드 더미의 모든 상태 카드와 액운 카드를 |소멸|시킵니다.
+
+    이번 전투에서 |늑대 털|을 {FurRewardThreshold}장 이상 제거했다면 {FurRewardMana}를 얻고 |휘발성|을 부여하고 일시 코스트를 {FreeMana}으로 바꾼 |{FlowerMemoryName}| 1장을 손패에 넣습니다.
+
+    소환 후 이 카드를 버린 카드 더미로 옮깁니다.
+
+    {FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손패에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.{FumoTurnPreview}'
+  ExtraDescription1: '{FriendA}|마포|를 손패에 넣습니다.
+
+    그 카드의 일시 코스트는 {FreeMana}입니다.{SupportPreview}'
+  ExtraDescription3: '{FriendU}무작위 적 1명을 강제로 처치합니다.{SupportPreview}'
+  UpgradedDescription: '{FriendS}소멸 더미를 포함한 이번 전투와 덱의 모든 |늑대 털|을 영구적으로 제거합니다.
+
+    손패, 뽑을 카드 더미, 버린 카드 더미의 모든 상태 카드와 액운 카드를 |소멸|시킵니다.
+
+    이번 전투에서 |늑대 털|을 {FurRewardThreshold}장 이상 제거했다면 {FurRewardMana}를 얻고 |휘발성|을 부여하고 일시 코스트를 {FreeMana}으로 바꾼 |{FlowerMemoryName}| 1장을 손패에 넣습니다.
+
+    소환 후 이 카드를 버린 카드 더미로 옮깁니다.
+
+    {FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손패에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.{FumoTurnPreview}'
+  UpgradedExtraDescription1: '{FriendA}|마포+|를 손패에 넣습니다.
+
+    그 카드의 일시 코스트는 {FreeMana}입니다.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}무작위 적 1명을 강제로 처치합니다.{SupportPreview}'
+KgR19:
+  Name: ‘털’ 스웨터 뜨기
+  Description: '뽑을 카드 더미, 버린 카드 더미와 손패의 모든 |늑대털|을 |소멸|시킵니다.
+
+    |늑대털 옷|을 손패에 넣습니다.
+
+    실제로 |소멸|시킨 수에 따라 희귀도가 정해집니다. 일반: {TextValue1}장, 고급: {TextValue2}장, 희귀: {TextValue3}장.
+
+    |늑대털|이 없으면 사용할 수 없습니다.
+
+    {FurAvailability}'
+  UpgradedDescription: '뽑을 카드 더미, 버린 카드 더미와 손패의 모든 |늑대털|을 |소멸|시킵니다.
+
+    강화된 |늑대털 옷|을 손패에 넣습니다.
+
+    실제로 |소멸|시킨 수에 따라 희귀도가 정해집니다. 일반: {TextValue1}장, 고급: {TextValue2}장, 희귀: {TextValue3}장.
+
+    |늑대털|이 없으면 사용할 수 없습니다.
+
+    {FurAvailability}'
+KgR20:
+  Name: 남은 불씨 되살리기
+  Description: '소멸한 카드 중 {SelfName} 이외의 카드를 최대 1장 선택해 무작위 대상에게 사용합니다.
+
+    선택할 수 있는 카드가 없으면 카드를 {TextValue1}장 뽑습니다.'
+  UpgradedDescription: '소멸한 카드 중 {SelfName} 이외의 카드를 최대 1장 선택해 무작위 대상에게 사용합니다.
+
+    선택할 수 있는 카드가 없으면 카드를 {TextValue1}장 뽑습니다.'
+KgR21:
+  Name: 낙엽을 땔감으로
+  Description: 매 턴 처음 {TextValue1}번 카드를 |소멸|시키면 각각 적색 마나 {TextValue2}를 얻습니다.
+  UpgradedDescription: 매 턴 처음 {TextValue1}번 카드를 |소멸|시키면 각각 적색 마나 {TextValue2}를 얻습니다.
+KgT02:
+  Name: 늑대털 옷
+  Description: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  UpgradedDescription: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+KgT03:
+  Name: 늑대털 옷
+  Description: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  UpgradedDescription: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+KgT04:
+  Name: 늑대털 옷
+  Description: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  UpgradedDescription: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+KgT05:
+  Name: 늑대털
+  Description: '<sprite="Point" name="Power">를 {FurPowerAmount} 얻습니다.
+
+    손패에 들어오면 자동으로 사용됩니다.'
+  UpgradedDescription: '<sprite="Point" name="Power">를 {FurPowerAmount} 얻습니다.
+
+    손패에 들어오면 자동으로 사용됩니다.'
+KgR22:
+  Name: 과학적인 털 관리
+  Description: '턴 시작 시 |활기|을 {TextValue1} 얻습니다.
+
+    즉시 1회 발동합니다.
+
+    카드를 {TextValue2}장 |소멸|시킬 때마다 카드를 1장 뽑습니다.'
+  UpgradedDescription: '턴 시작 시 |활기|을 {TextValue1} 얻습니다.
+
+    즉시 1회 발동합니다.
+
+    카드를 {TextValue2}장 |소멸|시킬 때마다 카드를 1장 뽑습니다.'
+KgU31:
+  Name: 월상을 넘나드는 사냥
+  Description: '피해를 {Damage} 줍니다.
+
+    이번 턴과 지난 턴 각각 진입한 월상의 종류마다 피해가 {MoonDamageFactor} 증가합니다.
+
+    |신월| 또는 |보름달|이면 |그레이즈|를 1 얻습니다.'
+  UpgradedDescription: '피해를 {Damage} 줍니다.
+
+    이번 턴과 지난 턴 각각 진입한 월상의 종류마다 피해가 {MoonDamageFactor} 증가합니다.
+
+    |신월| 또는 |보름달|이면 |그레이즈|를 1 얻습니다.'
+KgR23:
+  Name: 자연으로 돌아가다
+  Description: '뽑을 카드 더미와 버린 카드 더미를 합쳐 무작위 카드 {TextValue1}장을 |소멸|시킵니다.
+
+    그 뒤 피해를 {Damage}씩 {TextValue2}번 줍니다.
+
+    |소멸| 영역의 카드 {TextValue3}장마다 피해가 {TextValue4} 증가합니다.
+
+    이 카드는 |소멸 불가|입니다.'
+  UpgradedDescription: '뽑을 카드 더미와 버린 카드 더미를 합쳐 무작위 카드 {TextValue1}장을 |소멸|시킵니다.
+
+    그 뒤 피해를 {Damage}씩 {TextValue2}번 줍니다.
+
+    |소멸| 영역의 카드 {TextValue3}장마다 피해가 {TextValue4} 증가합니다.
+
+    이 카드는 |소멸 불가|입니다.'
+KgC21:
+  Name: 낭선
+  Description: '피해를 {Damage} 줍니다.
+
+    {SelfName}로 적을 처치하면 {SelfName}의 피해가 영구적으로 {TextValue1} 증가합니다.'
+  UpgradedDescription: '피해를 {Damage} 줍니다.
+
+    {SelfName}로 적을 처치하면 {SelfName}의 피해가 영구적으로 {TextValue1} 증가합니다.'
+KgR24:
+  Name: 그림자를 밟으며 달을 쫓다
+  Description: '월상에 진입할 때마다 |일시 화력|을 {TextValue1} 얻습니다.
+
+    능동적인 |월상 전환| 뒤 추가로 |월상 전환| {TextValue2}.
+
+    |월상 전환| 1.'
+  UpgradedDescription: '월상에 진입할 때마다 |일시 화력|을 {TextValue1} 얻습니다.
+
+    능동적인 |월상 전환| 뒤 추가로 |월상 전환| {TextValue2}.
+
+    |월상 전환| 1.'
+KgR25:
+  Name: Triangle Fang
+  Description: '즉시 |늑대화|하며 자신의 턴 시작 시에도 늑대화합니다.
+
+    |야성| 획득량이 2배가 되고 늑대화 발동 횟수 제한이 사라집니다.
+
+    새로 얻은 |늑대 털|을 즉시 |소멸|시키고 1장당 |임시 화력| 1을 얻습니다.
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">를 얻고 카드를 2장 뽑습니다.
+
+    해결 후 |야성| 임계치를 {InitialWildThreshold}로 초기화합니다.
+
+    현재 턴을 포함해 자신의 2번째 턴 종료 시 자신에게 최대 체력의 {ExpiryDamagePercent}%만큼 |명중| 피해를 줍니다.'
+  UpgradedDescription: '즉시 |늑대화|하며 자신의 턴 시작 시에도 늑대화합니다.
+
+    |야성| 획득량이 2배가 되고 늑대화 발동 횟수 제한이 사라집니다.
+
+    새로 얻은 |늑대 털|을 즉시 |소멸|시키고 1장당 |임시 화력| 1을 얻습니다.
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">를 얻고 카드를 2장 뽑습니다.
+
+    해결 후 |야성| 임계치를 {InitialWildThreshold}로 초기화합니다.
+
+    현재 턴을 포함해 자신의 3번째 턴 종료 시 자신에게 최대 체력의 {ExpiryDamagePercent}%만큼 |명중| 피해를 줍니다.'
+KgR26:
+  Name: 끝없는 달그림자
+  Description: '내 턴 시작 시 |보름달|에 진입합니다.
+
+    이번 전투에서 모든 |늑대털|의 코스트가 0이 됩니다.
+
+    |늑대털|을 사용할 때마다 |영력|을 1 얻습니다.'
+  UpgradedDescription: '내 턴 시작 시 |보름달|에 진입합니다.
+
+    이번 전투에서 모든 |늑대털|의 코스트가 0이 됩니다.
+
+    |늑대털|을 사용할 때마다 |영력|을 1 얻습니다.'
+KgR27:
+  Name: 완전한 평정
+  Description: '|늑대화| 시 대신 |잠깐의 휴식 (보호막)|을 손에 추가합니다.'
+  UpgradedDescription: '|늑대화| 시 대신 |잠깐의 휴식 (보호막)|을 손에 추가합니다.'
+KgC22:
+  Name: 맑은 달의 발톱
+  Description: '모든 적에게 피해를 {Damage} 줍니다.
+
+    피해에 |영력| 보정을 2배로 적용합니다.'
+  UpgradedDescription: '모든 적에게 피해를 {Damage} 줍니다.
+
+    피해에 |영력| 보정을 2배로 적용합니다.'
+KgC23:
+  Name: 빛을 빌린 발톱
+  Description: '피해를 {Damage} 줍니다.
+
+    이번 턴에 |상현달| 또는 |보름달|을 지나왔다면 사용 후 |일시 영력|을 {TextValue1} 얻습니다.'
+  UpgradedDescription: '피해를 {Damage} 줍니다.
+
+    이번 턴에 |상현달| 또는 |보름달|을 지나왔다면 사용 후 |일시 영력|을 {TextValue1} 얻습니다.'
+KgC24:
+  Name: 숨을 모으는 발걸음
+  Description: '|사용 가능한 일시 영력|을 전부 소모합니다.
+
+    |그레이즈|를 {TextValue1} 얻고, {TextValue2} 소모할 때마다 추가로 {TextValue1} 얻습니다.'
+  UpgradedDescription: '|사용 가능한 일시 영력|을 전부 소모합니다.
+
+    |그레이즈|를 {TextValue1} 얻고, {TextValue2} 소모할 때마다 추가로 {TextValue1} 얻습니다.'
+KgC25:
+  Name: 달빛으로 비켜서기
+  Description: '피해를 {Damage} 줍니다.
+
+    |월상 전환| {TextValue1}.'
+  UpgradedDescription: '피해를 {Damage} 줍니다.
+
+    |월상 전환| {TextValue1}.'
+KgU32:
+  Name: 달과 그림자 함께
+  Description: '|월상 전환| {TextValue1}.
+
+    도착한 월상에서 |그레이즈|를 얻었다면 |일시 영력|을 {TextValue2} 얻습니다.'
+  UpgradedDescription: '|월상 전환| {TextValue1}.
+
+    도착한 월상에서 |그레이즈|를 얻었다면 |일시 영력|을 {TextValue2} 얻습니다.'
+KgU33:
+  Name: 달을 가르는 일격
+  Description: '|일시 영력|을 전부 소모합니다. 1마다 피해가 {TextValue1} 증가합니다.
+
+    피해를 {Damage} 줍니다.'
+  UpgradedDescription: '|일시 영력|을 전부 소모합니다. 1마다 피해가 {TextValue1} 증가합니다.
+
+    피해를 {Damage} 줍니다.'
+KgR28:
+  Name: 달의 두 얼굴
+  Description: '|사용 가능한 일시 화력|과 |사용 가능한 일시 영력|을 맞바꿉니다.'
+  UpgradedDescription: '|사용 가능한 일시 화력|과 |사용 가능한 일시 영력|을 맞바꿉니다.'
+KgChoice0:
+  Name: 신월
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: 초승달
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: 상현달
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: 차오르는 달
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: 보름달
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: 기우는 달
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: 하현달
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: 그믐달
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: 한 상 전진
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: 두 상 전진
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: 세 상 전진
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: 지불하지 않기
+  Description: 자금을 지불하지 않습니다.
+KgChoice12:
+  Name: 자금 30 지불
+  Description: 자금을 {TextValue1} 지불합니다.
+KgChoice13:
+  Name: 지불 중단
+  Description: 지불을 중단합니다.
+KgChoice14:
+  Name: 무색 마나 1 지불
+  Description: 무색 마나 {TextValue1}을 지불합니다.
+KgChoice15:
+  Name: 백색 마나 1 지불
+  Description: 백색 마나 {TextValue1}을 지불합니다.
+KgChoice16:
+  Name: 청색 마나 1 지불
+  Description: 청색 마나 {TextValue1}을 지불합니다.
+KgChoice17:
+  Name: 흑색 마나 1 지불
+  Description: 흑색 마나 {TextValue1}을 지불합니다.
+KgChoice18:
+  Name: 적색 마나 1 지불
+  Description: 적색 마나 {TextValue1}을 지불합니다.
+KgChoice19:
+  Name: 녹색 마나 1 지불
+  Description: 녹색 마나 {TextValue1}을 지불합니다.
+KgChoice20:
+  Name: 무지개 마나 1 지불
+  Description: 무지개 마나 {TextValue1}을 지불합니다.
+KgChoice21:
+  Name: 확인
+  Description: 확인합니다.
+KgChoice22:
+  Name: 은은한 꽃향기
+  Description: '|화력|을 {TextValue1}, 녹색 마나를 {TextValue2} 얻습니다.
+
+    카드를 {TextValue2}장 뽑습니다.
+
+    현재 턴을 포함하여 {TextValue3}턴 지속됩니다.
+
+    기한이 끝날 때 승리하지 못했다면 빌린 |화력|과 체력 {TextValue4}를 잃고, 그 턴 동안 |일시 화력 저하|와 |일시 영력 소실|을 각각 {TextValue5} 얻습니다.
+
+    이 체력 소실로 사망할 수 있습니다.'
+KgChoice23:
+  Name: 활짝 핀 꽃
+  Description: '|화력|을 {TextValue1}, 녹색 마나를 {TextValue2} 얻습니다.
+
+    카드를 {TextValue2}장 뽑습니다.
+
+    현재 턴을 포함하여 {TextValue3}턴 지속됩니다.
+
+    기한이 끝날 때 승리하지 못했다면 빌린 |화력|과 체력 {TextValue4}를 잃고, 그 턴 동안 |일시 화력 저하|와 |일시 영력 소실|을 각각 {TextValue5} 얻습니다.
+
+    이 체력 소실로 사망할 수 있습니다.'
+KgChoice24:
+  Name: 은은한 꽃향기
+  Description: '|화력|을 {TextValue1}, 녹색 마나를 {TextValue2} 얻습니다.
+
+    카드를 {TextValue2}장 뽑습니다.
+
+    현재 턴을 포함하여 {TextValue3}턴 지속됩니다.
+
+    기한이 끝날 때 승리하지 못했다면 빌린 |화력|과 체력 {TextValue4}를 잃고, 그 턴 동안 |일시 화력 저하|와 |일시 영력 소실|을 각각 {TextValue5} 얻습니다.
+
+    이 체력 소실로 사망할 수 있습니다.'
+KgChoice25:
+  Name: 활짝 핀 꽃
+  Description: '|화력|을 {TextValue1}, 녹색 마나를 {TextValue2} 얻습니다.
+
+    카드를 {TextValue2}장 뽑습니다.
+
+    현재 턴을 포함하여 {TextValue3}턴 지속됩니다.
+
+    기한이 끝날 때 승리하지 못했다면 빌린 |화력|과 체력 {TextValue4}를 잃고, 그 턴 동안 |일시 화력 저하|와 |일시 영력 소실|을 각각 {TextValue5} 얻습니다.
+
+    이 체력 소실로 사망할 수 있습니다.'
+KgChoice26:
+  Name: 0 비축
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: 1 비축
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: 2 비축
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: 3 비축
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: 4 비축
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: 5 비축
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: 머무르기
+  Description: '현재 월상에 머무릅니다.
+
+    |그레이즈|를 {StayGraze} 얻고 카드를 1장 뽑습니다.'
+KgChoice33:
+  Name: 0 소모
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: 1 소모
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: 2 소모
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: 3 소모
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: 4 소모
+  Description: '{SpiritOption}'
+KgC26:
+  Name: 짧은 발걸음
+  Description: '<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">를 얻습니다.
+
+    |그레이즈|를 1 얻습니다.'
+  UpgradedDescription: '<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">를 얻습니다.
+
+    |그레이즈|를 1 얻습니다.'
+KgC27:
+  Name: 대숲 위로 뜨는 달
+  Description: '청색 마나 2를 얻습니다.
+
+    카드를 1장 뽑습니다.
+
+    |월륜|을 1 얻습니다.'
+  UpgradedDescription: '청색 마나 2를 얻습니다.
+
+    카드를 1장 뽑습니다.
+
+    |월륜|을 3 얻습니다.'
+KgC28:
+  Name: 잿속에서 되찾기
+  Description: '|소멸| 영역의 카드 1장을 손패로 되돌립니다.
+
+    카드가 없으면 1장 뽑습니다.
+
+    사용 후 이 카드를 이번 전투에서 제거합니다.'
+  UpgradedDescription: '|소멸| 영역의 카드 1장을 손패로 되돌립니다.
+
+    카드가 없으면 1장 뽑습니다.
+
+    사용 후 이 카드를 이번 전투에서 제거합니다.'
+KgU34:
+  Name: 하룻밤의 월명
+  Description: 성장 가능한 월상 1개의 레벨을 영구적으로 1 올립니다. 최대 3레벨.
+  UpgradedDescription: 성장 가능한 월상 1개의 레벨을 영구적으로 1 올립니다. 최대 3레벨.
+KgU35:
+  Name: 하룻밤 뒤의 답례
+  Description: '|소멸| 영역의 카드를 최대 2장 뽑을 카드 더미 맨 위에 놓습니다.
+
+    카드를 1장 뽑습니다.
+
+    사용 후 이 카드를 이번 전투에서 제거합니다.'
+  UpgradedDescription: '|소멸| 영역의 카드를 최대 2장 뽑을 카드 더미 맨 위에 놓습니다.
+
+    카드를 1장 뽑습니다.
+
+    사용 후 이 카드를 이번 전투에서 제거합니다.'
+KgT06:
+  Name: 마포
+  Description: '모든 적에게 피해를 {Damage} 줍니다.
+
+    이 카드에 적용되는 |화력| 효과가 {PowerMultiplier}배가 됩니다.'
+  UpgradedDescription: '모든 적에게 피해를 {Damage} 줍니다.
+
+    이 카드에 적용되는 |화력| 효과가 {PowerMultiplier}배가 됩니다.'
+KgFumoSummerFlower:
+  Name: 한여름의 꽃
+  Description: '손패에 들어오면 무작위 적을 대상으로 자동 사용됩니다.
+
+    피해를 {Damage} 줍니다.
+
+    이번 전투에서 모든 한여름의 꽃의 피해가 {Value1} 증가합니다.
+
+    녹색 마나 1을 얻습니다.
+
+    모든 한여름의 꽃은 내 턴마다 녹색 마나를 합계 최대 3까지 줍니다.'
+  UpgradedDescription: '손패에 들어오면 무작위 적을 대상으로 자동 사용됩니다.
+
+    피해를 {Damage} 줍니다.
+
+    이번 전투에서 모든 한여름의 꽃의 피해가 {Value1} 증가합니다.
+
+    녹색 마나 1을 얻습니다.
+
+    모든 한여름의 꽃은 내 턴마다 녹색 마나를 합계 최대 3까지 줍니다.'
+KgU36:
+  Name: 가자 가자 가자!
+  Description: '손패나 버린 카드 더미에서 소환한 동료 카드 1장을 선택합니다. 버린 카드 더미에 있다면 손패로 되돌립니다.
+
+    손패에 있는 다른 소환 동료의 |지원력|을 최대 {TransferCap}만큼 선택한 카드에 옮길 수 있습니다.'
+  UpgradedDescription: '손패나 버린 카드 더미에서 소환한 동료 카드 1장을 선택합니다. 버린 카드 더미에 있다면 손패로 되돌립니다.
+
+    손패에 있는 다른 소환 동료의 |지원력|을 최대 {TransferCap}만큼 선택한 카드에 옮길 수 있습니다.'
+KgU37:
+  Name: Hey!bro
+  Description: 뽑을 카드 더미에서 동료 카드 1장을 선택해 손패에 넣습니다.
+  UpgradedDescription: '뽑을 카드 더미에서 동료 카드 1장을 선택해 손패에 넣습니다.
+
+    그 동료 카드는 |보존|을 얻습니다.'
+KgU38:
+  Name: 선YO!
+  Description: '|선택|: 이번 턴 다음 공격 카드를 두 번 사용합니다.
+
+    또는 이번 턴 다음 방어 카드를 두 번 사용합니다.'
+  UpgradedDescription: '|선택|: 다음 공격 카드를 두 번 사용합니다.
+
+    또는 다음 방어 카드를 두 번 사용합니다.'
+  ExtraDescription1: 이번 턴 다음 공격 카드를 두 번 사용합니다.
+  ExtraDescription2: 이번 턴 다음 방어 카드를 두 번 사용합니다.
+  UpgradedExtraDescription1: 다음 공격 카드를 두 번 사용합니다.
+  UpgradedExtraDescription2: 다음 방어 카드를 두 번 사용합니다.
+KgR29:
+  Name: 본능에 새기다
+  Description: 덱의 다른 카드 1장을 골라 |호응|을 영구적으로 부여합니다.
+  UpgradedDescription: '덱의 다른 카드 1장을 골라 |호응|을 영구적으로 부여합니다.
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">를 얻습니다.'
+KgU39:
+  Name: 익숙한 부름
+  Description: 이번 전투 동안 손패의 다른 카드 1장에 |호응|을 부여합니다.
+  UpgradedDescription: 이번 전투 동안 손패의 다른 카드 1장에 |호응|을 부여합니다.
+KgU40:
+  Name: 부름을 따라서
+  Description: '방어를 {Block} 얻습니다.
+
+    이번 전투 동안 손패의 다른 카드 1장에 |호응|을 부여합니다.'
+  UpgradedDescription: '방어를 {Block} 얻습니다.
+
+    이번 전투 동안 손패의 다른 카드 1장에 |호응|을 부여합니다.'
+KgU41:
+  Name: 이성적인 늑대 여자
+  Description: '|늑대화|가 자신의 턴 2회 동안 지속되며 |늑대 털|을 생성하지 않습니다.
+
+    늑대화 중에는 |야성|이 임계치에 도달할 수 없습니다. 희귀 늑대화 능력이 활성화되면 이 제한을 무시합니다.'
+  UpgradedDescription: '|늑대화|가 자신의 턴 2회 동안 지속되며 |늑대 털|을 생성하지 않습니다.
+
+    늑대화 중에는 |야성|이 임계치에 도달할 수 없습니다. 희귀 늑대화 능력이 활성화되면 이 제한을 무시합니다.'
+KgR30:
+  Name: 되돌아오는 야성
+  Description: |-
+    드로우 단계 밖에서 뽑으면 이 카드의 일시 코스트가 {FreeMana}이 됩니다.
+    |늑대화|할 때마다 {ReturnMana}를 추가로 얻습니다.
+  UpgradedDescription: |-
+    드로우 단계 밖에서 뽑으면 이 카드의 일시 코스트가 {FreeMana}이 됩니다.
+    |늑대화|할 때마다 {ReturnMana}를 추가로 얻습니다.
+    즉시 |늑대화|합니다.
+KgU42:
+  Name: 마음속 맹수
+  Description: '|야성|을 얻을 때마다 |야성|을 {TextValue1} 추가로 얻습니다.'
+  UpgradedDescription: '|야성|을 얻을 때마다 |야성|을 {TextValue1} 추가로 얻습니다.'
+KgU43:
+  Name: 틈새 공략
+  Description: '|월상 전환|을 5회 할 때마다 뽑을 카드 더미의 무작위 공격 카드 1장을 손패로 가져옵니다.
+
+    |월상 전환| 1을 2회 합니다.'
+  UpgradedDescription: '|월상 전환|을 3회 할 때마다 뽑을 카드 더미의 무작위 공격 카드 1장을 손패로 가져옵니다.
+
+    |월상 전환| 1을 2회 합니다.'
+KgC29:
+  Name: 푸른 가지의 가호
+  Description: '방어를 {Block} 얻습니다.
+
+    이번 턴에 |월상 전환|을 2회 이상 했다면 |부적|을 1 얻습니다.'
+  UpgradedDescription: '방어를 {Block} 얻습니다.
+
+    이번 턴에 |월상 전환|을 2회 이상 했다면 |부적|을 1 얻습니다.'
+KgU44:
+  Name: 달빛의 귀환
+  Description: '피해를 {Damage} 줍니다.
+
+    이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다.'
+  UpgradedDescription: '피해를 {Damage} 줍니다.
+
+    이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다.'
+KgC30:
+  Name: 달빛 질주
+  Description: '|월상 전환| 1을 2회 합니다.'
+  UpgradedDescription: '|월상 전환| 1을 2회 합니다.'
+KgU45:
+  Name: 달을 쫓는 여세
+  Description: 자신의 턴마다 처음 1회 공격 카드를 사용한 후 |월상 전환| 1.
+  UpgradedDescription: 자신의 턴마다 처음 2회 공격 카드를 사용한 후 |월상 전환| 1.
+KgU46:
+  Name: 잠깐만 참자
+  Description: '이번 턴, 다음에 |야성|이 기준치에 도달하면 늑대화하는 대신 |더는 못 참아!| 1장을 손에 넣습니다.
+
+    |야성|을 {Value1} 얻습니다.'
+  UpgradedDescription: '이번 턴, 다음에 |야성|이 기준치에 도달하면 늑대화하는 대신 |더는 못 참아!| 1장을 손에 넣습니다.
+
+    |야성|을 {Value1} 얻습니다.'
+KgT07:
+  Name: 더는 못 참아!
+  Description: 즉시 |늑대화|합니다.
+  UpgradedDescription: 즉시 |늑대화|합니다.
+KgU47:
+  Name: 늑대털 바늘
+  Description: '피해를 {Damage} 줍니다.
+
+    이번 전투 동안 모든 {SelfName}의 피해가 {Value1} 증가합니다.
+
+    {SelfName}의 |복사본| 1장을 뽑을 카드 더미에 섞습니다.
+
+    |늑대털|을 사용한 후, 버린 카드 더미의 {SelfName} 1장을 무작위 적에게 사용합니다.'
+  UpgradedDescription: '피해를 {Damage} 줍니다.
+
+    이번 전투 동안 모든 {SelfName}의 피해가 {Value1} 증가합니다.
+
+    {SelfName}의 |복사본| 1장을 뽑을 카드 더미에 섞습니다.
+
+    |늑대털|을 사용한 후, 무작위 적에게 {SelfName} 1장을 사용합니다. 손에 있는 강화된 카드를 우선 사용하고, 없으면 버린 카드 더미에서 사용합니다.'
+KgT08:
+  Name: 지원 요청
+  Description: 강화된 |세키반키|와 강화된 |와카사기히메|를 1장씩 손에 넣습니다. 그 카드들이 손을 떠날 때까지 비용이 {Mana}가 됩니다.
+  UpgradedDescription: 강화된 |세키반키|와 강화된 |와카사기히메|를 1장씩 손에 넣습니다. 그 카드들이 손을 떠날 때까지 비용이 {Mana}가 됩니다.
+KgU48:
+  Name: 탐험 일지
+  Description: '손에 있으면 내 턴 시작 시 체력을 {Value1} 회복합니다.
+
+    최대 체력을 {JournalMaxHp} 얻습니다. 이번 모험에서 실제로 회복한 체력의 {Value2}%입니다.
+
+    여러 전투에 걸쳐 누적되며 스키마 휴식 등 전투 밖의 회복도 포함합니다.'
+  UpgradedDescription: '손에 있으면 내 턴 시작 시 체력을 {Value1} 회복합니다.
+
+    최대 체력을 {JournalMaxHp} 얻습니다. 이번 모험에서 실제로 회복한 체력의 {Value2}%입니다.
+
+    여러 전투에 걸쳐 누적되며 스키마 휴식 등 전투 밖의 회복도 포함합니다.'
+  NonbattleDescription: '손에 있으면 내 턴 시작 시 체력을 {Value1} 회복합니다.
+
+    이번 모험에서 실제로 회복한 체력의 {Value2}%만큼 최대 체력을 얻습니다.
+
+    여러 전투에 걸쳐 누적되며 스키마 휴식 등 전투 밖의 회복도 포함합니다.'
+  UpgradedNonbattleDescription: '손에 있으면 내 턴 시작 시 체력을 {Value1} 회복합니다.
+
+    이번 모험에서 실제로 회복한 체력의 {Value2}%만큼 최대 체력을 얻습니다.
+
+    여러 전투에 걸쳐 누적되며 스키마 휴식 등 전투 밖의 회복도 포함합니다.'
+KgU49:
+  Name: 넌 이제 끝이야
+  Description: '|늑대화|할 때마다 다음에 직접 사용하는 공격 카드는 |명중|을 얻습니다.
+
+    해결 후 그 카드로 공격한 적에게 |취약|을 {Value1}턴 부여합니다.'
+  UpgradedDescription: '|늑대화|할 때마다 다음에 직접 사용하는 공격 카드는 |명중|을 얻습니다.
+
+    해결 후 그 카드로 공격한 적에게 |취약|을 {Value1}턴 부여합니다.'
+KgU50:
+  Name: 뒤돌아본 달
+  Description: 피해를 {Damage} 줍니다.
+  UpgradedDescription: 피해를 {Damage} 줍니다.
+  NonbattleDescription: '다음 또는 이전 |월상|을 선택해 진입합니다. 현재 위상이 없으면 무작위 위상에 진입합니다.
+
+    피해를 {Damage} 줍니다.'
+  UpgradedNonbattleDescription: '다음 또는 이전 |월상|을 선택해 진입합니다. 현재 위상이 없으면 무작위 위상에 진입합니다.
+
+    피해를 {Damage} 줍니다.'
+  ExtraDescription1: 현재 위상이 없어 무작위 위상에 진입합니다.
+  ExtraDescription2: '|{ForwardMoon}|까지 전진하거나 |{BackwardMoon}|까지 후퇴합니다.'
+KgT09:
+  Name: 잠깐의 휴식
+  Description: "|방어|를 {Block} 얻습니다.\n|일시 화력 저하| {Value1}과 |일시 영력| {Value2}를 얻습니다."
+  UpgradedDescription: "|방어|를 {Block} 얻습니다.\n|일시 화력 저하| {Value1}과 |일시 영력| {Value2}를 얻습니다."
+KgU51:
+  Name: 버티기
+  Description: 이번 전투 동안 모든 |잠깐의 휴식|이 |강화|됩니다.
+  UpgradedDescription: 이번 전투 동안 모든 |잠깐의 휴식|이 |강화|됩니다.
+
+KgT10:
+  Name: 잠깐의 휴식 (보호막)
+  Description: |-
+    |보호막|을 {Shield} 얻습니다.
+    |일시 화력 저하| {Value1}과 |일시 영력| {Value2}를 얻습니다.
+  UpgradedDescription: |-
+    |보호막|을 {Shield} 얻습니다.
+    |일시 화력 저하| {Value1}과 |일시 영력| {Value2}를 얻습니다.
+KgBossFur:
+  Name: 늑대 털
+  Description: <sprite="Point" name="Power">를 {Value1} 얻습니다.
+KgU52:
+  Name: 미스티아 로렐라이
+  Description: |-
+    {FriendS}<sprite="Point" name="Power">를 6 얻습니다.
+    {FriendP}공격 의도가 있는 무작위 적 1명에게 |임시 화력 감소|를 {PassiveDown} 부여합니다.
+  UpgradedDescription: |-
+    {FriendS}<sprite="Point" name="Power">를 6 얻습니다.
+    {FriendP}공격 의도가 있는 무작위 적 1명에게 |임시 화력 감소|를 {PassiveDown} 부여합니다.
+  ExtraDescription1: '{FriendA}<sprite="Point" name="Power">를 {ActivePower} 얻습니다.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}<sprite="Point" name="Power">를 {ActivePower} 얻습니다.{SupportPreview}'
+  ExtraDescription3: '{FriendU}체력을 4 회복하고 <sprite="Point" name="Power">를 {UltimatePower} 얻습니다.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}체력을 4 회복하고 <sprite="Point" name="Power">를 {UltimatePower} 얻습니다.{SupportPreview}'
+KgU53:
+  Name: 타타라 코가사
+  Description: |-
+    {FriendS}대상에게 |약화|를 1턴 부여합니다.
+    {FriendP}손에 있는 무작위 카드 1장을 |강화|합니다.
+  UpgradedDescription: |-
+    {FriendS}대상에게 |약화|를 1턴 부여합니다.
+    {FriendP}턴 시작 시 손에 있는 무작위 카드 1장을 |강화|합니다.
+  ExtraDescription1: '{FriendA}손에서 카드 1장을 선택해 |강화|합니다. 강화에 성공하면 무작위 적 1명에게 |취약|을 {ActiveVulnerable}턴 부여합니다.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}손에서 카드 1장을 선택해 |강화|합니다. 강화에 성공하면 무작위 적 1명에게 |취약|을 {ActiveVulnerable}턴 부여합니다.{SupportPreview}'
+  ExtraDescription3: '{FriendU}손의 나머지 카드를 모두 |강화|하고 모든 적에게 |약화|를 1턴 부여합니다.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}손의 나머지 카드를 모두 |강화|하고 모든 적에게 |약화|를 1턴 부여합니다.{SupportPreview}'
+KgU54:
+  Name: 루미아
+  Description: |-
+    {FriendS}체력을 2 잃고 |그레이즈|를 1 얻습니다.
+    {FriendP}이번 턴에 체력을 잃었다면 체력이 가장 낮은 적에게 피해를 {PassiveDamage} 줍니다.
+  UpgradedDescription: |-
+    {FriendS}체력을 2 잃고 |그레이즈|를 1 얻습니다.
+    {FriendP}이번 턴에 체력을 잃었다면 체력이 가장 낮은 적에게 피해를 {PassiveDamage} 줍니다.
+  ExtraDescription1: '{FriendA}체력을 2 잃고 대상에게 피해를 {ActiveDamage} 줍니다.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}체력을 2 잃고 대상에게 피해를 {ActiveDamage} 줍니다.{SupportPreview}'
+  ExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 줍니다. 이번 턴에 잃은 체력 1마다 피해가 1 증가합니다.{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 줍니다. 이번 턴과 지난 턴에 잃은 체력 1마다 피해가 2 증가합니다.{SupportPreview}'
+  ExtraDescription3: '{FriendU}이번 턴 동안 내 모든 공격이 |흡혈|을 얻습니다.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}이번 턴 동안 내 모든 공격이 |흡혈|을 얻습니다.{SupportPreview}'
+KgU55:
+  Name: 메디슨 멜랑콜리
+  Description: |-
+    {FriendS}대상에게 |중독|을 3 부여합니다.
+    {FriendP}전장의 모든 유닛에게 |중독|을 2 부여합니다.
+  UpgradedDescription: |-
+    {FriendS}대상에게 |중독|을 3 부여합니다.
+    {FriendP}전장의 모든 유닛에게 |중독|을 2 부여하고, 모든 적에게 추가로 |중독|을 1 부여합니다.
+  ExtraDescription1: '{FriendA}자신에게 |중독|을 5 부여합니다. 다음 턴 시작 시 현재 |중독| 수치만큼 |화력|을 얻습니다.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}자신에게 |중독|을 5 부여하고 체력을 5 회복합니다. 다음 턴 시작 시 현재 |중독| 수치만큼 |화력|을 얻습니다.{SupportPreview}'
+  ExtraDescription3: '{FriendU}자신의 모든 |중독|을 각 적에게 동일하게 옮기고 모든 적의 |중독|을 즉시 1회 발동하며, 그 피해량의 100%만큼 체력을 회복합니다.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}자신의 모든 |중독|을 각 적에게 동일하게 옮기고 모든 적의 |중독|을 즉시 1회 발동하며, 그 피해량의 200%만큼 체력을 회복합니다.{SupportPreview}'
+KgU56:
+  Name: 리글 나이트버그
+  Description: |-
+    {FriendS}|예지| 2.
+    {FriendP}이번 턴에 |예약| 카드를 받았다면 |예지| 2.
+  UpgradedDescription: |-
+    {FriendS}|예지| 2.
+    {FriendP}이번 턴에 |예약| 카드를 받았다면 |예지| 2.
+  ExtraDescription1: '{FriendA}공격, 방어 또는 스킬 카드를 |예약|합니다. 다음 턴 시작 시 뽑을 카드 더미에서 해당 유형의 무작위 카드 1장을 손으로 가져오며, 없으면 1장 뽑습니다.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}공격, 방어 또는 스킬 카드를 |예약|합니다. 다음 턴 시작 시 뽑을 카드 더미에서 해당 유형의 무작위 카드 1장을 손으로 가져오며, 없으면 1장 뽑습니다.{SupportPreview}'
+  ExtraDescription3: '{FriendU}뽑을 카드 더미에서 카드를 최대 2장 선택해 손으로 가져옵니다. 다음 턴 시작 시 |예지| 3.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}뽑을 카드 더미에서 카드를 최대 2장 선택해 손으로 가져옵니다. 다음 턴 시작 시 |예지| 3.{SupportPreview}'
+KgInsectAttack:
+  Name: 공격
+  Description: 다음 내 턴 시작 시 예약을 실행합니다.
+KgInsectDefense:
+  Name: 방어
+  Description: 다음 내 턴 시작 시 예약을 실행합니다.
+KgInsectSkill:
+  Name: 스킬
+  Description: 다음 내 턴 시작 시 예약을 실행합니다.
+KgU57:
+  Name: 흐르는 영광
+  Description: 다른 효과로 |영광|이 부여될 때마다 공격·방어 손패 1장을 선택해 |영광|을 부여합니다.
+  UpgradedDescription: |-
+    공격·방어 손패 1장을 선택해 |영광|을 부여합니다.
+    다른 효과로 |영광|이 부여될 때마다 공격·방어 손패 1장을 선택해 |영광|을 부여합니다.
+KgU58:
+  Name: 맑은 달빛
+  Description: 공격·방어 손패 1장을 선택해 |영광|을 부여합니다.
+KgR31:
+  Name: 차경구현
+  Description: 카게로우 희귀 스킬 또는 4종의 콜라보 희귀 스킬 중 무작위 3장 가운데 1장을 선택해 손으로 가져옵니다. 그 카드는 이번 턴 비용이 0이 되고 |소멸|과 |휘발성|을 얻습니다.
+  UpgradedDescription: 카게로우 희귀 스킬 또는 4종의 콜라보 희귀 스킬 중 무작위 5장 가운데 1장을 선택해 손으로 가져옵니다. 그 카드는 이번 턴 비용이 0이 되고 |소멸|과 |휘발성|을 얻습니다.
+KgL01:
+  Name: 풍축 · 바람을 타다
+  Description: '|그레이즈| 1과 <sprite="ManaSprite" name="G">를 얻고 카드를 1장 뽑습니다.'
+  UpgradedDescription: '|그레이즈| 2와 <sprite="ManaSprite" name="G">를 얻고 카드를 1장 뽑습니다.'
+KgL02:
+  Name: 천사 · 역월
+  Description: '|명암 전환|. 모든 적에게 |취약| 1을 부여합니다.'
+  UpgradedDescription: '|명암 전환|. 모든 적에게 |취약| 2를 부여합니다.'
+KgL03:
+  Name: 월하 거래
+  Description: 금화를 50 지불합니다. 무작위 희귀 카드 3장 중 1장을 선택해 손에 추가하며, 비용이 0이 되고 |일회성|을 얻습니다.
+  UpgradedDescription: 금화를 25 지불합니다. 무작위 희귀 카드 5장 중 1장을 선택해 손에 추가하며, 비용이 0이 되고 |일회성|을 얻습니다.
+KgL04:
+  Name: 천인 · 진조 요석
+  Description: '|보호막|을 {Shield} 얻고 모든 적에게 |일시 화력 감소| 2를 부여합니다.'
+KgT11:
+  Name: 구운 생선
+  Description: ''
+  FlavorText: 설마 이걸 먹으려는 건 아니지......?
+KgT12:
+  Name: 닭꼬치
+  Description: ''
+  FlavorText: 설마 이걸 먹으려는 건 아니지......?
+KgU59:
+  Name: 지치지 않아!
+  Description: 이번 전투 동안 모든 |잠깐의 휴식|을 자동으로 |소멸|시킵니다.
+  UpgradedDescription: 이번 전투 동안 모든 |잠깐의 휴식|을 자동으로 |소멸|시킵니다.

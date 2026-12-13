@@ -1,0 +1,14 @@
+KgScarletHowl:
+  Title: 狼符
+  Content: 月下赤嘯
+  Description: '進入|狼化|。
+
+    造成 {Damage} 點傷害 3 次。
+
+    |精準|。'
+KgSilentMoon:
+  Title: 月符
+  Content: 竹影守夜
+  Description: '主動進入|滿月|。
+
+    獲得 2 層|閃避|。'

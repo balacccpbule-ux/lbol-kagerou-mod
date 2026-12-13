@@ -1,0 +1,10 @@
+line:kg.wriggle.intro: 竹林わきの小川に月明かりが降り注ぎ、金緑色の蛍たちが葦原の上を舞っている。
+line:kg.wriggle.meet: 蛍の光の中からひょいと飛び出したのはリグルだった！両手に蛍を掲げて影狼に手を振る。「やあ、影狼！今夜は虫たちも絶好調だよ！」
+line:kg.wriggle.opt.invite: '【一緒に盛り上がろう！】リグルと蛍たちを夜遊びに誘い、「|リグル・ナイトバグ|」を得る'
+line:kg.wriggle.opt.rest: '【蛍の明かりで一休み】川辺でひと息つき、ライフを15回復し、<sprite="Point" name="Power">を15得る'
+line:kg.wriggle.invite.ask: '「こんなに賑やかな蛍の灯り、独り占めはもったいないでしょ——ほら、一緒に夜の遊びに行こうよ！」'
+line:kg.wriggle.invite.reply: '「へへっ、望むところだよ！道案内も伝令もボクと虫たちに任せてよ、絶対に迷わせないから！」'
+line:kg.wriggle.invite.cheer: '「頼もしいわね！蛍が先導してくれるなら、今夜の夜歩きもばっちりよ！」'
+line:kg.wriggle.invite.done: '仲間カード「|リグル・ナイトバグ|」を得た。'
+line:kg.wriggle.rest.reply: '「オッケー、蛍に川辺を照らさせて蚊も追い払っておくね。ゆっくり休んでいきなよ！」'
+line:kg.wriggle.rest.done: 'ライフを15回復し、<sprite="Point" name="Power">を15得た。'

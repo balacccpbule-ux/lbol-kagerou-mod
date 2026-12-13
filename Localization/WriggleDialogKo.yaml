@@ -1,0 +1,10 @@
+line:kg.wriggle.intro: 대나무 숲 옆 시냇가에 달빛이 쏟아지고, 금빛과 초록빛이 섞인 반딧불이 떼가 갈대밭 위에서 춤을 추고 있습니다.
+line:kg.wriggle.meet: 반딧불이 무리 사이로 폴짝 튀어나온 건 리글이었습니다! 두 손에 빛나는 반딧불이를 모아 들고 카게로에게 손을 흔듭니다. "어이, 카게로! 오늘 밤 벌레들 기운이 아주 넘쳐!"
+line:kg.wriggle.opt.invite: '[같이 신나게 놀자!] 리글과 반딧불이들을 밤놀이에 초대하고 ‘|리글 나이트버그|’를 얻습니다'
+line:kg.wriggle.opt.rest: '[반딧불이 곁에서 휴식] 시냇가에서 잠시 숨을 돌리며 체력을 15 회복하고 <sprite="Point" name="Power">를 15 얻습니다'
+line:kg.wriggle.invite.ask: '"이렇게 멋진 반딧불이 쇼를 혼자만 보기엔 아깝잖아— 자, 나랑 같이 밤놀이나 가자!"'
+line:kg.wriggle.invite.reply: '"헤헤, 좋지! 길 안내랑 전령은 나랑 벌레들한테 맡겨 둬, 절대 길 잃을 일 없을 거야!"'
+line:kg.wriggle.invite.cheer: '"든든하네! 반딧불이가 길을 밝혀 주면 오늘 밤 산책도 거뜬하겠어!"'
+line:kg.wriggle.invite.done: '동료 카드 ‘|리글 나이트버그|’를 얻었습니다.'
+line:kg.wriggle.rest.reply: '"알았어, 반딧불이로 물가를 환하게 비추고 모기도 싹 쫓아 줄게. 편히 쉬다 가!"'
+line:kg.wriggle.rest.done: '체력을 15 회복하고 <sprite="Point" name="Power">를 15 얻었습니다.'

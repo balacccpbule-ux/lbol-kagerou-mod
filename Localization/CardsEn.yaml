@@ -1,0 +1,1386 @@
+KgI01:
+  Name: Pounce
+  Description: Deal {Damage} damage.
+  UpgradedDescription: Deal {Damage} damage.
+KgI02:
+  Name: Take Cover
+  Description: Gain {Block} |Block|.
+  UpgradedDescription: Gain {Block} |Block|.
+KgI03:
+  Name: Claw Strike
+  Description: Deal {Damage} damage {TextValue1} times.
+  UpgradedDescription: Deal {Damage} damage {TextValue1} times.
+KgI04:
+  Name: Interplay
+  Description: '|Moonflip|.'
+  UpgradedDescription: '|Moonflip|.'
+KgI05:
+  Name: Sharpen Claws
+  Description: 'Gain 2 |Temporary Firepower|.
+
+    Draw 1 card.'
+  UpgradedDescription: 'Gain 3 |Temporary Firepower|.
+
+    Draw 1 attack card.'
+KgI06:
+  Name: Moonwatching
+  Description: '|Moonshift| {TextValue1}.
+
+    Gain {Block} |Block|.'
+  UpgradedDescription: '|Moonshift| {TextValue1}.
+
+    Gain {Shield} |Barrier|.'
+KgI07:
+  Name: Taste of Blood
+  Description: 'Lose 1 life.
+
+    Draw 2 cards.'
+  UpgradedDescription: 'Lose 1 life 2 times.
+
+    Draw 3 cards.'
+KgC01:
+  Name: Crossed Claws
+  Description: Deal {Damage} damage {TextValue1:plural one='% time' other='% times'}.
+  UpgradedDescription: Deal {Damage} damage {TextValue1:plural one='% time' other='% times'}.
+KgC02:
+  Name: Sweep
+  Description: 'Deal {Damage} damage to each enemy.
+
+    If there were at least 2 living enemies when played, draw 1 card.'
+  UpgradedDescription: 'Deal {Damage} damage to each enemy.
+
+    If there were at least 2 living enemies when played, draw 1 card.'
+KgC03:
+  Name: Wolf Fang "Bloodthirsty Wolf Fang"
+  Description: 'Deal {Damage} damage {BloodFangStrikes} times.
+
+    Each |Wolf Form| triggered this combat adds 1 hit.
+
+    Whenever a hit causes an enemy to lose life, restore {RecoveryPerHit} life.
+
+    If this play restores at least {TextValue1} life, draw {TextValue2} Attacks. They |Temporarily Cost| {FreeMana} and gain |Exile|.'
+  UpgradedDescription: 'Deal {Damage} damage {BloodFangStrikes} times.
+
+    Each |Wolf Form| triggered this combat adds 1 hit.
+
+    Whenever a hit causes an enemy to lose life, restore {RecoveryPerHit} life.
+
+    If this play restores at least {TextValue1} life, draw {TextValue2} Attacks. They |Temporarily Cost| {FreeMana} and gain |Exile|.'
+KgC04:
+  Name: Sirius "High-Speed Pounce"
+  Description: 'Deal {Damage} damage {Hits} times.
+
+    If either hit causes the target to lose life, gain {TextValue1} |Graze|. Otherwise, gain {Shield} |Barrier|.'
+  UpgradedDescription: 'Deal {Damage} damage {Hits} times.
+
+    If either hit causes the target to lose life, gain {TextValue1} |Graze|. Otherwise, gain {Shield} |Barrier|.'
+KgC05:
+  Name: Roar "Strange Roar"
+  Description: 'Apply {TextValue1} turns of |Weak| and {RoarPowerReduction} |Temporary Firepower Down| to all enemies.
+
+    The reduction equals your number of transformations this turn.'
+  UpgradedDescription: 'Apply {TextValue1} turns of |Weak| and {RoarPowerReduction} |Temporary Firepower Down| to all enemies.
+
+    The reduction equals your number of transformations this turn.'
+  NonbattleDescription: 'Apply {TextValue1} turns of |Weak| to all enemies.
+
+    Apply |Temporary Firepower Down| to all enemies equal to the number of times you transformed this turn.'
+  UpgradedNonbattleDescription: 'Apply {TextValue1} turns of |Weak| to all enemies.
+
+    Apply |Temporary Firepower Down| to all enemies equal to the number of times you transformed this turn.'
+KgC06:
+  Name: Transformation "Star Fang"
+  Description: 'Deal {Damage} damage {Hits} times.
+
+    Lose all |Firepower| and |Temporary Firepower|.'
+  UpgradedDescription: 'Deal {Damage} damage {Hits} times.
+
+    |Firepower| is twice as effective on each hit.
+
+    Lose all |Firepower| and |Temporary Firepower|.'
+KgC07:
+  Name: Crouch Guard
+  Description: Gain {Block} |Block|.
+  UpgradedDescription: Gain {Block} |Block|.
+KgC08:
+  Name: Leaf Veil
+  Description: Gain {Block} |Block| and {TextValue1} |Graze|.
+  UpgradedDescription: Gain {Block} |Block| and {TextValue1} |Graze|.
+KgC09:
+  Name: Lunar Guard
+  Description: 'Choose: stay, gain {TextValue1} |Graze| and draw 1 card; or |Moonshift| 1.
+
+    Gain {Block} |Block| and 2 |Lunar Cycle|.'
+  UpgradedDescription: 'Choose: stay, gain {TextValue1} |Graze| and draw 1 card; or |Moonshift| 1.
+
+    Gain {Block} |Block| and 3 |Lunar Cycle|.'
+KgC10:
+  Name: Thorny Refuge
+  Description: 'Lose {TextValue1} life.
+
+    Gain {Block} |Block|.
+
+    Draw 1 card.'
+  UpgradedDescription: 'Lose {TextValue1} life.
+
+    Gain {Block} |Block|.
+
+    Draw 1 card.'
+KgC11:
+  Name: Plan Ahead
+  Description: 'Gain {Block} |Block|.
+
+    While in |Wolf Form|, gain {Shield} |Barrier| instead.'
+  UpgradedDescription: 'Gain {Block} |Block|.
+
+    While in |Wolf Form|, gain {Shield} |Barrier| instead.'
+KgC12:
+  Name: What Are You Looking At?
+  Description: 'Gain {TextValue1} |Temporary Firepower|.
+
+    |Exile| up to {TextValue2} |Wolf Fur| from the draw pile, discard pile and hand.
+
+    If any are |Exiled|, gain {TextValue3} |Graze| and draw 1 card.'
+  UpgradedDescription: 'Gain {TextValue1} |Temporary Firepower|.
+
+    |Exile| up to {TextValue2} |Wolf Fur| from the draw pile, discard pile and hand.
+
+    If any are |Exiled|, gain {TextValue3} |Graze| and draw 1 card.'
+KgC13:
+  Name: Listen to the Wind
+  Description: '|Scry| 3.
+
+    Draw 1 card.
+
+    Gain 1 |Lunar Cycle|.'
+  UpgradedDescription: '|Scry| 5.
+
+    Draw 1 card.
+
+    Gain 2 |Lunar Cycle|.'
+KgC14:
+  Name: Moonbathing
+  Description: '|Moonshift| {TextValue1}.
+
+    Draw {TextValue2} card.'
+  UpgradedDescription: '|Moonshift| {TextValue1}.
+
+    Draw {TextValue2:plural one=''% card'' other=''% cards''}.'
+KgC15:
+  Name: Sidestep
+  Description: 'Gain {TextValue1} |Graze|.
+
+    Draw {TextValue2} card.'
+  UpgradedDescription: 'Gain {TextValue1} |Graze|.
+
+    Draw {TextValue2:plural one=''% card'' other=''% cards''}.'
+KgC16:
+  Name: Look, the Moon!
+  Description: '|Lunar Cycle| 3.
+
+    |Moonshift| 1.
+
+    Draw 1 card.'
+  UpgradedDescription: '|Lunar Cycle| 5.
+
+    |Moonshift| 2.
+
+    Draw 2 cards.'
+KgC17:
+  Name: Wolf's Way
+  Description: Whenever you enter |Wolf Form|, gain 1 additional |Firepower|.
+  UpgradedDescription: Whenever you enter |Wolf Form|, gain 1 additional |Firepower|.
+KgC18:
+  Name: My Companions
+  Description: 'Gain {Block} |Block|.
+
+    Play all unsummoned Teammate cards in the draw pile, discard pile and hand.
+
+    Teammates already summoned in those zones gain {CompanionSupportGain} Unity and move to the hand.
+
+    At the start of your turn, randomly gain {TextValue1} |Spirit| or {TextValue1} |Firepower|.
+
+    At the end of your turn, gain {TextValue2} |Barrier| per distinct |Retained| Teammate, up to {TextValue3} types. |Spirit| applies to each.'
+  UpgradedDescription: 'Gain {Block} |Block|.
+
+    Play all unsummoned Teammate cards in the draw pile, discard pile and hand.
+
+    Teammates already summoned in those zones gain {CompanionSupportGain} Unity and move to the hand.
+
+    At the start of your turn, randomly gain {TextValue1} |Spirit| or {TextValue1} |Firepower|.
+
+    At the end of your turn, gain {TextValue2} |Barrier| per distinct |Retained| Teammate, up to {TextValue3} types. |Spirit| and |Firepower| apply to each.'
+KgU01:
+  Name: Armor-Rending Claws
+  Description: |-
+    Remove all |Block| and |Barrier| from the target.
+    Deal {Damage} damage {Hits} times.
+  UpgradedDescription: |-
+    Remove all |Block| and |Barrier| from the target.
+    Deal {Damage} damage {Hits} times.
+KgU02:
+  Name: Reopen the Wound
+  Description: 'Deal {Damage} damage 2 times.
+
+    If {SelfName} deals life damage, apply 1 |Vulnerable| and |Weak|.'
+  UpgradedDescription: 'Deal {Damage} damage 2 times.
+
+    If {SelfName} deals life damage, apply 2 |Vulnerable| and |Weak|.'
+KgU03:
+  Name: Flying Pursuit
+  Description: Add {TextValue1} |Flying Head| to the hand.
+  UpgradedDescription: Add {TextValue1} |Flying Head| to the hand.
+KgU04:
+  Name: Windblade
+  Description: 'Deal {Damage} damage to each enemy.
+
+    Gain {TextValue1} |Graze|.'
+  UpgradedDescription: 'Deal {Damage} damage to each enemy.
+
+    Gain {TextValue1} |Graze|.'
+KgU05:
+  Name: Wolf Sign "Star Ring Pounce"
+  Description: '|Lunar Cycle| 3.
+
+    Choose |Moonshift| {TextValue1} or {TextValue2}.
+
+    Deal {Damage} damage {TextValue3:plural one=''% time'' other=''% times''}.'
+  UpgradedDescription: '|Lunar Cycle| 5.
+
+    Choose |Moonshift| {TextValue1}, {TextValue2} or {TextValue3}.
+
+    Deal {Damage} damage {TextValue4:plural one=''% time'' other=''% times''}.'
+KgU06:
+  Name: Sandevasion
+  Description: 'Gain {GrazeGain} |Graze|.
+
+    Deal {GrazeStrikePreview} damage.
+
+    Each |Graze| adds {DamagePerGraze} damage.'
+  UpgradedDescription: 'Gain {GrazeGain} |Graze|.
+
+    Deal {GrazeStrikePreview} damage.
+
+    Each |Graze| adds {DamagePerGraze} damage.'
+  NonbattleDescription: 'Gain {GrazeGain} |Graze|.
+
+    Deal {ConfigDamage} base damage plus {DamagePerGraze} for each |Graze| you then have.'
+  UpgradedNonbattleDescription: 'Gain {GrazeGain} |Graze|.
+
+    Deal {ConfigDamage} base damage plus {DamagePerGraze} for each |Graze| you then have.'
+KgU07:
+  Name: Beast Fang
+  Description: 'Lose {TextValue1} life.
+
+    Deal {Damage} damage.
+
+    Gain {TextValue2} |Firepower|.'
+  UpgradedDescription: 'Lose {TextValue1} life.
+
+    Deal {Damage} damage.
+
+    Gain {TextValue2} |Firepower|.'
+KgU08:
+  Name: Bide Your Time
+  Description: 'Deal {Damage} damage.
+
+    Gain {ReflectionAmount} |Reflection|.'
+  UpgradedDescription: 'Deal {Damage} damage.
+
+    Gain {ReflectionAmount} |Reflection|.'
+KgU09:
+  Name: Night Patrol
+  Description: 'Gain {Block} |Block| and 2 |Invigoration|.
+
+    |Lunar Cycle| 3.'
+  UpgradedDescription: 'Gain {Block} |Block| and 3 |Invigoration|.
+
+    |Lunar Cycle| 5.'
+KgU10:
+  Name: Guardian Fireflies
+  Description: Gain {Block} |Block| and {TextValue1} |Barrier|.
+  UpgradedDescription: Gain {Block} |Block| and {TextValue1} |Barrier|.
+KgU11:
+  Name: Instinctive Guard
+  Description: 'Gain {Block} |Block|.
+
+    While in |Wolf Form|, gain {Shield} |Barrier|.'
+  UpgradedDescription: 'Gain {Block} |Block|.
+
+    While in |Wolf Form|, gain {Shield} |Barrier|.'
+KgU12:
+  Name: Awaiting Moonrise
+  Description: '|Moonshift| {TextValue1}.
+
+    |Bank Spirit| up to {TextValue2}.
+
+    Gain {Block} |Block|.'
+  UpgradedDescription: '|Moonshift| {TextValue1}.
+
+    |Bank Spirit| up to {TextValue2}.
+
+    Gain {Block} |Block|.'
+KgU13:
+  Name: Branch Resistance
+  Description: 'Gain {Block} |Block|.
+
+    Gain {TextValue1} |Opening Counter|.'
+  UpgradedDescription: 'Gain {Block} |Block|.
+
+    Gain {TextValue1} |Opening Counter|.'
+KgU14:
+  Name: Bloodcalling Howl
+  Description: 'Lose {TextValue1} life {TextValue2} separate times.
+
+    Gain {TextValue3} |Temporary Firepower|.
+
+    Draw {TextValue4} card.'
+  UpgradedDescription: 'Lose {TextValue1} life {TextValue2} separate times.
+
+    Gain {TextValue3} |Temporary Firepower|.
+
+    Draw {TextValue4:plural one=''% card'' other=''% cards''}.'
+KgU15:
+  Name: Moonlight in My Sleeves
+  Description: 'Gain {TextValue1} |Temporary Spirit|.
+
+    |Moonshift| {TextValue2}.'
+  UpgradedDescription: 'Gain {TextValue1} |Temporary Spirit|.
+
+    |Moonshift| {TextValue2}.'
+KgU16:
+  Name: Moonwatching
+  Description: '|Lunar Cycle| {TextValue1}.'
+  UpgradedDescription: '|Lunar Cycle| {TextValue1}.'
+KgU17:
+  Name: Keep for Later
+  Description: 'Draw {TextValue1} card.
+
+    You may |Retain| another non-X card in your hand.
+
+    Its first normal play next turn costs {OneAnyMana} less.'
+  UpgradedDescription: 'Draw {TextValue1} card.
+
+    You may |Retain| another non-X card in your hand.
+
+    Its first normal play next turn costs {OneAnyMana} less.'
+KgU18:
+  Name: Choose Your Moon
+  Description: 'Choose |Moonshift| 1 or 2.
+
+    Choosing |Moonshift| 1 refunds 1 blue mana.
+
+    Gain Temporary Spirit equal to the chosen distance.'
+  UpgradedDescription: 'Choose |Moonshift| 1, 2 or 3.
+
+    Choosing |Moonshift| 1 refunds 1 blue mana.
+
+    Gain Temporary Spirit equal to the chosen distance.'
+KgU19:
+  Name: Shake Off the Leaves
+  Description: 'Gain 2 |Invigoration|.
+
+    Draw 1 card.'
+  UpgradedDescription: 'Gain 3 |Invigoration|.
+
+    Draw 1 card.'
+KgU20:
+  Name: Steady Breathing
+  Description: Draw 3 cards, then |Exile| 2 cards from your hand.
+  UpgradedDescription: Draw 4 cards, then |Exile| up to 2 cards from your hand.
+KgU21:
+  Name: Moonlit Respite
+  Description: 'Gain 2 red mana and 2 blue mana.
+
+    |Overdraft| 1.'
+  UpgradedDescription: 'Gain 3 red mana and 3 blue mana.
+
+    |Overdraft| 2.'
+KgU22:
+  Name: Right?
+  Description: 'Every turn, whenever you enter |Wolf Form|, gain 1 |Spirit|.
+
+    After your start-of-turn draw, |Exile| up to 1 Status cards from your hand.'
+  UpgradedDescription: 'Every turn, whenever you enter |Wolf Form|, gain 2 |Spirit|.
+
+    After your start-of-turn draw, |Exile| up to 2 Status cards from your hand.'
+KgU23:
+  Name: Breath from a Passing Shadow
+  Description: For the first {TextValue1} enemy attacks you |Graze| each round, gain {TextValue2} |Temporary Spirit|
+    at the start of your next turn.
+  UpgradedDescription: For the first {TextValue1} enemy attacks you |Graze| each round, gain {TextValue2} |Temporary
+    Spirit| at the start of your next turn.
+KgU24:
+  Name: Lunar Journal
+  Description: 'The first time each of your turns you receive a manual |Moonshift| reward, draw 1 card.
+
+    |Moonshift| 1.'
+  UpgradedDescription: 'The first time each of your turns you receive a manual |Moonshift| reward, draw 1 card.
+
+    |Moonshift| 1.'
+KgU25:
+  Name: Blood Runs Wild
+  Description: The first time you lose life, gain 1 |Wildness|. Resets at the start of each of your turns.
+  UpgradedDescription: The first time you lose life, gain 2 |Wildness|. Resets at the start of each of your turns.
+KgU26:
+  Name: Rest in the Woods
+  Description: Whenever |Wolf Form| ends, gain 5 |Barrier| and 1 |Graze|.
+  UpgradedDescription: Whenever |Wolf Form| ends, gain 8 |Barrier| and 1 |Graze|.
+KgU27:
+  Name: Sekibanki
+  Description: '{FriendS}Deal {Damage} damage {TextValue1:plural one=''% time'' other=''% times''}.
+
+    {FriendP}At the end of your turn: Deal {PassiveDamage} damage to a random enemy.'
+  ExtraDescription1: '{FriendA}Deal {ActiveDamage} damage to the enemy with the lowest life.{SupportPreview}'
+  ExtraDescription3: '{FriendU}Deal {UltimateDamage} damage {TextValue1:plural one=''% time'' other=''% times''} to the enemy with the lowest life. Draw {TextValue2} card.{SupportPreview}'
+  UpgradedDescription: '{FriendS}Deal {Damage} damage {TextValue1:plural one=''% time'' other=''% times''}.
+
+    {FriendP}At the end of your turn: Deal {PassiveDamage} damage to a random enemy.'
+  UpgradedExtraDescription1: '{FriendA}Deal {ActiveDamage} damage to the enemy with the lowest life.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}Deal {UltimateDamage} damage {TextValue1:plural one=''% time'' other=''% times''} to the enemy with the lowest life. Draw {TextValue2:plural one=''% card'' other=''% cards''}.{SupportPreview}'
+  ExtraDescription2: '{FriendA2}Deal {SecondActiveDamage} damage to each enemy. Apply |Vulnerable| for 1 turn.{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}Deal {SecondActiveDamage} damage to each enemy. Apply |Vulnerable| for 1 turn.{SupportPreview}'
+KgU28:
+  Name: Wakasagihime
+  Description: '{FriendS}Gain {TextValue1} |Barrier|.
+
+    {FriendP}At the end of your turn: Gain {TextValue2} |Barrier|.'
+  ExtraDescription1: '{FriendA}Gain {TextValue3} |Block| and {TextValue4} |Graze|.{SupportPreview}'
+  ExtraDescription3: '{FriendU}Gain {TextValue5} |Barrier|. Gain {TextValue6} |Invigoration|.{SupportPreview}'
+  UpgradedDescription: '{FriendS}Gain {TextValue1} |Barrier|.
+
+    {FriendP}At the end of your turn: Gain {TextValue2} |Barrier|.'
+  UpgradedExtraDescription1: '{FriendA}Gain {TextValue3} |Block| and {TextValue4} |Graze|.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}Gain {TextValue5} |Barrier|. Gain {TextValue6} |Invigoration|.{SupportPreview}'
+  ExtraDescription2: '{FriendA2}Gain {SecondActiveSpirit} |Temporary Spirit|. |Moonflip|.{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}Gain {SecondActiveSpirit} |Temporary Spirit|. |Moonflip|.{SupportPreview}'
+KgR01:
+  Name: Fang Sign "Moonlit Canine Teeth"
+  Description: 'Deal {Damage} damage twice.
+
+    In Wolf Form, each hit gains 6 damage per transformation in your busiest turn this combat.'
+  UpgradedDescription: 'Deal {Damage} damage twice.
+
+    In Wolf Form, each hit gains 8 damage per transformation in your busiest turn this combat.'
+KgR02:
+  Name: Watermelon Seed Barrage!
+  Description: Deal {Damage} damage {TextValue1} times, each hit targeting a random enemy.
+  UpgradedDescription: Deal {Damage} damage {TextValue1} times, each hit targeting a random enemy.
+KgR03:
+  Name: Break the Encirclement
+  Description: 'Remove up to 20 |Block| and up to 20 |Barrier| from the target.
+
+    Deal damage equal to the total removed.
+
+    Gain 1 |Graze|.'
+  UpgradedDescription: 'Remove up to 30 |Block| and up to 30 |Barrier| from the target.
+
+    Deal damage equal to the total removed.
+
+    Gain 2 |Graze|.'
+KgR04:
+  Name: Moonset, Daybreak
+  Description: 'Spend all |Available Temporary Spirit| to increase damage by {TextValue1} per point.
+
+    Deal {Damage} damage to each enemy.
+
+    |Accurate|. |Exile|.'
+  UpgradedDescription: 'Spend all |Available Temporary Spirit| to increase damage by {TextValue1} per point.
+
+    Deal {Damage} damage to each enemy.
+
+    |Accurate|. |Exile|.'
+KgR05:
+  Name: Lost in the Bamboo
+  Description: Gain {TextValue1} |Graze| and {Shield} |Barrier|.
+  UpgradedDescription: Gain {TextValue1} |Graze| and {Shield} |Barrier|.
+KgR06:
+  Name: Moonlit Sanctuary
+  Description: 'Gain {Block} |Block| and {TextValue1} |Barrier|.
+
+    |Lunar Cycle| {TextValue2}.
+
+    |Moonshift| {TextValue3}.'
+  UpgradedDescription: 'Gain {Block} |Block| and {TextValue1} |Barrier|.
+
+    |Lunar Cycle| {TextValue2}.
+
+    |Moonshift| {TextValue3}.'
+KgR07:
+  Name: Roar "Howling of the Full Moon"
+  Description: 'Enter |Full Moon|.
+
+    If already in |Full Moon|, trigger it again.
+
+    Counts as {TextValue1} manual |Moonshift|.'
+  UpgradedDescription: 'Enter |Full Moon|.
+
+    If already in |Full Moon|, trigger it again.
+
+    Counts as {TextValue1} manual |Moonshift|.'
+KgR08:
+  Name: Engrave the Moon
+  Description: 'Permanently raise the current or opposite moon phase by {TextValue1} level, up to {TextValue2}.
+
+    If capped, gain {TextValue3} |Lunar Cycle|.'
+  UpgradedDescription: 'Permanently raise the current or opposite moon phase by {TextValue1} level, up to {TextValue2}.
+
+    If capped, gain {TextValue3} |Lunar Cycle|.'
+KgR09:
+  Name: Moonshadow Mastery
+  Description: Increase the base level of all moon phases by 1 this combat.
+  UpgradedDescription: Increase the base level of all moon phases by 2 this combat.
+KgR10:
+  Name: A Breath Between Bamboo
+  Description: '|Bank Spirit| up to {TextValue1}.
+
+    Gain {Block} |Block|.'
+  UpgradedDescription: '|Bank Spirit| up to {TextValue1}.
+
+    Gain {Block} |Block|.'
+KgR11:
+  Name: Breathing with the Moon
+  Description: Each of your turns, gain {TextValue2} |Temporary Spirit| on manually entering each of the first {TextValue1}
+    distinct moon phases.
+  UpgradedDescription: Each of your turns, gain {TextValue2} |Temporary Spirit| on manually entering each of the
+    first {TextValue1} distinct moon phases.
+KgR12:
+  Name: Gone with the Wind
+  Description: 'Enter |Wolf Form|.
+
+    Gain |Temporary Firepower| equal to the sum of its base grants from all your transformations this combat, including
+    this one.
+
+    Gain that much |Block|, unaffected by |Spirit|.'
+  UpgradedDescription: 'Enter |Wolf Form|.
+
+    Gain |Temporary Firepower| equal to the sum of its base grants from all your transformations this combat, including
+    this one.
+
+    Gain that much |Block|, unaffected by |Spirit|.'
+KgR13:
+  Name: Boiling Beastblood
+  Description: Whenever you enter |Wolf Form|, gain {TextValue1} additional |Temporary Firepower| and <sprite="ManaSprite" name="R">, then draw {TextValue3} card.
+  UpgradedDescription: Whenever you enter |Wolf Form|, gain {TextValue1} additional |Temporary Firepower| and <sprite="ManaSprite" name="P">, then draw {TextValue3} card.
+KgR14:
+  Name: Deep Lunar Imprint
+  Description: 'Each of your turns, complete a pair of |Opposite Phases| to repeat the latter phase''s basic reward.
+
+    Once per pair per turn.'
+  UpgradedDescription: 'Each of your turns, complete a pair of |Opposite Phases| to repeat the latter phase''s basic
+    reward.
+
+    Once per pair per turn.'
+KgR15:
+  Name: The Moon Never Sets
+  Description: '|Endless Lunar Cycle|.'
+  UpgradedDescription: '|Endless Lunar Cycle|.'
+KgR16:
+  Name: Moon Beyond the Bamboo
+  Description: The first 2 times each round you |Graze| an enemy attack, gain 1 green mana and gain 2 |Invigoration|.
+  UpgradedDescription: The first 3 times each round you |Graze| an enemy attack, gain 1 green mana and gain 2 |Invigoration|.
+KgR17:
+  Name: Courage in Restraint
+  Description: 'Gain {TextValue1} |Barrier|.
+
+    At the end of your turn, if you used no attack cards this turn, play the first {TextValue2} attack cards next
+    turn an additional time.'
+  UpgradedDescription: 'Gain {TextValue1} |Barrier|.
+
+    At the end of your turn, if you used no attack cards this turn, play the first {TextValue2} attack cards next
+    turn an additional time.'
+KgT01:
+  Name: Flying Head
+  Description: Deal {Damage} damage.
+  UpgradedDescription: Deal {Damage} damage.
+KgC19:
+  Name: Grooming
+  Description: '|Exile| up to {TextValue1} |Wolf Fur| from the draw pile, discard pile and hand.'
+  UpgradedDescription: '|Exile| up to {TextValue1} |Wolf Fur| from the draw pile, discard pile and hand.'
+KgC20:
+  Name: Shake Out the Clothes
+  Description: 'Gain {Block} |Block|.
+
+    |Exile| up to {TextValue1} |Wolf Fur| from the draw pile, discard pile and hand.'
+  UpgradedDescription: 'Gain {Block} |Block|.
+
+    |Exile| up to {TextValue1} |Wolf Fur| from the draw pile, discard pile and hand.'
+KgU29:
+  Name: Smooth the Fur
+  Description: For every {TextValue1} |Wolf Fur| |Exiled|, gain {TextValue2} |Block|.
+  UpgradedDescription: For every {TextValue1} |Wolf Fur| |Exiled|, gain {TextValue2} |Block|.
+KgU30:
+  Name: Plan Ahead
+  Description: 'Put 1 non-X card from the discard pile on top of the draw pile.
+
+    Its next normal play costs {PreparedMana}.'
+  UpgradedDescription: 'Put 1 non-X card from the discard pile on top of the draw pile.
+
+    Its next normal play costs {PreparedMana}.'
+KgR18:
+  Name: Yuuka Kazami
+  Description: '{FriendS}Permanently remove all |Wolf Fur| from this combat, including exile, and from your deck.
+
+    |Exile| all Status and Misfortune cards from your hand, draw pile and discard pile.
+
+    If at least {FurRewardThreshold} |Wolf Fur| were removed from combat, gain {FurRewardMana} and add |{FlowerMemoryName}| to your hand. It gains |Ethereal| and temporarily costs {FreeMana}.
+
+    After being summoned, move this card to the discard pile.
+
+    {FriendP}At the end of your turn: Gain {OneGreenMana} and draw {PassiveDraw} card(s). |Exile| {PassiveExileCount} Status card(s) from your hand.{FumoTurnPreview}'
+  ExtraDescription1: '{FriendA}Add |Magicannon| to your hand.
+
+    It temporarily costs {FreeMana}.{SupportPreview}'
+  ExtraDescription3: '{FriendU}Forcibly destroy a random enemy.{SupportPreview}'
+  UpgradedDescription: '{FriendS}Permanently remove all |Wolf Fur| from this combat, including exile, and from your deck.
+
+    |Exile| all Status and Misfortune cards from your hand, draw pile and discard pile.
+
+    If at least {FurRewardThreshold} |Wolf Fur| were removed from combat, gain {FurRewardMana} and add |{FlowerMemoryName}| to your hand. It gains |Ethereal| and temporarily costs {FreeMana}.
+
+    After being summoned, move this card to the discard pile.
+
+    {FriendP}At the end of your turn: Gain {OneGreenMana} and draw {PassiveDraw} card(s). |Exile| {PassiveExileCount} Status card(s) from your hand.{FumoTurnPreview}'
+  UpgradedExtraDescription1: '{FriendA}Add |Magicannon+| to your hand.
+
+    It temporarily costs {FreeMana}.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}Forcibly destroy a random enemy.{SupportPreview}'
+KgR19:
+  Name: Knit a “Fur” Sweater
+  Description: '|Exile| all |Wolf Fur| from the draw pile, discard pile and hand.
+
+    Add a |Fur Coat| to the hand.
+
+    Its rarity depends on the number successfully |Exiled|: {TextValue1} for Common, {TextValue2} for Uncommon, {TextValue3} for Rare.
+
+    Unplayable without |Wolf Fur|.
+
+    {FurAvailability}'
+  UpgradedDescription: '|Exile| all |Wolf Fur| from the draw pile, discard pile and hand.
+
+    Add an upgraded |Fur Coat| to the hand.
+
+    Its rarity depends on the number successfully |Exiled|: {TextValue1} for Common, {TextValue2} for Uncommon, {TextValue3} for Rare.
+
+    Unplayable without |Wolf Fur|.
+
+    {FurAvailability}'
+KgR20:
+  Name: Rekindle the Embers
+  Description: 'Choose up to 1 card in exile other than {SelfName}. Play it with random targets.
+
+    If no card is eligible, draw {TextValue1} card.'
+  UpgradedDescription: 'Choose up to 1 card in exile other than {SelfName}. Play it with random targets.
+
+    If no card is eligible, draw {TextValue1} card.'
+KgR21:
+  Name: Leaves to Kindling
+  Description: The first {TextValue1:plural one='% time' other='% times'} each turn you |Exile| a card, gain {TextValue2}
+    red mana.
+  UpgradedDescription: The first {TextValue1:plural one='% time' other='% times'} each turn you |Exile| a card,
+    gain {TextValue2} red mana.
+KgT02:
+  Name: Fur Coat
+  Description: Gain {Block} |Block| and {TextValue1} |Barrier|.
+  UpgradedDescription: Gain {Block} |Block| and {TextValue1} |Barrier|.
+KgT03:
+  Name: Fur Coat
+  Description: Gain {Block} |Block| and {TextValue1} |Barrier|.
+  UpgradedDescription: Gain {Block} |Block| and {TextValue1} |Barrier|.
+KgT04:
+  Name: Fur Coat
+  Description: Gain {Block} |Block| and {TextValue1} |Barrier|.
+  UpgradedDescription: Gain {Block} |Block| and {TextValue1} |Barrier|.
+KgT05:
+  Name: Wolf Fur
+  Description: 'Gain {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Automatically plays when it enters your hand.'
+  UpgradedDescription: 'Gain {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Automatically plays when it enters your hand.'
+KgR22:
+  Name: Scientific Grooming
+  Description: 'At the start of each turn, gain {TextValue1} |Invigoration|.
+
+    Trigger this effect once immediately.
+
+    For every {TextValue2} cards |Exiled|, draw 1 card.'
+  UpgradedDescription: 'At the start of each turn, gain {TextValue1} |Invigoration|.
+
+    Trigger this effect once immediately.
+
+    For every {TextValue2} cards |Exiled|, draw 1 card.'
+KgU31:
+  Name: Hunt Across the Phases
+  Description: 'Deal {Damage} damage.
+
+    Increase damage by {MoonDamageFactor} for each distinct phase entered this turn and each distinct phase entered last turn.
+
+    While in |New Moon| or |Full Moon|, gain 1 |Graze|.'
+  UpgradedDescription: 'Deal {Damage} damage.
+
+    Increase damage by {MoonDamageFactor} for each distinct phase entered this turn and each distinct phase entered last turn.
+
+    While in |New Moon| or |Full Moon|, gain 1 |Graze|.'
+KgR23:
+  Name: Return to Nature
+  Description: '|Exile| {TextValue1} random cards from the draw and discard piles combined.
+
+    Then deal {Damage} damage {TextValue2:plural one=''% time'' other=''% times''}.
+
+    Deal {TextValue4} more damage for every {TextValue3} card in |Exile|.
+
+    This card |cannot be exiled|.'
+  UpgradedDescription: '|Exile| {TextValue1} random cards from the draw and discard piles combined.
+
+    Then deal {Damage} damage {TextValue2:plural one=''% time'' other=''% times''}.
+
+    Deal {TextValue4} more damage for every {TextValue3} card in |Exile|.
+
+    This card |cannot be exiled|.'
+KgC21:
+  Name: Wolf Brush
+  Description: 'Deal {Damage} damage.
+
+    After {SelfName} defeats an enemy, permanently increase {SelfName}''s damage by {TextValue1}.'
+  UpgradedDescription: 'Deal {Damage} damage.
+
+    After {SelfName} defeats an enemy, permanently increase {SelfName}''s damage by {TextValue1}.'
+KgR24:
+  Name: Chasing the Moon through Shadows
+  Description: 'Whenever you enter a moon phase, gain {TextValue1} |Temporary Firepower|.
+
+    After a manual |Moonshift|, |Moonshift| {TextValue2} more.
+
+    |Moonshift| 1.'
+  UpgradedDescription: 'Whenever you enter a moon phase, gain {TextValue1} |Temporary Firepower|.
+
+    After a manual |Moonshift|, |Moonshift| {TextValue2} more.
+
+    |Moonshift| 1.'
+KgR25:
+  Name: Triangle Fang
+  Description: 'Enter |Wolf Form| now and at the start of each of your turns.
+
+    Double |Wildness| gain; transformations have no trigger limit.
+
+    Immediately |Exile| newly gained |Wolf Fur| and gain 1 |Temporary Firepower| per card.
+
+    Gain <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> and draw 2 cards.
+
+    After resolving, reset the |Wildness| threshold to {InitialWildThreshold}.
+
+    At the end of your second turn, counting this turn, deal |Accurate| damage to yourself equal to {ExpiryDamagePercent}% of your maximum life.'
+  UpgradedDescription: 'Enter |Wolf Form| now and at the start of each of your turns.
+
+    Double |Wildness| gain; transformations have no trigger limit.
+
+    Immediately |Exile| newly gained |Wolf Fur| and gain 1 |Temporary Firepower| per card.
+
+    Gain <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> and draw 2 cards.
+
+    After resolving, reset the |Wildness| threshold to {InitialWildThreshold}.
+
+    At the end of your third turn, counting this turn, deal |Accurate| damage to yourself equal to {ExpiryDamagePercent}% of your maximum life.'
+KgR26:
+  Name: Boundless Moonshadow
+  Description: 'At the start of each of your turns, enter |Full Moon|.
+
+    All |Wolf Fur| costs 0 this combat.
+
+    Whenever you play a |Wolf Fur|, gain 1 |Spirit|.'
+  UpgradedDescription: 'At the start of each of your turns, enter |Full Moon|.
+
+    All |Wolf Fur| costs 0 this combat.
+
+    Whenever you play a |Wolf Fur|, gain 1 |Spirit|.'
+KgR27:
+  Name: Perfect Composure
+  Description: 'When you enter |Wolf Form|, add |Take a Breather (Barrier)| to your hand instead.'
+  UpgradedDescription: 'When you enter |Wolf Form|, add |Take a Breather (Barrier)| to your hand instead.'
+KgC22:
+  Name: Clear-Moon Claw
+  Description: 'Deal {Damage} damage to each enemy.
+
+    Damage also receives twice the |Spirit| bonus.'
+  UpgradedDescription: 'Deal {Damage} damage to each enemy.
+
+    Damage also receives twice the |Spirit| bonus.'
+KgC23:
+  Name: Borrowed-Light Claw
+  Description: 'Deal {Damage} damage.
+
+    If you passed through |First Quarter| or |Full Moon| this turn, gain {TextValue1} |Temporary Spirit| after playing
+    this card.'
+  UpgradedDescription: 'Deal {Damage} damage.
+
+    If you passed through |First Quarter| or |Full Moon| this turn, gain {TextValue1} |Temporary Spirit| after playing
+    this card.'
+KgC24:
+  Name: Gathering-Breath Step
+  Description: 'Spend all |Available Temporary Spirit|.
+
+    Gain {TextValue1} |Graze|, plus {TextValue1} per {TextValue2} spent.'
+  UpgradedDescription: 'Spend all |Available Temporary Spirit|.
+
+    Gain {TextValue1} |Graze|, plus {TextValue1} per {TextValue2} spent.'
+KgC25:
+  Name: Sidestep into Moonlight
+  Description: 'Deal {Damage} damage.
+
+    |Moonshift| {TextValue1}.'
+  UpgradedDescription: 'Deal {Damage} damage.
+
+    |Moonshift| {TextValue1}.'
+KgU32:
+  Name: Moon and Shadow Together
+  Description: '|Moonshift| {TextValue1}.
+
+    If the destination phase grants |Graze|, gain {TextValue2} |Temporary Spirit|.'
+  UpgradedDescription: '|Moonshift| {TextValue1}.
+
+    If the destination phase grants |Graze|, gain {TextValue2} |Temporary Spirit|.'
+KgU33:
+  Name: Moonbreaking Strike
+  Description: 'Spend all |Temporary Spirit| to increase damage by {TextValue1} per point.
+
+    Deal {Damage} damage.'
+  UpgradedDescription: 'Spend all |Temporary Spirit| to increase damage by {TextValue1} per point.
+
+    Deal {Damage} damage.'
+KgR28:
+  Name: Two Faces of the Moon
+  Description: Swap |Available Temporary Firepower| and |Available Temporary Spirit|.
+  UpgradedDescription: Swap |Available Temporary Firepower| and |Available Temporary Spirit|.
+KgChoice0:
+  Name: New Moon
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: Waxing Crescent
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: First Quarter
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: Waxing Gibbous
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: Full Moon
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: Waning Gibbous
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: Last Quarter
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: Waning Crescent
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: Advance One Phase
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: Advance Two Phases
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: Advance Three Phases
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: Pay Nothing
+  Description: Pay no money.
+KgChoice12:
+  Name: Pay 30 Money
+  Description: Pay {TextValue1} money.
+KgChoice13:
+  Name: Stop Paying
+  Description: Stop paying.
+KgChoice14:
+  Name: Pay 1 Colorless Mana
+  Description: Pay {TextValue1} colorless mana.
+KgChoice15:
+  Name: Pay 1 White Mana
+  Description: Pay {TextValue1} white mana.
+KgChoice16:
+  Name: Pay 1 Blue Mana
+  Description: Pay {TextValue1} blue mana.
+KgChoice17:
+  Name: Pay 1 Black Mana
+  Description: Pay {TextValue1} black mana.
+KgChoice18:
+  Name: Pay 1 Red Mana
+  Description: Pay {TextValue1} red mana.
+KgChoice19:
+  Name: Pay 1 Green Mana
+  Description: Pay {TextValue1} green mana.
+KgChoice20:
+  Name: Pay 1 Philosopher'S Mana
+  Description: Pay {TextValue1} Philosopher's mana.
+KgChoice21:
+  Name: Confirm
+  Description: Confirm.
+KgChoice22:
+  Name: A Hint of Fragrance
+  Description: 'Gain {TextValue1} |Firepower| and {TextValue2} green mana.
+
+    Draw {TextValue2:plural one=''% card'' other=''% cards''}.
+
+    Lasts {TextValue3:plural one=''% turn'' other=''% turns''}, including this turn.
+
+    If you have not won when time runs out, lose the borrowed |Firepower| and {TextValue4} life, and gain {TextValue5}
+    |Temporary Firepower Down| and {TextValue5} |Temporary Spirit Down| for the turn.
+
+    This life loss can be lethal.'
+KgChoice23:
+  Name: Flowers in Full Bloom
+  Description: 'Gain {TextValue1} |Firepower| and {TextValue2} green mana.
+
+    Draw {TextValue2:plural one=''% card'' other=''% cards''}.
+
+    Lasts {TextValue3:plural one=''% turn'' other=''% turns''}, including this turn.
+
+    If you have not won when time runs out, lose the borrowed |Firepower| and {TextValue4} life, and gain {TextValue5}
+    |Temporary Firepower Down| and {TextValue5} |Temporary Spirit Down| for the turn.
+
+    This life loss can be lethal.'
+KgChoice24:
+  Name: A Hint of Fragrance
+  Description: 'Gain {TextValue1} |Firepower| and {TextValue2} green mana.
+
+    Draw {TextValue2:plural one=''% card'' other=''% cards''}.
+
+    Lasts {TextValue3:plural one=''% turn'' other=''% turns''}, including this turn.
+
+    If you have not won when time runs out, lose the borrowed |Firepower| and {TextValue4} life, and gain {TextValue5}
+    |Temporary Firepower Down| and {TextValue5} |Temporary Spirit Down| for the turn.
+
+    This life loss can be lethal.'
+KgChoice25:
+  Name: Flowers in Full Bloom
+  Description: 'Gain {TextValue1} |Firepower| and {TextValue2} green mana.
+
+    Draw {TextValue2:plural one=''% card'' other=''% cards''}.
+
+    Lasts {TextValue3:plural one=''% turn'' other=''% turns''}, including this turn.
+
+    If you have not won when time runs out, lose the borrowed |Firepower| and {TextValue4} life, and gain {TextValue5}
+    |Temporary Firepower Down| and {TextValue5} |Temporary Spirit Down| for the turn.
+
+    This life loss can be lethal.'
+KgChoice26:
+  Name: Bank 0
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: Bank 1
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: Bank 2
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: Bank 3
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: Bank 4
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: Bank 5
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: Stay
+  Description: 'Stay in the current moon phase.
+
+    Gain {StayGraze} |Graze|. Draw 1 card.'
+KgChoice33:
+  Name: Spend 0
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: Spend 1
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: Spend 2
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: Spend 3
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: Spend 4
+  Description: '{SpiritOption}'
+KgC26:
+  Name: Shuffle Step
+  Description: 'Gain <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Gain 1 |Graze|.'
+  UpgradedDescription: 'Gain <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Gain 1 |Graze|.'
+KgC27:
+  Name: Moonrise over Bamboo
+  Description: 'Gain 2 blue mana.
+
+    Draw 1 card.
+
+    Gain 1 |Lunar Cycle|.'
+  UpgradedDescription: 'Gain 2 blue mana.
+
+    Draw 1 card.
+
+    Gain 3 |Lunar Cycle|.'
+KgC28:
+  Name: From the Ashes
+  Description: 'Return 1 card from |Exile| to your hand.
+
+    If there is none, draw 1 card.
+
+    Remove this card from combat after use.'
+  UpgradedDescription: 'Return 1 card from |Exile| to your hand.
+
+    If there is none, draw 1 card.
+
+    Remove this card from combat after use.'
+KgU34:
+  Name: Moon Inscription
+  Description: Permanently raise an eligible moon phase by 1 level, up to 3.
+  UpgradedDescription: Permanently raise an eligible moon phase by 1 level, up to 3.
+KgU35:
+  Name: An Overnight Reply
+  Description: 'Put up to 2 cards from |Exile| on top of the draw pile.
+
+    Draw 1 card.
+
+    Remove this card from combat after use.'
+  UpgradedDescription: 'Put up to 2 cards from |Exile| on top of the draw pile.
+
+    Draw 1 card.
+
+    Remove this card from combat after use.'
+KgT06:
+  Name: Magicannon
+  Description: 'Deal {Damage} damage to each enemy.
+
+    |Firepower| affects this card {PowerMultiplier} times.'
+  UpgradedDescription: 'Deal {Damage} damage to each enemy.
+
+    |Firepower| affects this card {PowerMultiplier} times.'
+KgFumoSummerFlower:
+  Name: Midsummer Flowers
+  Description: 'When this enters your hand, play it automatically on a random enemy.
+
+    Deal {Damage} damage.
+
+    Increase the damage of all Midsummer Flowers by {Value1} for this combat.
+
+    Gain 1 green mana.
+
+    All Midsummer Flowers share a limit of 3 green mana per own turn.'
+  UpgradedDescription: 'When this enters your hand, play it automatically on a random enemy.
+
+    Deal {Damage} damage.
+
+    Increase the damage of all Midsummer Flowers by {Value1} for this combat.
+
+    Gain 1 green mana.
+
+    All Midsummer Flowers share a limit of 3 green mana per own turn.'
+
+KgU36:
+  Name: Go, Go, Go!
+  Description: 'Choose a summoned Teammate in your hand or discard pile. Return it to your hand if it is in the discard pile.
+
+    You may transfer up to {TransferCap} |Unity| to it from another summoned Teammate in your hand.'
+  UpgradedDescription: 'Choose a summoned Teammate in your hand or discard pile. Return it to your hand if it is in the discard pile.
+
+    You may transfer up to {TransferCap} |Unity| to it from another summoned Teammate in your hand.'
+KgU37:
+  Name: Hey!bro
+  Description: Choose a Teammate card in the draw pile and put it into your hand.
+  UpgradedDescription: 'Choose a Teammate card in the draw pile and put it into your hand.
+
+    It gains |Retain|.'
+KgU38:
+  Name: Sen-YO!
+  Description: '|Choose|: The next attack card played this turn will be played twice;
+
+    or the next defense card played this turn will be played twice.'
+  UpgradedDescription: '|Choose|: The next attack card played will be played twice;
+
+    or the next defense card played will be played twice.'
+  ExtraDescription1: The next attack card played this turn will be played twice.
+  ExtraDescription2: The next defense card played this turn will be played twice.
+  UpgradedExtraDescription1: The next attack card played will be played twice.
+  UpgradedExtraDescription2: The next defense card played will be played twice.
+KgR29:
+  Name: Etched Instinct
+  Description: Choose another card in your deck. It permanently gains |Call|.
+  UpgradedDescription: 'Choose another card in your deck. It permanently gains |Call|.
+
+    Gain <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgU39:
+  Name: A Familiar Call
+  Description: Another card in your hand gains |Call| this combat.
+  UpgradedDescription: Another card in your hand gains |Call| this combat.
+KgU40:
+  Name: Answer the Call
+  Description: 'Gain {Block} Block.
+
+    Another card in your hand gains |Call| this combat.'
+  UpgradedDescription: 'Gain {Block} Block.
+
+    Another card in your hand gains |Call| this combat.'
+KgU41:
+  Name: A Rational Werewolf
+  Description: '|Wolf Form| lasts for 2 of your turns and generates no |Wolf Fur|.
+
+    While transformed, |Wildness| cannot reach its threshold. An active Rare Wolf Form ability overrides this restriction.'
+  UpgradedDescription: '|Wolf Form| lasts for 2 of your turns and generates no |Wolf Fur|.
+
+    While transformed, |Wildness| cannot reach its threshold. An active Rare Wolf Form ability overrides this restriction.'
+KgR30:
+  Name: Wildness Returning
+  Description: |-
+    When drawn outside the draw step, this card temporarily costs {FreeMana}.
+    Whenever you enter |Wolf Form|, gain an additional {ReturnMana}.
+  UpgradedDescription: |-
+    When drawn outside the draw step, this card temporarily costs {FreeMana}.
+    Whenever you enter |Wolf Form|, gain an additional {ReturnMana}.
+    Enter |Wolf Form| now.
+KgU42:
+  Name: The Beast Within
+  Description: Whenever you gain |Wildness|, gain {TextValue1} additional |Wildness|.
+  UpgradedDescription: Whenever you gain |Wildness|, gain {TextValue1} additional |Wildness|.
+KgU43:
+  Name: Seize the Opening
+  Description: 'Every 5 |Moonshifts|, put a random Attack from the draw pile into your hand.
+
+    |Moonshift| 1 twice.'
+  UpgradedDescription: 'Every 3 |Moonshifts|, put a random Attack from the draw pile into your hand.
+
+    |Moonshift| 1 twice.'
+KgC29:
+  Name: Green Bough Ward
+  Description: 'Gain {Block} Block.
+
+    If you have |Moonshifted| at least twice this turn, gain 1 |Amulet|.'
+  UpgradedDescription: 'Gain {Block} Block.
+
+    If you have |Moonshifted| at least twice this turn, gain 1 |Amulet|.'
+KgU44:
+  Name: Moonlit Return
+  Description: 'Deal {Damage} damage.
+
+    Gain |Barrier| equal to {BarrierPerShift} times your |Moonshift| count this turn, increased by |Spirit|.'
+  UpgradedDescription: 'Deal {Damage} damage.
+
+    Gain |Barrier| equal to {BarrierPerShift} times your |Moonshift| count this turn, increased by |Spirit|.'
+KgC30:
+  Name: Moonlit Sprint
+  Description: '|Moonshift| 1 twice.'
+  UpgradedDescription: '|Moonshift| 1 twice.'
+KgU45:
+  Name: Moonward Momentum
+  Description: After each of the first 1 Attacks played on your turn, |Moonshift| 1.
+  UpgradedDescription: After each of the first 2 Attacks played on your turn, |Moonshift| 1.
+KgU46:
+  Name: Hold It In
+  Description: 'The next time |Wildness| reaches its threshold this turn, add |Can''t Hold Back!| to your hand instead of transforming.
+
+    Gain {Value1} |Wildness|.'
+  UpgradedDescription: 'The next time |Wildness| reaches its threshold this turn, add |Can''t Hold Back!| to your hand instead of transforming.
+
+    Gain {Value1} |Wildness|.'
+KgT07:
+  Name: Can't Hold Back!
+  Description: Enter |Wolf Form| immediately.
+  UpgradedDescription: Enter |Wolf Form| immediately.
+KgU47:
+  Name: Wolfhair Needle
+  Description: 'Deal {Damage} damage.
+
+    Increase the damage of all {SelfName} cards by {Value1} for this combat.
+
+    Shuffle a |Copy| of {SelfName} into the draw pile.
+
+    After playing |Wolf Fur|, play one {SelfName} from the discard pile against a random enemy.'
+  UpgradedDescription: 'Deal {Damage} damage.
+
+    Increase the damage of all {SelfName} cards by {Value1} for this combat.
+
+    Shuffle a |Copy| of {SelfName} into the draw pile.
+
+    After playing |Wolf Fur|, play one {SelfName} against a random enemy. Play an upgraded copy from your hand first, or one from the discard pile.'
+KgT08:
+  Name: Call for Backup
+  Description: Add an upgraded |Sekibanki| and an upgraded |Wakasagihime| to your hand. They temporarily cost {Mana}.
+  UpgradedDescription: Add an upgraded |Sekibanki| and an upgraded |Wakasagihime| to your hand. They temporarily cost {Mana}.
+KgU48:
+  Name: Expedition Journal
+  Description: 'At the start of your turn, if this is in your hand, gain {Value1} life.
+
+    Gain {JournalMaxHp} maximum life, equal to {Value2}% of the life actually recovered this run.
+
+    Healing carries over between combats and includes resting at Gaps and other out-of-combat healing.'
+  UpgradedDescription: 'At the start of your turn, if this is in your hand, gain {Value1} life.
+
+    Gain {JournalMaxHp} maximum life, equal to {Value2}% of the life actually recovered this run.
+
+    Healing carries over between combats and includes resting at Gaps and other out-of-combat healing.'
+  NonbattleDescription: 'At the start of your turn, if this is in your hand, gain {Value1} life.
+
+    Gain maximum life equal to {Value2}% of the life actually recovered this run.
+
+    Healing carries over between combats and includes resting at Gaps and other out-of-combat healing.'
+  UpgradedNonbattleDescription: 'At the start of your turn, if this is in your hand, gain {Value1} life.
+
+    Gain maximum life equal to {Value2}% of the life actually recovered this run.
+
+    Healing carries over between combats and includes resting at Gaps and other out-of-combat healing.'
+KgU49:
+  Name: You're Done For
+  Description: 'After each transformation into |Wolf Form|, the next Attack you play manually is |Accurate|.
+
+    After it resolves, apply {Value1} |Vulnerable| to each enemy it attacked.'
+  UpgradedDescription: 'After each transformation into |Wolf Form|, the next Attack you play manually is |Accurate|.
+
+    After it resolves, apply {Value1} |Vulnerable| to each enemy it attacked.'
+KgU50:
+  Name: Look Back at the Moon
+  Description: Deal {Damage} damage.
+  UpgradedDescription: Deal {Damage} damage.
+  NonbattleDescription: 'Enter the next or previous |Moon Phase|. If no phase is active, enter a random one.
+
+    Deal {Damage} damage.'
+  UpgradedNonbattleDescription: 'Enter the next or previous |Moon Phase|. If no phase is active, enter a random one.
+
+    Deal {Damage} damage.'
+  ExtraDescription1: No active phase. Enter a random phase.
+  ExtraDescription2: Advance to |{ForwardMoon}| or retreat to |{BackwardMoon}|.
+KgT09:
+  Name: Take a Breather
+  Description: "Gain {Block} |Block|.\nGain {Value1} |Temporary Firepower Down| and {Value2} |Temporary Spirit|."
+  UpgradedDescription: "Gain {Block} |Block|.\nGain {Value1} |Temporary Firepower Down| and {Value2} |Temporary Spirit|."
+KgU51:
+  Name: Hold Out
+  Description: For the rest of this combat, all copies of |Take a Breather| are |upgraded|.
+  UpgradedDescription: For the rest of this combat, all copies of |Take a Breather| are |upgraded|.
+
+KgT10:
+  Name: Take a Breather (Barrier)
+  Description: |-
+    Gain {Shield} |Barrier|.
+    Gain {Value1} |Temporary Firepower Down| and {Value2} |Temporary Spirit|.
+  UpgradedDescription: |-
+    Gain {Shield} |Barrier|.
+    Gain {Value1} |Temporary Firepower Down| and {Value2} |Temporary Spirit|.
+KgBossFur:
+  Name: Wolf Fur
+  Description: Gain {Value1} <sprite="Point" name="Power">.
+KgU52:
+  Name: Mystia Lorelei
+  Description: |-
+    {FriendS}Gain 6 <sprite="Point" name="Power">.
+    {FriendP}Apply {PassiveDown} |Temporary Firepower Down| to a random enemy with an attack intent.
+  UpgradedDescription: |-
+    {FriendS}Gain 6 <sprite="Point" name="Power">.
+    {FriendP}Apply {PassiveDown} |Temporary Firepower Down| to a random enemy with an attack intent.
+  ExtraDescription1: '{FriendA}Gain {ActivePower} <sprite="Point" name="Power">.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}Gain {ActivePower} <sprite="Point" name="Power">.{SupportPreview}'
+  ExtraDescription3: '{FriendU}Heal 4 life and gain {UltimatePower} <sprite="Point" name="Power">.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}Heal 4 life and gain {UltimatePower} <sprite="Point" name="Power">.{SupportPreview}'
+KgU53:
+  Name: Kogasa Tatara
+  Description: |-
+    {FriendS}Apply 1 turn of |Weak| to the target.
+    {FriendP}|Upgrade| a random card in your hand.
+  UpgradedDescription: |-
+    {FriendS}Apply 1 turn of |Weak| to the target.
+    {FriendP}At turn start, |Upgrade| a random card in your hand.
+  ExtraDescription1: '{FriendA}Choose a card in your hand to |Upgrade|. If it is upgraded this way, apply {ActiveVulnerable} turn(s) of |Vulnerable| to a random enemy.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}Choose a card in your hand to |Upgrade|. If it is upgraded this way, apply {ActiveVulnerable} turn(s) of |Vulnerable| to a random enemy.{SupportPreview}'
+  ExtraDescription3: '{FriendU}|Upgrade| all other cards in your hand. Apply 1 turn of |Weak| to each enemy.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}|Upgrade| all other cards in your hand. Apply 1 turn of |Weak| to each enemy.{SupportPreview}'
+KgU54:
+  Name: Rumia
+  Description: |-
+    {FriendS}Lose 2 life and gain 1 |Graze|.
+    {FriendP}If you lost life this turn, deal {PassiveDamage} damage to the enemy with the least life.
+  UpgradedDescription: |-
+    {FriendS}Lose 2 life and gain 1 |Graze|.
+    {FriendP}If you lost life this turn, deal {PassiveDamage} damage to the enemy with the least life.
+  ExtraDescription1: '{FriendA}Lose 2 life and deal {ActiveDamage} damage to the target.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}Lose 2 life and deal {ActiveDamage} damage to the target.{SupportPreview}'
+  ExtraDescription2: '{FriendA2}Deal {SecondActiveDamage} damage to each enemy. Damage increases by 1 for each life lost this turn.{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}Deal {SecondActiveDamage} damage to each enemy. Damage increases by 2 for each life lost this turn and last turn.{SupportPreview}'
+  ExtraDescription3: '{FriendU}All of your attacks have |Lifesteal| this turn.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}All of your attacks have |Lifesteal| this turn.{SupportPreview}'
+KgU55:
+  Name: Medicine Melancholy
+  Description: |-
+    {FriendS}Apply 3 |Poison| to the target.
+    {FriendP}Apply 2 |Poison| to all units in combat.
+  UpgradedDescription: |-
+    {FriendS}Apply 3 |Poison| to the target.
+    {FriendP}Apply 2 |Poison| to all units in combat, plus 1 additional |Poison| to each enemy.
+  ExtraDescription1: '{FriendA}Apply 5 |Poison| to yourself. At the start of next turn, gain |Firepower| equal to your current |Poison|.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}Apply 5 |Poison| to yourself and heal 5 life. At the start of next turn, gain |Firepower| equal to your current |Poison|.{SupportPreview}'
+  ExtraDescription3: '{FriendU}Transfer all of your |Poison| equally to each enemy, immediately trigger every enemy''s |Poison| once, and heal life equal to 100% of the damage dealt.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}Transfer all of your |Poison| equally to each enemy, immediately trigger every enemy''s |Poison| once, and heal life equal to 200% of the damage dealt.{SupportPreview}'
+KgU56:
+  Name: Wriggle Nightbug
+  Description: |-
+    {FriendS}|Scry| 2.
+    {FriendP}If a |Reserved| card was delivered this turn, |Scry| 2.
+  UpgradedDescription: |-
+    {FriendS}|Scry| 2.
+    {FriendP}If a |Reserved| card was delivered this turn, |Scry| 2.
+  ExtraDescription1: '{FriendA}|Reserve| an Attack, Defense, or Skill card. At the start of next turn, add a random card of that type from the draw pile to your hand; draw 1 if none exist.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}|Reserve| an Attack, Defense, or Skill card. At the start of next turn, add a random card of that type from the draw pile to your hand; draw 1 if none exist.{SupportPreview}'
+  ExtraDescription3: '{FriendU}Choose up to 2 cards from the draw pile and add them to your hand. |Scry| 3 at the start of next turn.{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}Choose up to 2 cards from the draw pile and add them to your hand. |Scry| 3 at the start of next turn.{SupportPreview}'
+KgInsectAttack:
+  Name: Attack
+  Description: Orders are fulfilled at the start of your next turn.
+KgInsectDefense:
+  Name: Defense
+  Description: Orders are fulfilled at the start of your next turn.
+KgInsectSkill:
+  Name: Skill
+  Description: Orders are fulfilled at the start of your next turn.
+KgU57:
+  Name: Passing Glimmer
+  Description: Whenever another effect grants |Glimmer|, choose an Attack or Defense card in hand to grant |Glimmer|.
+  UpgradedDescription: |-
+    Choose an Attack or Defense card in hand to grant |Glimmer|.
+    Whenever another effect grants |Glimmer|, choose an Attack or Defense card in hand to grant |Glimmer|.
+KgU58:
+  Name: Luminous Moonlight
+  Description: Choose an Attack or Defense card in hand to grant |Glimmer|.
+KgR31:
+  Name: Borrowed Scene
+  Description: Choose 1 of 3 random cards from Kagerou's Rare Skills or the 4 cross-mod Rare Skills and add it to hand. It temporarily costs 0 and gains |Exile| and |Ethereal|.
+  UpgradedDescription: Choose 1 of 5 random cards from Kagerou's Rare Skills or the 4 cross-mod Rare Skills and add it to hand. It temporarily costs 0 and gains |Exile| and |Ethereal|.
+KgL01:
+  Name: 'Wind Maiden: Riding the Breeze'
+  Description: Gain 1 |Graze| and <sprite="ManaSprite" name="G">. Draw 1 card.
+  UpgradedDescription: Gain 2 |Graze| and <sprite="ManaSprite" name="G">. Draw 1 card.
+KgL02:
+  Name: 'Amanojaku: Inverted Moon'
+  Description: '|Moonflip|. Apply 1 |Vulnerable| to all enemies.'
+  UpgradedDescription: '|Moonflip|. Apply 2 |Vulnerable| to all enemies.'
+KgL03:
+  Name: Moonlit Trade
+  Description: Pay 50 Gold. Choose 1 of 3 random Rare cards to add to hand; its cost becomes 0 and it gains |Vanish|.
+  UpgradedDescription: Pay 25 Gold. Choose 1 of 5 random Rare cards to add to hand; its cost becomes 0 and it gains |Vanish|.
+KgL04:
+  Name: 'Celestial: Tide-Calming Keystone'
+  Description: Gain {Shield} |Barrier|. Apply 2 |Temporary Firepower Down| to all enemies.
+KgT11:
+  Name: Grilled Fish
+  Description: ''
+  FlavorText: You wouldn't actually eat this... would you?
+KgT12:
+  Name: Yakitori
+  Description: ''
+  FlavorText: You wouldn't actually eat this... would you?
+KgU59:
+  Name: I'm Not Tired!
+  Description: For the rest of this combat, automatically |Exile| all copies of |Take a Breather|.
+  UpgradedDescription: For the rest of this combat, automatically |Exile| all copies of |Take a Breather|.

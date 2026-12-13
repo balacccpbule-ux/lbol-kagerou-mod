@@ -1,0 +1,10 @@
+line:kg.wriggle.intro: 月色洒在竹林边的小溪上，成群金绿色的萤火虫正绕着芦苇丛起舞。
+line:kg.wriggle.meet: 一道绿影从萤火中间蹦了出来——是莉格露！她托起一捧流光朝影狼招手：「哟，影狼！今晚的虫群精神好得很呢！」
+line:kg.wriggle.opt.invite: '【一起耍起！】招呼莉格露和萤火虫一块儿夜游，获得同伴牌：|莉格露·奈特巴格|'
+line:kg.wriggle.opt.rest: '【借萤火歇脚】在溪边借着萤光歇口气，回复 15 点生命，获得 15 点<sprite="Point" name="Power">'
+line:kg.wriggle.invite.ask: '「这么热闹的萤火阵，光你一个虫王独享多可惜呀——走，跟咱一块儿夜里耍起去！」'
+line:kg.wriggle.invite.reply: '「嘿嘿，那敢情好！前面探路和传信就包在我和虫子们身上啦，保证不迷路！」'
+line:kg.wriggle.invite.cheer: '「太可靠啦！有萤火引路，今晚的月色肯定更顺脚！」'
+line:kg.wriggle.invite.done: '获得了同伴牌「|莉格露·奈特巴格|」。'
+line:kg.wriggle.rest.reply: '「好嘞，我让萤火虫给你照亮溪边，顺便替你把蚊子全赶走，放心歇会儿吧！」'
+line:kg.wriggle.rest.done: '回复了 15 点生命，获得了 15 点<sprite="Point" name="Power">。'

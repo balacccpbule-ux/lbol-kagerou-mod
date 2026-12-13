@@ -1,0 +1,19 @@
+KgImaizumiKagerou:
+  Default: 이마이즈미 카게로
+  Short: 카게로
+KgWolfModel:
+  Default: 이마이즈미 카게로
+  Short: 카게로
+KgKagerouMirror:
+  Default: 이마이즈미 카게로 (거울상)
+  Short: 카게로
+KgKagerouMirrorWolf:
+  Default: 이마이즈미 카게로 (거울상)
+  Short: 카게로
+KgActOneHuman:
+  Name: 이마이즈미 카게로
+KgActOneWolf:
+  Name: 이마이즈미 카게로
+KgDarkModel:
+  Default: 이마이즈미 카게로
+  Short: 카게로

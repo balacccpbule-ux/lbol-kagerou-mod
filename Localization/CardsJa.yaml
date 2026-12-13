@@ -1,0 +1,1395 @@
+KgI01:
+  Name: 飛びかかり
+  Description: '{Damage}ダメージを与える。'
+  UpgradedDescription: '{Damage}ダメージを与える。'
+KgI02:
+  Name: 身を潜める
+  Description: '|ブロック|{Block}を得る。'
+  UpgradedDescription: '|ブロック|{Block}を得る。'
+KgI03:
+  Name: 爪撃
+  Description: '{Damage}ダメージを{TextValue1}回与える。'
+  UpgradedDescription: '{Damage}ダメージを{TextValue1}回与える。'
+KgI04:
+  Name: 交錯
+  Description: '|光影転換|。'
+  UpgradedDescription: '|光影転換|。'
+KgI05:
+  Name: 爪研ぎ
+  Description: '|臨時火力|2を得る。
+
+    カードを1枚引く。'
+  UpgradedDescription: '|臨時火力|3を得る。
+
+    攻撃カードを1枚引く。'
+KgI06:
+  Name: 月を仰ぐ
+  Description: '|転月|{TextValue1}。
+
+    |ブロック|{Block}を得る。'
+  UpgradedDescription: '|転月|{TextValue1}。
+
+    |バリア|{Shield}を得る。'
+KgI07:
+  Name: 血の試み
+  Description: 'ライフを1失う。
+
+    カードを2枚引く。'
+  UpgradedDescription: 'ライフを1失う効果を2回発動する。
+
+    カードを3枚引く。'
+KgC01:
+  Name: 交差する爪
+  Description: '{Damage}ダメージを{TextValue1}回与える。'
+  UpgradedDescription: '{Damage}ダメージを{TextValue1}回与える。'
+KgC02:
+  Name: 薙ぎ払い
+  Description: '敵全体に{Damage}ダメージを与える。
+
+    使用時に敵が2体以上いるなら、カードを1枚引く。'
+  UpgradedDescription: '敵全体に{Damage}ダメージを与える。
+
+    使用時に敵が2体以上いるなら、カードを1枚引く。'
+KgC03:
+  Name: 狼牙「血に餓えたウルフファング」
+  Description: '{Damage}ダメージを{BloodFangStrikes}回与える。
+
+    この戦闘で|狼化|するたび、攻撃回数が1回増える。
+
+    敵のライフを減らすたび、ライフを{RecoveryPerHit}回復する。
+
+    この使用中にライフを合計{TextValue1}以上回復すると、攻撃カードを{TextValue2}枚引く。それらのコストを{FreeMana}に|一時変更|し、|廃棄|を与える。'
+  UpgradedDescription: '{Damage}ダメージを{BloodFangStrikes}回与える。
+
+    この戦闘で|狼化|するたび、攻撃回数が1回増える。
+
+    敵のライフを減らすたび、ライフを{RecoveryPerHit}回復する。
+
+    この使用中にライフを合計{TextValue1}以上回復すると、攻撃カードを{TextValue2}枚引く。それらのコストを{FreeMana}に|一時変更|し、|廃棄|を与える。'
+KgC04:
+  Name: 天狼「ハイスピードパウンス」
+  Description: '{Damage}ダメージを{Hits}回与える。
+
+    いずれかの攻撃で敵のライフを減らした場合、|グレイズ|{TextValue1}を得る。それ以外の場合、|バリア|{Shield}を得る。'
+  UpgradedDescription: '{Damage}ダメージを{Hits}回与える。
+
+    いずれかの攻撃で敵のライフを減らした場合、|グレイズ|{TextValue1}を得る。それ以外の場合、|バリア|{Shield}を得る。'
+KgC05:
+  Name: 咆哮「ストレンジロア」
+  Description: '敵全体に|脱力|{TextValue1}ターンと|臨時火力ダウン|{RoarPowerReduction}を与える。
+
+    火力ダウンはこのターンの狼化回数に等しい。'
+  UpgradedDescription: '敵全体に|脱力|{TextValue1}ターンと|臨時火力ダウン|{RoarPowerReduction}を与える。
+
+    火力ダウンはこのターンの狼化回数に等しい。'
+  NonbattleDescription: '敵全体に|脱力|{TextValue1}ターンを与える。
+
+    このターンに狼化した回数分、敵全体に|臨時火力ダウン|を与える。'
+  UpgradedNonbattleDescription: '敵全体に|脱力|{TextValue1}ターンを与える。
+
+    このターンに狼化した回数分、敵全体に|臨時火力ダウン|を与える。'
+KgC06:
+  Name: 変身「スターファング」
+  Description: '{Damage}ダメージを{Hits}回与える。
+
+    自身の|火力|と|臨時火力|を全て失う。'
+  UpgradedDescription: '{Damage}ダメージを{Hits}回与える。
+
+    各攻撃は|火力|の効果を2倍受ける。
+
+    自身の|火力|と|臨時火力|を全て失う。'
+KgC07:
+  Name: 伏せて守る
+  Description: '|ブロック|{Block}を得る。'
+  UpgradedDescription: '|ブロック|{Block}を得る。'
+KgC08:
+  Name: 笹の葉隠れ
+  Description: '|ブロック|{Block}と|グレイズ|{TextValue1}を得る。'
+  UpgradedDescription: '|ブロック|{Block}と|グレイズ|{TextValue1}を得る。'
+KgC09:
+  Name: 月に沿う守り
+  Description: '現在の月相に留まり|グレイズ|{TextValue1}を得てカードを1枚引くか、|転月|1するかを選ぶ。
+
+    |ブロック|{Block}を得る。
+
+    |月巡|2。'
+  UpgradedDescription: '現在の月相に留まり|グレイズ|{TextValue1}を得てカードを1枚引くか、|転月|1するかを選ぶ。
+
+    |ブロック|{Block}を得る。
+
+    |月巡|3。'
+KgC10:
+  Name: 棘竹の守り
+  Description: 'ライフを{TextValue1}失う。
+
+    |ブロック|{Block}を得る。
+
+    カードを1枚引く。'
+  UpgradedDescription: 'ライフを{TextValue1}失う。
+
+    |ブロック|{Block}を得る。
+
+    カードを1枚引く。'
+KgC11:
+  Name: 備え
+  Description: '|ブロック|{Block}を得る。
+
+    |狼化|中は、代わりに|バリア|{Shield}を得る。'
+  UpgradedDescription: '|ブロック|{Block}を得る。
+
+    |狼化|中は、代わりに|バリア|{Shield}を得る。'
+KgC12:
+  Name: 何を見ているの？
+  Description: '|臨時火力|{TextValue1}を得る。
+
+    山札、捨て札、手札の|狼の毛|を最大{TextValue2}枚|廃棄|する。
+
+    廃棄したなら、|グレイズ|{TextValue3}を得てカードを1枚引く。'
+  UpgradedDescription: '|臨時火力|{TextValue1}を得る。
+
+    山札、捨て札、手札の|狼の毛|を最大{TextValue2}枚|廃棄|する。
+
+    廃棄したなら、|グレイズ|{TextValue3}を得てカードを1枚引く。'
+KgC13:
+  Name: 風を聴く
+  Description: '|占術|3。
+
+    カードを1枚引く。
+
+    |月巡|1。'
+  UpgradedDescription: '|占術|5。
+
+    カードを1枚引く。
+
+    |月巡|2。'
+KgC14:
+  Name: 月光浴
+  Description: '|転月|{TextValue1}。
+
+    カードを{TextValue2}枚引く。'
+  UpgradedDescription: '|転月|{TextValue1}。
+
+    カードを{TextValue2}枚引く。'
+KgC15:
+  Name: 身かわし
+  Description: '|グレイズ|{TextValue1}を得る。
+
+    カードを{TextValue2}枚引く。'
+  UpgradedDescription: '|グレイズ|{TextValue1}を得る。
+
+    カードを{TextValue2}枚引く。'
+KgC16:
+  Name: 見て、月だよ！
+  Description: '|月巡|3。
+
+    |転月|1。
+
+    カードを1枚引く。'
+  UpgradedDescription: '|月巡|5。
+
+    |転月|2。
+
+    カードを2枚引く。'
+KgC17:
+  Name: 狼の歩み
+  Description: '|狼化|するたび、追加で|火力|1を得る。'
+  UpgradedDescription: '|狼化|するたび、追加で|火力|1を得る。'
+KgC18:
+  Name: 私の仲間
+  Description: '|ブロック|{Block}を得る。
+
+    山札・捨て札・手札の未召喚のパートナーカードを全て使用する。
+
+    それらの領域に元からいた召喚済みパートナーの支援度を{CompanionSupportGain}増やし、手札に移す。
+
+    自分のターン開始時、ランダムに|霊力|{TextValue1}か|火力|{TextValue1}を得る。
+
+    ターン終了時、|保留|しているパートナー1種類につき、|霊力|の補正を受ける|バリア|{TextValue2}を得る。
+
+    最大{TextValue3}種類。'
+  UpgradedDescription: '|ブロック|{Block}を得る。
+
+    山札・捨て札・手札の未召喚のパートナーカードを全て使用する。
+
+    それらの領域に元からいた召喚済みパートナーの支援度を{CompanionSupportGain}増やし、手札に移す。
+
+    自分のターン開始時、ランダムに|霊力|{TextValue1}か|火力|{TextValue1}を得る。
+
+    ターン終了時、|保留|しているパートナー1種類につき、|霊力|と|火力|の補正を受ける|バリア|{TextValue2}を得る。
+
+    最大{TextValue3}種類。'
+KgU01:
+  Name: 鎧裂きの爪
+  Description: |-
+    対象の|ブロック|と|バリア|をすべて取り除く。
+    {Damage}ダメージを{Hits}回与える。
+  UpgradedDescription: |-
+    対象の|ブロック|と|バリア|をすべて取り除く。
+    {Damage}ダメージを{Hits}回与える。
+KgU02:
+  Name: 傷を抉る
+  Description: '{Damage}ダメージを2回与える。
+
+    このカードで敵のライフを減らしたなら、|弱体|と|脱力|を1ターン与える。'
+  UpgradedDescription: '{Damage}ダメージを2回与える。
+
+    このカードで敵のライフを減らしたなら、|弱体|と|脱力|を2ターン与える。'
+KgU03:
+  Name: 飛頭の追撃
+  Description: '|飛頭|{TextValue1}枚を手札に加える。'
+  UpgradedDescription: '|飛頭|{TextValue1}枚を手札に加える。'
+KgU04:
+  Name: 風の刃
+  Description: '敵全体に{Damage}ダメージを与える。
+
+    |グレイズ|{TextValue1}を得る。'
+  UpgradedDescription: '敵全体に{Damage}ダメージを与える。
+
+    |グレイズ|{TextValue1}を得る。'
+KgU05:
+  Name: 狼符「スターリングパウンス」
+  Description: '|月巡|3。
+
+    |転月|{TextValue1}か|転月|{TextValue2}を選ぶ。
+
+    {Damage}ダメージを{TextValue3}回与える。'
+  UpgradedDescription: '|月巡|5。
+
+    |転月|{TextValue1}、|転月|{TextValue2}、|転月|{TextValue3}のいずれかを選ぶ。
+
+    {Damage}ダメージを{TextValue4}回与える。'
+KgU06:
+  Name: サンデヴェイジョン
+  Description: '|グレイズ|{GrazeGain}を得る。
+
+    {GrazeStrikePreview}ダメージを与える。
+
+    |グレイズ|1につき、ダメージが{DamagePerGraze}増加する。'
+  UpgradedDescription: '|グレイズ|{GrazeGain}を得る。
+
+    {GrazeStrikePreview}ダメージを与える。
+
+    |グレイズ|1につき、ダメージが{DamagePerGraze}増加する。'
+  NonbattleDescription: '|グレイズ|{GrazeGain}を得る。
+
+    基本ダメージは{ConfigDamage}。獲得後の|グレイズ|1につき、ダメージが{DamagePerGraze}増加する。'
+  UpgradedNonbattleDescription: '|グレイズ|{GrazeGain}を得る。
+
+    基本ダメージは{ConfigDamage}。獲得後の|グレイズ|1につき、ダメージが{DamagePerGraze}増加する。'
+KgU07:
+  Name: 獣の牙
+  Description: 'ライフを{TextValue1}失う。
+
+    {Damage}ダメージを与える。
+
+    |火力|{TextValue2}を得る。'
+  UpgradedDescription: 'ライフを{TextValue1}失う。
+
+    {Damage}ダメージを与える。
+
+    |火力|{TextValue2}を得る。'
+KgU08:
+  Name: 機をうかがう
+  Description: '{Damage}ダメージを与える。
+
+    |反射|{ReflectionAmount}を得る。'
+  UpgradedDescription: '{Damage}ダメージを与える。
+
+    |反射|{ReflectionAmount}を得る。'
+KgU09:
+  Name: 夜回り
+  Description: '|ブロック|{Block}と|奮起|2を得る。
+
+    |月巡|3。'
+  UpgradedDescription: '|ブロック|{Block}と|奮起|3を得る。
+
+    |月巡|5。'
+KgU10:
+  Name: 守りの蛍火
+  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+KgU11:
+  Name: 獣性の守護
+  Description: '|ブロック|{Block}を得る。
+
+    |狼化|中なら、|バリア|{Shield}を得る。'
+  UpgradedDescription: '|ブロック|{Block}を得る。
+
+    |狼化|中なら、|バリア|{Shield}を得る。'
+KgU12:
+  Name: 月の出を待つ
+  Description: '|転月|{TextValue1}。
+
+    最大{TextValue2}点を|蓄息|する。
+
+    |ブロック|{Block}を得る。'
+  UpgradedDescription: '|転月|{TextValue1}。
+
+    最大{TextValue2}点を|蓄息|する。
+
+    |ブロック|{Block}を得る。'
+KgU13:
+  Name: 枝を借りた抵抗
+  Description: '|ブロック|{Block}を得る。
+
+    |隙を突く反撃|{TextValue1}を得る。'
+  UpgradedDescription: '|ブロック|{Block}を得る。
+
+    |隙を突く反撃|{TextValue1}を得る。'
+KgU14:
+  Name: 血を呼ぶ遠吠え
+  Description: 'ライフを{TextValue1}失う効果を{TextValue2}回発動する。
+
+    |臨時火力|{TextValue3}を得る。
+
+    カードを{TextValue4}枚引く。'
+  UpgradedDescription: 'ライフを{TextValue1}失う効果を{TextValue2}回発動する。
+
+    |臨時火力|{TextValue3}を得る。
+
+    カードを{TextValue4}枚引く。'
+KgU15:
+  Name: 袖に入る月光
+  Description: '|臨時霊力|{TextValue1}を得る。
+
+    |転月|{TextValue2}。'
+  UpgradedDescription: '|臨時霊力|{TextValue1}を得る。
+
+    |転月|{TextValue2}。'
+KgU16:
+  Name: 月を仰ぐ
+  Description: '|月巡|{TextValue1}。'
+  UpgradedDescription: '|月巡|{TextValue1}。'
+KgU17:
+  Name: 温存
+  Description: 'カードを{TextValue1}枚引く。
+
+    手札の他のXコストでないカード1枚を|保留|してもよい。
+
+    次のターン、最初に通常使用するときのコストが{OneAnyMana}減る。'
+  UpgradedDescription: 'カードを{TextValue1}枚引く。
+
+    手札の他のXコストでないカード1枚を|保留|してもよい。
+
+    次のターン、最初に通常使用するときのコストが{OneAnyMana}減る。'
+KgU18:
+  Name: 月を選ぶ歩み
+  Description: '|転月|1か|転月|2を選ぶ。
+
+    |転月|1を選んだ場合、1点の青マナを取り戻す。
+
+    転月した距離に等しい|臨時霊力|を得る。'
+  UpgradedDescription: '|転月|1、|転月|2、|転月|3のいずれかを選ぶ。
+
+    |転月|1を選んだ場合、1点の青マナを取り戻す。
+
+    転月した距離に等しい|臨時霊力|を得る。'
+KgU19:
+  Name: 塵と葉を払う
+  Description: '|奮起|2を得る。
+
+    カードを1枚引く。'
+  UpgradedDescription: '|奮起|3を得る。
+
+    カードを1枚引く。'
+KgU20:
+  Name: 息を整える
+  Description: カードを3枚引き、手札を2枚選んで|廃棄|する。
+  UpgradedDescription: カードを4枚引き、手札を最大2枚選んで|廃棄|する。
+KgU21:
+  Name: 月下の息継ぎ
+  Description: '2点の赤マナと2点の青マナを得る。
+
+    |オーバードラフト|1。'
+  UpgradedDescription: '3点の赤マナと3点の青マナを得る。
+
+    |オーバードラフト|2。'
+KgU22:
+  Name: そうでしょう？
+  Description: '各ターン、|狼化|するたびに|霊力|1を得る。
+
+    自分のターン開始時のドロー後、手札の状態異常カードを最大1枚|廃棄|する。'
+  UpgradedDescription: '各ターン、|狼化|するたびに|霊力|2を得る。
+
+    自分のターン開始時のドロー後、手札の状態異常カードを最大2枚|廃棄|する。'
+KgU23:
+  Name: 影に息を預ける
+  Description: 毎ラウンド、敵の攻撃を最初の{TextValue1}回|グレイズ|したとき、次の自分のターンに|臨時霊力|{TextValue2}を得る。
+  UpgradedDescription: 毎ラウンド、敵の攻撃を最初の{TextValue1}回|グレイズ|したとき、次の自分のターンに|臨時霊力|{TextValue2}を得る。
+KgU24:
+  Name: 月巡りの記録
+  Description: '自分のターン中、初めて能動的な|転月|の報酬を得ると、カードを1枚引く。
+
+    |転月|1。'
+  UpgradedDescription: '自分のターン中、初めて能動的な|転月|の報酬を得ると、カードを1枚引く。
+
+    |転月|1。'
+KgU25:
+  Name: 失われぬ血気
+  Description: '初めてライフを失ったとき、|野性|1を得る。
+
+    自分のターン開始時に回数をリセットする。'
+  UpgradedDescription: '初めてライフを失ったとき、|野性|2を得る。
+
+    自分のターン開始時に回数をリセットする。'
+KgU26:
+  Name: 森に帰って休む
+  Description: '|狼化|が解除されるたび、|バリア|5と|グレイズ|1を得る。'
+  UpgradedDescription: '|狼化|が解除されるたび、|バリア|8と|グレイズ|1を得る。'
+KgU27:
+  Name: 赤蛮奇
+  Description: '{FriendS}{Damage}ダメージを{TextValue1}回与える。
+
+    {FriendP}ターン終了時、ランダムな敵に{PassiveDamage}ダメージを与える。'
+  UpgradedDescription: '{FriendS}{Damage}ダメージを{TextValue1}回与える。
+
+    {FriendP}ターン終了時、ランダムな敵に{PassiveDamage}ダメージを与える。'
+  ExtraDescription1: '{FriendA}ライフが最も低い敵に{ActiveDamage}ダメージを与える。{SupportPreview}'
+  ExtraDescription3: '{FriendU}ライフが最も低い敵に{UltimateDamage}ダメージを{TextValue1}回与える。カードを{TextValue2}枚引く。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}ライフが最も低い敵に{ActiveDamage}ダメージを与える。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}ライフが最も低い敵に{UltimateDamage}ダメージを{TextValue1}回与える。カードを{TextValue2}枚引く。{SupportPreview}'
+  ExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。|弱体|1ターンを与える。{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。|弱体|1ターンを与える。{SupportPreview}'
+KgU28:
+  Name: わかさぎ姫
+  Description: '{FriendS}|バリア|{TextValue1}を得る。
+
+    {FriendP}ターン終了時、|バリア|{TextValue2}を得る。'
+  UpgradedDescription: '{FriendS}|バリア|{TextValue1}を得る。
+
+    {FriendP}ターン終了時、|バリア|{TextValue2}を得る。'
+  ExtraDescription1: '{FriendA}|ブロック|{TextValue3}と|グレイズ|{TextValue4}を得る。{SupportPreview}'
+  ExtraDescription3: '{FriendU}|バリア|{TextValue5}を得る。|奮起|{TextValue6}を得る。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}|ブロック|{TextValue3}と|グレイズ|{TextValue4}を得る。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}|バリア|{TextValue5}を得る。|奮起|{TextValue6}を得る。{SupportPreview}'
+  ExtraDescription2: '{FriendA2}|臨時霊力|{SecondActiveSpirit}を得る。|光影転換|。{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}|臨時霊力|{SecondActiveSpirit}を得る。|光影転換|。{SupportPreview}'
+KgR01:
+  Name: 牙符「月下の犬歯」
+  Description: '{Damage}ダメージを2回与える。
+
+    狼化中、戦闘中の1ターン最多狼化回数×6だけ各ダメージが増加する。'
+  UpgradedDescription: '{Damage}ダメージを2回与える。
+
+    狼化中、戦闘中の1ターン最多狼化回数×8だけ各ダメージが増加する。'
+KgR02:
+  Name: スイカの種弾幕！
+  Description: ランダムな敵を毎回選び、{Damage}ダメージを{TextValue1}回与える。
+  UpgradedDescription: ランダムな敵を毎回選び、{Damage}ダメージを{TextValue1}回与える。
+KgR03:
+  Name: 包囲突破
+  Description: '対象の|ブロック|と|バリア|をそれぞれ最大20取り除く。
+
+    取り除いた合計値に等しいダメージを与える。
+
+    |グレイズ|1を得る。'
+  UpgradedDescription: '対象の|ブロック|と|バリア|をそれぞれ最大30取り除く。
+
+    取り除いた合計値に等しいダメージを与える。
+
+    |グレイズ|2を得る。'
+KgR04:
+  Name: 月尽きて夜明け
+  Description: '|使用可能な臨時霊力|を全て消費し、1点につきダメージが{TextValue1}増加する。
+
+    敵全体に{Damage}ダメージを与える。'
+  UpgradedDescription: '|使用可能な臨時霊力|を全て消費し、1点につきダメージが{TextValue1}増加する。
+
+    敵全体に{Damage}ダメージを与える。'
+KgR05:
+  Name: 竹海に身を隠す
+  Description: '|グレイズ|{TextValue1}と|バリア|{Shield}を得る。'
+  UpgradedDescription: '|グレイズ|{TextValue1}と|バリア|{Shield}を得る。'
+KgR06:
+  Name: 月下の庇護
+  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。
+
+    |月巡|{TextValue2}。
+
+    |転月|{TextValue3}。'
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。
+
+    |月巡|{TextValue2}。
+
+    |転月|{TextValue3}。'
+KgR07:
+  Name: 咆哮「満月の遠吠え」
+  Description: '|満月|に入る。
+
+    既に|満月|なら、|満月|を再び発動する。
+
+    能動的な|転月|{TextValue1}回として数える。'
+  UpgradedDescription: '|満月|に入る。
+
+    既に|満月|なら、|満月|を再び発動する。
+
+    能動的な|転月|{TextValue1}回として数える。'
+KgR08:
+  Name: 月を刻む
+  Description: '現在または|対向する月相|を選び、恒久レベルを{TextValue1}上げる。
+
+    最大{TextValue2}。
+
+    上限なら、代わりに|月巡|{TextValue3}。'
+  UpgradedDescription: '現在または|対向する月相|を選び、恒久レベルを{TextValue1}上げる。
+
+    最大{TextValue2}。
+
+    上限なら、代わりに|月巡|{TextValue3}。'
+KgR09:
+  Name: 月影の極意
+  Description: この戦闘中、すべての月相の基礎レベルを1上げる。
+  UpgradedDescription: この戦闘中、すべての月相の基礎レベルを2上げる。
+KgR10:
+  Name: 竹間の調息
+  Description: '最大{TextValue1}点を|蓄息|する。
+
+    |ブロック|{Block}を得る。'
+  UpgradedDescription: '最大{TextValue1}点を|蓄息|する。
+
+    |ブロック|{Block}を得る。'
+KgR11:
+  Name: 月に合わせた呼吸
+  Description: 自分のターン中、能動的に入った異なる月相の最初の{TextValue1}種類で、それぞれ|臨時霊力|{TextValue2}を得る。
+  UpgradedDescription: 自分のターン中、能動的に入った異なる月相の最初の{TextValue1}種類で、それぞれ|臨時霊力|{TextValue2}を得る。
+KgR12:
+  Name: 過ぎし日は風の如く
+  Description: '|狼化|する。
+
+    この戦闘の全|狼化|（今回を含む）の基礎|臨時火力|の合計値を得る。
+
+    同量の|ブロック|を得る。
+
+    |霊力|の補正を受けない。'
+  UpgradedDescription: '|狼化|する。
+
+    この戦闘の全|狼化|（今回を含む）の基礎|臨時火力|の合計値を得る。
+
+    同量の|ブロック|を得る。
+
+    |霊力|の補正を受けない。'
+KgR13:
+  Name: 沸き立つ獣血
+  Description: '|狼化|するたび、追加で|臨時火力|{TextValue1}と<sprite="ManaSprite" name="R">を得て、カードを1枚引く。'
+  UpgradedDescription: '|狼化|するたび、追加で|臨時火力|{TextValue1}と<sprite="ManaSprite" name="P">を得て、カードを1枚引く。'
+KgR14:
+  Name: 深く刻まれた月痕
+  Description: '自分のターン中、|対向する月相|の組を完成させると、後から入った月相の基本報酬を再び得る。
+
+    各組につき毎ターン1回。'
+  UpgradedDescription: '自分のターン中、|対向する月相|の組を完成させると、後から入った月相の基本報酬を再び得る。
+
+    各組につき毎ターン1回。'
+KgR15:
+  Name: 沈まぬ月
+  Description: '|無限月巡|。'
+  UpgradedDescription: '|無限月巡|。'
+KgR16:
+  Name: 竹深く月は隠れ
+  Description: 毎ラウンド、敵の攻撃を最初の2回|グレイズ|したとき、1点の緑マナと|奮起|2を得る。
+  UpgradedDescription: 毎ラウンド、敵の攻撃を最初の3回|グレイズ|したとき、1点の緑マナと|奮起|2を得る。
+KgR17:
+  Name: 退くを知る勇気
+  Description: '|バリア|{TextValue1}を得る。
+
+    自分のターン終了時、このターンに攻撃カードを使用していなければ、次の自分のターンの最初の攻撃カード{TextValue2}枚をそれぞれ追加で1回使用する。'
+  UpgradedDescription: '|バリア|{TextValue1}を得る。
+
+    自分のターン終了時、このターンに攻撃カードを使用していなければ、次の自分のターンの最初の攻撃カード{TextValue2}枚をそれぞれ追加で1回使用する。'
+KgT01:
+  Name: 飛頭
+  Description: '{Damage}ダメージを与える。'
+  UpgradedDescription: '{Damage}ダメージを与える。'
+KgC19:
+  Name: 毛づくろい
+  Description: 山札、捨て札、手札の|狼の毛|を最大{TextValue1}枚|廃棄|する。
+  UpgradedDescription: 山札、捨て札、手札の|狼の毛|を最大{TextValue1}枚|廃棄|する。
+KgC20:
+  Name: 服をはたく
+  Description: '|ブロック|{Block}を得る。
+
+    山札、捨て札、手札の|狼の毛|を最大{TextValue1}枚|廃棄|する。'
+  UpgradedDescription: '|ブロック|{Block}を得る。
+
+    山札、捨て札、手札の|狼の毛|を最大{TextValue1}枚|廃棄|する。'
+KgU29:
+  Name: 毛並みを整える
+  Description: '|狼の毛|を{TextValue1}枚|廃棄|するたび、|ブロック|{TextValue2}を得る。'
+  UpgradedDescription: '|狼の毛|を{TextValue1}枚|廃棄|するたび、|ブロック|{TextValue2}を得る。'
+KgU30:
+  Name: 前もって準備
+  Description: '捨て札のXコストでないカード1枚を山札の一番上に置く。
+
+    次に通常使用するときのコストは{PreparedMana}になる。'
+  UpgradedDescription: '捨て札のXコストでないカード1枚を山札の一番上に置く。
+
+    次に通常使用するときのコストは{PreparedMana}になる。'
+KgR18:
+  Name: 風見幽香
+  Description: '{FriendS}廃棄領域を含むこの戦闘とデッキから、全ての|狼の毛|を永久に取り除く。
+
+    手札、山札、捨て札の状態異常カードと厄災カードを全て|廃棄|する。
+
+    この戦闘から|狼の毛|を{FurRewardThreshold}枚以上取り除いた場合、{FurRewardMana}を得て、|虚無|を持ち|臨時コスト|が{FreeMana}の|{FlowerMemoryName}|1枚を手札に加える。
+
+    召喚後、このカードを捨て札に移す。
+
+    {FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。{FumoTurnPreview}'
+  UpgradedDescription: '{FriendS}廃棄領域を含むこの戦闘とデッキから、全ての|狼の毛|を永久に取り除く。
+
+    手札、山札、捨て札の状態異常カードと厄災カードを全て|廃棄|する。
+
+    この戦闘から|狼の毛|を{FurRewardThreshold}枚以上取り除いた場合、{FurRewardMana}を得て、|虚無|を持ち|臨時コスト|が{FreeMana}の|{FlowerMemoryName}|1枚を手札に加える。
+
+    召喚後、このカードを捨て札に移す。
+
+    {FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。{FumoTurnPreview}'
+  ExtraDescription1: '{FriendA}|魔砲|1枚を手札に加える。
+
+    |臨時コスト|は{FreeMana}。{SupportPreview}'
+  ExtraDescription3: '{FriendU}ランダムな敵1体を強制的に倒す。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}|魔砲+|1枚を手札に加える。
+
+    |臨時コスト|は{FreeMana}。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}ランダムな敵1体を強制的に倒す。{SupportPreview}'
+KgR19:
+  Name: 「毛」糸編み
+  Description: '山札、捨て札、手札の|狼の毛|を全て|廃棄|する。
+
+    廃棄した枚数でレアリティが決まる|狼毛のセーター|1枚を得る。
+
+    {TextValue1}枚でコモン、{TextValue2}枚でアンコモン、{TextValue3}枚でレア。
+
+    |狼の毛|がなければ使用できない。
+
+    {FurAvailability}'
+  UpgradedDescription: '山札、捨て札、手札の|狼の毛|を全て|廃棄|する。
+
+    廃棄した枚数でレアリティが決まるアップグレード済みの|狼毛のセーター|1枚を得る。
+
+    {TextValue1}枚でコモン、{TextValue2}枚でアンコモン、{TextValue3}枚でレア。
+
+    |狼の毛|がなければ使用できない。
+
+    {FurAvailability}'
+KgR20:
+  Name: 残り火を拾う
+  Description: '廃棄場から{SelfName}以外のカードを最大1枚選び、ランダムな対象に使用する。
+
+    選べるカードがなければ、カードを{TextValue1}枚引く。'
+  UpgradedDescription: '廃棄場から{SelfName}以外のカードを最大1枚選び、ランダムな対象に使用する。
+
+    選べるカードがなければ、カードを{TextValue1}枚引く。'
+KgR21:
+  Name: 落ち葉を薪に
+  Description: 毎ターン、最初の{TextValue1}回|廃棄|したとき、{TextValue2}点の赤マナを得る。
+  UpgradedDescription: 毎ターン、最初の{TextValue1}回|廃棄|したとき、{TextValue2}点の赤マナを得る。
+KgT02:
+  Name: 狼毛のセーター
+  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+KgT03:
+  Name: 狼毛のセーター
+  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+KgT04:
+  Name: 狼毛のセーター
+  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+KgT05:
+  Name: 狼の毛
+  Description: '<sprite="Point" name="Power">{FurPowerAmount}を得る。
+
+    手札に加わると自動で使用する。'
+  UpgradedDescription: '<sprite="Point" name="Power">{FurPowerAmount}を得る。
+
+    手札に加わると自動で使用する。'
+KgR22:
+  Name: 科学的な毛づくろい
+  Description: 'ターン開始時、|奮起|{TextValue1}を得る。
+
+    この効果を直ちに1回発動する。
+
+    カードを{TextValue2}枚|廃棄|するたび、カードを1枚引く。'
+  UpgradedDescription: 'ターン開始時、|奮起|{TextValue1}を得る。
+
+    この効果を直ちに1回発動する。
+
+    カードを{TextValue2}枚|廃棄|するたび、カードを1枚引く。'
+KgU31:
+  Name: 月相を巡る連猟
+  Description: '{Damage}ダメージを与える。
+
+    このターンと前のターンに入った月相の種類ごとに、ダメージが{MoonDamageFactor}増える。
+
+    |新月|か|満月|なら、|グレイズ|1を得る。'
+  UpgradedDescription: '{Damage}ダメージを与える。
+
+    このターンと前のターンに入った月相の種類ごとに、ダメージが{MoonDamageFactor}増える。
+
+    |新月|か|満月|なら、|グレイズ|1を得る。'
+KgR23:
+  Name: 自然への帰還
+  Description: '山札と捨て札からランダムに{TextValue1}枚|廃棄|する。
+
+    {Damage}ダメージを{TextValue2}回与える。
+
+    廃棄場のカード{TextValue3}枚につき、ダメージが{TextValue4}増加する。
+
+    このカードは|廃棄不可|。'
+  UpgradedDescription: '山札と捨て札からランダムに{TextValue1}枚|廃棄|する。
+
+    {Damage}ダメージを{TextValue2}回与える。
+
+    廃棄場のカード{TextValue3}枚につき、ダメージが{TextValue4}増加する。
+
+    このカードは|廃棄不可|。'
+KgC21:
+  Name: 狼筅
+  Description: '{Damage}ダメージを与える。
+
+    {SelfName}で敵を倒すと、{SelfName}のダメージが恒久的に{TextValue1}増加する。'
+  UpgradedDescription: '{Damage}ダメージを与える。
+
+    {SelfName}で敵を倒すと、{SelfName}のダメージが恒久的に{TextValue1}増加する。'
+KgR24:
+  Name: 影を踏み月を追う
+  Description: '月相に入るたび、|臨時火力|{TextValue1}を得る。
+
+    能動的な|転月|の後、さらに|転月|{TextValue2}。
+
+    |転月|1。'
+  UpgradedDescription: '月相に入るたび、|臨時火力|{TextValue1}を得る。
+
+    能動的な|転月|の後、さらに|転月|{TextValue2}。
+
+    |転月|1。'
+KgR25:
+  Name: 『トライアングルファング』
+  Description: '即座に|狼化|し、自分のターン開始時にも狼化する。
+
+    |野性|の獲得量が2倍になり、狼化の発動回数制限がなくなる。
+
+    新たに得た|狼の毛|を即座に|廃棄|し、1枚につき|臨時火力|1を得る。
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">を得て、カードを2枚引く。
+
+    解決後、|野性|の必要値を{InitialWildThreshold}に戻す。
+
+    このターンを含めて自分の2ターン目の終了時、自分に最大ライフの{ExpiryDamagePercent}%の|精密|ダメージを与える。'
+  UpgradedDescription: '即座に|狼化|し、自分のターン開始時にも狼化する。
+
+    |野性|の獲得量が2倍になり、狼化の発動回数制限がなくなる。
+
+    新たに得た|狼の毛|を即座に|廃棄|し、1枚につき|臨時火力|1を得る。
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">を得て、カードを2枚引く。
+
+    解決後、|野性|の必要値を{InitialWildThreshold}に戻す。
+
+    このターンを含めて自分の3ターン目の終了時、自分に最大ライフの{ExpiryDamagePercent}%の|精密|ダメージを与える。'
+KgR26:
+  Name: 果てなき月影
+  Description: '自分のターン開始時、|満月|に入る。
+
+    この戦闘中、全ての|狼の毛|のコストが0になる。
+
+    |狼の毛|を1枚使用するたび、|霊力|1を得る。'
+  UpgradedDescription: '自分のターン開始時、|満月|に入る。
+
+    この戦闘中、全ての|狼の毛|のコストが0になる。
+
+    |狼の毛|を1枚使用するたび、|霊力|1を得る。'
+KgR27:
+  Name: 至高の心境
+  Description: '|狼化|時、代わりに|ひと休み（バリア）|を手札に加える。'
+  UpgradedDescription: '|狼化|時、代わりに|ひと休み（バリア）|を手札に加える。'
+KgC22:
+  Name: 澄月の爪
+  Description: '敵全体に{Damage}ダメージを与える。
+
+    ダメージに|霊力|の2倍の補正を加える。'
+  UpgradedDescription: '敵全体に{Damage}ダメージを与える。
+
+    ダメージに|霊力|の2倍の補正を加える。'
+KgC23:
+  Name: 光を借りる爪
+  Description: '{Damage}ダメージを与える。
+
+    このターンに|上弦の月|か|満月|を通過していれば、使用後に|臨時霊力|{TextValue1}を得る。'
+  UpgradedDescription: '{Damage}ダメージを与える。
+
+    このターンに|上弦の月|か|満月|を通過していれば、使用後に|臨時霊力|{TextValue1}を得る。'
+KgC24:
+  Name: 息を収める歩み
+  Description: '|使用可能な臨時霊力|を全て消費する。
+
+    |グレイズ|{TextValue1}を得る。
+
+    {TextValue2}点消費するごとに、さらに{TextValue1}を得る。'
+  UpgradedDescription: '|使用可能な臨時霊力|を全て消費する。
+
+    |グレイズ|{TextValue1}を得る。
+
+    {TextValue2}点消費するごとに、さらに{TextValue1}を得る。'
+KgC25:
+  Name: 身をかわして月を迎える
+  Description: '{Damage}ダメージを与える。
+
+    |転月|{TextValue1}。'
+  UpgradedDescription: '{Damage}ダメージを与える。
+
+    |転月|{TextValue1}。'
+KgU32:
+  Name: 月影と共に
+  Description: '|転月|{TextValue1}。
+
+    到着した月相の報酬で|グレイズ|を得たなら、|臨時霊力|{TextValue2}を得る。'
+  UpgradedDescription: '|転月|{TextValue1}。
+
+    到着した月相の報酬で|グレイズ|を得たなら、|臨時霊力|{TextValue2}を得る。'
+KgU33:
+  Name: 折月撃
+  Description: 'すべての|臨時霊力|を消費し、1点につきダメージが{TextValue1}増加する。
+
+    {Damage}ダメージを与える。'
+  UpgradedDescription: 'すべての|臨時霊力|を消費し、1点につきダメージが{TextValue1}増加する。
+
+    {Damage}ダメージを与える。'
+KgR28:
+  Name: 月の二つの顔
+  Description: '|使用可能な臨時火力|と|使用可能な臨時霊力|を入れ替える。'
+  UpgradedDescription: '|使用可能な臨時火力|と|使用可能な臨時霊力|を入れ替える。'
+KgChoice0:
+  Name: 新月
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: 三日月
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: 上弦の月
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: 満ちゆく月
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: 満月
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: 欠けゆく月
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: 下弦の月
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: 有明月
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: 1相進む
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: 2相進む
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: 3相進む
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: お金を払わない
+  Description: お金を払わない。
+KgChoice12:
+  Name: お金を30払う
+  Description: お金を{TextValue1}払う。
+KgChoice13:
+  Name: 支払いを終える
+  Description: 支払いを終える。
+KgChoice21:
+  Name: 決定
+  Description: 決定。
+KgChoice14:
+  Name: 1点の無色マナを払う
+  Description: '{TextValue1}点の無色マナを払う。'
+KgChoice15:
+  Name: 1点の白マナを払う
+  Description: '{TextValue1}点の白マナを払う。'
+KgChoice16:
+  Name: 1点の青マナを払う
+  Description: '{TextValue1}点の青マナを払う。'
+KgChoice17:
+  Name: 1点の黒マナを払う
+  Description: '{TextValue1}点の黒マナを払う。'
+KgChoice18:
+  Name: 1点の赤マナを払う
+  Description: '{TextValue1}点の赤マナを払う。'
+KgChoice19:
+  Name: 1点の緑マナを払う
+  Description: '{TextValue1}点の緑マナを払う。'
+KgChoice20:
+  Name: 1点の彩色マナを払う
+  Description: '{TextValue1}点の彩色マナを払う。'
+KgChoice22:
+  Name: 花の香りを借りる
+  Description: '|火力|{TextValue1}と{TextValue2}点の緑マナを得る。
+
+    カードを{TextValue2}枚引く。
+
+    使用ターンを含め{TextValue3}ターン持続する。
+
+    期限内に勝利できなければ、借りた|火力|を失い、ライフを{TextValue4}失い、このターン|臨時火力ダウン|{TextValue5}と|臨時霊力ダウン|{TextValue5}を受ける。
+
+    このライフ喪失で死亡することがある。'
+KgChoice23:
+  Name: 花の散る時
+  Description: '|火力|{TextValue1}と{TextValue2}点の緑マナを得る。
+
+    カードを{TextValue2}枚引く。
+
+    使用ターンを含め{TextValue3}ターン持続する。
+
+    期限内に勝利できなければ、借りた|火力|を失い、ライフを{TextValue4}失い、このターン|臨時火力ダウン|{TextValue5}と|臨時霊力ダウン|{TextValue5}を受ける。
+
+    このライフ喪失で死亡することがある。'
+KgChoice24:
+  Name: 花の香りを借りる
+  Description: '|火力|{TextValue1}と{TextValue2}点の緑マナを得る。
+
+    カードを{TextValue2}枚引く。
+
+    使用ターンを含め{TextValue3}ターン持続する。
+
+    期限内に勝利できなければ、借りた|火力|を失い、ライフを{TextValue4}失い、このターン|臨時火力ダウン|{TextValue5}と|臨時霊力ダウン|{TextValue5}を受ける。
+
+    このライフ喪失で死亡することがある。'
+KgChoice25:
+  Name: 花の散る時
+  Description: '|火力|{TextValue1}と{TextValue2}点の緑マナを得る。
+
+    カードを{TextValue2}枚引く。
+
+    使用ターンを含め{TextValue3}ターン持続する。
+
+    期限内に勝利できなければ、借りた|火力|を失い、ライフを{TextValue4}失い、このターン|臨時火力ダウン|{TextValue5}と|臨時霊力ダウン|{TextValue5}を受ける。
+
+    このライフ喪失で死亡することがある。'
+KgChoice26:
+  Name: 蓄息 0
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: 蓄息 1
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: 蓄息 2
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: 蓄息 3
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: 蓄息 4
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: 蓄息 5
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: 留まる
+  Description: '現在の月相を維持する。
+
+    |グレイズ|{StayGraze}を得る。
+
+    カードを1枚引く。'
+KgChoice33:
+  Name: 0点消費
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: 1点消費
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: 2点消費
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: 3点消費
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: 4点消費
+  Description: '{SpiritOption}'
+KgC26:
+  Name: 継ぎ足
+  Description: '<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">を得る。
+
+    |グレイズ|1を得る。'
+  UpgradedDescription: '<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">を得る。
+
+    |グレイズ|1を得る。'
+KgC27:
+  Name: 竹梢に昇る月
+  Description: '2点の青マナを得る。
+
+    カードを1枚引く。
+
+    |月巡|1。'
+  UpgradedDescription: '2点の青マナを得る。
+
+    カードを1枚引く。
+
+    |月巡|3。'
+KgC28:
+  Name: 灰から拾う
+  Description: '|廃棄|場からカードを1枚選んで手札に加える。
+
+    選べるカードがなければ1枚引く。
+
+    使用後、この戦闘から除外する。'
+  UpgradedDescription: '|廃棄|場からカードを1枚選んで手札に加える。
+
+    選べるカードがなければ1枚引く。
+
+    使用後、この戦闘から除外する。'
+KgU34:
+  Name: 一夜の月銘
+  Description: '恒久レベルが上限未満の月相を1つ選び、恒久レベルを1上げる。
+
+    最大3。'
+  UpgradedDescription: '恒久レベルが上限未満の月相を1つ選び、恒久レベルを1上げる。
+
+    最大3。'
+KgU35:
+  Name: 一夜越しの返札
+  Description: '|廃棄|場から最大2枚選んで山札の一番上に置く。
+
+    カードを1枚引く。
+
+    使用後、この戦闘から除外する。'
+  UpgradedDescription: '|廃棄|場から最大2枚選んで山札の一番上に置く。
+
+    カードを1枚引く。
+
+    使用後、この戦闘から除外する。'
+KgT06:
+  Name: 魔砲
+  Description: '敵全体に{Damage}ダメージを与える。
+
+    このカードに対する|火力|の効果は{PowerMultiplier}倍になる。'
+  UpgradedDescription: '敵全体に{Damage}ダメージを与える。
+
+    このカードに対する|火力|の効果は{PowerMultiplier}倍になる。'
+KgFumoSummerFlower:
+  Name: 真夏の花
+  Description: '手札に加わると、ランダムな敵を対象に自動で使用する。
+
+    {Damage}ダメージを与える。
+
+    この戦闘中、全ての真夏の花のダメージが{Value1}増加する。
+
+    1点の緑マナを得る。
+
+    全ての真夏の花を合わせて、自分のターンごとに得られる緑マナは3点まで。'
+  UpgradedDescription: '手札に加わると、ランダムな敵を対象に自動で使用する。
+
+    {Damage}ダメージを与える。
+
+    この戦闘中、全ての真夏の花のダメージが{Value1}増加する。
+
+    1点の緑マナを得る。
+
+    全ての真夏の花を合わせて、自分のターンごとに得られる緑マナは3点まで。'
+
+KgU36:
+  Name: いけいけゴーゴー！
+  Description: '手札か捨て札の召喚済みのパートナーカードを1枚選ぶ。捨て札にあるなら手札に戻す。
+
+    手札の他の召喚済みパートナーから、選んだカードに|支援度|を最大{TransferCap}移してもよい。'
+  UpgradedDescription: '手札か捨て札の召喚済みのパートナーカードを1枚選ぶ。捨て札にあるなら手札に戻す。
+
+    手札の他の召喚済みパートナーから、選んだカードに|支援度|を最大{TransferCap}移してもよい。'
+KgU37:
+  Name: Hey!bro
+  Description: 山札から仲間カード1枚を選び、手札に加える。
+  UpgradedDescription: '山札から仲間カード1枚を選び、手札に加える。
+
+    それは|保留|を得る。'
+KgU38:
+  Name: 仙YO！
+  Description: '|チョイス|：このターン中、次に使用する攻撃カードは二回使用される、
+
+    もしくはこのターン中、次に使用する防御カードは二回使用される。'
+  UpgradedDescription: '|チョイス|：次に使用する攻撃カードは二回使用される、
+
+    もしくは次に使用する防御カードは二回使用される。'
+  ExtraDescription1: このターン中、次に使用する攻撃カードは二回使用される。
+  ExtraDescription2: このターン中、次に使用する防御カードは二回使用される。
+  UpgradedExtraDescription1: 次に使用する攻撃カードは二回使用される。
+  UpgradedExtraDescription2: 次に使用する防御カードは二回使用される。
+KgR29:
+  Name: 本能への刻印
+  Description: デッキの別のカードを1枚選び、永続的に|呼応|を与える。
+  UpgradedDescription: 'デッキの別のカードを1枚選び、永続的に|呼応|を与える。
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">を得る。'
+KgU39:
+  Name: 呼び交わす声
+  Description: この戦闘中、手札の別のカード1枚に|呼応|を与える。
+  UpgradedDescription: この戦闘中、手札の別のカード1枚に|呼応|を与える。
+KgU40:
+  Name: 声のもとへ
+  Description: '{Block}ブロックを得る。
+
+    この戦闘中、手札の別のカード1枚に|呼応|を与える。'
+  UpgradedDescription: '{Block}ブロックを得る。
+
+    この戦闘中、手札の別のカード1枚に|呼応|を与える。'
+KgU41:
+  Name: 理性ある狼女
+  Description: '|狼化|は自分の2ターン持続し、|狼の毛|を生成しない。
+
+    狼化中、|野性|は必要値に届かない。狼化に関するレア能力が有効なら、この制限を無視する。'
+  UpgradedDescription: '|狼化|は自分の2ターン持続し、|狼の毛|を生成しない。
+
+    狼化中、|野性|は必要値に届かない。狼化に関するレア能力が有効なら、この制限を無視する。'
+KgR30:
+  Name: 巡り戻る野性
+  Description: |-
+    ドローフェイズ以外で引いた時、このカードの|臨時コスト|を{FreeMana}にする。
+    |狼化|するたび、追加で{ReturnMana}を得る。
+  UpgradedDescription: |-
+    ドローフェイズ以外で引いた時、このカードの|臨時コスト|を{FreeMana}にする。
+    |狼化|するたび、追加で{ReturnMana}を得る。
+    直ちに|狼化|する。
+KgU42:
+  Name: 心の中の獣
+  Description: '|野性|を得るたび、追加で|野性|{TextValue1}を得る。'
+  UpgradedDescription: '|野性|を得るたび、追加で|野性|{TextValue1}を得る。'
+KgU43:
+  Name: 隙を縫う
+  Description: '|転月|を5回行うたび、山札のランダムな攻撃カード1枚を手札に加える。
+
+    |転月|1を2回行う。'
+  UpgradedDescription: '|転月|を3回行うたび、山札のランダムな攻撃カード1枚を手札に加える。
+
+    |転月|1を2回行う。'
+KgC29:
+  Name: 青枝の守り
+  Description: '{Block}ブロックを得る。
+
+    このターンに|転月|を2回以上行っていたら、|加護|1を得る。'
+  UpgradedDescription: '{Block}ブロックを得る。
+
+    このターンに|転月|を2回以上行っていたら、|加護|1を得る。'
+KgU44:
+  Name: 月光の帰り枝
+  Description: '{Damage}ダメージを与える。
+
+    このターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。'
+  UpgradedDescription: '{Damage}ダメージを与える。
+
+    このターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。'
+KgC30:
+  Name: 月下の疾走
+  Description: '|転月|1を2回行う。'
+  UpgradedDescription: '|転月|1を2回行う。'
+KgU45:
+  Name: 月を追う余勢
+  Description: 自分の各ターン、最初の1回の攻撃カード使用後に|転月|1。
+  UpgradedDescription: 自分の各ターン、最初の2回の攻撃カード使用後に|転月|1。
+KgU46:
+  Name: 今は我慢
+  Description: 'このターン、次に|野性|が必要値に達すると、狼化する代わりに|もう我慢できない！|を1枚手札に加える。
+
+    |野性|{Value1}を得る。'
+  UpgradedDescription: 'このターン、次に|野性|が必要値に達すると、狼化する代わりに|もう我慢できない！|を1枚手札に加える。
+
+    |野性|{Value1}を得る。'
+KgT07:
+  Name: もう我慢できない！
+  Description: 直ちに|狼化|する。
+  UpgradedDescription: 直ちに|狼化|する。
+KgU47:
+  Name: 狼毛針
+  Description: '{Damage}ダメージを与える。
+
+    この戦闘中、すべての{SelfName}のダメージが{Value1}増加する。
+
+    {SelfName}の|コピー|を1枚山札に混ぜる。
+
+    |狼の毛|を使用した後、捨て札の{SelfName}を1枚、ランダムな敵に使用する。'
+  UpgradedDescription: '{Damage}ダメージを与える。
+
+    この戦闘中、すべての{SelfName}のダメージが{Value1}増加する。
+
+    {SelfName}の|コピー|を1枚山札に混ぜる。
+
+    |狼の毛|を使用した後、ランダムな敵に{SelfName}を1枚使用する。手札のアップグレード済みのものを優先し、なければ捨て札から使用する。'
+KgT08:
+  Name: 応援要請
+  Description: アップグレード済みの|赤蛮奇|と|わかさぎ姫|を1枚ずつ手札に加える。それらは手札を離れるまでコスト{Mana}。
+  UpgradedDescription: アップグレード済みの|赤蛮奇|と|わかさぎ姫|を1枚ずつ手札に加える。それらは手札を離れるまでコスト{Mana}。
+KgU48:
+  Name: 探検手記
+  Description: '手札にある時、ターン開始時にライフを{Value1}回復する。
+
+    最大ライフを{JournalMaxHp}得る。この冒険で実際に回復したライフの合計の{Value2}%。
+
+    戦闘をまたいで累計し、スキマでの休息など戦闘外の回復も含む。'
+  UpgradedDescription: '手札にある時、ターン開始時にライフを{Value1}回復する。
+
+    最大ライフを{JournalMaxHp}得る。この冒険で実際に回復したライフの合計の{Value2}%。
+
+    戦闘をまたいで累計し、スキマでの休息など戦闘外の回復も含む。'
+  NonbattleDescription: '手札にある時、ターン開始時にライフを{Value1}回復する。
+
+    この冒険で実際に回復したライフの合計の{Value2}%分、最大ライフを得る。
+
+    戦闘をまたいで累計し、スキマでの休息など戦闘外の回復も含む。'
+  UpgradedNonbattleDescription: '手札にある時、ターン開始時にライフを{Value1}回復する。
+
+    この冒険で実際に回復したライフの合計の{Value2}%分、最大ライフを得る。
+
+    戦闘をまたいで累計し、スキマでの休息など戦闘外の回復も含む。'
+KgU49:
+  Name: もう逃がさない
+  Description: '|狼化|するたび、次に手動で使用する攻撃カードは|精密|を得る。
+
+    解決後、そのカードで攻撃した敵に{Value1}ターンの|弱体|を与える。'
+  UpgradedDescription: '|狼化|するたび、次に手動で使用する攻撃カードは|精密|を得る。
+
+    解決後、そのカードで攻撃した敵に{Value1}ターンの|弱体|を与える。'
+KgU50:
+  Name: 振り向けば月
+  Description: '{Damage}ダメージを与える。'
+  UpgradedDescription: '{Damage}ダメージを与える。'
+  NonbattleDescription: '次か一つ前の|月相|を選び、その相に入る。 月相がなければ、ランダムな月相に入る。
+
+    {Damage}ダメージを与える。'
+  UpgradedNonbattleDescription: '次か一つ前の|月相|を選び、その相に入る。 月相がなければ、ランダムな月相に入る。
+
+    {Damage}ダメージを与える。'
+  ExtraDescription1: 月相がないため、ランダムな月相に入る。
+  ExtraDescription2: '|{ForwardMoon}|に進むか、|{BackwardMoon}|に戻る。'
+KgT09:
+  Name: ひと休み
+  Description: "|ブロック|{Block}を得る。\n|臨時火力ダウン|{Value1}と|臨時霊力|{Value2}を得る。"
+  UpgradedDescription: "|ブロック|{Block}を得る。\n|臨時火力ダウン|{Value1}と|臨時霊力|{Value2}を得る。"
+KgU51:
+  Name: じっと耐える
+  Description: この戦闘中、すべての|ひと休み|が|アップグレード|される。
+  UpgradedDescription: この戦闘中、すべての|ひと休み|が|アップグレード|される。
+
+KgT10:
+  Name: ひと休み（バリア）
+  Description: |-
+    |バリア|を{Shield}得る。
+    |臨時火力ダウン|{Value1}と|臨時霊力|{Value2}を得る。
+  UpgradedDescription: |-
+    |バリア|を{Shield}得る。
+    |臨時火力ダウン|{Value1}と|臨時霊力|{Value2}を得る。
+KgBossFur:
+  Name: 狼の毛
+  Description: <sprite="Point" name="Power">{Value1}を得る。
+KgU52:
+  Name: ミスティア・ローレライ
+  Description: |-
+    {FriendS}<sprite="Point" name="Power">を6得る。
+    {FriendP}攻撃予告のあるランダムな敵1体に|一時火力低下|を{PassiveDown}与える。
+  UpgradedDescription: |-
+    {FriendS}<sprite="Point" name="Power">を6得る。
+    {FriendP}攻撃予告のあるランダムな敵1体に|一時火力低下|を{PassiveDown}与える。
+  ExtraDescription1: '{FriendA}<sprite="Point" name="Power">を{ActivePower}得る。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}<sprite="Point" name="Power">を{ActivePower}得る。{SupportPreview}'
+  ExtraDescription3: '{FriendU}ライフを4回復し、<sprite="Point" name="Power">を{UltimatePower}得る。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}ライフを4回復し、<sprite="Point" name="Power">を{UltimatePower}得る。{SupportPreview}'
+KgU53:
+  Name: 多々良小傘
+  Description: |-
+    {FriendS}対象に|弱体|を1ターン与える。
+    {FriendP}手札のカード1枚をランダムに|アップグレード|する。
+  UpgradedDescription: |-
+    {FriendS}対象に|弱体|を1ターン与える。
+    {FriendP}ターン開始時、手札のカード1枚をランダムに|アップグレード|する。
+  ExtraDescription1: '{FriendA}手札のカード1枚を選んで|アップグレード|する。成功した場合、ランダムな敵1体に|脆弱|を{ActiveVulnerable}ターン与える。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}手札のカード1枚を選んで|アップグレード|する。成功した場合、ランダムな敵1体に|脆弱|を{ActiveVulnerable}ターン与える。{SupportPreview}'
+  ExtraDescription3: '{FriendU}他の手札をすべて|アップグレード|し、敵全体に|弱体|を1ターン与える。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}他の手札をすべて|アップグレード|し、敵全体に|弱体|を1ターン与える。{SupportPreview}'
+KgU54:
+  Name: ルーミア
+  Description: |-
+    {FriendS}ライフを2失い、|グレイズ|を1得る。
+    {FriendP}このターンにライフを失っていた場合、最もライフの低い敵に{PassiveDamage}ダメージを与える。
+  UpgradedDescription: |-
+    {FriendS}ライフを2失い、|グレイズ|を1得る。
+    {FriendP}このターンにライフを失っていた場合、最もライフの低い敵に{PassiveDamage}ダメージを与える。
+  ExtraDescription1: '{FriendA}ライフを2失い、対象に{ActiveDamage}ダメージを与える。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}ライフを2失い、対象に{ActiveDamage}ダメージを与える。{SupportPreview}'
+  ExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。このターンに失ったライフ1ごとにダメージ+1。{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。このターンと前ターンに失ったライフ1ごとにダメージ+2。{SupportPreview}'
+  ExtraDescription3: '{FriendU}このターン中、自分のすべての攻撃に|吸血|を付与する。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}このターン中、自分のすべての攻撃に|吸血|を付与する。{SupportPreview}'
+KgU55:
+  Name: メディスン・メランコリー
+  Description: |-
+    {FriendS}対象に|毒|を3与える。
+    {FriendP}場にいるすべてのユニットに|毒|を2与える。
+  UpgradedDescription: |-
+    {FriendS}対象に|毒|を3与える。
+    {FriendP}場にいるすべてのユニットに|毒|を2与え、さらに敵全体に|毒|を1与える。
+  ExtraDescription1: '{FriendA}自分に|毒|を5与える。次のターン開始時、その時点の|毒|と同じ値の|火力|を得る。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}自分に|毒|を5与え、ライフを5回復する。次のターン開始時、その時点の|毒|と同じ値の|火力|を得る。{SupportPreview}'
+  ExtraDescription3: '{FriendU}自分の|毒|をすべて取り除き、同量を各敵に与えて敵全体の|毒|を1回即時発動し、そのダメージの100%分ライフを回復する。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}自分の|毒|をすべて取り除き、同量を各敵に与えて敵全体の|毒|を1回即時発動し、そのダメージの200%分ライフを回復する。{SupportPreview}'
+KgU56:
+  Name: リグル・ナイトバグ
+  Description: |-
+    {FriendS}|占術|2。
+    {FriendP}このターンに|予約|したカードが届いていた場合、|占術|2。
+  UpgradedDescription: |-
+    {FriendS}|占術|2。
+    {FriendP}このターンに|予約|したカードが届いていた場合、|占術|2。
+  ExtraDescription1: '{FriendA}攻撃・防御・スキルのいずれかを|予約|する。次のターン開始時、山札からその種別のカード1枚をランダムに手札に加え、なければ1枚引く。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}攻撃・防御・スキルのいずれかを|予約|する。次のターン開始時、山札からその種別のカード1枚をランダムに手札に加え、なければ1枚引く。{SupportPreview}'
+  ExtraDescription3: '{FriendU}山札からカードを2枚まで選んで手札に加える。次のターン開始時、|占術|3。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}山札からカードを2枚まで選んで手札に加える。次のターン開始時、|占術|3。{SupportPreview}'
+KgInsectAttack:
+  Name: 攻撃
+  Description: 次の自分のターン開始時に予約を実行する。
+KgInsectDefense:
+  Name: 防御
+  Description: 次の自分のターン開始時に予約を実行する。
+KgInsectSkill:
+  Name: スキル
+  Description: 次の自分のターン開始時に予約を実行する。
+KgU57:
+  Name: 流光相授
+  Description: 他の効果で|霊光|が付与されるたび、手札の攻撃・防御カードを1枚選び|霊光|を与える。
+  UpgradedDescription: |-
+    手札の攻撃・防御カードを1枚選び|霊光|を与える。
+    他の効果で|霊光|が付与されるたび、手札の攻撃・防御カードを1枚選び|霊光|を与える。
+KgU58:
+  Name: 冴えわたる月光
+  Description: 手札の攻撃・防御カードを1枚選び|霊光|を与える。
+KgR31:
+  Name: 借景成真
+  Description: 影狼のレアスキルまたは4種のコラボレアスキルからランダムな3枚のうち1枚を選んで手札に加え、一時的にコスト0にして|廃棄|と|エセリアル|を与える。
+  UpgradedDescription: 影狼のレアスキルまたは4種のコラボレアスキルからランダムな5枚のうち1枚を選んで手札に加え、一時的にコスト0にして|廃棄|と|エセリアル|を与える。
+KgL01:
+  Name: 風祝・風を駆る
+  Description: '|グレイズ|1と<sprite="ManaSprite" name="G">を得て、カードを1枚引く。'
+  UpgradedDescription: '|グレイズ|2と<sprite="ManaSprite" name="G">を得て、カードを1枚引く。'
+KgL02:
+  Name: 天邪・逆月
+  Description: '|光影転換|。敵全体に|弱体|1を与える。'
+  UpgradedDescription: '|光影転換|。敵全体に|弱体|2を与える。'
+KgL03:
+  Name: 月下取引
+  Description: 50ゴールドを支払う。ランダムなレアカード3枚から1枚を選んで手札に加え、コストを0にして|消尽|を与える。
+  UpgradedDescription: 25ゴールドを支払う。ランダムなレアカード5枚から1枚を選んで手札に加え、コストを0にして|消尽|を与える。
+KgL04:
+  Name: 天人・鎮潮要石
+  Description: '|バリア|を{Shield}得て、敵全体に|臨時火力ダウン|2を与える。'
+KgT11:
+  Name: 焼き魚
+  Description: ''
+  FlavorText: まさか食べる気なの……？
+KgT12:
+  Name: 焼き鳥
+  Description: ''
+  FlavorText: まさか食べる気なの……？
+KgU59:
+  Name: 疲れてないよ！
+  Description: この戦闘中、すべての|ひと休み|を自動で|廃棄|する。
+  UpgradedDescription: この戦闘中、すべての|ひと休み|を自動で|廃棄|する。

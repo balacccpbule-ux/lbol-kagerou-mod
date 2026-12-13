@@ -1,0 +1,14 @@
+KgScarletHowl:
+  Title: 낭부
+  Content: 달 아래 붉은 울부짖음
+  Description: '|늑대화|합니다.
+
+    피해를 {Damage}씩 3번 줍니다.
+
+    |명중|.'
+KgSilentMoon:
+  Title: 월부
+  Content: 대숲 그림자의 밤샘
+  Description: '능동적으로 |보름달|에 진입합니다.
+
+    |그레이즈|를 2 얻습니다.'

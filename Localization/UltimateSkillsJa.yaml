@@ -1,0 +1,14 @@
+KgScarletHowl:
+  Title: 狼符
+  Content: 月下の赤き遠吠え
+  Description: '|狼化|に入る。
+
+    {Damage}ダメージを3回与える。
+
+    |精密|。'
+KgSilentMoon:
+  Title: 月符
+  Content: 竹影の夜番
+  Description: '能動的に|満月|に入る。
+
+    |グレイズ|2を得る。'

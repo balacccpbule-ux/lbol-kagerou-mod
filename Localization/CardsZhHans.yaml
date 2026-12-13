@@ -1,0 +1,1373 @@
+KgI01:
+  Name: 扑击
+  Description: 造成{Damage}点伤害。
+  UpgradedDescription: 造成{Damage}点伤害。
+KgI02:
+  Name: 藏身
+  Description: 获得 {Block} 点|格挡|。
+  UpgradedDescription: 获得 {Block} 点|格挡|。
+KgI03:
+  Name: 爪击
+  Description: 造成{Damage}点伤害{TextValue1}次。
+  UpgradedDescription: 造成{Damage}点伤害{TextValue1}次。
+KgI04:
+  Name: 交错
+  Description: '|光影变换|。'
+  UpgradedDescription: '|光影变换|。'
+KgI05:
+  Name: 磨爪
+  Description: '获得2点|暂得火力|。
+
+    抽1张牌。'
+  UpgradedDescription: '获得3点|暂得火力|。
+
+    抽1张攻击牌。'
+KgI06:
+  Name: 望月
+  Description: '|转月|{TextValue1}。
+
+    获得{Block}点|格挡|。'
+  UpgradedDescription: '|转月|{TextValue1}。
+
+    获得{Shield}点|护盾|。'
+KgI07:
+  Name: 试血
+  Description: '失去1点生命。
+
+    抽2张牌。'
+  UpgradedDescription: '失去1点生命2次。
+
+    抽3张牌。'
+KgC01:
+  Name: 交错利爪
+  Description: 造成 {Damage} 点伤害 {TextValue1} 次。
+  UpgradedDescription: 造成 {Damage} 点伤害 {TextValue1} 次。
+KgC02:
+  Name: 横扫
+  Description: '对所有敌人造成 {Damage} 点伤害。
+
+    打出时若有至少2名敌人，抽1张牌。'
+  UpgradedDescription: '对所有敌人造成 {Damage} 点伤害。
+
+    打出时若有至少2名敌人，抽1张牌。'
+KgC03:
+  Name: 獠牙「渴望鲜血的狼牙」
+  Description: '造成{Damage}点伤害{BloodFangStrikes}次。
+
+    本场每次|狼化|使攻击次数增加1次。
+
+    每次使敌人失去生命时，回复{RecoveryPerHit}点生命。
+
+    本次实际回复至少{TextValue1}点生命时，抽{TextValue2}张攻击牌，|暂塑|为{FreeMana}并赋予|放逐|。'
+  UpgradedDescription: '造成{Damage}点伤害{BloodFangStrikes}次。
+
+    本场每次|狼化|使攻击次数增加1次。
+
+    每次使敌人失去生命时，回复{RecoveryPerHit}点生命。
+
+    本次实际回复至少{TextValue1}点生命时，抽{TextValue2}张攻击牌，|暂塑|为{FreeMana}并赋予|放逐|。'
+KgC04:
+  Name: 天狼「高速猛扑」
+  Description: '造成{Damage}点伤害{Hits}次。
+
+    若至少一击造成生命伤害，获得{TextValue1}层|闪避|；否则，获得{Shield}点|护盾|。'
+  UpgradedDescription: '造成{Damage}点伤害{Hits}次。
+
+    若至少一击造成生命伤害，获得{TextValue1}层|闪避|；否则，获得{Shield}点|护盾|。'
+KgC05:
+  Name: 咆哮「Strange Roar」
+  Description: '对所有敌人施加{TextValue1}回合|虚弱|和{RoarPowerReduction}点|暂失火力|。
+
+    暂失火力等于本回合狼化次数。'
+  UpgradedDescription: '对所有敌人施加{TextValue1}回合|虚弱|和{RoarPowerReduction}点|暂失火力|。
+
+    暂失火力等于本回合狼化次数。'
+  NonbattleDescription: '对所有敌人施加{TextValue1}回合|虚弱|。
+
+    对所有敌人施加等于本回合狼化次数的|暂失火力|。'
+  UpgradedNonbattleDescription: '对所有敌人施加{TextValue1}回合|虚弱|。
+
+    对所有敌人施加等于本回合狼化次数的|暂失火力|。'
+KgC06:
+  Name: 变身「Star Fang」
+  Description: '造成{Damage}点伤害{Hits}次。
+
+    移除自身所有|火力|和|暂得火力|。'
+  UpgradedDescription: '造成{Damage}点伤害{Hits}次。
+
+    每段伤害受到双倍|火力|加成。
+
+    移除自身所有|火力|和|暂得火力|。'
+KgC07:
+  Name: 蹲防
+  Description: 获得 {Block} 点|格挡|。
+  UpgradedDescription: 获得 {Block} 点|格挡|。
+KgC08:
+  Name: 竹叶遮身
+  Description: 获得 {Block} 点|格挡|和 {TextValue1} 层|闪避|。
+  UpgradedDescription: 获得 {Block} 点|格挡|和 {TextValue1} 层|闪避|。
+KgC09:
+  Name: 循月而守
+  Description: '选择：停留、获得{TextValue1}层|闪避|并抽1张牌；或|转月|1。
+
+    获得{Block}点|格挡|。
+
+    |轮转|2。'
+  UpgradedDescription: '选择：停留、获得{TextValue1}层|闪避|并抽1张牌；或|转月|1。
+
+    获得{Block}点|格挡|。
+
+    |轮转|3。'
+KgC10:
+  Name: 刺竹护身
+  Description: '失去 {TextValue1} 点生命。
+
+    获得 {Block} 点|格挡|。
+
+    抽1张牌。'
+  UpgradedDescription: '失去 {TextValue1} 点生命。
+
+    获得 {Block} 点|格挡|。
+
+    抽1张牌。'
+KgC11:
+  Name: 绸缪
+  Description: '获得 {Block} 点|格挡|。
+
+    |狼化|时，改为获得 {Shield} 点|护盾|。'
+  UpgradedDescription: '获得 {Block} 点|格挡|。
+
+    |狼化|时，改为获得 {Shield} 点|护盾|。'
+KgC12:
+  Name: 在看什么？
+  Description: '获得 {TextValue1} 点|暂得火力|。
+
+    |放逐|抽牌堆、弃牌堆和手牌中至多 {TextValue2} 张|狼毛|。
+
+    若放逐了牌，获得 {TextValue3} 层|闪避|并抽1张牌。'
+  UpgradedDescription: '获得 {TextValue1} 点|暂得火力|。
+
+    |放逐|抽牌堆、弃牌堆和手牌中至多 {TextValue2} 张|狼毛|。
+
+    若放逐了牌，获得 {TextValue3} 层|闪避|并抽1张牌。'
+KgC13:
+  Name: 听风
+  Description: '|占卜|3。
+
+    抽1张牌。
+
+    |轮转|1。'
+  UpgradedDescription: '|占卜|5。
+
+    抽1张牌。
+
+    |轮转|2。'
+KgC14:
+  Name: 沐月
+  Description: '|转月| {TextValue1} 。
+
+    抽 {TextValue2} 张牌。'
+  UpgradedDescription: '|转月| {TextValue1} 。
+
+    抽 {TextValue2} 张牌。'
+KgC15:
+  Name: 闪身步
+  Description: '获得 {TextValue1} 层|闪避|。
+
+    抽 {TextValue2} 张牌。'
+  UpgradedDescription: '获得 {TextValue1} 层|闪避|。
+
+    抽 {TextValue2} 张牌。'
+KgC16:
+  Name: 看，月亮！
+  Description: '|轮转|3。
+
+    |转月|1。
+
+    抽1张牌。'
+  UpgradedDescription: '|轮转|5。
+
+    |转月|2。
+
+    抽2张牌。'
+KgC17:
+  Name: 狼行
+  Description: 每次|狼化|时，额外获得1点|火力|。
+  UpgradedDescription: 每次|狼化|时，额外获得1点|火力|。
+KgC18:
+  Name: 我的伙伴
+  Description: '获得{Block}点|格挡|。
+
+    打出抽牌堆、弃牌堆和手牌中所有未召唤的同伴牌。
+
+    这些牌区中原已召唤的同伴牌支援度＋{CompanionSupportGain}，移入手中。
+
+    每个自己的回合开始时，随机获得{TextValue1}点|灵力|或{TextValue1}点|火力|。
+
+    回合结束时，每|保留|一种同伴，获得{TextValue2}点|护盾|，受|灵力|加成。
+
+    最多{TextValue3}种。'
+  UpgradedDescription: '获得{Block}点|格挡|。
+
+    打出抽牌堆、弃牌堆和手牌中所有未召唤的同伴牌。
+
+    这些牌区中原已召唤的同伴牌支援度＋{CompanionSupportGain}，移入手中。
+
+    每个自己的回合开始时，随机获得{TextValue1}点|灵力|或{TextValue1}点|火力|。
+
+    回合结束时，每|保留|一种同伴，获得{TextValue2}点|护盾|，受|灵力|和|火力|加成。
+
+    最多{TextValue3}种。'
+KgU01:
+  Name: 裂甲之爪
+  Description: |-
+    移除目标的所有|格挡|和|护盾|。
+    造成 {Damage} 点伤害 {Hits} 次。
+  UpgradedDescription: |-
+    移除目标的所有|格挡|和|护盾|。
+    造成 {Damage} 点伤害 {Hits} 次。
+KgU02:
+  Name: 伤口再开
+  Description: '造成{Damage}点伤害2次。
+
+    若伤口再开造成生命伤害，施加1回合|易伤|和|虚弱|。'
+  UpgradedDescription: '造成{Damage}点伤害2次。
+
+    若伤口再开造成生命伤害，施加2回合|易伤|和|虚弱|。'
+KgU03:
+  Name: 散首追袭
+  Description: 将 {TextValue1} 张|飞首|加入手中。
+  UpgradedDescription: 将 {TextValue1} 张|飞首|加入手中。
+KgU04:
+  Name: 风刃
+  Description: '对所有敌人造成 {Damage} 点伤害。
+
+    获得 {TextValue1} 层|闪避|。'
+  UpgradedDescription: '对所有敌人造成 {Damage} 点伤害。
+
+    获得 {TextValue1} 层|闪避|。'
+KgU05:
+  Name: 狼符「星环猛扑」
+  Description: '|轮转|3。
+
+    选择|转月| {TextValue1} 或|转月| {TextValue2} 。
+
+    造成 {Damage} 点伤害 {TextValue3} 次。'
+  UpgradedDescription: '|轮转|5。
+
+    选择|转月| {TextValue1} 、|转月| {TextValue2} 或|转月| {TextValue3} 。
+
+    造成 {Damage} 点伤害 {TextValue4} 次。'
+KgU06:
+  Name: 时安撕危碳
+  Description: '获得{GrazeGain}层|闪避|。
+
+    造成{GrazeStrikePreview}点伤害。
+
+    每层|闪避|使伤害增加{DamagePerGraze}点。'
+  UpgradedDescription: '获得{GrazeGain}层|闪避|。
+
+    造成{GrazeStrikePreview}点伤害。
+
+    每层|闪避|使伤害增加{DamagePerGraze}点。'
+  NonbattleDescription: '获得{GrazeGain}层|闪避|。
+
+    基础伤害为{ConfigDamage}点，结算时每层|闪避|额外增加{DamagePerGraze}点。'
+  UpgradedNonbattleDescription: '获得{GrazeGain}层|闪避|。
+
+    基础伤害为{ConfigDamage}点，结算时每层|闪避|额外增加{DamagePerGraze}点。'
+KgU07:
+  Name: 兽牙
+  Description: '失去 {TextValue1} 点生命。
+
+    造成 {Damage} 点伤害。
+
+    获得 {TextValue2} 点|火力|。'
+  UpgradedDescription: '失去 {TextValue1} 点生命。
+
+    造成 {Damage} 点伤害。
+
+    获得 {TextValue2} 点|火力|。'
+KgU08:
+  Name: 伺机而动
+  Description: '造成{Damage}点伤害。
+
+    获得{ReflectionAmount}点|反射|。'
+  UpgradedDescription: '造成{Damage}点伤害。
+
+    获得{ReflectionAmount}点|反射|。'
+KgU09:
+  Name: 巡夜
+  Description: '获得{Block}点|格挡|和2层|振奋|。
+
+    |轮转|3。'
+  UpgradedDescription: '获得{Block}点|格挡|和3层|振奋|。
+
+    |轮转|5。'
+KgU10:
+  Name: 卫护萤光
+  Description: 获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+  UpgradedDescription: 获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+KgU11:
+  Name: 兽性回护
+  Description: '获得 {Block} 点|格挡|。
+
+    |狼化|时，获得 {Shield} 点|护盾|。'
+  UpgradedDescription: '获得 {Block} 点|格挡|。
+
+    |狼化|时，获得 {Shield} 点|护盾|。'
+KgU12:
+  Name: 守候月升
+  Description: '|转月| {TextValue1} 。
+
+    |留息|至多 {TextValue2} 点。
+
+    获得 {Block} 点|格挡|。'
+  UpgradedDescription: '|转月| {TextValue1} 。
+
+    |留息|至多 {TextValue2} 点。
+
+    获得 {Block} 点|格挡|。'
+KgU13:
+  Name: 借枝抵抗
+  Description: '获得 {Block} 点|格挡|。
+
+    获得 {TextValue1} 点|伺隙反击|。'
+  UpgradedDescription: '获得 {Block} 点|格挡|。
+
+    获得 {TextValue1} 点|伺隙反击|。'
+KgU14:
+  Name: 引血长嚎
+  Description: '分别失去 {TextValue1} 点生命 {TextValue2} 次。
+
+    获得 {TextValue3} 点|暂得火力|。
+
+    抽 {TextValue4} 张牌。'
+  UpgradedDescription: '分别失去 {TextValue1} 点生命 {TextValue2} 次。
+
+    获得 {TextValue3} 点|暂得火力|。
+
+    抽 {TextValue4} 张牌。'
+KgU15:
+  Name: 月华入袖
+  Description: '获得 {TextValue1} 点|暂得灵力|。
+
+    |转月| {TextValue2} 。'
+  UpgradedDescription: '获得 {TextValue1} 点|暂得灵力|。
+
+    |转月| {TextValue2} 。'
+KgU16:
+  Name: 望月
+  Description: '|轮转| {TextValue1} 。'
+  UpgradedDescription: '|轮转| {TextValue1} 。'
+KgU17:
+  Name: 留养
+  Description: '抽{TextValue1}张牌。
+
+    可选择另一张非X费用手牌|保留|。
+
+    下回合首次正常打出它时，少支付{OneAnyMana}。'
+  UpgradedDescription: '抽{TextValue1}张牌。
+
+    可选择另一张非X费用手牌|保留|。
+
+    下回合首次正常打出它时，少支付{OneAnyMana}。'
+KgU18:
+  Name: 择月而行
+  Description: '选择|转月|1或|转月|2。
+
+    选择|转月|1时，返还1点蓝色法力。
+
+    获得等同于|转月|层数的|暂得灵力|。'
+  UpgradedDescription: '选择|转月|1、|转月|2或|转月|3。
+
+    选择|转月|1时，返还1点蓝色法力。
+
+    获得等同于|转月|层数的|暂得灵力|。'
+KgU19:
+  Name: 抖落尘叶
+  Description: '获得2层|振奋|。
+
+    抽1张牌。'
+  UpgradedDescription: '获得3层|振奋|。
+
+    抽1张牌。'
+KgU20:
+  Name: 吐纳调息
+  Description: 抽3张牌，然后选择两张手牌|放逐|。
+  UpgradedDescription: 抽4张牌，然后至多选择两张手牌|放逐|。
+KgU21:
+  Name: 月下换息
+  Description: '获得2点红色法力和2点蓝色法力。
+
+    |透支|1。'
+  UpgradedDescription: '获得3点红色法力和3点蓝色法力。
+
+    |透支|2。'
+KgU22:
+  Name: 对吗？
+  Description: '每回合，每次|狼化|时，获得1点|灵力|。
+
+    自己的回合开始抽牌后，|放逐|至多1张手牌中的状态牌。'
+  UpgradedDescription: '每回合，每次|狼化|时，获得2点|灵力|。
+
+    自己的回合开始抽牌后，|放逐|至多2张手牌中的状态牌。'
+KgU23:
+  Name: 借影留息
+  Description: 每轮前 {TextValue1} 次成功|闪避|敌人的攻击时，下个自己的回合获得 {TextValue2} 点|暂得灵力|。
+  UpgradedDescription: 每轮前 {TextValue1} 次成功|闪避|敌人的攻击时，下个自己的回合获得 {TextValue2} 点|暂得灵力|。
+KgU24:
+  Name: 循月记事
+  Description: '每个自己的回合首次获得主动|转月|奖励时，抽1张牌。
+
+    |转月|1。'
+  UpgradedDescription: '每个自己的回合首次获得主动|转月|奖励时，抽1张牌。
+
+    |转月|1。'
+KgU25:
+  Name: 血性未泯
+  Description: '首次失去生命时，获得1点|野性|。
+
+    每个自己的回合开始时重置。'
+  UpgradedDescription: '首次失去生命时，获得2点|野性|。
+
+    每个自己的回合开始时重置。'
+KgU26:
+  Name: 归林养息
+  Description: 每次解除|狼化|后，获得5点|护盾|和1层|闪避|。
+  UpgradedDescription: 每次解除|狼化|后，获得8点|护盾|和1层|闪避|。
+KgU27:
+  Name: 赤蛮奇
+  Description: '{FriendS}造成 {Damage} 点伤害 {TextValue1} 次。
+
+    {FriendP}回合结束时，对一个随机敌人造成{PassiveDamage}点伤害。'
+  ExtraDescription1: '{FriendA}对生命最低的敌人造成 {ActiveDamage} 点伤害。{SupportPreview}'
+  ExtraDescription3: '{FriendU}对生命最低的敌人造成 {UltimateDamage} 点伤害 {TextValue1} 次。抽 {TextValue2} 张牌。{SupportPreview}'
+  UpgradedDescription: '{FriendS}造成 {Damage} 点伤害 {TextValue1} 次。
+
+    {FriendP}回合结束时，对一个随机敌人造成{PassiveDamage}点伤害。'
+  UpgradedExtraDescription1: '{FriendA}对生命最低的敌人造成 {ActiveDamage} 点伤害。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}对生命最低的敌人造成 {UltimateDamage} 点伤害 {TextValue1} 次。抽 {TextValue2} 张牌。{SupportPreview}'
+  ExtraDescription2: '{FriendA2}对所有敌人造成{SecondActiveDamage}点伤害。施加1回合|易伤|。{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}对所有敌人造成{SecondActiveDamage}点伤害。施加1回合|易伤|。{SupportPreview}'
+KgU28:
+  Name: 若鹭姬
+  Description: '{FriendS}获得 {TextValue1} 点|护盾|。
+
+    {FriendP}回合结束时，获得 {TextValue2} 点|护盾|。'
+  ExtraDescription1: '{FriendA}获得 {TextValue3} 点|格挡|和 {TextValue4} 层|闪避|。{SupportPreview}'
+  ExtraDescription3: '{FriendU}获得 {TextValue5} 点|护盾|。获得 {TextValue6} 层|振奋|。{SupportPreview}'
+  UpgradedDescription: '{FriendS}获得 {TextValue1} 点|护盾|。
+
+    {FriendP}回合结束时，获得 {TextValue2} 点|护盾|。'
+  UpgradedExtraDescription1: '{FriendA}获得 {TextValue3} 点|格挡|和 {TextValue4} 层|闪避|。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}获得 {TextValue5} 点|护盾|。获得 {TextValue6} 层|振奋|。{SupportPreview}'
+  ExtraDescription2: '{FriendA2}获得{SecondActiveSpirit}点|暂得灵力|。|光影变换|。{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}获得{SecondActiveSpirit}点|暂得灵力|。|光影变换|。{SupportPreview}'
+KgR01:
+  Name: 牙符「月下的犬齿」
+  Description: '造成{Damage}点伤害2次。
+
+    狼化时，每段伤害增加本场最高单回合狼化次数的6倍。'
+  UpgradedDescription: '造成{Damage}点伤害2次。
+
+    狼化时，每段伤害增加本场最高单回合狼化次数的8倍。'
+KgR02:
+  Name: 瓜子弹幕！
+  Description: 随机对敌人造成{Damage}点伤害{TextValue1}次。
+  UpgradedDescription: 随机对敌人造成{Damage}点伤害{TextValue1}次。
+KgR03:
+  Name: 破围
+  Description: '移除目标最多20点|格挡|和最多20点|护盾|。
+
+    造成等同于破除|格挡|与|护盾|之和的伤害。
+
+    获得1层|闪避|。'
+  UpgradedDescription: '移除目标最多30点|格挡|和最多30点|护盾|。
+
+    造成等同于破除|格挡|与|护盾|之和的伤害。
+
+    获得2层|闪避|。'
+KgR04:
+  Name: 月尽天明
+  Description: '消耗所有|可用暂得灵力|，每点使伤害增加 {TextValue1} 点。
+
+    对所有敌人造成 {Damage} 点伤害。'
+  UpgradedDescription: '消耗所有|可用暂得灵力|，每点使伤害增加 {TextValue1} 点。
+
+    对所有敌人造成 {Damage} 点伤害。'
+KgR05:
+  Name: 竹海藏踪
+  Description: 获得 {TextValue1} 层|闪避|和 {Shield} 点|护盾|。
+  UpgradedDescription: 获得 {TextValue1} 层|闪避|和 {Shield} 点|护盾|。
+KgR06:
+  Name: 月下庇护
+  Description: '获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+
+    |轮转| {TextValue2} 。
+
+    |转月| {TextValue3} 。'
+  UpgradedDescription: '获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+
+    |轮转| {TextValue2} 。
+
+    |转月| {TextValue3} 。'
+KgR07:
+  Name: 咆哮「满月的远吠」
+  Description: '进入|满月|；
+
+    若已经是|满月|，再触发一次|满月|。
+
+    计为 {TextValue1} 次主动|转月|。'
+  UpgradedDescription: '进入|满月|；
+
+    若已经是|满月|，再触发一次|满月|。
+
+    计为 {TextValue1} 次主动|转月|。'
+KgR08:
+  Name: 刻月
+  Description: '选择当前或|相对月相|，永久升 {TextValue1} 级，最高 {TextValue2} 级。
+
+    已达上限时，改为|轮转| {TextValue3} 。'
+  UpgradedDescription: '选择当前或|相对月相|，永久升 {TextValue1} 级，最高 {TextValue2} 级。
+
+    已达上限时，改为|轮转| {TextValue3} 。'
+KgR09:
+  Name: 月影极意
+  Description: 本场战斗，所有月相的基础等级增加1级。
+  UpgradedDescription: 本场战斗，所有月相的基础等级增加2级。
+KgR10:
+  Name: 竹隙调息
+  Description: '|留息|至多 {TextValue1} 点。
+
+    获得 {Block} 点|格挡|。'
+  UpgradedDescription: '|留息|至多 {TextValue1} 点。
+
+    获得 {Block} 点|格挡|。'
+KgR11:
+  Name: 随月调息
+  Description: 每个自己的回合，主动进入前 {TextValue1} 种不同月相时，各获得 {TextValue2} 点|暂得灵力|。
+  UpgradedDescription: 每个自己的回合，主动进入前 {TextValue1} 种不同月相时，各获得 {TextValue2} 点|暂得灵力|。
+KgR12:
+  Name: 往事如风
+  Description: '|狼化|一次。
+
+    获得本场历次|狼化|的基础|暂得火力|之和，并获得等量|格挡|。
+
+    该格挡不受|灵力|加成。'
+  UpgradedDescription: '|狼化|一次。
+
+    获得本场历次|狼化|的基础|暂得火力|之和，并获得等量|格挡|。
+
+    该格挡不受|灵力|加成。'
+KgR13:
+  Name: 兽血沸腾
+  Description: 每次|狼化|时，额外获得{TextValue1}点|暂得火力|和<sprite="ManaSprite" name="R">，抽{TextValue3}张牌。
+  UpgradedDescription: 每次|狼化|时，额外获得{TextValue1}点|暂得火力|和<sprite="ManaSprite" name="P">，抽{TextValue3}张牌。
+KgR14:
+  Name: 月痕深印
+  Description: '每个自己的回合，完成一组|相对月相|时，再次获得后进入月相的基础奖励。
+
+    每组每回合一次。'
+  UpgradedDescription: '每个自己的回合，完成一组|相对月相|时，再次获得后进入月相的基础奖励。
+
+    每组每回合一次。'
+KgR15:
+  Name: 不落之月
+  Description: '|无限轮转|。'
+  UpgradedDescription: '|无限轮转|。'
+KgR16:
+  Name: 月隐竹深
+  Description: 每轮前2次成功|闪避|敌方攻击时，获得1点绿色法力，获得2点|振奋|。
+  UpgradedDescription: 每轮前3次成功|闪避|敌方攻击时，获得1点绿色法力，获得2点|振奋|。
+KgR17:
+  Name: 知止而勇
+  Description: '获得 {TextValue1} 点|护盾|。
+
+    自己的回合结束时，若本回合没有打出过攻击牌，下个自己的回合前 {TextValue2} 张攻击牌额外使用一次。'
+  UpgradedDescription: '获得 {TextValue1} 点|护盾|。
+
+    自己的回合结束时，若本回合没有打出过攻击牌，下个自己的回合前 {TextValue2} 张攻击牌额外使用一次。'
+KgT01:
+  Name: 飞首
+  Description: 造成 {Damage} 点伤害。
+  UpgradedDescription: 造成 {Damage} 点伤害。
+KgC19:
+  Name: 梳毛
+  Description: '|放逐|抽牌堆、弃牌堆和手牌中至多 {TextValue1} 张|狼毛|。'
+  UpgradedDescription: '|放逐|抽牌堆、弃牌堆和手牌中至多 {TextValue1} 张|狼毛|。'
+KgC20:
+  Name: 抖衣
+  Description: '获得 {Block} 点|格挡|。
+
+    |放逐|抽牌堆、弃牌堆和手牌中至多 {TextValue1} 张|狼毛|。'
+  UpgradedDescription: '获得 {Block} 点|格挡|。
+
+    |放逐|抽牌堆、弃牌堆和手牌中至多 {TextValue1} 张|狼毛|。'
+KgU29:
+  Name: 理顺毛发
+  Description: 每|放逐| {TextValue1} 张|狼毛|，获得 {TextValue2} 点|格挡|。
+  UpgradedDescription: 每|放逐| {TextValue1} 张|狼毛|，获得 {TextValue2} 点|格挡|。
+KgU30:
+  Name: 预作打算
+  Description: '将弃牌堆中1张非X费用牌置于抽牌堆顶。
+
+    下次正常打出它时，费用为{PreparedMana}。'
+  UpgradedDescription: '将弃牌堆中1张非X费用牌置于抽牌堆顶。
+
+    下次正常打出它时，费用为{PreparedMana}。'
+KgR18:
+  Name: 风见幽香
+  Description: '{FriendS}永久移除本场和牌组中的所有|狼毛|（含放逐区）。
+
+    |放逐|手牌、抽牌堆和弃牌堆中的所有状态牌和厄运牌。
+
+    若本场移除了至少 {FurRewardThreshold} 张|狼毛|，获得{FurRewardMana}，并将一张|{FlowerMemoryName}|加入手中，赋予|虚无|，|暂塑|为{FreeMana}。
+
+    召唤后移入弃牌堆。
+
+    {FriendP}回合结束时，获得{OneGreenMana}，抽{PassiveDraw}张牌。|放逐|手牌中的 {PassiveExileCount} 张状态牌。{FumoTurnPreview}'
+  ExtraDescription1: '{FriendA}将一张|魔炮|加入手中，它|暂塑|为{FreeMana}。{SupportPreview}'
+  ExtraDescription3: '{FriendU}强制消灭一个随机敌人。{SupportPreview}'
+  UpgradedDescription: '{FriendS}永久移除本场和牌组中的所有|狼毛|（含放逐区）。
+
+    |放逐|手牌、抽牌堆和弃牌堆中的所有状态牌和厄运牌。
+
+    若本场移除了至少 {FurRewardThreshold} 张|狼毛|，获得{FurRewardMana}，并将一张|{FlowerMemoryName}|加入手中，赋予|虚无|，|暂塑|为{FreeMana}。
+
+    召唤后移入弃牌堆。
+
+    {FriendP}回合结束时，获得{OneGreenMana}，抽{PassiveDraw}张牌。|放逐|手牌中的 {PassiveExileCount} 张状态牌。{FumoTurnPreview}'
+  UpgradedExtraDescription1: '{FriendA}将一张|魔炮+|加入手中，它|暂塑|为{FreeMana}。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}强制消灭一个随机敌人。{SupportPreview}'
+KgR19:
+  Name: 织“毛”衣
+  Description: '|放逐|抽牌堆、弃牌堆和手牌中的所有|狼毛|。
+
+    获得一张|狼毛|衣，按成功|放逐|的|狼毛|数量决定品质： {TextValue1} 张普通， {TextValue2} 张罕见， {TextValue3} 张稀有。
+
+    没有|狼毛|时不能打出。
+
+    {FurAvailability}'
+  UpgradedDescription: '|放逐|抽牌堆、弃牌堆和手牌中的所有|狼毛|。
+
+    获得一张已升级的|狼毛|衣，按成功|放逐|的|狼毛|数量决定品质： {TextValue1} 张普通， {TextValue2} 张罕见， {TextValue3} 张稀有。
+
+    没有|狼毛|时不能打出。
+
+    {FurAvailability}'
+KgR20:
+  Name: 拾回余烬
+  Description: '选择|放逐|区中至多1张非{SelfName}的牌打出，目标随机指定。
+
+    若没有可选牌，抽{TextValue1}张牌。'
+  UpgradedDescription: '选择|放逐|区中至多1张非{SelfName}的牌打出，目标随机指定。
+
+    若没有可选牌，抽{TextValue1}张牌。'
+KgR21:
+  Name: 落叶成薪
+  Description: 每回合前 {TextValue1} 次|放逐|时，获得 {TextValue2} 点红色法力。
+  UpgradedDescription: 每回合前 {TextValue1} 次|放逐|时，获得 {TextValue2} 点红色法力。
+KgT02:
+  Name: 狼毛衣
+  Description: 获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+  UpgradedDescription: 获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+KgT03:
+  Name: 狼毛衣
+  Description: 获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+  UpgradedDescription: 获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+KgT04:
+  Name: 狼毛衣
+  Description: 获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+  UpgradedDescription: 获得 {Block} 点|格挡|和 {TextValue1} 点|护盾|。
+KgT05:
+  Name: 狼毛
+  Description: '获得 {FurPowerAmount} 点<sprite="Point" name="Power">。
+
+    进入手牌后自动打出。'
+  UpgradedDescription: '获得 {FurPowerAmount} 点<sprite="Point" name="Power">。
+
+    进入手牌后自动打出。'
+KgR22:
+  Name: 科学理毛
+  Description: '回合开始时，获得{TextValue1}层|振奋|。
+
+    立即触发一次。
+
+    每|放逐|{TextValue2}张牌，抽1张牌。'
+  UpgradedDescription: '回合开始时，获得{TextValue1}层|振奋|。
+
+    立即触发一次。
+
+    每|放逐|{TextValue2}张牌，抽1张牌。'
+KgU31:
+  Name: 逐相连猎
+  Description: '造成{Damage}点伤害。
+
+    本回合与上回合每进入一种不同月相，伤害提高{MoonDamageFactor}点。
+
+    处于|新月|或|满月|时，获得1层|闪避|。'
+  UpgradedDescription: '造成{Damage}点伤害。
+
+    本回合与上回合每进入一种不同月相，伤害提高{MoonDamageFactor}点。
+
+    处于|新月|或|满月|时，获得1层|闪避|。'
+KgR23:
+  Name: 回归自然
+  Description: '从抽牌堆和弃牌堆中随机|放逐| {TextValue1} 张牌。
+
+    造成 {Damage} 点伤害 {TextValue2} 次。
+
+    放逐区每有 {TextValue3} 张牌，伤害增加 {TextValue4} 点。
+
+    此牌|无法被放逐|。'
+  UpgradedDescription: '从抽牌堆和弃牌堆中随机|放逐| {TextValue1} 张牌。
+
+    造成 {Damage} 点伤害 {TextValue2} 次。
+
+    放逐区每有 {TextValue3} 张牌，伤害增加 {TextValue4} 点。
+
+    此牌|无法被放逐|。'
+KgC21:
+  Name: 狼筅
+  Description: '造成 {Damage} 点伤害。
+
+    {SelfName}击败一名敌人时，{SelfName}伤害永久增加 {TextValue1} 点。'
+  UpgradedDescription: '造成 {Damage} 点伤害。
+
+    {SelfName}击败一名敌人时，{SelfName}伤害永久增加 {TextValue1} 点。'
+KgR24:
+  Name: 踏影追月
+  Description: '每次入相获得{TextValue1}点|暂得火力|。
+
+    主动|转月|后，再|转月|{TextValue2}。
+
+    |转月|1。'
+  UpgradedDescription: '每次入相获得{TextValue1}点|暂得火力|。
+
+    主动|转月|后，再|转月|{TextValue2}。
+
+    |转月|1。'
+KgR25:
+  Name: 『Triangle Fang』
+  Description: '立即|狼化|；每个自己的回合开始时狼化。
+
+    |野性|获取翻倍，狼化触发次数不限。
+
+    新获得的|狼毛|立即|放逐|，每张获得1点|暂得火力|。
+
+    获得<sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">，抽2张牌。
+
+    结算后，|野性|阈值重置为{InitialWildThreshold}。
+
+    第2个自己的回合结束时（含当前回合），对自己造成最大生命值 {ExpiryDamagePercent}% 的|精准|伤害。'
+  UpgradedDescription: '立即|狼化|；每个自己的回合开始时狼化。
+
+    |野性|获取翻倍，狼化触发次数不限。
+
+    新获得的|狼毛|立即|放逐|，每张获得1点|暂得火力|。
+
+    获得<sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">，抽2张牌。
+
+    结算后，|野性|阈值重置为{InitialWildThreshold}。
+
+    第3个自己的回合结束时（含当前回合），对自己造成最大生命值 {ExpiryDamagePercent}% 的|精准|伤害。'
+KgR26:
+  Name: 无边月影
+  Description: '每个自己的回合开始时，进入|满月|。
+
+    本场战斗中，所有|狼毛|费用为0。
+
+    每打出一张|狼毛|，获得1点|灵力|。'
+  UpgradedDescription: '每个自己的回合开始时，进入|满月|。
+
+    本场战斗中，所有|狼毛|费用为0。
+
+    每打出一张|狼毛|，获得1点|灵力|。'
+KgR27:
+  Name: 至臻心境
+  Description: '|狼化|时，改为将|休息一下（护盾）|加入手牌。'
+  UpgradedDescription: '|狼化|时，改为将|休息一下（护盾）|加入手牌。'
+KgC22:
+  Name: 澄月爪
+  Description: '对所有敌人造成{Damage}点伤害。
+
+    伤害额外受到2倍|灵力|加成。'
+  UpgradedDescription: '对所有敌人造成{Damage}点伤害。
+
+    伤害额外受到2倍|灵力|加成。'
+KgC23:
+  Name: 借光爪
+  Description: '造成{Damage}点伤害。
+
+    若本回合经过|上弦月|或|满月|，打出后获得{TextValue1}点|暂得灵力|。'
+  UpgradedDescription: '造成{Damage}点伤害。
+
+    若本回合经过|上弦月|或|满月|，打出后获得{TextValue1}点|暂得灵力|。'
+KgC24:
+  Name: 敛息步
+  Description: '消耗所有|可用暂得灵力|。
+
+    获得 {TextValue1} 层|闪避|，每消耗 {TextValue2} 点再获得 {TextValue1} 层。'
+  UpgradedDescription: '消耗所有|可用暂得灵力|。
+
+    获得 {TextValue1} 层|闪避|，每消耗 {TextValue2} 点再获得 {TextValue1} 层。'
+KgC25:
+  Name: 侧身迎月
+  Description: '造成 {Damage} 点伤害。
+
+    |转月| {TextValue1} 。'
+  UpgradedDescription: '造成 {Damage} 点伤害。
+
+    |转月| {TextValue1} 。'
+KgU32:
+  Name: 月影相随
+  Description: '|转月| {TextValue1} 。
+
+    若终点的入相奖励给予|闪避|，获得 {TextValue2} 点|暂得灵力|。'
+  UpgradedDescription: '|转月| {TextValue1} 。
+
+    若终点的入相奖励给予|闪避|，获得 {TextValue2} 点|暂得灵力|。'
+KgU33:
+  Name: 折月击
+  Description: '消耗所有|暂得灵力|，每点使伤害增加{TextValue1}点。
+
+    造成{Damage}点伤害。'
+  UpgradedDescription: '消耗所有|暂得灵力|，每点使伤害增加{TextValue1}点。
+
+    造成{Damage}点伤害。'
+KgR28:
+  Name: 月有两面
+  Description: 交换|可用暂得火力|与|可用暂得灵力|。
+  UpgradedDescription: 交换|可用暂得火力|与|可用暂得灵力|。
+KgChoice0:
+  Name: 新月
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: 蛾眉月
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: 上弦月
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: 盈凸月
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: 满月
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: 亏凸月
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: 下弦月
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: 残月
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: 前进一相
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: 前进两相
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: 前进三相
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: 不支付金钱
+  Description: 不支付金钱。
+KgChoice12:
+  Name: 支付30金钱
+  Description: 支付 {TextValue1} 金钱。
+KgChoice13:
+  Name: 结束支付
+  Description: 结束支付。
+KgChoice14:
+  Name: 支付1点无色法力
+  Description: 支付 {TextValue1} 点无色法力。
+KgChoice15:
+  Name: 支付1点白色法力
+  Description: 支付 {TextValue1} 点白色法力。
+KgChoice16:
+  Name: 支付1点蓝色法力
+  Description: 支付 {TextValue1} 点蓝色法力。
+KgChoice17:
+  Name: 支付1点黑色法力
+  Description: 支付 {TextValue1} 点黑色法力。
+KgChoice18:
+  Name: 支付1点红色法力
+  Description: 支付 {TextValue1} 点红色法力。
+KgChoice19:
+  Name: 支付1点绿色法力
+  Description: 支付 {TextValue1} 点绿色法力。
+KgChoice20:
+  Name: 支付1点彩色法力
+  Description: 支付 {TextValue1} 点彩色法力。
+KgChoice21:
+  Name: 确认
+  Description: 确认。
+KgChoice22:
+  Name: 借一缕花香
+  Description: '获得 {TextValue1} 点|火力|、 {TextValue2} 点绿色法力。
+
+    抽 {TextValue2} 张牌。
+
+    限 {TextValue3} 回合，含当前回合。
+
+    到期未获胜：收回借来的|火力|，失去 {TextValue4} 点生命，并获得 {TextValue5} |暂失火力|和 {TextValue5} |暂失灵力|，持续本回合。
+
+    失血可以致死。'
+KgChoice23:
+  Name: 花开尽时
+  Description: '获得 {TextValue1} 点|火力|、 {TextValue2} 点绿色法力。
+
+    抽 {TextValue2} 张牌。
+
+    限 {TextValue3} 回合，含当前回合。
+
+    到期未获胜：收回借来的|火力|，失去 {TextValue4} 点生命，并获得 {TextValue5} |暂失火力|和 {TextValue5} |暂失灵力|，持续本回合。
+
+    失血可以致死。'
+KgChoice24:
+  Name: 借一缕花香
+  Description: '获得 {TextValue1} 点|火力|、 {TextValue2} 点绿色法力。
+
+    抽 {TextValue2} 张牌。
+
+    限 {TextValue3} 回合，含当前回合。
+
+    到期未获胜：收回借来的|火力|，失去 {TextValue4} 点生命，并获得 {TextValue5} |暂失火力|和 {TextValue5} |暂失灵力|，持续本回合。
+
+    失血可以致死。'
+KgChoice25:
+  Name: 花开尽时
+  Description: '获得 {TextValue1} 点|火力|、 {TextValue2} 点绿色法力。
+
+    抽 {TextValue2} 张牌。
+
+    限 {TextValue3} 回合，含当前回合。
+
+    到期未获胜：收回借来的|火力|，失去 {TextValue4} 点生命，并获得 {TextValue5} |暂失火力|和 {TextValue5} |暂失灵力|，持续本回合。
+
+    失血可以致死。'
+KgChoice26:
+  Name: 留息 0
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: 留息 1
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: 留息 2
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: 留息 3
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: 留息 4
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: 留息 5
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: 停留
+  Description: '保持当前月相。
+
+    获得{StayGraze}层|闪避|。
+
+    抽1张牌。'
+KgChoice33:
+  Name: 消耗 0
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: 消耗 1
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: 消耗 2
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: 消耗 3
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: 消耗 4
+  Description: '{SpiritOption}'
+KgC26:
+  Name: 垫步
+  Description: '获得<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">。
+
+    获得1层|闪避|。'
+  UpgradedDescription: '获得<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">。
+
+    获得1层|闪避|。'
+KgC27:
+  Name: 月上竹梢
+  Description: '获得2点蓝色法力。
+
+    抽1张牌。
+
+    |轮转|1。'
+  UpgradedDescription: '获得2点蓝色法力。
+
+    抽1张牌。
+
+    |轮转|3。'
+KgC28:
+  Name: 灰中拾遗
+  Description: '从|放逐|区选择1张牌加入手中。
+
+    没有可选牌时抽1张牌。
+
+    使用后移出本场战斗。'
+  UpgradedDescription: '从|放逐|区选择1张牌加入手中。
+
+    没有可选牌时抽1张牌。
+
+    使用后移出本场战斗。'
+KgU34:
+  Name: 一夜月铭
+  Description: 选择一个未满级的月相，使其永久升1级，最高3级。
+  UpgradedDescription: 选择一个未满级的月相，使其永久升1级，最高3级。
+KgU35:
+  Name: 隔夜回札
+  Description: '从|放逐|区选择至多2张牌置于抽牌堆顶。
+
+    抽1张牌。
+
+    使用后移出本场战斗。'
+  UpgradedDescription: '从|放逐|区选择至多2张牌置于抽牌堆顶。
+
+    抽1张牌。
+
+    使用后移出本场战斗。'
+KgT06:
+  Name: 魔炮
+  Description: '对所有敌人造成{Damage}点伤害。
+
+    |火力|对此牌的效果提高为{PowerMultiplier}倍。'
+  UpgradedDescription: '对所有敌人造成{Damage}点伤害。
+
+    |火力|对此牌的效果提高为{PowerMultiplier}倍。'
+KgFumoSummerFlower:
+  Name: 盛夏之花
+  Description: '进入手牌时，自动对随机敌人打出。
+
+    造成{Damage}点伤害。
+
+    本场战斗所有盛夏之花的伤害提高{Value1}点。
+
+    获得1点绿色法力。
+
+    每个自己的回合，所有盛夏之花合计最多给予3点绿色法力。'
+  UpgradedDescription: '进入手牌时，自动对随机敌人打出。
+
+    造成{Damage}点伤害。
+
+    本场战斗所有盛夏之花的伤害提高{Value1}点。
+
+    获得1点绿色法力。
+
+    每个自己的回合，所有盛夏之花合计最多给予3点绿色法力。'
+
+KgU36:
+  Name: 加油冲冲冲
+  Description: '选择手牌或弃牌堆中的一张已召唤同伴牌。若在弃牌堆中，将其移回手中。
+
+    可将另一张已召唤的手牌同伴的至多 {TransferCap} 点|支援度|转移给它。'
+  UpgradedDescription: '选择手牌或弃牌堆中的一张已召唤同伴牌。若在弃牌堆中，将其移回手中。
+
+    可将另一张已召唤的手牌同伴的至多 {TransferCap} 点|支援度|转移给它。'
+KgU37:
+  Name: Hey!bro
+  Description: 选择抽牌堆中的1张同伴牌加入手中。
+  UpgradedDescription: 选择抽牌堆中的1张同伴牌加入手中，赋予|保留|。
+KgU38:
+  Name: 仙YO！
+  Description: '|抉择|：本回合内，下一张攻击牌会打出两次；
+
+    或本回合内，下一张防御牌会打出两次。'
+  UpgradedDescription: '|抉择|：下一张攻击牌会打出两次；
+
+    或下一张防御牌会打出两次。'
+  ExtraDescription1: 本回合内，下一张攻击牌会打出两次。
+  ExtraDescription2: 本回合内，下一张防御牌会打出两次。
+  UpgradedExtraDescription1: 下一张攻击牌会打出两次。
+  UpgradedExtraDescription2: 下一张防御牌会打出两次。
+KgR29:
+  Name: 烙入本能
+  Description: 选择牌组中的另一张牌，永久赋予|召唤|。
+  UpgradedDescription: '选择牌组中的另一张牌，永久赋予|召唤|。
+
+    获得<sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">。'
+KgU39:
+  Name: 一声相唤
+  Description: 本场战斗，赋予另一张手牌|召唤|。
+  UpgradedDescription: 本场战斗，赋予另一张手牌|召唤|。
+KgU40:
+  Name: 循声而至
+  Description: '获得{Block}点格挡。
+
+    本场战斗，赋予另一张手牌|召唤|。'
+  UpgradedDescription: '获得{Block}点格挡。
+
+    本场战斗，赋予另一张手牌|召唤|。'
+KgU41:
+  Name: 理性的狼女
+  Description: '|狼化|持续2个自己的回合。
+
+    狼化不再产生|狼毛|。
+
+    狼化期间，|野性|无法达到阈值；稀有狼化能力生效时忽略此限制。'
+  UpgradedDescription: '|狼化|持续2个自己的回合。
+
+    狼化不再产生|狼毛|。
+
+    狼化期间，|野性|无法达到阈值；稀有狼化能力生效时忽略此限制。'
+KgR30:
+  Name: 野性回流
+  Description: |-
+    在抽牌阶段外抽到此牌时，将其|暂塑|为{FreeMana}。
+    每次|狼化|时，额外获得{ReturnMana}。
+  UpgradedDescription: |-
+    在抽牌阶段外抽到此牌时，将其|暂塑|为{FreeMana}。
+    每次|狼化|时，额外获得{ReturnMana}。
+    立即|狼化|。
+KgU42:
+  Name: 心中猛兽
+  Description: 每次获得|野性|时，额外获得{TextValue1}点|野性|。
+  UpgradedDescription: 每次获得|野性|时，额外获得{TextValue1}点|野性|。
+KgU43:
+  Name: 见缝插针
+  Description: '每|转月|5次，将抽牌堆中1张随机攻击牌移入手中。
+
+    |转月|1两次。'
+  UpgradedDescription: '每|转月|3次，将抽牌堆中1张随机攻击牌移入手中。
+
+    |转月|1两次。'
+KgC29:
+  Name: 青枝护身
+  Description: '获得{Block}点格挡。
+
+    若本回合已|转月|至少2次，获得1层|护身符|。'
+  UpgradedDescription: '获得{Block}点格挡。
+
+    若本回合已|转月|至少2次，获得1层|护身符|。'
+KgU44:
+  Name: 月照归枝
+  Description: '造成{Damage}点伤害。
+
+    获得本回合|转月|次数{BarrierPerShift}倍的|护盾|，受|灵力|加成。'
+  UpgradedDescription: '造成{Damage}点伤害。
+
+    获得本回合|转月|次数{BarrierPerShift}倍的|护盾|，受|灵力|加成。'
+KgC30:
+  Name: 月下疾行
+  Description: '|转月|1两次。'
+  UpgradedDescription: '|转月|1两次。'
+KgU45:
+  Name: 逐月余势
+  Description: 每个自己的回合，前1次打出攻击牌后，|转月|1。
+  UpgradedDescription: 每个自己的回合，前2次打出攻击牌后，|转月|1。
+KgU46:
+  Name: 先忍一下
+  Description: '本回合，下次|野性|达到阈值时，改为将一张|忍不住了！|加入手中。
+
+    获得{Value1}点|野性|。'
+  UpgradedDescription: '本回合，下次|野性|达到阈值时，改为将一张|忍不住了！|加入手中。
+
+    获得{Value1}点|野性|。'
+KgT07:
+  Name: 忍不住了！
+  Description: 立刻|狼化|。
+  UpgradedDescription: 立刻|狼化|。
+KgU47:
+  Name: 狼毫针
+  Description: '造成{Damage}点伤害。
+
+    本场战斗中，所有{SelfName}的伤害提高{Value1}点。
+
+    将一张{SelfName}的|复制品|洗入抽牌堆。
+
+    打出|狼毛|后，从弃牌堆对随机敌人打出一张{SelfName}。'
+  UpgradedDescription: '造成{Damage}点伤害。
+
+    本场战斗中，所有{SelfName}的伤害提高{Value1}点。
+
+    将一张{SelfName}的|复制品|洗入抽牌堆。
+
+    打出|狼毛|后，对随机敌人打出一张{SelfName}。优先打出手牌中的升级版，其次从弃牌堆打出。'
+KgT08:
+  Name: 请求支援
+  Description: 将一张已升级的|赤蛮奇|和一张已升级的|若鹭姬|加入手中，|暂塑|为{Mana}。
+  UpgradedDescription: 将一张已升级的|赤蛮奇|和一张已升级的|若鹭姬|加入手中，|暂塑|为{Mana}。
+KgU48:
+  Name: 探险志记
+  Description: '在手牌中时，回合开始时回复{Value1}点生命。
+
+    获得{JournalMaxHp}点最大生命值，等于本次冒险累计实际回复生命的{Value2}%。
+
+    跨战斗累计，计入隙间休息等战斗外的回复。'
+  UpgradedDescription: '在手牌中时，回合开始时回复{Value1}点生命。
+
+    获得{JournalMaxHp}点最大生命值，等于本次冒险累计实际回复生命的{Value2}%。
+
+    跨战斗累计，计入隙间休息等战斗外的回复。'
+  NonbattleDescription: '在手牌中时，回合开始时回复{Value1}点生命。
+
+    获得等于本次冒险累计实际回复生命{Value2}%的最大生命值。
+
+    跨战斗累计，计入隙间休息等战斗外的回复。'
+  UpgradedNonbattleDescription: '在手牌中时，回合开始时回复{Value1}点生命。
+
+    获得等于本次冒险累计实际回复生命{Value2}%的最大生命值。
+
+    跨战斗累计，计入隙间休息等战斗外的回复。'
+KgU49:
+  Name: 你完蛋了
+  Description: '每次|狼化|后，下一张主动打出的攻击牌具有|精准|。
+
+    该牌结算后，对它攻击过的敌人施加 {Value1} 回合|易伤|。'
+  UpgradedDescription: '每次|狼化|后，下一张主动打出的攻击牌具有|精准|。
+
+    该牌结算后，对它攻击过的敌人施加 {Value1} 回合|易伤|。'
+KgU50:
+  Name: 回身望月
+  Description: 造成 {Damage} 点伤害。
+  UpgradedDescription: 造成 {Damage} 点伤害。
+  NonbattleDescription: '选择前进或后退一个|月相|，进入该月相。 尚无月相时，随机进入一个月相。
+
+    造成 {Damage} 点伤害。'
+  UpgradedNonbattleDescription: '选择前进或后退一个|月相|，进入该月相。 尚无月相时，随机进入一个月相。
+
+    造成 {Damage} 点伤害。'
+  ExtraDescription1: 尚无月相，随机进入一个月相。
+  ExtraDescription2: 前进至|{ForwardMoon}|，或后退至|{BackwardMoon}|。
+KgT09:
+  Name: 休息一下
+  Description: "获得 {Block} 点|格挡|。\n获得 {Value1} 点|暂失火力|和 {Value2} 点|暂得灵力|。"
+  UpgradedDescription: "获得 {Block} 点|格挡|。\n获得 {Value1} 点|暂失火力|和 {Value2} 点|暂得灵力|。"
+KgU51:
+  Name: 狗住
+  Description: 本场战斗中，所有|休息一下|都会|升级|。
+  UpgradedDescription: 本场战斗中，所有|休息一下|都会|升级|。
+
+KgT10:
+  Name: 休息一下（护盾）
+  Description: |-
+    获得 {Shield} 点|护盾|。
+    获得 {Value1} 点|暂失火力|和 {Value2} 点|暂得灵力|。
+  UpgradedDescription: |-
+    获得 {Shield} 点|护盾|。
+    获得 {Value1} 点|暂失火力|和 {Value2} 点|暂得灵力|。
+KgBossFur:
+  Name: 狼毛
+  Description: 获得 {Value1} 点<sprite="Point" name="Power">。
+KgU52:
+  Name: 米斯蒂娅·萝蕾拉
+  Description: |-
+    {FriendS}获得 6 点<sprite="Point" name="Power">。
+    {FriendP}对一名有攻击意图的随机敌人施加 {PassiveDown} 点|暂失火力|。
+  UpgradedDescription: |-
+    {FriendS}获得 6 点<sprite="Point" name="Power">。
+    {FriendP}对一名有攻击意图的随机敌人施加 {PassiveDown} 点|暂失火力|。
+  ExtraDescription1: '{FriendA}获得 {ActivePower} 点<sprite="Point" name="Power">。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}获得 {ActivePower} 点<sprite="Point" name="Power">。{SupportPreview}'
+  ExtraDescription3: '{FriendU}回复 4 点生命，获得 {UltimatePower} 点<sprite="Point" name="Power">。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}回复 4 点生命，获得 {UltimatePower} 点<sprite="Point" name="Power">。{SupportPreview}'
+KgU53:
+  Name: 多多良小伞
+  Description: |-
+    {FriendS}对目标施加 1 回合|虚弱|。
+    {FriendP}随机|升级|一张手牌。
+  UpgradedDescription: |-
+    {FriendS}对目标施加 1 回合|虚弱|。
+    {FriendP}回合开始时，随机|升级|一张手牌。
+  ExtraDescription1: '{FriendA}选择一张手牌并|升级|。若升级成功，对一名随机敌人施加 {ActiveVulnerable} 回合|易伤|。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}选择一张手牌并|升级|。若升级成功，对一名随机敌人施加 {ActiveVulnerable} 回合|易伤|。{SupportPreview}'
+  ExtraDescription3: '{FriendU}|升级|其余所有手牌，对所有敌人施加 1 回合|虚弱|。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}|升级|其余所有手牌，对所有敌人施加 1 回合|虚弱|。{SupportPreview}'
+KgU54:
+  Name: 露米娅
+  Description: |-
+    {FriendS}失去 2 点生命，获得 1 层|闪避|。
+    {FriendP}若本回合你失去过生命，对生命最低的敌人造成 {PassiveDamage} 点伤害。
+  UpgradedDescription: |-
+    {FriendS}失去 2 点生命，获得 1 层|闪避|。
+    {FriendP}若本回合你失去过生命，对生命最低的敌人造成 {PassiveDamage} 点伤害。
+  ExtraDescription1: '{FriendA}失去 2 点生命，对目标造成 {ActiveDamage} 点伤害。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}失去 2 点生命，对目标造成 {ActiveDamage} 点伤害。{SupportPreview}'
+  ExtraDescription2: '{FriendA2}对所有敌人造成 {SecondActiveDamage} 点伤害。本回合你每实际失去 1 点生命，伤害增加 1 点。{SupportPreview}'
+  UpgradedExtraDescription2: '{FriendA2}对所有敌人造成 {SecondActiveDamage} 点伤害。本回合与上回合你每实际失去 1 点生命，伤害增加 2 点。{SupportPreview}'
+  ExtraDescription3: '{FriendU}本回合你的所有攻击具有|吸血|。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}本回合你的所有攻击具有|吸血|。{SupportPreview}'
+KgU55:
+  Name: 梅蒂欣·梅兰可莉
+  Description: |-
+    {FriendS}对目标施加 3 层|中毒|。
+    {FriendP}对在场所有单位施加 2 层|中毒|。
+  UpgradedDescription: |-
+    {FriendS}对目标施加 3 层|中毒|。
+    {FriendP}对在场所有单位施加 2 层|中毒|，额外对所有敌人施加 1 层|中毒|。
+  ExtraDescription1: '{FriendA}对自己施加 5 层|中毒|，下回合开始时获得等同于当前|中毒|层数的|火力|。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}对自己施加 5 层|中毒|，回复 5 点生命，下回合开始时获得等同于当前|中毒|层数的|火力|。{SupportPreview}'
+  ExtraDescription3: '{FriendU}将自身所有|中毒|等量转移给每个敌人，立刻触发一次所有敌人的|中毒|，回复等同于此次|中毒|造成伤害的 100% 的生命。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}将自身所有|中毒|等量转移给每个敌人，立刻触发一次所有敌人的|中毒|，回复等同于此次|中毒|造成伤害的 200% 的生命。{SupportPreview}'
+KgU56:
+  Name: 莉格露·奈特巴格
+  Description: |-
+    {FriendS}|占卜| 2。
+    {FriendP}若本回合收到|预约|牌，|占卜| 2。
+  UpgradedDescription: |-
+    {FriendS}|占卜| 2。
+    {FriendP}若本回合收到|预约|牌，|占卜| 2。
+  ExtraDescription1: '{FriendA}|预约|攻击、防御或技能牌。下回合开始时，从抽牌堆随机将一张该类型的牌加入手牌；找不到则抽一张牌。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}|预约|攻击、防御或技能牌。下回合开始时，从抽牌堆随机将一张该类型的牌加入手牌；找不到则抽一张牌。{SupportPreview}'
+  ExtraDescription3: '{FriendU}从抽牌堆选择至多 2 张牌加入手牌。下回合开始时|占卜| 3。{SupportPreview}'
+  UpgradedExtraDescription3: '{FriendU}从抽牌堆选择至多 2 张牌加入手牌。下回合开始时|占卜| 3。{SupportPreview}'
+KgInsectAttack:
+  Name: 攻击
+  Description: 下个我方回合开始时按预约送牌或占卜。
+KgInsectDefense:
+  Name: 防御
+  Description: 下个我方回合开始时按预约送牌或占卜。
+KgInsectSkill:
+  Name: 技能
+  Description: 下个我方回合开始时按预约送牌或占卜。
+KgU57:
+  Name: 流光相授
+  Description: 每当其他效果赋予|灵光|时，再选一张攻击或防御手牌赋予|灵光|。
+  UpgradedDescription: |-
+    立即选一张攻击或防御手牌赋予|灵光|。
+    每当其他效果赋予|灵光|时，再选一张攻击或防御手牌赋予|灵光|。
+KgU58:
+  Name: 皎洁月光
+  Description: 选择一张攻击或防御手牌赋予|灵光|。
+KgR31:
+  Name: 借景成真
+  Description: 从随机3张影狼稀有技能牌或四组联动稀有技能牌中选择1张加入手牌，将其暂塑为0，并使其具有|放逐|、|虚无|。
+  UpgradedDescription: 从随机5张影狼稀有技能牌或四组联动稀有技能牌中选择1张加入手牌，将其暂塑为0，并使其具有|放逐|、|虚无|。
+KgL01:
+  Name: 风祝·借风行
+  Description: 获得1层|闪避|和<sprite="ManaSprite" name="G">，抽1张牌。
+  UpgradedDescription: 获得2层|闪避|和<sprite="ManaSprite" name="G">，抽1张牌。
+KgL02:
+  Name: 天邪·倒月
+  Description: '|光影变换|。对所有敌人施加1回合|易伤|。'
+  UpgradedDescription: '|光影变换|。对所有敌人施加2回合|易伤|。'
+KgL03:
+  Name: 月下交易
+  Description: 支付50点金钱，从3张随机稀有牌中选择1张加入手牌，使其费用变为0并具有|一次性|。
+  UpgradedDescription: 支付25点金钱，从5张随机稀有牌中选择1张加入手牌，使其费用变为0并具有|一次性|。
+KgL04:
+  Name: 天人·镇潮要石
+  Description: 获得{Shield}点|护盾|，对所有敌人施加2层|暂失火力|。
+KgT11:
+  Name: 烤鱼
+  Description: ''
+  FlavorText: 难道你要吃吗......
+KgT12:
+  Name: 烧鸟
+  Description: ''
+  FlavorText: 难道你要吃吗......
+KgU59:
+  Name: 我不累！
+  Description: 本场战斗中，自动|放逐|所有|休息一下|。
+  UpgradedDescription: 本场战斗中，自动|放逐|所有|休息一下|。

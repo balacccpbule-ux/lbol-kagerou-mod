@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion><AssemblyName>KagerouMpCompat</AssemblyName><GameDir Condition="'$(GameDir)' == ''">Q:/SteamLibrary/steamapps/common/LBoL</GameDir><WorkshopDir Condition="'$(WorkshopDir)' == ''">Q:/SteamLibrary/steamapps/workshop/content/1140150</WorkshopDir></PropertyGroup>
+ <ItemGroup>
+  <ProjectReference Include="../../KagerouPrototype.csproj" Private="false" />
+  <Reference Include="LBOLMP"><HintPath>$(WorkshopDir)/3784495171/LBOLMP.dll</HintPath><Private>false</Private></Reference>
+  <Reference Include="BepInEx"><HintPath>$(WorkshopDir)/3483706823/BepInEx/core_5_4_23_4/BepInEx.dll</HintPath><Private>false</Private></Reference>
+  <Reference Include="0Harmony"><HintPath>$(WorkshopDir)/3483706823/BepInEx/core_5_4_23_4/0Harmony.dll</HintPath><Private>false</Private></Reference>
+  <Reference Include="LBoL-Entity-Sideloader"><HintPath>$(WorkshopDir)/3572815053/LBoL-Entity-Sideloader.dll</HintPath><Private>false</Private></Reference>
+  <GameRef Include="$(GameDir)/LBoL_Data/Managed/LBoL.*.dll;$(GameDir)/LBoL_Data/Managed/UnityEngine*.dll;$(GameDir)/LBoL_Data/Managed/UniTask.dll;$(GameDir)/LBoL_Data/Managed/Untitled.ConfigDataBuilder.Base.dll" />
+  <Reference Include="@(GameRef)"><Private>false</Private></Reference>
+ </ItemGroup>
+</Project>

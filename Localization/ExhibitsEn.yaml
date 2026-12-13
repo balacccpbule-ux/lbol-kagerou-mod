@@ -1,0 +1,62 @@
+KgWolfBlood:
+  Name: Wolf Bloodline
+  Description: 'Adds {BaseMana} to the mana base. Some of |Kagerou|''s exclusive cards are added to the card pool.
+
+    Use Wildness to transform.
+
+    Gain Temporary Firepower at the start of your turn, and Graze after defeating an enemy.
+
+    Turn start: 1 Temporary Firepower. Defeat an enemy: 1 Graze.'
+  FlavorText: Gentleness born of wisdom; fangs reserved for incidents.
+KgMoonMantle:
+  Name: Moonlit Mantle
+  Description: 'Adds {BaseMana} to the mana base. Some of |Kagerou|''s exclusive cards are added to the card pool.
+
+    Advance through |Moon Phases| in combat and gain the destination reward. |Full Moon| triggers |Wolf Form|.
+
+    Phases start at level 1, plus permanent upgrades; cap 8. Start at a random phase and advance 1 at the start of your turn.
+
+    Each traversed phase has a 50% chance to gain 1 level for this combat, up to 3 gains per phase.
+
+    Manual entry adds 1 temporary level, separate from Lunar Cycle. Your first transformation grants 2 Spirit.
+
+    After entering |Full Moon|, a random Attack or Defense in your hand without |Glimmer| gains |Glimmer|.'
+  FlavorText: The moon waxes and wanes; the bamboo shadows know.
+KgWolfFumo:
+  Name: Wolf Fumo
+  Description: After another effect heals you, heal {Value1} life.
+  FlavorText: Woof! Woof!
+KgYuukaFumo:
+  Name: Yuuka Kazami Fumo
+  Description: 'At battle start, add an upgraded Yuuka Kazami with |Ethereal| to your hand.
+
+    Its temporary cost is 2 generic mana.
+
+    While a summoned Yuuka is in hand, draw 1 extra card at the start of your turn, then add up to 3 |Midsummer
+    Flowers|, limited by hand space.
+
+    Extra drawn cards are |Exiled| and replaced with Flowers while she remains.
+
+    Flowers have |Ethereal| and autoplay on entering your hand.
+
+    Each grants {FlowerMana}, at most 3 times per own turn in total.
+
+    At the end of turn-start processing, each summoned Yuuka loses 2 Unity and leaves at 0.'
+  FlavorText: “Sea of Flowers”
+KgMalletEcho:
+  Name: Mallet's Echo
+  Description: At the start of each combat, gain {Value1} |Firepower|, {Value1} |Spirit|, {Value2} |Temporary Firepower| and {Value2} |Temporary Spirit|.
+KgEndlessDarkness:
+  Name: Endless Darkness
+  Description: 'Upon pickup, remove all Defense cards from your deck; gain 10 Max Life for each removed card.
+
+    At the start of each combat, gain 10 |Firepower|, lose 10 |Spirit|, and automatically play 3 random Kagerou Rare Ability cards temporarily costing 0.
+
+    At the start of each of your turns, lose 10+n life and 5+n Max Life (n = current turn count).
+
+    Whenever you personally defeat an enemy, heal 10 life and gain 10 Max Life.'
+  FlavorText: I'll definitely find you.
+KgKogasaCharm:
+  Name: Spook Souvenir Charm
+  Description: At the start of each of your turns, randomly |upgrade| {Value1} cards in your hand.
+  FlavorText: Even a werewolf jumped at that surprise—great success!

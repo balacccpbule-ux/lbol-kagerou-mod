@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+.vs/
+*.dll
+*.pdb
+*.exe
+*.deps.json
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

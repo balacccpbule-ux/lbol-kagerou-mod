@@ -1,0 +1,223 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""从 设计/approved-cards.json 生成 Source/Cards/CardSpecs.cs。
+
+用法：
+    python Tools/generate_specs.py
+
+特性：
+  * 只读 JSON，只写 CardSpecs.cs；不改 JSON、不改数值、不做效果实现、不生成游戏类。
+  * 确定性输出：不写时间戳，保留 JSON 中的原始条目顺序，固定 LF 换行，UTF-8 无 BOM
+    （与仓库现有 .cs 编码一致）。
+  * 仅用标准库，无第三方依赖。
+
+字段对应关系（JSON -> CardSpec）：
+    id            -> Id
+    name          -> Name
+    type          -> Kind      （中文映射：攻击/防御/技能/能力/同伴 -> Attack/Defense/Skill/Ability/Friend）
+    rarity        -> Rarity    （中文映射：普通/罕见/稀有 -> Common/Uncommon/Rare）
+    cost          -> Cost
+    upgraded_cost -> UpgradeCost
+    pool          -> Pool
+    text          -> Text
+    upgrade_changes -> Upgrade
+    initial_only  -> InitialOnly
+    basic         -> Basic (explicit gameplay metadata, never inferred from prose)
+  （JSON 中的 role 字段不在 CardSpec 规格内，按规格忽略。）
+"""
+
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC_JSON = os.path.join(ROOT, "设计", "approved-cards.json")
+OUT_CS = os.path.join(ROOT, "Source", "Cards", "CardSpecs.cs")
+
+KIND_MAP = {
+    "攻击": "Attack",
+    "防御": "Defense",
+    "技能": "Skill",
+    "能力": "Ability",
+    "同伴": "Friend",
+    "道具": "Tool",
+}
+
+RARITY_MAP = {
+    "普通": "Common",
+    "罕见": "Uncommon",
+    "稀有": "Rare",
+}
+
+# JSON 字段 -> CardSpec 成员
+STR_FIELDS = [
+    ("id", "Id"),
+    ("name", "Name"),
+    ("cost", "Cost"),
+    ("upgraded_cost", "UpgradeCost"),
+    ("pool", "Pool"),
+    ("text", "Text"),
+    ("upgrade_changes", "Upgrade"),
+]
+
+
+def cs_literal(value):
+    """把 Python 字符串转成 C# 字符串字面量（含转义）。"""
+    out = []
+    for ch in value:
+        if ch == "\\":
+            out.append("\\\\")
+        elif ch == '"':
+            out.append('\\"')
+        elif ch == "\n":
+            out.append("\\n")
+        elif ch == "\r":
+            out.append("\\r")
+        elif ch == "\t":
+            out.append("\\t")
+        elif ord(ch) < 0x20:
+            out.append("\\u%04X" % ord(ch))
+        else:
+            out.append(ch)
+    return '"' + "".join(out) + '"'
+
+
+def load_cards():
+    with open(SRC_JSON, "rb") as fh:
+        raw = fh.read().decode("utf-8")
+    data = json.loads(raw)
+    cards = data.get("cards")
+    if not isinstance(cards, list):
+        raise SystemExit("输入 JSON 缺少 cards 数组: " + SRC_JSON)
+    return data, cards
+
+
+def build_records(cards):
+    """JSON -> 规范化记录列表（保留原顺序）。任一缺失/未知取值都直接报错，不静默填充。"""
+    records = []
+    seen = set()
+    for idx, card in enumerate(cards):
+        where = "cards[%d]" % idx
+        rec = {}
+        for src_key, member in STR_FIELDS:
+            if src_key not in card:
+                raise SystemExit("%s 缺少字段 %s" % (where, src_key))
+            val = card[src_key]
+            if not isinstance(val, str):
+                raise SystemExit("%s.%s 不是字符串: %r" % (where, src_key, val))
+            rec[member] = val
+
+        kind_zh = card.get("type")
+        if kind_zh not in KIND_MAP:
+            raise SystemExit("%s.type 未知取值: %r" % (where, kind_zh))
+        rec["Kind"] = KIND_MAP[kind_zh]
+
+        rarity_zh = card.get("rarity")
+        if rarity_zh not in RARITY_MAP:
+            raise SystemExit("%s.rarity 未知取值: %r" % (where, rarity_zh))
+        rec["Rarity"] = RARITY_MAP[rarity_zh]
+
+        initial = card.get("initial_only")
+        if not isinstance(initial, bool):
+            raise SystemExit("%s.initial_only 不是布尔: %r" % (where, initial))
+        rec["InitialOnly"] = initial
+        basic = card.get("basic")
+        if not isinstance(basic, bool):
+            raise SystemExit("%s.basic 不是布尔: %r" % (where, basic))
+        rec["Basic"] = basic
+        rec["Archived"] = card.get("archived", False)
+        if not isinstance(rec["Archived"], bool):
+            raise SystemExit("%s.archived 必须为布尔值" % where)
+        if not re.fullmatch(r"[A-Za-z0-9]+", rec["Id"]) or rec["Id"] in seen:
+            raise SystemExit("%s 的 ID 重复或不合法: %s" % (where, rec["Id"]))
+        seen.add(rec["Id"])
+
+        rec["_kind_zh"] = kind_zh
+        rec["_rarity_zh"] = rarity_zh
+        records.append(rec)
+    return records
+
+
+def starter_deck(data, records, key):
+    local_ids = {row["Id"] for row in records}
+    deck = []
+    for cid, copies in data["decks"][key]:
+        if not isinstance(cid, str) or not cid.isascii() or not cid.isalnum() or type(copies) is not int or copies < 1:
+            raise SystemExit(f"{key} 初始牌条目无效: {cid!r}, {copies!r}")
+        if cid in local_ids:
+            cid = "Kg" + cid
+        elif re.fullmatch(r"[A-Z]\d+", cid) or cid.startswith("Kg"):
+            raise SystemExit(f"{key} 初始牌没有对应规格: {cid}")
+        deck.extend([cs_literal(cid)] * copies)
+    if not deck:
+        raise SystemExit(f"{key} 初始牌组为空")
+    return ", ".join(deck)
+
+
+def render(data, records):
+    order = ["Id", "Name", "Kind", "Rarity", "Cost", "UpgradeCost", "Pool", "Text", "Upgrade", "InitialOnly", "Archived", "Basic"]
+    lines = []
+    lines.append("// <auto-generated>")
+    lines.append("//   本文件由 Tools/generate_specs.py 依据 设计/approved-cards.json 生成，请勿手工修改。")
+    lines.append("//   重新生成：python Tools/generate_card_catalog.py")
+    lines.append("//   数据来源日期：%s" % data.get("date", ""))
+    lines.append("//   条目数：%d" % len(records))
+    lines.append("// </auto-generated>")
+    lines.append("using System;")
+    lines.append("using System.Collections.Generic;")
+    lines.append("")
+    lines.append("namespace KagerouPrototype")
+    lines.append("{")
+    lines.append("    public sealed class CardSpec { public string Id, Name, Kind, Rarity, Cost, UpgradeCost, Pool, Text, Upgrade; public bool InitialOnly, Archived, Basic; }")
+    lines.append("")
+    lines.append("    public static class CardSpecs")
+    lines.append("    {")
+    lines.append("        public static readonly CardSpec[] All = new CardSpec[]")
+    lines.append("        {")
+    for rec in records:
+        parts = []
+        for member in order:
+            if member in ("InitialOnly", "Archived", "Basic"):
+                parts.append("%s = %s" % (member, "true" if rec[member] else "false"))
+            else:
+                parts.append("%s = %s" % (member, cs_literal(rec[member])))
+        lines.append("            new CardSpec { %s }," % ", ".join(parts))
+    lines.append("        };")
+    lines.append("")
+    lines.append("        public static CardSpec Find(string id) => Array.Find(All, x => x.Id == id);")
+    lines.append("")
+    lines.append("        internal static List<string> StarterDeck(bool moon) => moon")
+    lines.append("            ? new List<string> { " + starter_deck(data, records, "月相机") + " }")
+    lines.append("            : new List<string> { " + starter_deck(data, records, "野性机") + " };")
+    lines.append("    }")
+    lines.append("}")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def main():
+    data, cards = load_cards()
+    records = build_records(cards)
+
+    text = render(data, records)
+    os.makedirs(os.path.dirname(OUT_CS), exist_ok=True)
+    with open(OUT_CS, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+
+    print("生成完成")
+    print("  输入 : %s (%d 条)" % (SRC_JSON, len(records)))
+    print("  输出 : %s (%d 字节)" % (OUT_CS, len(text.encode("utf-8"))))
+    print("  ID 唯一: 是 (共 %d)" % len(records))
+    kinds = {}
+    rarities = {}
+    for r in records:
+        kinds[r["_kind_zh"]] = kinds.get(r["_kind_zh"], 0) + 1
+        rarities[r["_rarity_zh"]] = rarities.get(r["_rarity_zh"], 0) + 1
+    print("  类型分布: " + ", ".join("%s=%d" % kv for kv in sorted(kinds.items())))
+    print("  品阶分布: " + ", ".join("%s=%d" % kv for kv in sorted(rarities.items())))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

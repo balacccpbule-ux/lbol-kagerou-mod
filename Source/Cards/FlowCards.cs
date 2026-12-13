@@ -1,0 +1,99 @@
+using System.Collections.Generic;
+using System.Linq;
+using LBoL.Base;
+using LBoL.Core;
+using LBoL.Core.Battle;
+using LBoL.Core.Battle.BattleActions;
+using LBoL.Core.Battle.Interactions;
+using LBoL.Core.Cards;
+using LBoL.EntityLib.Cards;
+
+namespace KagerouPrototype {
+ public abstract class KgFlowCard : KgReworkCard {
+  public override void Initialize(){
+   base.Initialize();
+   RemoveFromBattleAfterPlay=Slot=="C28"||Slot=="U35";
+  }
+
+  protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){
+   switch(Slot){
+    case "C26":
+     yield return new GainManaAction(new ManaGroup{Red=2});
+     yield return new ApplyStatusEffectAction<LBoL.Core.StatusEffects.Graze>(Battle.Player,1);
+     break;
+    case "C27":
+     yield return new GainManaAction(new ManaGroup{Blue=2});
+     yield return new DrawManyCardAction(1);
+     if(Battle.Player is KgImaizumiKagerou moon)
+      foreach(var action in moon.ExtendMoon(IsUpgraded?3:1,this))yield return action;
+     break;
+    case "C28":
+    case "U35":
+     var available=Battle.ExileZone.ToArray();
+     if(available.Length>0){
+      int maximum=Slot=="C28"?1:System.Math.Min(2,available.Length);
+      var choice=new SelectCardInteraction(Slot=="C28"?1:0,maximum,available){Source=this};
+      yield return new InteractionAction(choice);
+      foreach(var card in choice.SelectedCards.Reverse()){
+       if(card.Zone!=CardZone.Exile)continue;
+       if(Slot=="C28")yield return new MoveCardAction(card,CardZone.Hand);
+       else yield return new MoveCardToDrawZoneAction(card,DrawZoneTarget.Top);
+      }
+     }
+     if(Slot=="U35"||available.Length==0)yield return new DrawManyCardAction(1);
+     break;
+   }
+  }
+  public override IEnumerable<BattleAction> AfterUseAction()=>FinishStarter(false);
+  public override IEnumerable<BattleAction> AfterFollowPlayAction()=>FinishStarter(true);
+  IEnumerable<BattleAction> FinishStarter(bool follow){
+   if(Slot!="C26"&&Slot!="C27"){
+    foreach(var action in follow?base.AfterFollowPlayAction():base.AfterUseAction())yield return action;
+    yield break;
+   }
+   if(!IsCopy&&!IsPlayTwiceToken){
+    if(Battle!=null&&!Battle.BattleShouldEnd&&Zone!=CardZone.None){var echo=EchoCloneAction();if(echo!=null)yield return echo;}
+    var original=GameRun?.GetDeckCardByInstanceId(InstanceId);
+    if(original!=null&&original.Id==Id)GameRun.RemoveDeckCard(original,triggerVisual:false);
+   }
+   if(Zone!=CardZone.None)yield return new RemoveCardAction(this);
+  }
+ }
+
+ public abstract class KgMoonVowCard : DisposableCard {
+  private KgImaizumiKagerou Owner=>Battle?.Player as KgImaizumiKagerou;
+  public override bool CanUse=>Owner!=null&&Enumerable.Range(0,8).Any(Owner.LunarProgress.CanUpgrade);
+  public override string CantUseMessage=>KgLocale.Text("所有月相均已达到永久等级上限","All phases are at their permanent level cap");
+
+  protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){
+   var owner=Owner;
+   if(owner==null||IsPlayTwiceToken)yield break;
+   var choices=Enumerable.Range(0,8).Where(owner.LunarProgress.CanUpgrade).Select(phase=>{
+    var card=(KgChoiceCard)Library.CreateCard("KgChoice"+phase);
+    card.ConfigurePreview(owner.Rules,owner.ManualMoonBonus);
+    card.ConfigureGrowth(true,0);
+    return (Card)card;
+   }).ToArray();
+   if(choices.Length==0)yield break;
+   var choice=new SelectCardInteraction(1,1,choices){Source=this};
+   yield return new InteractionAction(choice);
+   foreach(KgChoiceCard selected in choice.SelectedCards)
+    foreach(var action in owner.Grow(selected.Choice,1))yield return action;
+  }
+
+  public override IEnumerable<BattleAction> AfterUseAction()=>Finish(false);
+  public override IEnumerable<BattleAction> AfterFollowPlayAction()=>Finish(true);
+  private IEnumerable<BattleAction> Finish(bool follow){
+   if(IsCopy||IsPlayTwiceToken){
+    yield return new RemoveCardAction(this);
+    yield break;
+   }
+   if(!Battle.BattleShouldEnd){
+    var echo=EchoCloneAction();
+    if(echo!=null)yield return echo;
+   }
+   var removal=follow?base.AfterFollowPlayAction():base.AfterUseAction();
+   foreach(var action in removal)yield return action;
+  }
+ }
+}

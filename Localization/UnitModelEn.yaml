@@ -1,0 +1,19 @@
+KgImaizumiKagerou:
+  Default: Kagerou Imaizumi
+  Short: Kagerou
+KgWolfModel:
+  Default: Kagerou Imaizumi
+  Short: Kagerou
+KgKagerouMirror:
+  Default: Kagerou Imaizumi (Mirror)
+  Short: Kagerou
+KgKagerouMirrorWolf:
+  Default: Kagerou Imaizumi (Mirror)
+  Short: Kagerou
+KgActOneHuman:
+  Name: Kagerou Imaizumi
+KgActOneWolf:
+  Name: Kagerou Imaizumi
+KgDarkModel:
+  Default: Kagerou Imaizumi
+  Short: Kagerou

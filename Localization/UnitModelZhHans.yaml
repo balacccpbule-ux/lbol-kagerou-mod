@@ -1,0 +1,19 @@
+KgImaizumiKagerou:
+  Default: 今泉影狼
+  Short: 影狼
+KgWolfModel:
+  Default: 今泉影狼
+  Short: 影狼
+KgKagerouMirror:
+  Default: 今泉影狼（镜像）
+  Short: 影狼
+KgKagerouMirrorWolf:
+  Default: 今泉影狼（镜像）
+  Short: 影狼
+KgActOneHuman:
+  Name: 今泉影狼
+KgActOneWolf:
+  Name: 今泉影狼
+KgDarkModel:
+  Default: 今泉影狼
+  Short: 影狼

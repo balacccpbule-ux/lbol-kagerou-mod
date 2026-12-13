@@ -1,0 +1,526 @@
+KgWild:
+  Name: 野性
+  Description: '对敌人造成生命伤害时获得1点野性；自己失去生命时获得2点。
+
+    达到阈值时清空野性并狼化。
+
+    阈值初始为{InitialWildThreshold}，每次实际狼化后增加1。
+
+    {WildLimit}
+
+    自己的回合开始时重置触发次数。
+
+    {Detail}'
+  Brief: '对敌人造成生命伤害时获得1点野性；自己失去生命时获得2点。
+
+    达到阈值时清空野性并狼化。
+
+    阈值初始为{InitialWildThreshold}，每次实际狼化后增加1。
+
+    {WildLimit}
+
+    自己的回合开始时重置触发次数。'
+KgWolf:
+  Name: 狼化
+  Description: '狼化时获得暂得火力与补给，回复生命并生成狼毛。
+
+    暂得火力：3点。
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    将|{RestCardName}|加入手牌，张数等于本回合的狼化次数。
+
+    获得<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">，抽1张牌。
+
+    {WolfDetail}'
+  Brief: '狼化时获得暂得火力与补给，回复生命并生成狼毛。
+
+    暂得火力：3点。
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    将|{RestCardName}|加入手牌，张数等于本回合的狼化次数。
+
+    获得<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">，抽1张牌。'
+KgFatigue:
+  Name: 疲惫
+  Description: 此机制已移除。
+  Brief: 此机制已移除。
+KgPendingFatigue:
+  Name: 倦意
+  Description: 此机制已移除。
+  Brief: 此机制已移除。
+KgCounter:
+  Name: 伺隙反击
+  Description: 直到下个自己的回合开始，敌人的攻击未使你失去生命时，对其造成 {Level} 点攻击伤害，受当前|灵力|加成。
+  Brief: 直到下个自己的回合开始，若敌人的一段攻击未使你失去生命，对其造成反击层数等量的伤害，受|灵力|加成。
+KgInvigorated:
+  Name: 振奋
+  Description: 每放逐1张狼毛，消耗1层振奋，获得<sprite="ManaSprite" name="C">。
+  Brief: 每放逐1张狼毛，消耗1层振奋，获得<sprite="ManaSprite" name="C">。
+KgPhase0:
+  Name: 新月
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: 蛾眉月
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: 上弦月
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: 盈凸月
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: 满月
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: 亏凸月
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: 下弦月
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: 残月
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityC17:
+  Name: 狼行
+  Description: 每次进入|狼化|，额外获得 {Level} 点|火力|。
+  Brief: 每次进入|狼化|，额外获得 {Level} 点|火力|。
+KgAbilityC18:
+  Name: 我的伙伴
+  Description: '{CompanionGrowthDetail}
+
+    回合结束时，每|保留|一种同伴牌，获得 {Level} 点|护盾|，受当前|灵力|加成；升级后同时受|火力|加成。
+
+    每回合至多计算三种，同名同伴只计一次。
+
+    多份能力的基础|护盾|相加。
+
+    当前已计 {RetainedCount} / 3 种。'
+  Brief: '每个自己的回合开始时，每份能力等概率获得2点灵力或2点火力。
+
+    回合结束时，最多3种保留的同伴各提供护盾，受灵力加成；升级还受火力加成。多份能力的基础护盾相加，同名同伴只计一次。'
+KgAbilityU22:
+  Name: 对吗？
+  Description: '每回合，每次|狼化|时，获得{Level}点|灵力|。
+
+    自己的回合开始抽牌后，|放逐|至多{Level}张手牌中的状态牌。'
+  Brief: '每回合，每次|狼化|时，获得1点|灵力|。
+
+    自己的回合开始抽牌后，|放逐|至多1张手牌中的状态牌。'
+KgAbilityU23:
+  Name: 借影留息
+  Description: 成功|闪避|时，为下回合积累|暂得灵力|。
+  Brief: 每份能力每轮前 2 次成功|闪避|敌人攻击时，记录 2 点|暂得灵力|，升级计算前 3 次。下个自己的回合开始领取；多份能力独立计数，|精准|或未成功|闪避|不触发。
+KgAbilityU24:
+  Name: 循月记事
+  Description: 每个自己的回合第一次有效主动|转月|后，抽 {Level} 张牌。
+  Brief: 每个自己的回合第一次有效主动|转月|后，抽 {Level} 张牌。
+KgAbilityU25:
+  Name: 血性未泯
+  Description: 首次失去生命时，获得{Level}点|野性|。每个自己的回合开始时重置。
+  Brief: 首次失去生命时获得额外|野性|。每个自己的回合开始时重置。
+KgAbilityU26:
+  Name: 归林养息
+  Description: 每次|狼化|结束时，获得 5 点|护盾|和 1 层|闪避|；升级后为 8 点|护盾|和 1层|闪避|。多份能力相加。
+  Brief: 每次|狼化|结束时，获得 5 点|护盾|和 1 层|闪避|；升级后为 8 点|护盾|和 1层|闪避|。多份能力相加。
+KgAbilityR13:
+  Name: 兽血沸腾
+  Description: 每次|狼化|时，额外获得{FuryBonus}点|暂得火力|与{FuryMana}，抽{FuryDraw}张牌。
+  Brief: 每次|狼化|，每张兽血沸腾额外抽1张，普通版给1点红色法力和1点|暂得火力|，升级版给1点彩色法力和2点|暂得火力|。
+KgAbilityR14:
+  Name: 月痕深印
+  Description: '本回合先后进入两个|相对月相|时，再领后入相的基础奖励。后入满月会再次狼化。
+
+    每组每个自己的回合1次，额外领奖{Level}次；6～8级的高阶奖励不重复。
+
+    {PairDetail}'
+  Brief: '本回合先后进入两个|相对月相|时，再领后入相的基础奖励。后入满月会再次狼化。
+
+    每份能力额外领奖1次，每组每个自己的回合1次；6～8级的高阶奖励不重复。'
+KgAbilityR15:
+  Name: 无限轮转
+  Description: '持续提供|轮转|，按轮转规则强化月相。
+
+    轮转层数不会低于5。
+
+    没有月相时随机建立，不立即领奖。'
+  Brief: '持续提供|轮转|，按轮转规则强化月相。
+
+    轮转层数不会低于5。
+
+    没有月相时随机建立，不立即领奖。'
+KgAbilityR16:
+  Name: 月隐竹深
+  Description: 每轮前 {Level} 次成功|闪避|敌人的攻击时，获得 1 点绿色法力，并获得 2 层|振奋|。
+  Brief: 每轮前 {Level} 次成功|闪避|敌人的攻击时，获得 1 点绿色法力，并获得 2 层|振奋|。
+KgAbilityR17:
+  Name: 知止而勇
+  Description: '自己的回合结束时，若本轮没有使用过攻击牌，准备下轮前 {Level} 张攻击牌各额外使用一次。
+
+    自动攻击也计入，额外使用不再消耗次数。
+
+    已被其它效果重复的攻击不追加、不消耗机会。
+
+    多份能力的次数相加，机会只在紧接着的自己的回合有效。
+
+    {RestDetail}'
+  Brief: '无攻击的回合结束后，准备下个自己的回合前 2 张攻击牌额外使用一次，升级为 3 张。
+
+    自动攻击也计入。
+
+    真正重复的副本不再消耗次数；
+
+    已被其它效果重复的攻击不追加、不消耗机会。
+
+    多份能力次数相加，机会只在紧接着的自己的回合有效。'
+KgRelativeMoonRule:
+  Name: 相对月相
+  Description: '月相环上相隔半圈的两个相位。配对记录本回合实际进入的月相，包括打出能力前的落点。
+
+    相距4步：新月／满月、蛾眉月／亏凸月、上弦月／下弦月、盈凸月／残月。
+
+    每组每个自己的回合可完成1次。'
+  Brief: '月相环上相隔半圈的两个相位。配对记录本回合实际进入的月相，包括打出能力前的落点。
+
+    相距4步：新月／满月、蛾眉月／亏凸月、上弦月／下弦月、盈凸月／残月。
+
+    每组每个自己的回合可完成1次。'
+KgAbilityR22:
+  Name: 科学理毛
+  Description: '每个自己的回合开始，获得{Level}层|振奋|。
+
+    每份能力每累计|放逐|4张牌，抽1张牌。'
+  Brief: '打出时及每个自己的回合开始，获得3/5层|振奋|。
+
+    每|放逐|4张牌，抽1张牌。'
+KgAbilityR21:
+  Name: 落叶成薪
+  Description: 每回合前 {Level} 次|放逐|时，获得 1 点红色法力。
+  Brief: '每个自己的回合前 2 次|放逐|时，获得 1 点红色法力；
+
+    升级为前 3 次。
+
+    打出前的|放逐|也计入次数。'
+KgAbilityR24:
+  Name: 踏影追月
+  Description: '入相时获得暂得火力，主动转月后追加转月。重领奖励不算入相。
+
+    每次入相：{Level}暂得火力；追加转月{ChaseSteps}。
+
+    多份能力只叠加暂得火力。'
+  Brief: '入相时获得暂得火力，主动转月后追加转月。重领奖励不算入相。
+
+    普通每次入相给2暂得火力、追加转月1；升级为3暂得火力、追加转月1。
+
+    多份能力只叠加暂得火力。'
+KgAbilityU29:
+  Name: 理顺毛发
+  Description: 每|放逐| 1 张|狼毛|，获得 {Level} 点|格挡|。
+  Brief: 每|放逐| 1 张|狼毛|，获得 {Level} 点|格挡|。
+KgAbilityR25:
+  Name: 『Triangle Fang』
+  Description: '每个自己的回合开始时|狼化|。
+
+    |野性|获取翻倍，狼化触发次数不限。
+
+    新获得的|狼毛|立即|放逐|，每张获得1点|暂得火力|。
+
+    剩余 {Level} 个自己的回合。到期时，对自己造成最大生命值 {ExpiryDamagePercent}% 的|精准|伤害。'
+  Brief: '每个自己的回合开始时|狼化|。
+
+    |野性|获取翻倍，狼化触发次数不限。
+
+    新获得的|狼毛|立即|放逐|，每张获得1点|暂得火力|。
+
+    剩余 {Level} 个自己的回合。到期时，对自己造成最大生命值 {ExpiryDamagePercent}% 的|精准|伤害。'
+KgFlowerDebt:
+  Name: 花神之约
+  Description: '神力还可借用 {FlowerTurns} 回合。
+
+    到期未获胜：收回借来的|火力|，失去约定的生命，并获得 6 |暂失火力|和 6 |暂失灵力|，持续本回合。
+
+    失血可以致死。'
+  Brief: '神力还可借用 {FlowerTurns} 回合。
+
+    到期未获胜：收回借来的|火力|，失去约定的生命，并获得 6 |暂失火力|和 6 |暂失灵力|，持续本回合。
+
+    失血可以致死。'
+KgRotationRule:
+  Name: 轮转
+  Description: '入相时消耗轮转，临时强化目标月相。
+
+    储备1～5／6～10／11以上，消耗1／2／3层，每层＋1级；每相由轮转获得的临时强化最多＋3级。
+
+    下个自己的回合开始清除。披肩主动入相的＋1另计；无披肩时每次最多消耗1层。
+
+    无限轮转使储备不低于5层；封顶仍消耗。
+
+    {RotationDetail}'
+  Brief: '入相时消耗轮转，临时强化目标月相。
+
+    储备1～5／6～10／11以上，消耗1／2／3层，每层＋1级；每相由轮转获得的临时强化最多＋3级。
+
+    下个自己的回合开始清除。披肩主动入相的＋1另计；无披肩时每次最多消耗1层。
+
+    无限轮转使储备不低于5层；封顶仍消耗。'
+KgMoonMemory:
+  Name: 月影极意
+  Description: '提高本场所有月相的基础等级，并维持月相。
+
+    普通每张＋1级，升级每张＋2级；多份能力相加。总上限为8级。
+
+    {MoonDetail}'
+  Brief: '提高本场所有月相的基础等级，并维持月相。
+
+    普通每张＋1级，升级每张＋2级；多份能力相加。总上限为8级。
+
+    {MoonDetail}'
+KgMoonShiftRule:
+  Name: 转月
+  Description: '{ManualMoonForecast}
+
+    向前进入指定距离的月相，只领取终点奖励。没有月相时先随机建立。'
+  Brief: '{ManualMoonForecast}
+
+    向前进入指定距离的月相，只领取终点奖励。没有月相时先随机建立。'
+KgAbilityR26:
+  Name: 无边月影
+  Description: '自己的回合开始进入满月。降低狼毛费用，打出狼毛时获得灵力。
+
+    本场狼毛费用为0，每打出1张获得1点灵力。'
+  Brief: '自己的回合开始进入满月。降低狼毛费用，打出狼毛时获得灵力。
+
+    本场狼毛费用为0，每打出1张获得1点灵力。'
+KgAbilityR27:
+  Name: 至臻心境
+  Description: '|狼化|时，改为将|休息一下（护盾）|加入手牌。'
+  Brief: '|狼化|时，改为将|休息一下（护盾）|加入手牌。'
+KgBankedSpirit:
+  Name: 留息
+  Description: 下个自己的回合开始获得 {Level} 点|暂得灵力|。
+  Brief: '|留息|：选择扣除至多指定数量的|可用暂得灵力|，下个自己的回合开始，在|疲惫|与自然月相结算后等量领回。可以不存。|留息|后才计算|格挡|；不算消耗|灵力|发动追月。战斗结束清空。'
+KgSpiritSpendRule:
+  Name: 临时属性转换
+  Description: 可用暂得属性为正的暂得状态与当前总属性两者的较小值，最低为 0 。
+  Brief: 只消耗可用的正暂得属性，不动永久属性或负面状态。消耗不足整组的余量也会扣除。伤害按实际消耗量计算；多目标只支付一次，重复打出重新支付。交换将|可用暂得火力|与|暂得灵力|等量互换，不复制数值。
+KgPreparedRule:
+  Name: 筹备
+  Description: '|保留|与费用筹备规则。'
+  Brief: 留养：选择另一张非X手牌|保留|。成功|保留|至下回合后，首次正常打出的数字费用降低 1 ，同一张牌不叠加，优惠当回合结束失效。预作打算：弃牌堆中的非X牌置顶，下次正常打出时费用变为 1 任意，升级为 0 ，之后恢复。自动打出不消耗上述优惠。
+KgFriendRule:
+  Name: 同伴技能
+  Description: '|支援度|与技能时点。'
+  Brief: 召唤后留在手牌中的同伴，自己的回合结束时结算被动并增加按钮显示的|支援度|。主动与终结消耗按钮显示的|支援度|，终结后移出战斗。赤蛮奇每段追击前重新选择当前生命最低的敌人。
+KgFurRule:
+  Name: 狼毛自动打出
+  Description: '进入手牌后自动支付费用打出。
+
+    狼化生成的狼毛具有|填充|。
+
+    打出时获得 1 点<sprite="Point" name="Power">；直接放逐不触发。'
+  Brief: '|狼毛|进入手牌后自动支付 1 点法力打出并|放逐|；法力不足时等待，获得法力后继续。效果|放逐||狼毛|无需支付这笔费用。
+
+    狼化生成的狼毛具有|填充|。
+
+    打出时获得 1 点<sprite="Point" name="Power">；直接放逐不触发。'
+KgAbilityR11:
+  Name: 随月调息
+  Description: 每个自己的回合，主动进入不同月相时获得|暂得灵力|。
+  Brief: 每份普通能力计算前 2 种不同主动终点，升级为 3 种，每种获得 1 点|暂得灵力|。自然|转月|不占计数，跳过的月相和重复领取奖励不计入；多份能力独立记录，下个自己的回合重置。
+KgDelayedManaLoss:
+  Name: 法力流失
+  Description: 下个自己的回合开始时，随机失去 {Level} 点法力。
+  Brief: 下回合开始随机失去 {Level} 点法力。
+KgMoonPhaseRule:
+  Name: 月相
+  Brief: '月相依序轮换，进入时按终点等级领取奖励。基础1级，最高8级。
+
+    新月→蛾眉月→上弦月→盈凸月→满月→亏凸月→下弦月→残月。'
+  Description: '月相依序轮换，进入时按终点等级领取奖励。基础1级，最高8级。
+
+    新月→蛾眉月→上弦月→盈凸月→满月→亏凸月→下弦月→残月。'
+KgRabbitHunt:
+  Name: 兔子别跑
+  Description: 攻击兔类敌人时，对其追加一次相同攻击。
+  Brief: 攻击兔类敌人时，对其追加一次相同攻击。
+KgMoonflipRule:
+  Name: 光影变换
+  Description: '{MoonflipForecast}
+
+    进入当前月相的对立相位，领取终点奖励；没有月相时随机进入。
+
+    计为1次主动转月，中间相位不算经过。'
+  Brief: '{MoonflipForecast}
+
+    进入当前月相的对立相位，领取终点奖励；没有月相时随机进入。
+
+    计为1次主动转月，中间相位不算经过。'
+KgSenYoAttackTurn:
+  Name: 仙YO·攻击（本回合）
+  Description: '再次打出攻击牌，不另支付法力。
+
+    剩余{Level}次。仅当前回合有效。'
+  Brief: 再次打出攻击牌，不另支付法力。仅当前回合有效。
+KgSenYoAttackHold:
+  Name: 仙YO·攻击
+  Description: '再次打出攻击牌，不另支付法力。
+
+    剩余{Level}次。可跨回合保留，本场战斗有效。'
+  Brief: 再次打出攻击牌，不另支付法力。次数可跨回合保留。
+KgSenYoDefenseTurn:
+  Name: 仙YO·防御（本回合）
+  Description: '再次打出防御牌，不另支付法力。
+
+    剩余{Level}次。仅当前回合有效。'
+  Brief: 再次打出防御牌，不另支付法力。仅当前回合有效。
+KgSenYoDefenseHold:
+  Name: 仙YO·防御
+  Description: '再次打出防御牌，不另支付法力。
+
+    剩余{Level}次。可跨回合保留，本场战斗有效。'
+  Brief: 再次打出防御牌，不另支付法力。次数可跨回合保留。
+KgSummonRule:
+  Name: 召唤
+  Description: 狼化时，将此牌从抽牌堆或弃牌堆移入手中。
+  Brief: 狼化时，将此牌从抽牌堆或弃牌堆移入手中。
+KgAbilityU41:
+  Name: 理性的狼女
+  Description: '|狼化|持续2个自己的回合。
+
+    狼化不再产生|狼毛|。
+
+    狼化期间，|野性|无法达到阈值；稀有狼化能力生效时忽略此限制。'
+  Brief: '|狼化|持续2个自己的回合。
+
+    狼化不再产生|狼毛|。
+
+    狼化期间，|野性|无法达到阈值；稀有狼化能力生效时忽略此限制。'
+KgAbilityR30:
+  Name: 野性回流
+  Description: 每次狼化，额外获得<sprite="ManaSprite" name="P">×{Level}。
+  Brief: 每次狼化，额外获得<sprite="ManaSprite" name="P">。
+KgAbilityU42:
+  Name: 心中猛兽
+  Description: 每次获得野性时，额外获得{Level}点野性。
+  Brief: 每次获得野性时，额外获得1点野性。
+KgGlimmerRule:
+  Name: 灵光
+  Description: 本场战斗，此牌的攻击伤害、格挡和护盾额外受一次|灵力|加成。
+  Brief: 本场战斗，此牌的攻击伤害、格挡和护盾额外受一次|灵力|加成。
+KgAbilityU43:
+  Name: 见缝插针
+  Description: '每转月5次（升级后3次），将抽牌堆中1张随机攻击牌移入手中。跨回合累计，各份能力分别计数。
+
+    {ProgressDetail}'
+  Brief: 每转月5次（升级后3次），将抽牌堆中1张随机攻击牌移入手中。跨回合累计，各份能力分别计数。
+KgAbilityU45:
+  Name: 逐月余势
+  Description: '每个自己的回合，前1次（升级后2次）打出攻击牌后，转月1。各份能力分别计数。
+
+    {ProgressDetail}'
+  Brief: 每个自己的回合，前1次（升级后2次）打出攻击牌后，转月1。各份能力分别计数。
+KgHoldingBack:
+  Name: 先忍一下
+  Description: '本回合下次|野性|达标时，获得一张|忍不住了！|，手牌已满则置于弃牌堆。
+
+    占用一次野性触发次数，在打出该牌时结算|狼化|。'
+  Brief: 本回合下次|野性|达标时，获得一张|忍不住了！|，手牌已满则置于弃牌堆。
+KgExileImmunityRule:
+  Name: 无法被放逐
+  Description: 无论如何，此牌无法被|放逐|。
+  Brief: 无论如何，此牌无法被|放逐|。
+KgAbilityU49:
+  Name: 你完蛋了
+  Brief: '每次|狼化|后，下一张主动打出的攻击牌具有|精准|。
+
+    该牌结算后，对它攻击过的敌人施加 {Level} 回合|易伤|。'
+  Description: '每次|狼化|后，下一张主动打出的攻击牌具有|精准|。
+
+    该牌结算后，对它攻击过的敌人施加 {Level} 回合|易伤|。
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: 狗住
+  Description: 本场战斗中，所有|休息一下|都会|升级|。
+  Brief: 本场战斗中，所有|休息一下|都会|升级|。
+KgBossHunt:
+  Name: 竹林月猎
+  Description: '{Form}　野性 {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    人形每次实际失去生命获得2点野性，每次出招后获得2点。达标后准备狼化，狼形守势后恢复人形。
+
+    每次出招转月1。人形进入满月额外获得4点野性，进入新月获得4点格挡。'
+  Brief: 影狼首领按野性狼化，出招推动月相。
+KgInsectNotice:
+  Name: 昆虫通知
+  Description: '下个我方回合开始时按预约送牌或占卜。
+
+    {Orders}'
+  Brief: 下个我方回合开始时按预约送牌或占卜。
+KgPassingLight:
+  Name: 流光相授
+  Description: 每当其他效果赋予|灵光|时，再选一张攻击或防御手牌赋予|灵光|（可触发 {Level} 次）。
+  Brief: 每当其他效果赋予|灵光|时，再选一张攻击或防御手牌赋予|灵光|。
+KgAbilityU59:
+  Name: 我不累！
+  Description: 本场战斗中，自动|放逐|所有|休息一下|。
+  Brief: 本场战斗中，自动|放逐|所有|休息一下|。
+KgLifesteal:
+  Name: 吸血
+  Description: 本回合内，攻击造成实际生命伤害（不包括对格挡与护盾）时，回复等量生命。
+  Brief: 攻击造成实际生命伤害（不包括对格挡与护盾）时，回复等量生命。
+KgMedicineVenomPower:
+  Name: 毒火酝酿
+  Description: 下回合开始时（在|中毒|结算前），获得等同于当前|中毒|层数×{Level}的|火力|。
+  Brief: 下回合开始时，在|中毒|结算前获得等同于当前|中毒|层数的|火力|。
+KgReserveRule:
+  Name: 预约
+  Description: 指定攻击、防御或技能牌。下回合开始时，从抽牌堆随机将一张该类型的牌加入手牌；找不到则抽一张牌。
+  Brief: 指定一种牌类型，下回合开始时从抽牌堆随机将该类型的牌加入手牌，找不到则抽一张牌。

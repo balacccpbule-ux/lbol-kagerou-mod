@@ -1,0 +1,537 @@
+KgWild:
+  Name: Wildness
+  Description: 'Gain 1 Wildness when an enemy loses life to damage; gain 2 when you lose life.
+
+    At the threshold, consume all Wildness and transform.
+
+    The threshold starts at {InitialWildThreshold} and rises by 1 after each actual transformation.
+
+    {WildLimit}
+
+    Reset the trigger count at the start of your turn.
+
+    {Detail}'
+  Brief: 'Gain 1 Wildness when an enemy loses life to damage; gain 2 when you lose life.
+
+    At the threshold, consume all Wildness and transform.
+
+    The threshold starts at {InitialWildThreshold} and rises by 1 after each actual transformation.
+
+    {WildLimit}
+
+    Reset the trigger count at the start of your turn.'
+KgWolf:
+  Name: Wolf Form
+  Description: 'Transform to gain Temporary Firepower and supplies, heal, and generate Wolf Fur.
+
+    Temporary Firepower: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Add a |{RestCardName}| to your hand for each time you have transformed this turn.
+
+    Gain <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> and draw 1 card.
+
+    {WolfDetail}'
+  Brief: 'Transform to gain Temporary Firepower and supplies, heal, and generate Wolf Fur.
+
+    Temporary Firepower: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Add a |{RestCardName}| to your hand for each time you have transformed this turn.
+
+    Gain <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> and draw 1 card.'
+KgFatigue:
+  Name: Fatigue
+  Description: This mechanic has been removed.
+  Brief: This mechanic has been removed.
+KgPendingFatigue:
+  Name: Weariness
+  Description: This mechanic has been removed.
+  Brief: This mechanic has been removed.
+KgCounter:
+  Name: Opening Counter
+  Description: Until the start of your next turn, when an enemy attack causes no life loss, deal {Level} attack
+    damage to its source, affected by current |Spirit|.
+  Brief: Until your next turn, when an enemy attack deals no life damage to you, deal damage to that enemy equal
+    to your Opening Counter, increased by |Spirit|.
+KgInvigorated:
+  Name: Invigoration
+  Description: Whenever you Exile a Wolf Fur, consume 1 Invigoration to gain <sprite="ManaSprite" name="C">.
+  Brief: Whenever you Exile a Wolf Fur, consume 1 Invigoration to gain <sprite="ManaSprite" name="C">.
+KgPhase0:
+  Name: New Moon
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: Waxing Crescent
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: First Quarter
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: Waxing Gibbous
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: Full Moon
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: Waning Gibbous
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: Last Quarter
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: Waning Crescent
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityR27:
+  Name: Perfect Composure
+  Description: When you enter |Wolf Form|, add |Take a Breather (Barrier)| to your hand instead.
+  Brief: When you enter |Wolf Form|, add |Take a Breather (Barrier)| to your hand instead.
+KgAbilityC17:
+  Name: Wolf's Way
+  Description: Whenever you enter |Wolf Form|, gain {Level} additional |Firepower|.
+  Brief: Whenever you enter |Wolf Form|, gain {Level} additional |Firepower|.
+KgAbilityC18:
+  Name: My Companions
+  Description: '{CompanionGrowthDetail}
+
+    At the end of the turn, gain {Level} |Barrier| for each different type of Teammate successfully |Retained|, affected by current |Spirit|; when upgraded, also affected by |Firepower|. Count at most three types per turn; same-name teammates count once. Multiple copies add their base |Barrier| together.
+
+    Counted so far: {RetainedCount}/3.'
+  Brief: 'At the start of your turn, each copy grants 2 Spirit or 2 Firepower with equal probability.
+
+    At turn end, up to three distinct retained Teammates each grant Barrier, increased by Spirit and, when upgraded, Firepower. Copies add their base Barrier. Same-name Teammates count once.'
+KgAbilityU22:
+  Name: Right?
+  Description: 'Every turn, whenever you enter |Wolf Form|, gain {Level} |Spirit|.
+
+    After your start-of-turn draw, |Exile| up to {Level} Status cards from your hand.'
+  Brief: 'Every turn, whenever you enter |Wolf Form|, gain 1 |Spirit|.
+
+    After your start-of-turn draw, |Exile| up to 1 Status cards from your hand.'
+KgAbilityU23:
+  Name: Breath from a Passing Shadow
+  Description: Successful Grazes prepare Temporary Spirit for your next turn.
+  Brief: Each copy records 2 Temporary Spirit for each of the first 2 enemy attacks successfully Grazed each round,
+    or 3 when upgraded. Receive it at your next turn start. Copies count independently; Accurate or ungrazed attacks
+    do not trigger this.
+KgAbilityU24:
+  Name: Lunar Journal
+  Description: After the first effective manual |Moonshift| of each of your turns, draw {Level:plural one='% card'
+    other='% cards'}.
+  Brief: After the first effective manual |Moonshift| of each of your turns, draw {Level:plural one='% card' other='%
+    cards'}.
+KgAbilityU25:
+  Name: Blood Runs Wild
+  Description: The first time you lose life, gain {Level} |Wildness|. Resets at the start of each of your turns.
+  Brief: Gain extra |Wildness| the first time you lose life. Resets at the start of each of your turns.
+KgAbilityU26:
+  Name: Rest in the Woods
+  Description: Whenever |Wolf Form| ends, gain 5 |Barrier| and 1 |Graze|; upgraded, 8 |Barrier| and 1 |Graze|. Multiple
+    copies add together.
+  Brief: Whenever |Wolf Form| ends, gain 5 |Barrier| and 1 |Graze|; upgraded, 8 |Barrier| and 1 |Graze|. Multiple
+    copies add together.
+KgAbilityR13:
+  Name: Boiling Beastblood
+  Description: Each |Wolf Form| grants {FuryBonus} extra |Temporary Firepower| and {FuryMana}; draw {FuryDraw} cards.
+  Brief: Each |Wolf Form| draws 1 extra card per Boiling Beastblood. A normal copy grants 1 red mana and 1 |Temporary Firepower|; an upgraded copy grants 1 rainbow mana and 2 |Temporary Firepower|.
+KgAbilityR14:
+  Name: Deep Lunar Imprint
+  Description: 'Complete an opposing-phase pair this turn to repeat the second phase’s base reward. Completing it at Full Moon triggers Wolf Form again.
+
+    Each pair: once per own turn, repeating rewards {Level} times. Level 6–8 bonuses are not repeated.
+
+    {PairDetail}'
+  Brief: 'Complete an opposing-phase pair this turn to repeat the second phase’s base reward. Completing it at Full Moon triggers Wolf Form again.
+
+    Each ability copy repeats rewards once. Each pair can complete once per own turn; level 6–8 bonuses are not repeated.'
+KgRelativeMoonRule:
+  Name: Opposing Phases
+  Description: 'Two phases half a cycle apart. Pairs count phases actually entered this turn, including entries before playing the Ability.
+
+    4 steps apart: New Moon / Full Moon, Waxing Crescent / Waning Gibbous, First Quarter / Last Quarter, Waxing Gibbous / Waning Crescent.
+
+    Each pair can be completed once per own turn.'
+  Brief: 'Two phases half a cycle apart. Pairs count phases actually entered this turn, including entries before playing the Ability.
+
+    4 steps apart: New Moon / Full Moon, Waxing Crescent / Waning Gibbous, First Quarter / Last Quarter, Waxing Gibbous / Waning Crescent.
+
+    Each pair can be completed once per own turn.'
+KgAbilityR15:
+  Name: Endless Cycle
+  Description: 'Sustain |Lunar Cycle| to strengthen moon phases under its normal rules.
+
+    Lunar Cycle charges cannot fall below 5.
+
+    If no phase is active, establish a random one without claiming its reward.'
+  Brief: 'Sustain |Lunar Cycle| to strengthen moon phases under its normal rules.
+
+    Lunar Cycle charges cannot fall below 5.
+
+    If no phase is active, establish a random one without claiming its reward.'
+KgAbilityR16:
+  Name: Moon Beyond the Bamboo
+  Description: The first {Level:plural one='% time' other='% times'} each round you |Graze| an enemy attack, gain
+    1 green mana and 2 |Invigoration|.
+  Brief: The first {Level:plural one='% time' other='% times'} each round you |Graze| an enemy attack, gain 1 green
+    mana and 2 |Invigoration|.
+KgAbilityR17:
+  Name: Courage in Restraint
+  Description: 'At the end of your turn, if no attack cards were used this round, prepare to play each of the first
+    {Level} attack cards next turn an additional time.
+
+    Automatic attacks also count. Extra plays do not consume another charge. Attacks already repeated by another
+    effect are neither repeated nor counted.
+
+    Multiple copies add their charges together; charges last only through your immediately following turn.
+
+    {RestDetail}'
+  Brief: 'After a turn with no attacks, prepare to play the first 2 attack cards next turn an additional time (3
+    when upgraded).
+
+    Automatic attacks also count. Extra plays do not consume another charge. Attacks already repeated by another
+    effect are neither repeated nor counted.
+
+    Multiple copies add their charges together; charges last only through your immediately following turn.'
+KgAbilityR22:
+  Name: Scientific Grooming
+  Description: 'At the start of your turn, gain {Level} |Invigoration|.
+
+    Each copy draws 1 card per 4 cards |Exiled|, counted separately across turns.'
+  Brief: 'Gain 3/5 |Invigoration| now and at the start of each of your turns.
+
+    Whenever 4 cards are |Exiled|, draw 1 card.'
+KgAbilityR21:
+  Name: Leaves to Kindling
+  Description: The first {Level:plural one='% time' other='% times'} each turn you |Exile| a card, gain 1 red mana.
+  Brief: 'The first 2 times each of your turns you |Exile| a card, gain 1 red mana (3 times when upgraded).
+
+    Cards |Exiled| before playing this Ability also count toward the limit.'
+KgAbilityR24:
+  Name: Chasing the Moon through Shadows
+  Description: 'Entering a phase grants Temporary Firepower; a manual Moonshift adds a chase. Repeated rewards are not new entries.
+
+    Each entry: {Level} Temporary Firepower. Additional Moonshift: {ChaseSteps}.
+
+    Copies stack only their Temporary Firepower.'
+  Brief: 'Entering a phase grants Temporary Firepower; a manual Moonshift adds a chase. Repeated rewards are not new entries.
+
+    Normal: 2 Temporary Firepower per entry and additional Moonshift 1. Upgraded: 3 Temporary Firepower and additional Moonshift 1.
+
+    Copies stack only their Temporary Firepower.'
+KgAbilityU29:
+  Name: Smooth the Fur
+  Description: For every 1 |Wolf Fur| |Exiled|, gain {Level} |Block|.
+  Brief: For every 1 |Wolf Fur| |Exiled|, gain {Level} |Block|.
+KgAbilityR25:
+  Name: Triangle Fang
+  Description: 'Enter |Wolf Form| at the start of each of your turns.
+
+    Double |Wildness| gain; transformations have no trigger limit.
+
+    Immediately |Exile| newly gained |Wolf Fur| and gain 1 |Temporary Firepower| per card.
+
+    {Level} of your turns remaining. When this expires, deal |Accurate| damage to yourself equal to {ExpiryDamagePercent}% of your maximum life.'
+  Brief: 'Enter |Wolf Form| at the start of each of your turns.
+
+    Double |Wildness| gain; transformations have no trigger limit.
+
+    Immediately |Exile| newly gained |Wolf Fur| and gain 1 |Temporary Firepower| per card.
+
+    {Level} of your turns remaining. When this expires, deal |Accurate| damage to yourself equal to {ExpiryDamagePercent}% of your maximum life.'
+KgFlowerDebt:
+  Name: Flower Goddess's Pact
+  Description: 'Borrowed power lasts {FlowerTurns} more turns.
+
+    If you have not won when time runs out, lose the borrowed |Firepower| and the agreed life, and gain 6 |Temporary
+    Firepower Down| and 6 |Temporary Spirit Down| for the turn.
+
+    This life loss can be lethal.'
+  Brief: 'Borrowed power lasts {FlowerTurns} more turns.
+
+    If you have not won when time runs out, lose the borrowed |Firepower| and the agreed life, and gain 6 |Temporary
+    Firepower Down| and 6 |Temporary Spirit Down| for the turn.
+
+    This life loss can be lethal.'
+KgRotationRule:
+  Name: Lunar Cycle
+  Description: 'Spend Lunar Cycle on entry to temporarily strengthen the destination.
+
+    At 1–5 / 6–10 / 11+ charges, spend 1 / 2 / 3; each adds 1 level. Lunar Cycle adds at most 3 temporary levels to each phase.
+
+    Clears at your next turn start. Mantle''s manual-entry +1 is separate. Without Mantle, spend at most 1 per entry.
+
+    Endless Cycle keeps at least 5 charges. Charges are still spent at the cap.
+
+    {RotationDetail}'
+  Brief: 'Spend Lunar Cycle on entry to temporarily strengthen the destination.
+
+    At 1–5 / 6–10 / 11+ charges, spend 1 / 2 / 3; each adds 1 level. Lunar Cycle adds at most 3 temporary levels to each phase.
+
+    Clears at your next turn start. Mantle''s manual-entry +1 is separate. Without Mantle, spend at most 1 per entry.
+
+    Endless Cycle keeps at least 5 charges. Charges are still spent at the cap.'
+KgMoonMemory:
+  Name: Moonshadow Mastery
+  Description: 'Raises the base level of every phase for this combat and sustains the moon.
+
+    Each normal copy adds 1 level; an upgraded copy adds 2. Copies stack. The total cap is 8.
+
+    {MoonDetail}'
+  Brief: 'Raises the base level of every phase for this combat and sustains the moon.
+
+    Each normal copy adds 1 level; an upgraded copy adds 2. Copies stack. The total cap is 8.
+
+    {MoonDetail}'
+KgMoonShiftRule:
+  Name: Moonshift
+  Description: '{ManualMoonForecast}
+
+    Advance by the chosen distance and gain only the destination reward. Without a phase, establish a random starting phase.'
+  Brief: '{ManualMoonForecast}
+
+    Advance by the chosen distance and gain only the destination reward. Without a phase, establish a random starting phase.'
+KgAbilityR26:
+  Name: Boundless Moonshadow
+  Description: 'Enter Full Moon at the start of your turn. Reduce Wolf Fur costs and gain Spirit when playing it.
+
+    All Wolf Fur costs 0 this combat. Each one played grants 1 Spirit.'
+  Brief: 'Enter Full Moon at the start of your turn. Reduce Wolf Fur costs and gain Spirit when playing it.
+
+    All Wolf Fur costs 0 this combat. Each one played grants 1 Spirit.'
+KgBankedSpirit:
+  Name: Bank Spirit
+  Description: Gain {Level} Temporary Spirit at the start of your next turn.
+  Brief: Choose up to the stated amount of available Temporary Spirit to remove now and regain next turn, after
+    Fatigue and the natural moon reward. You may bank zero. This card calculates Block after banking. Banking does
+    not trigger Chasing the Moon. Cleared after combat.
+KgSpiritSpendRule:
+  Name: Temporary Attribute Conversion
+  Description: Available temporary attributes are the smaller of the positive temporary status and the current total
+    attribute, with a minimum of 0.
+  Brief: Spend only the available positive temporary attribute, leaving permanent attributes and negative statuses
+    unchanged. Leftover points below a conversion threshold are still spent. Damage uses the amount actually paid;
+    multiple targets pay once, repeated plays pay again. Swapping exchanges available Temporary Firepower and Temporary
+    Spirit; it does not copy either value.
+KgPreparedRule:
+  Name: Preparation
+  Description: Retention and cost preparation rules.
+  Brief: 'Keep for Later: Retain another non-X card. If retained until next turn, its first normal play costs 1
+    less generic mana. This discount does not stack on the same card and expires at turn end. Plan Ahead: put a
+    non-X card from the discard pile on top; its next normal play costs 1 generic mana, or 0 when upgraded, then
+    restores its cost. Automatic plays do not consume these discounts.'
+KgFriendRule:
+  Name: Teammate Skills
+  Description: Unity and skill timing.
+  Brief: Summoned teammates retained in hand trigger their passive at the end of your turn and gain the Unity shown on their button. Active and ultimate skills pay the displayed Unity; ultimates remove the teammate from combat. Sekibanki selects the lowest-life enemy again before each hit.
+KgFurRule:
+  Name: Automatic Wolf Fur
+  Description: 'Automatically pays its cost and plays on entering the hand.
+
+    Wolf Fur generated by transforming has |Replenish|.
+
+    Playing it grants 1 <sprite="Point" name="Power">; exiling it directly does not.'
+  Brief: 'Wolf Fur automatically pays 1 mana, plays and is Exiled. If mana is unavailable it waits, then resumes when mana is gained. Exiling it through another effect does not pay this cost.
+
+    Wolf Fur generated by transforming has |Replenish|.
+
+    Playing it grants 1 <sprite="Point" name="Power">; exiling it directly does not.'
+KgAbilityR11:
+  Name: Breathing with the Moon
+  Description: Gain Temporary Spirit on entering distinct moon phases manually each turn.
+  Brief: Each copy grants 1 Temporary Spirit for each of the first 2 distinct manual destinations each turn, or
+    3 when upgraded. Natural entries, skipped phases and repeated rewards do not count. Copies track independently
+    and reset at your next turn start.
+KgDelayedManaLoss:
+  Name: Mana Drain
+  Description: At the start of your next turn, randomly lose {Level} mana.
+  Brief: Randomly lose {Level} mana at the start of your next turn.
+KgMoonPhaseRule:
+  Name: Moon Phases
+  Brief: 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
+
+    New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
+  Description: 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
+
+    New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
+KgRabbitHunt:
+  Name: Rabbit Chase
+  Description: After attacking a rabbit enemy, repeat the attack once against the same target.
+  Brief: After attacking a rabbit enemy, repeat the attack once against the same target.
+KgMoonflipRule:
+  Name: Moonflip
+  Description: '{MoonflipForecast}
+
+    Enter the opposite phase and gain its rewards. Without a phase, enter a random one.
+
+    Counts as 1 manual Moonshift; intermediate phases are not traversed.'
+  Brief: '{MoonflipForecast}
+
+    Enter the opposite phase and gain its rewards. Without a phase, enter a random one.
+
+    Counts as 1 manual Moonshift; intermediate phases are not traversed.'
+KgSenYoAttackTurn:
+  Name: Sen-YO! — Attack (This Turn)
+  Description: 'Play Attack cards again without paying additional mana.
+
+    {Level} uses remaining. Expires when the current turn ends.'
+  Brief: Play Attack cards again without paying additional mana. This turn only.
+KgSenYoAttackHold:
+  Name: Sen-YO! — Attack
+  Description: 'Play Attack cards again without paying additional mana.
+
+    {Level} uses remaining. Persists between turns for this combat.'
+  Brief: Play Attack cards again without paying additional mana. Charges persist between turns.
+KgSenYoDefenseTurn:
+  Name: Sen-YO! — Defense (This Turn)
+  Description: 'Play Defense cards again without paying additional mana.
+
+    {Level} uses remaining. Expires when the current turn ends.'
+  Brief: Play Defense cards again without paying additional mana. This turn only.
+KgSenYoDefenseHold:
+  Name: Sen-YO! — Defense
+  Description: 'Play Defense cards again without paying additional mana.
+
+    {Level} uses remaining. Persists between turns for this combat.'
+  Brief: Play Defense cards again without paying additional mana. Charges persist between turns.
+KgSummonRule:
+  Name: Call
+  Description: Whenever you transform, move this card from the draw or discard pile to your hand.
+  Brief: Whenever you transform, move this card from the draw or discard pile to your hand.
+KgAbilityU41:
+  Name: A Rational Werewolf
+  Description: '|Wolf Form| lasts for 2 of your turns and generates no |Wolf Fur|.
+
+    While transformed, |Wildness| cannot reach its threshold. An active Rare Wolf Form ability overrides this restriction.'
+  Brief: '|Wolf Form| lasts for 2 of your turns and generates no |Wolf Fur|.
+
+    While transformed, |Wildness| cannot reach its threshold. An active Rare Wolf Form ability overrides this restriction.'
+KgAbilityR30:
+  Name: Wildness Returning
+  Description: Whenever you enter Wolf Form, gain an additional <sprite="ManaSprite" name="P">×{Level}.
+  Brief: Whenever you enter Wolf Form, gain an additional <sprite="ManaSprite" name="P">.
+KgAbilityU42:
+  Name: The Beast Within
+  Description: Whenever you gain Wildness, gain {Level} additional Wildness.
+  Brief: Whenever you gain Wildness, gain 1 additional Wildness.
+KgGlimmerRule:
+  Name: Glimmer
+  Description: This combat, this card gains an additional |Spirit| bonus to its attack damage, Block and Barrier.
+  Brief: This combat, this card gains an additional |Spirit| bonus to its attack damage, Block and Barrier.
+KgAbilityU43:
+  Name: Seize the Opening
+  Description: 'Every 5 Moonshifts (3 if upgraded), put a random Attack from the draw pile into your hand. Progress carries between turns; each copy counts separately.
+
+    {ProgressDetail}'
+  Brief: Every 5 Moonshifts (3 if upgraded), put a random Attack from the draw pile into your hand. Progress carries between turns; each copy counts separately.
+KgAbilityU45:
+  Name: Moonward Momentum
+  Description: 'After each of the first 1 (2 if upgraded) Attacks played on your turn, Moonshift 1. Each copy counts separately.
+
+    {ProgressDetail}'
+  Brief: After each of the first 1 (2 if upgraded) Attacks played on your turn, Moonshift 1. Each copy counts separately.
+KgHoldingBack:
+  Name: Hold It In
+  Description: 'The next |Wildness| threshold this turn grants |Can''t Hold Back!|. If your hand is full, it goes to the discard pile.
+
+    This uses one Wildness trigger. Resolve |Wolf Form| when you play the card.'
+  Brief: The next |Wildness| threshold this turn grants |Can't Hold Back!|. If your hand is full, it goes to the discard pile.
+KgExileImmunityRule:
+  Name: Cannot Be Exiled
+  Description: This card cannot be placed in the |Exile| pile.
+  Brief: This card cannot be placed in the |Exile| pile.
+KgAbilityU49:
+  Name: You're Done For
+  Brief: 'After each transformation into |Wolf Form|, the next Attack you play manually is |Accurate|.
+
+    After it resolves, apply {Level} |Vulnerable| to each enemy it attacked.'
+  Description: 'After each transformation into |Wolf Form|, the next Attack you play manually is |Accurate|.
+
+    After it resolves, apply {Level} |Vulnerable| to each enemy it attacked.
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: Hold Out
+  Description: For the rest of this combat, all copies of |Take a Breather| are |upgraded|.
+  Brief: For the rest of this combat, all copies of |Take a Breather| are |upgraded|.
+KgBossHunt:
+  Name: Bamboo Moon Hunt
+  Description: '{Form} · Wildness {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    In human form, gain 2 Wildness per hit that costs life and 2 after each move. At the threshold, prepare to transform. Return to human form after the wolf stance.
+
+    Each move advances the moon by one phase. Entering Full Moon in human form grants 4 extra Wildness. Entering New Moon grants 4 Block.'
+  Brief: The boss transforms at her Wildness threshold. Her moves advance the moon.
+KgInsectNotice:
+  Name: Insect Notice
+  Description: 'Orders are fulfilled at the start of your next turn.
+
+    {Orders}'
+  Brief: Orders are fulfilled at the start of your next turn.
+KgPassingLight:
+  Name: Passing Glimmer
+  Description: Whenever another effect grants |Glimmer|, choose an Attack or Defense card in hand to grant |Glimmer| ({Level} time(s)).
+  Brief: Whenever another effect grants |Glimmer|, choose an Attack or Defense card in hand to grant |Glimmer|.
+KgAbilityU59:
+  Name: I'm Not Tired!
+  Description: For the rest of this combat, automatically |Exile| all copies of |Take a Breather|.
+  Brief: For the rest of this combat, automatically |Exile| all copies of |Take a Breather|.
+KgLifesteal:
+  Name: Lifesteal
+  Description: Whenever your attack deals unblocked life damage this turn (excluding Block and Barrier), heal that much life.
+  Brief: Attacks heal life equal to actual unblocked life damage dealt (excluding Block and Barrier).
+KgMedicineVenomPower:
+  Name: Venom Surge
+  Description: At the start of next turn (before |Poison| triggers), gain |Firepower| equal to your current |Poison| × {Level}.
+  Brief: At the start of next turn before |Poison| triggers, gain |Firepower| equal to your current |Poison|.
+KgReserveRule:
+  Name: Reserve
+  Description: Choose Attack, Defense, or Skill. At the start of next turn, move a random card of that type from the draw pile to your hand; draw 1 if none exist.
+  Brief: Choose Attack, Defense, or Skill to deliver from your draw pile at the start of next turn (or draw 1 if none exist).

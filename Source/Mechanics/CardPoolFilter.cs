@@ -1,0 +1,108 @@
+using System;
+using System.Collections.Generic;
+using HarmonyLib;
+using LBoL.ConfigData;
+using LBoL.Core;
+using LBoL.Core.Units;
+
+namespace KagerouPrototype
+{
+    /// <summary>
+    /// 两机牌池筛选：
+    ///   Pool = 月相  -> 仅 TypeB（月相机）
+    ///   Pool = 野性  -> 仅 TypeA（野性机）
+    ///   Pool = 通用 / 红蓝联动 -> 两机均可
+    /// 非本模组的牌（CardSpecs 查不到）一律放行，原版卡不受影响；
+    /// 非影狼主角仅开放已审计的独立兼容牌；原生 Owner/展品/法力门槛仍照常应用。
+    ///
+    /// 实现：Harmony Prefix 挂在 GameRunController.CreateValidCardsPool（GameRunController.cs:1154）
+    /// 的 filter 形参上，只把入参换成"原有 filter &amp;&amp; 本模组规则"的组合，
+    /// 保留已有 filter 语义，不改方法体、不影响其它调用方。
+    /// 该方法签名：
+    ///   UniqueRandomPool&lt;Type&gt; CreateValidCardsPool(CardWeightTable, ManaGroup?, bool, bool, bool, Predicate&lt;CardConfig&gt; filter = null)
+    /// filter 在方法内以 filter(config) 形式使用（GameRunController.cs:1179），返回 false 即跳过该卡。
+    /// </summary>
+    public static class CardPoolFilter
+    {
+        private const string HarmonyId = "KagerouPrototype.CardPoolFilter";
+        private const string PoolMoon = "月相";
+        private const string PoolWild = "野性";
+
+        private static Harmony _harmony;
+        // These cards use native player resources (including Kagerou's 6 pure-native
+        // Friend/Companion cards: U27 Sekibanki and U52-U56 Grassroots Friends), not
+        // Kagerou-exclusive Rules/ability reactors. U28 (Moonflip/Invigoration) and
+        // R18 (Wolf Fur purge) stay Kagerou-only. This gate does not turn them into
+        // neutral cards, unlock their owner, replace old saves, or intercept explicit
+        // card creation.
+        internal static readonly HashSet<string> MixedPool = new HashSet<string>(StringComparer.Ordinal) {
+            "C01","C02","C04","C06","C10","C15","C22","C26","C28",
+            "U02","U07","U08","U10","U14","U20","U21","U27","U36","U37",
+            "U52","U53","U54","U55","U56",
+            "R02","R05","R20","R23"
+        };
+
+        /// <summary>由 Plugin 调用一次安装补丁；重复调用幂等。</summary>
+        public static void Install()
+        {
+            if (_harmony != null)
+            {
+                return;
+            }
+            Harmony harmony = new Harmony(HarmonyId);
+            var target = AccessTools.Method(typeof(GameRunController), nameof(GameRunController.CreateValidCardsPool));
+            if (target == null)
+            {
+                throw new MissingMethodException("找不到 GameRunController.CreateValidCardsPool，牌池筛选未安装。");
+            }
+            var prefix = AccessTools.Method(typeof(CardPoolFilter), nameof(Prefix));
+            harmony.Patch(target, prefix: new HarmonyMethod(prefix));
+            _harmony = harmony;
+        }
+
+        /// <summary>包装原 filter，不覆盖它的判定结果。</summary>
+        private static void Prefix(GameRunController __instance, ref Predicate<CardConfig> filter)
+        {
+            Predicate<CardConfig> existing = filter;
+            PlayerType type = __instance.PlayerType;
+            string player = __instance.Player?.Id;
+            filter = config => (existing == null || existing(config)) && Allows(config, type, player);
+        }
+
+        /// <summary>本模组卡的机体操守；非本模组卡恒为 true。</summary>
+        internal static bool Allows(CardConfig config, PlayerType type) => Allows(config, type, Plugin.CharacterId);
+
+        internal static bool Allows(CardConfig config, PlayerType type, string playerId)
+        {
+            if (config == null || config.Id == null || !config.Id.StartsWith("Kg", StringComparison.Ordinal))
+            {
+                return true;
+            }
+            CardSpec spec = CardSpecs.Find(Normalize(config.Id));
+            if (spec == null)
+            {
+                return true;
+            }
+            if (playerId != Plugin.CharacterId) return MixedPool.Contains(spec.Id);
+            if (spec.Pool == PoolMoon)
+            {
+                return type == PlayerType.TypeB;
+            }
+            if (spec.Pool == PoolWild)
+            {
+                return type == PlayerType.TypeA;
+            }
+            return true;
+        }
+
+        /// <summary>CardSpecs 的键是 JSON 里的 id（"C01"）；CardConfig.Id 可能是 "C01" 也可能是 "KgC01"，两种都接受。</summary>
+        internal static string Normalize(string id)
+        {
+            if (string.IsNullOrEmpty(id))
+            {
+                return id;
+            }
+            return id.StartsWith("Kg", StringComparison.Ordinal) ? id.Substring(2) : id;
+        }
+    }
+}

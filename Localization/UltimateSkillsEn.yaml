@@ -1,0 +1,14 @@
+KgScarletHowl:
+  Title: Wolf Sign
+  Content: Scarlet Howl Beneath the Moon
+  Description: 'Enter |Wolf Form|.
+
+    Deal {Damage} damage 3 times.
+
+    |Accurate|.'
+KgSilentMoon:
+  Title: Moon Sign
+  Content: Bamboo Shadow Vigil
+  Description: 'Manually enter |Full Moon|.
+
+    Gain 2 |Graze|.'
