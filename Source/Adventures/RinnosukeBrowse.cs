@@ -66,18 +66,39 @@ namespace KagerouPrototype
                     var program = Yarn.Program.Parser.ParseFrom(byteCode);
                     if (program.Nodes.ContainsKey(VanillaMain) || !program.Nodes.TryGetValue("Main", out var vanillaMain)) return;
 
-                    // Move vanilla Main to KgRinnosukeVanillaMain untouched so its 3 options and
-                    // EndSell -> Trade (WaijieYanjing -> WaijieYouxiji) flow stay completely intact.
-                    vanillaMain.Name = VanillaMain;
-                    program.Nodes.Remove("Main");
-                    program.Nodes.Add(VanillaMain, vanillaMain);
+                    // Clone vanilla Main to KgRinnosukeVanillaMain untouched so its 3 options and
+                    // EndSell -> Trade (WaijieYanjing -> WaijieYouxiji) flow stay completely intact,
+                    // while mutating program.Nodes["Main"] IN PLACE so "Main" remains NodeNames.First()
+                    // when VnPanel.CoRunDialog starts the adventure with startNode = null.
+                    var original = vanillaMain.Clone();
+                    original.Name = VanillaMain;
 
-                    var main = new Node { Name = "Main" };
+                    var openingVisuals = new List<Instruction>();
+                    foreach (var inst in original.Instructions)
+                    {
+                        if (inst.Opcode == Op.RunLine || inst.Opcode == Op.AddOption || inst.Opcode == Op.ShowOptions)
+                            break;
+                        if (inst.Opcode == Op.RunCommand && inst.Operands.Count > 0)
+                        {
+                            var cmdText = inst.Operands[0].StringValue ?? string.Empty;
+                            if (cmdText.StartsWith("setAdventureImage", StringComparison.Ordinal) ||
+                                cmdText.StartsWith("crossfadeAdventureImage", StringComparison.Ordinal) ||
+                                cmdText.StartsWith("setBackground", StringComparison.Ordinal) ||
+                                cmdText.StartsWith("show", StringComparison.Ordinal))
+                            {
+                                openingVisuals.Add(inst.Clone());
+                            }
+                        }
+                    }
+
+                    vanillaMain.Instructions.Clear();
+                    vanillaMain.Labels.Clear();
+                    var main = vanillaMain;
                     TestCanBrowse(main);
                     main.Instructions.Add(Make(Op.JumpIfFalse, new Operand("go_vanilla")));
                     main.Instructions.Add(Make(Op.Pop));
-                    Command(main, "setAdventureImage \"\"");
-                    Command(main, "enemyTitle Rinnosuke");
+                    foreach (var visual in openingVisuals)
+                        main.Instructions.Add(visual);
                     Say(main, "lPlayerName", "notice");
                     main.Instructions.Add(Make(Op.AddOption, new Operand(LinePrefix + "option"), new Operand("opt_browse"), new Operand(0f), new Operand(false)));
                     main.Instructions.Add(Make(Op.AddOption, new Operand(LinePrefix + "leave"), new Operand("opt_leave"), new Operand(0f), new Operand(false)));
@@ -125,7 +146,7 @@ namespace KagerouPrototype
                     var done = new Node { Name = Done };
                     done.Instructions.Add(Make(Op.Stop));
 
-                    program.Nodes.Add("Main", main);
+                    program.Nodes.Add(VanillaMain, original);
                     program.Nodes.Add(Entry, entry);
                     program.Nodes.Add(Reward, reward);
                     program.Nodes.Add(Done, done);
