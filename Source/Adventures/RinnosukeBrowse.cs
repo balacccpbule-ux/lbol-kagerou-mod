@@ -17,6 +17,7 @@ namespace KagerouPrototype
         internal const string Flag = "afires.kagerou.rinnosuke.browse";
         const int Cost = 30;
         const int HealAmount = 10;
+        const string FirstCard = nameof(KgC19), SecondCard = nameof(KgU29);
         const string Event = "Adventure/RinnosukeTrade", LinePrefix = "line:kg.rinnosuke.";
         const string VanillaMain = "KgRinnosukeVanillaMain";
         const string Entry = "KgRinnosukeEntry", Reward = "KgRinnosukeReward", Done = "KgRinnosukeDone";
@@ -47,6 +48,15 @@ namespace KagerouPrototype
         {
             n.Instructions.Add(Make(Op.PushFloat, new Operand(0f)));
             n.Instructions.Add(Make(Op.CallFunc, new Operand(CanBrowse)));
+        }
+
+        // Both JumpIfFalse and Jump leave their condition or selection on the stack.
+        static void BranchTo(Node node, string label, string destination)
+        {
+            node.Labels.Add(label, node.Instructions.Count);
+            node.Instructions.Add(Make(Op.Pop));
+            node.Instructions.Add(Make(Op.PushString, new Operand(destination)));
+            node.Instructions.Add(Make(Op.RunNode));
         }
 
         [HarmonyPatch]
@@ -95,7 +105,7 @@ namespace KagerouPrototype
                     vanillaMain.Labels.Clear();
                     var main = vanillaMain;
                     TestCanBrowse(main);
-                    main.Instructions.Add(Make(Op.JumpIfFalse, new Operand("go_vanilla")));
+                    main.Instructions.Add(Make(Op.JumpIfFalse, new Operand("opt_leave")));
                     main.Instructions.Add(Make(Op.Pop));
                     foreach (var visual in openingVisuals)
                         main.Instructions.Add(visual);
@@ -105,20 +115,8 @@ namespace KagerouPrototype
                     main.Instructions.Add(Make(Op.ShowOptions));
                     main.Instructions.Add(Make(Op.Jump));
 
-                    main.Labels.Add("opt_browse", main.Instructions.Count);
-                    main.Instructions.Add(Make(Op.Pop));
-                    main.Instructions.Add(Make(Op.PushString, new Operand(Entry)));
-                    main.Instructions.Add(Make(Op.RunNode));
-
-                    main.Labels.Add("opt_leave", main.Instructions.Count);
-                    main.Instructions.Add(Make(Op.Pop));
-                    main.Instructions.Add(Make(Op.PushString, new Operand(VanillaMain)));
-                    main.Instructions.Add(Make(Op.RunNode));
-
-                    main.Labels.Add("go_vanilla", main.Instructions.Count);
-                    main.Instructions.Add(Make(Op.Pop));
-                    main.Instructions.Add(Make(Op.PushString, new Operand(VanillaMain)));
-                    main.Instructions.Add(Make(Op.RunNode));
+                    BranchTo(main, "opt_browse", Entry);
+                    BranchTo(main, "opt_leave", VanillaMain);
 
                     var entry = new Node { Name = Entry };
                     Say(entry, "lPlayerName", "ask");
@@ -134,13 +132,12 @@ namespace KagerouPrototype
                     Command(reward, "consumeMoney " + Cost);
                     Command(reward, "setGameRunFlag " + Flag);
                     Command(reward, "heal " + HealAmount);
-                    Command(reward, "selectCards KgC19+ KgU29+");
+                    Command(reward, $"selectCards {FirstCard}+ {SecondCard}+");
                     Say(reward, "lEnemyName Rinnosuke", "bye");
                     Command(reward, "saveAndJump " + VanillaMain);
                     reward.Instructions.Add(Make(Op.Stop));
-                    reward.Labels.Add("skip", reward.Instructions.Count);
-                    reward.Instructions.Add(Make(Op.Pop));
-                    reward.Instructions.Add(Make(Op.Stop));
+                    // Re-entering an ineligible reward must still allow vanilla sales and trades.
+                    BranchTo(reward, "skip", VanillaMain);
 
                     // Retained for backward compatibility with 0.4.84-0.4.87 adventure checkpoints.
                     var done = new Node { Name = Done };
@@ -175,12 +172,14 @@ namespace KagerouPrototype
                         "“어라, 선반 구석에 바깥세상 손질 도구가 놓여 있네…… 점장님께 말 걸기 전에 잠깐 구경할까?”");
                     break;
                 case "option":
-                    text = Wolf055Text.Pick(
-                        "【逛逛外界杂货】支付 30 点<sprite=\"Point\" name=\"Gold\">，从|梳毛|＋与|理顺毛发|＋中选 1 张加入牌组并回复 10 点生命",
-                        "【逛逛外界雜貨】支付 30 點<sprite=\"Point\" name=\"Gold\">，從|梳毛|＋與|理順毛髮|＋中選 1 張加入牌組並回復 10 點生命",
-                        "[Browse Outside Curios] Pay 30 <sprite=\"Point\" name=\"Gold\">: choose |Grooming|+ or |Smooth Fur|+ to add to deck and heal 10 life",
-                        "【外界の雑貨を見る】30<sprite=\"Point\" name=\"Gold\">支払い、「|毛づくろい|＋」「|毛並みを整える|＋」から1枚選んでデッキに加え、ライフを10回復する",
-                        "[바깥세상 잡화 구경] 30<sprite=\"Point\" name=\"Gold\">를 지불하고 ‘|털 고르기|+’, ‘|털 정리|+’ 중 1장을 덱에 추가하고 체력을 10 회복합니다");
+                    var format = Wolf055Text.Pick(
+                        "【逛逛外界杂货】支付 {0} 点<sprite=\"Point\" name=\"Gold\">，从|{1}|＋与|{2}|＋中选 1 张加入牌组并回复 {3} 点生命",
+                        "【逛逛外界雜貨】支付 {0} 點<sprite=\"Point\" name=\"Gold\">，從|{1}|＋與|{2}|＋中選 1 張加入牌組並回復 {3} 點生命",
+                        "[Browse Outside Curios] Pay {0} <sprite=\"Point\" name=\"Gold\"> to add |{1}|+ or |{2}|+ to your deck and heal {3} life",
+                        "【外界の雑貨を見る】{0}<sprite=\"Point\" name=\"Gold\">支払い、「|{1}|＋」「|{2}|＋」から1枚選んでデッキに加え、ライフを{3}回復する",
+                        "[바깥세상 잡화 구경] {0}<sprite=\"Point\" name=\"Gold\">를 지불하고 ‘|{1}|+’, ‘|{2}|+’ 중 1장을 덱에 추가하고 체력을 {3} 회복합니다");
+                    text = string.Format(format, Cost, LBoL.Core.Library.CreateCard(FirstCard).Name,
+                        LBoL.Core.Library.CreateCard(SecondCard).Name, HealAmount);
                     break;
                 case "leave":
                     text = Wolf055Text.Pick(

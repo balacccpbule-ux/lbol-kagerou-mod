@@ -3,7 +3,7 @@
 [Touhou: Lost Branch of Legend (东方光耀夜)](https://store.steampowered.com/app/1140150/) 可玩角色模组——添加来自《东方辉针城》的竹林狼女 **今泉影狼（Imaizumi Kagerou）**。
 
 - **Steam 创意工坊 / Steam Workshop**: [https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255](https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255)
-- **当前版本 / Current Version**: `0.4.90`
+- **当前版本 / Current Version**: `0.4.91`
 - **适配环境 / Target Game**: LBoL `1.8.1` + Entity Sideloader `1.2.1`（可选兼容 `LBOLMP` 联机）
 - **支持语言 / Languages**: 简体中文 (`zh-Hans`) · 繁體中文 (`zh-Hant`) · English (`en`) · 日本語 (`ja`) · 한국어 (`ko`)
 
@@ -48,12 +48,12 @@
 # 构建主模组（按本机 Steam 路径替换 GameDir 与 WorkshopDir）
 dotnet build KagerouPrototype.csproj -c Release `
   -p:GameDir="C:\Program Files (x86)\Steam\steamapps\common\LBoL" `
-  -p:WorkshopDir="C:\Program Files (x86)\Steam\steamapps\workshop\contentL0150"
+  -p:WorkshopDir="C:\Program Files (x86)\Steam\steamapps\workshop\content\1140150"
 
 # 可选：构建联机兼容桥接
 dotnet build Integration/MP/KagerouMpCompat.csproj -c Release `
   -p:GameDir="C:\Program Files (x86)\Steam\steamapps\common\LBoL" `
-  -p:WorkshopDir="C:\Program Files (x86)\Steam\steamapps\workshop\contentL0150"
+  -p:WorkshopDir="C:\Program Files (x86)\Steam\steamapps\workshop\content\1140150"
 ```
 
 ### 卡表与五语预检 / Preflight Checks
