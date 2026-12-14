@@ -1,10 +1,11 @@
-line:kg.wriggle.intro: 月色洒在竹林边的小溪上，成群金绿色的萤火虫正绕着芦苇丛起舞。
-line:kg.wriggle.meet: 一道绿影从萤火中间蹦了出来——是莉格露！她托起一捧流光朝影狼招手：「哟，影狼！今晚的虫群精神好得很呢！」
-line:kg.wriggle.opt.invite: '【一起耍起！】招呼莉格露和萤火虫一块儿夜游，获得同伴牌：|莉格露·奈特巴格|'
-line:kg.wriggle.opt.rest: '【借萤火歇脚】在溪边借着萤光歇口气，回复 15 点生命，获得 15 点<sprite="Point" name="Power">'
-line:kg.wriggle.invite.ask: '「这么热闹的萤火阵，光你一个虫王独享多可惜呀——走，跟咱一块儿夜里耍起去！」'
-line:kg.wriggle.invite.reply: '「嘿嘿，那敢情好！前面探路和传信就包在我和虫子们身上啦，保证不迷路！」'
-line:kg.wriggle.invite.cheer: '「太可靠啦！有萤火引路，今晚的月色肯定更顺脚！」'
-line:kg.wriggle.invite.done: '获得了同伴牌「|莉格露·奈特巴格|」。'
-line:kg.wriggle.rest.reply: '「好嘞，我让萤火虫给你照亮溪边，顺便替你把蚊子全赶走，放心歇会儿吧！」'
-line:kg.wriggle.rest.done: '回复了 15 点生命，获得了 15 点<sprite="Point" name="Power">。'
+line:kg.wriggle.intro: 弹幕擦着狼耳掠过。影狼跃过溪石，前方岔路忽然亮起两列萤火。
+line:kg.wriggle.meet: '|{0}|  「影狼，低头！……呼，赶上了。听说你要夺回蓬莱玉枝？前面那队妖精刚换了岗！」'
+line:kg.wriggle.opt.invite: '【一起突围】获得|{0}|'
+line:kg.wriggle.opt.rest: '【请她放哨】回复15生命，获得15<sprite="Point" name="Power">'
+line:kg.wriggle.invite.ask: 「莉格露，来帮咱一把！你去瞧瞧哪边有空隙，让萤火虫回来报个信。咱俩一起冲！」
+line:kg.wriggle.invite.reply: '|{0}|  「早就派出去啦！看，右边闪了两下。等我把弹幕引开，你就沿着亮光跑！」'
+line:kg.wriggle.aside: '|{0}|  「赤蛮奇，借颗脑袋到竹梢上接应！……一颗就够啦，萤火虫都数乱了！」'
+line:kg.wriggle.invite.cheer: 「看见啦！三、二……喂，等等咱！说好一起冲的呀！」
+line:kg.wriggle.invite.done: 萤火穿过弹幕，|{0}| 加入了队伍。
+line:kg.wriggle.rest.reply: '|{0}|  「躲到石头后面，先喘口气。我替你盯着！萤火一灭就出发，到时候她们正好背对着你。」'
+line:kg.wriggle.rest.done: 萤火熄灭，影狼贴着溪岸疾奔而去。回复了 15 点生命，获得了 15 点<sprite="Point" name="Power">。

@@ -103,11 +103,21 @@ namespace KagerouPrototype {
   void Refresh(){
    nextRefresh=Time.unscaledTime+.1f;if(owner?.Rules==null)return;
    var rows=MoonWheelLive062.Rows(owner);
+   var rules=owner.Rules;
+   var route=owner.Ability("R24")>0?rules.ForecastChainedShift(1,owner.ManualMoonBonus,owner.MoonChaseDistance)
+    :new[]{rules.ForecastShift(1,owner.ManualMoonBonus)};
+   int first=route[0].Known&&route[0].Valid?route[0].Phase:-1;
+   int chase=route.Length>1&&route[1].Known&&route[1].Valid?route[1].Phase:-1;
    for(int i=0;i<8;i++){
     if(labels[i].text!=rows[i].Text)labels[i].text=rows[i].Text;
-    markers[i].color=i==owner.Rules.Phase?new Color(.33f,.27f,.12f,.98f):new Color(.09f,.13f,.18f,.82f);
+    markers[i].color=i==rules.Phase?new Color(.33f,.27f,.12f,.98f)
+     :i==first?new Color(.06f,.32f,.32f,.98f):i==chase?new Color(.30f,.15f,.36f,.98f):new Color(.09f,.13f,.18f,.82f);
    }
-   caption.text="<line-height=44>"+Wolf055Text.Pick("主动入相\n基础奖励预览\n<size=32>连线两端为相对月相</size>","主動入相\n基礎獎勵預覽\n<size=32>連線兩端為相對月相</size>","Entry preview\n<size=30>Basic rewards\nFP = Firepower\nLines = opposites</size>","入相プレビュー\n<size=32>基本報酬\n線の両端が対の月相</size>","월상 진입 미리보기\n<size=32>기본 보상\n선으로 이어진 반대 월상</size>")+"</line-height>";
+   string next=first<0?"?":KgVisibleState.PhaseNames[first];
+   string path="<color=#80FFED>"+next+"</color>"+(chase<0?"":"\n<color=#EDB5FF>→ "+KgVisibleState.PhaseNames[chase]+"</color>");
+   string title=Wolf055Text.Pick("转月1","轉月1","Moonshift 1","転月1","월상 전환 1");
+   string key=Wolf055Text.Pick("基础奖励 · 连线为对相","基礎獎勵 · 連線為對相","Base rewards · FP = Firepower\nLines = opposites","基本報酬・線の両端は対","기본 보상 · 선은 반대 월상");
+   caption.text="<line-height=40><size=36>"+title+"\n"+path+"</size>\n<size=29>"+key+"</size></line-height>";
   }
  }
 

@@ -173,11 +173,11 @@ namespace KagerouPrototype
                     string zhNote = loss > 0 ? $"（{loss}）" : "";
                     string enNote = loss > 0 ? $" ({loss})" : "";
                     text=Wolf055Text.Pick(
-                        $"【借槌力】失去 67%{zhNote} 最大生命值，获得展品「万宝槌的余力」",
-                        $"【借槌力】失去 67%{zhNote} 最大生命值，獲得展品「萬寶槌的餘力」",
-                        $"[Borrow its power] Lose 67%{enNote} maximum life and gain Mallet's Echo.",
-                        $"【小槌の力を借りる】最大ライフの 67%{zhNote} を失い、展示品「小槌の余力」を得る。",
-                        $"[요술망치의 힘을 빌린다] 최대 체력의 67%{zhNote}를 잃고 전시품 ‘요술망치의 여력’을 얻습니다.");
+                        $"【借槌力】失去67%{zhNote}生命上限，获得「万宝槌的余力」",
+                        $"【借槌力】失去67%{zhNote}生命上限，獲得「萬寶槌的餘力」",
+                        $"[Borrow] Lose 67%{enNote} max life. Gain Mallet's Echo.",
+                        $"【小槌を借りる】最大ライフを67%{zhNote}失い「小槌の余力」を得る",
+                        $"[힘 빌리기] 최대 체력 67%{zhNote} 상실, ‘요술망치의 여력’ 획득");
                     break;
                 }
                 case "recognize": text=Wolf055Text.Pick("「再捶我一下。」","「再捶我一下。」","“Hit me with it again.”","「もう一回、叩いてちょうだい。」","“한 번 더 두드려 줘.”");break;

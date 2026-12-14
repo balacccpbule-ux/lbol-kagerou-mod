@@ -6,7 +6,7 @@ namespace KagerouPrototype
     {
         public static readonly Dictionary<string,string> Images = new Dictionary<string,string> {
             {"KgGrassrootsNetwork","scene-grassroots-bridge"},
-            {"KgWriggleNight","scene-wriggle-fireflies"}
+            {"KgWriggleNight","scene-wriggle-guide"}
         };
     }
 }

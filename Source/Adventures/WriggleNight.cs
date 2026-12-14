@@ -18,6 +18,7 @@ using LBoLEntitySideloader.Attributes;
 using LBoLEntitySideloader.Entities;
 using LBoLEntitySideloader.Resource;
 using Yarn;
+using static KagerouPrototype.AdventureScript;
 using Op = Yarn.Instruction.Types.OpCode;
 
 namespace KagerouPrototype
@@ -67,6 +68,7 @@ namespace KagerouPrototype
 
     internal static class WriggleScript
     {
+        internal const string Partner = nameof(KgU27);
         internal const string FilePrefix = "WriggleDialog";
         internal const string EventName = "Adventure/" + nameof(KgWriggleNight);
         private const string LinePrefix = "line:kg.wriggle.";
@@ -91,43 +93,31 @@ namespace KagerouPrototype
             Add(main, Op.ShowOptions);
             Add(main, Op.Jump);
 
-            main.Labels.Add("opt_invite", main.Instructions.Count);
-            Add(main, Op.Pop);
-            Add(main, Op.PushString, new Operand("InviteEntry"));
-            Add(main, Op.RunNode);
-
-            main.Labels.Add("opt_rest", main.Instructions.Count);
-            Add(main, Op.Pop);
-            Add(main, Op.PushString, new Operand("RestEntry"));
-            Add(main, Op.RunNode);
+            BranchTo(main, "opt_invite", "InviteEntry");
+            BranchTo(main, "opt_rest", "RestEntry");
 
             var inviteEntry = New("InviteEntry");
             Command(inviteEntry, "lPlayerName");
             Line(inviteEntry, "invite.ask");
-            Command(inviteEntry, "lEnemyName Wriggle");
             Line(inviteEntry, "invite.reply");
+            CompanionAside(inviteEntry, null, LinePrefix, Partner);
             Command(inviteEntry, "lPlayerName");
             Line(inviteEntry, "invite.cheer");
-            Command(inviteEntry, "saveAndJump InviteReward");
-            Add(inviteEntry, Op.Stop);
+            Checkpoint(inviteEntry, "InviteReward");
 
             var inviteReward = New("InviteReward");
             Command(inviteReward, "kgWriggleInvite");
             Line(inviteReward, "invite.done");
-            Command(inviteReward, "saveAndJump Done");
-            Add(inviteReward, Op.Stop);
+            Checkpoint(inviteReward, "Done");
 
             var restEntry = New("RestEntry");
-            Command(restEntry, "lEnemyName Wriggle");
             Line(restEntry, "rest.reply");
-            Command(restEntry, "saveAndJump RestReward");
-            Add(restEntry, Op.Stop);
+            Checkpoint(restEntry, "RestReward");
 
             var restReward = New("RestReward");
             Command(restReward, "kgWriggleRest");
             Line(restReward, "rest.done");
-            Command(restReward, "saveAndJump Done");
-            Add(restReward, Op.Stop);
+            Checkpoint(restReward, "Done");
 
             var done = New("Done");
             Add(done, Op.Stop);
@@ -135,14 +125,20 @@ namespace KagerouPrototype
             return program.ToByteArray();
         }
 
-        private static void Add(Node node, Op op, params Operand[] operands)
+        private static void Line(Node node, string key) => RunLine(node, LinePrefix + key);
+    }
+
+    [HarmonyPatch(typeof(DialogRunner), "LocalizeLine")]
+    internal static class WriggleRewardName
+    {
+        static bool Prefix(string ____name, string lineId, IDictionary<string, string> ____stringTable, ref string __result)
         {
-            var instruction = new Instruction { Opcode = op };
-            instruction.Operands.Add(operands);
-            node.Instructions.Add(instruction);
+            if (____name != WriggleScript.EventName ||
+                !lineId.StartsWith("line:kg.wriggle.", StringComparison.Ordinal) ||
+                !____stringTable.TryGetValue(lineId, out var format) || !format.Contains("{0}")) return true;
+            __result = StringDecorator.Decorate(string.Format(format, LBoL.Core.Library.CreateCard(nameof(KgU56)).Name));
+            return false;
         }
-        private static void Command(Node node, string text) => Add(node, Op.RunCommand, new Operand(text), new Operand(0f));
-        private static void Line(Node node, string key) => Add(node, Op.RunLine, new Operand(LinePrefix + key), new Operand(0f));
     }
 
     [HarmonyPatch(typeof(DialogRunner), nameof(DialogRunner.ReloadLocalizationAsync))]
@@ -164,12 +160,13 @@ namespace KagerouPrototype
     }
 
     [HarmonyPatch(typeof(GameRunController), nameof(GameRunController.Save))]
-    internal static class WriggleCheckpoint
+    internal static class InvitationCheckpoint
     {
         static void Postfix(GameRunController __instance, GameRunSaveData __result)
         {
             if (!(__instance.Player is KgImaizumiKagerou) || !ReferenceEquals(__result.ExtraFlags, __instance.ExtraFlags)) return;
-            if ((__instance.CurrentStation as AdventureStation)?.Adventure is KgWriggleNight)
+            var adventure = (__instance.CurrentStation as AdventureStation)?.Adventure;
+            if (adventure is KgWriggleNight || adventure?.Id == "MystiaBbq")
                 __result.ExtraFlags = new HashSet<string>(__instance.ExtraFlags);
         }
     }

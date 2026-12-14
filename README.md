@@ -3,7 +3,7 @@
 [Touhou: Lost Branch of Legend (东方光耀夜)](https://store.steampowered.com/app/1140150/) 可玩角色模组——添加来自《东方辉针城》的竹林狼女 **今泉影狼（Imaizumi Kagerou）**。
 
 - **Steam 创意工坊 / Steam Workshop**: [https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255](https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255)
-- **当前版本 / Current Version**: `0.4.91`
+- **当前版本 / Current Version**: `0.4.92`
 - **适配环境 / Target Game**: LBoL `1.8.1` + Entity Sideloader `1.2.1`（可选兼容 `LBOLMP` 联机）
 - **支持语言 / Languages**: 简体中文 (`zh-Hans`) · 繁體中文 (`zh-Hant`) · English (`en`) · 日本語 (`ja`) · 한국어 (`ko`)
 
@@ -16,6 +16,7 @@
   - **Type B（月相机 · 蓝红）**：以**八相轮转**与**转月／光影变换**为核心，搭配实时月相轮盘预告、灵光附魔与高阶月相成长。
 - **草根妖怪同伴与专属事件 / Grassroots Companions & Encounters**
   - 收录《赤蛮奇》《若鹭姬》《风见幽香》及五位草根同伴（米斯蒂娅、多多良小伞、露米娅、梅蒂欣、莉格露），其中 6 张无专属机制依赖的纯原生同伴已加入跨角色兼容池。
+  - 在深夜烧烤付清任一餐点后，有 50% 的机会遇到米斯蒂娅与响子的演出。可应邀合唱获得米斯蒂娅同伴牌，或保留用餐收益继续赶路。
   - 包含专属冒险事件《草根妖怪网络》《萤火夜行》，以及香霖堂、竹林劝架、因幡帝、小伞、针妙丸、深夜烧烤、夜间疾驰、奇异花园与鬼人正邪战前对白等原版事件扩展。
 - **第一幕影狼首领 / Act 1 Boss Kagerou**
   - 其他角色游玩时可在第一幕首领候选中遭遇两阶段（人形／满月狼化）首领影狼，配有专属地图图标、符卡切入动画与 BGM。

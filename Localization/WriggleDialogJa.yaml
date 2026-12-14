@@ -1,10 +1,11 @@
-line:kg.wriggle.intro: 竹林わきの小川に月明かりが降り注ぎ、金緑色の蛍たちが葦原の上を舞っている。
-line:kg.wriggle.meet: 蛍の光の中からひょいと飛び出したのはリグルだった！両手に蛍を掲げて影狼に手を振る。「やあ、影狼！今夜は虫たちも絶好調だよ！」
-line:kg.wriggle.opt.invite: '【一緒に盛り上がろう！】リグルと蛍たちを夜遊びに誘い、「|リグル・ナイトバグ|」を得る'
-line:kg.wriggle.opt.rest: '【蛍の明かりで一休み】川辺でひと息つき、ライフを15回復し、<sprite="Point" name="Power">を15得る'
-line:kg.wriggle.invite.ask: '「こんなに賑やかな蛍の灯り、独り占めはもったいないでしょ——ほら、一緒に夜の遊びに行こうよ！」'
-line:kg.wriggle.invite.reply: '「へへっ、望むところだよ！道案内も伝令もボクと虫たちに任せてよ、絶対に迷わせないから！」'
-line:kg.wriggle.invite.cheer: '「頼もしいわね！蛍が先導してくれるなら、今夜の夜歩きもばっちりよ！」'
-line:kg.wriggle.invite.done: '仲間カード「|リグル・ナイトバグ|」を得た。'
-line:kg.wriggle.rest.reply: '「オッケー、蛍に川辺を照らさせて蚊も追い払っておくね。ゆっくり休んでいきなよ！」'
-line:kg.wriggle.rest.done: 'ライフを15回復し、<sprite="Point" name="Power">を15得た。'
+line:kg.wriggle.intro: 弾幕が狼の耳をかすめた。影狼が飛び石を渡ると、分かれ道に二列の蛍が灯る。
+line:kg.wriggle.meet: '|{0}|  「影狼、伏せて！　……ふう、間に合った。蓬莱の玉の枝を取り返すんだって？　この先の妖精、今見張りが替わったよ！」'
+line:kg.wriggle.opt.invite: '【一緒に突破】|{0}|を得る'
+line:kg.wriggle.opt.rest: '【見張りを頼む】ライフを15回復し、15<sprite="Point" name="Power">を得る'
+line:kg.wriggle.invite.ask: 「リグル、手を貸して！　隙を見つけたら蛍で知らせて。二人で一気に駆け抜けましょ！」
+line:kg.wriggle.invite.reply: '|{0}|  「もう飛ばしたよ！　ほら、右で二回光った。私が弾幕を引きつけるから、光を追って！」'
+line:kg.wriggle.aside: '|{0}|  「赤蛮奇、竹の上に頭を出して誘導して！　……一つでいいってば、蛍が数え間違えちゃう！」'
+line:kg.wriggle.invite.cheer: 「見えた！　三、二……ちょっと待ってよ！　一緒にって言ったでしょ！」
+line:kg.wriggle.invite.done: 蛍が弾幕を縫って飛ぶ。|{0}|が仲間になった。
+line:kg.wriggle.rest.reply: '|{0}|  「岩陰で息を整えて。私が見張るよ！　蛍の光が消えたら出発ね。ちょうどみんな後ろを向くから。」'
+line:kg.wriggle.rest.done: 光が消え、影狼は岸辺を駆け抜けた。ライフを15回復し、15<sprite="Point" name="Power">を得た。

@@ -1,10 +1,11 @@
-line:kg.wriggle.intro: Moonlight shimmers over the stream beside the bamboo grove as swarms of golden-green fireflies dance above the reeds.
-line:kg.wriggle.meet: A lively green silhouette hops out from the glowing swarm—it is Wriggle! Cupping a cluster of fireflies, she waves at Kagerou. "Hey, Kagerou! The bugs are super lively tonight!"
-line:kg.wriggle.opt.invite: '[Let''s Hang Out!] Invite Wriggle and her fireflies along for a night stroll and gain |Wriggle Nightbug|'
-line:kg.wriggle.opt.rest: '[Rest by the Fireflies] Catch your breath by the glowing stream. Heal 15 life and gain 15 <sprite="Point" name="Power">'
-line:kg.wriggle.invite.ask: '"A firefly show this bright is too good to keep to yourself—come hang out with me tonight!"'
-line:kg.wriggle.invite.reply: '"Heheh, count me in! Leave scouting and message deliveries to me and my bugs—we''ll light up the whole trail!"'
-line:kg.wriggle.invite.cheer: '"Now that''s dependable! With fireflies leading the way, tonight''s stroll is going to be a breeze!"'
-line:kg.wriggle.invite.done: 'Gained companion card |Wriggle Nightbug|.'
-line:kg.wriggle.rest.reply: '"Sure thing! I''ll have the fireflies light up the bank and keep the mosquitoes away—take it easy!"'
-line:kg.wriggle.rest.done: 'Healed 15 life and gained 15 <sprite="Point" name="Power">.'
+line:kg.wriggle.intro: A volley grazes Kagerou's ears. As she bounds across the stream, fireflies light up the fork ahead.
+line:kg.wriggle.meet: '|{0}|  “Duck, Kagerou! …Whew, just in time. Going after the Jeweled Branch of Hourai? The fairies up ahead just changed shifts!”'
+line:kg.wriggle.opt.invite: '[Team up] Gain |{0}|.'
+line:kg.wriggle.opt.rest: '[Stand watch] Heal 15 life. Gain 15 <sprite="Point" name="Power">.'
+line:kg.wriggle.invite.ask: “Give me a hand, Wriggle! Scout for an opening and send a firefly back. Then we charge together!”
+line:kg.wriggle.invite.reply: '|{0}|  “Already sent them! Two flashes on the right. I''ll draw their fire. Follow the lights!”'
+line:kg.wriggle.aside: '|{0}|  “Sekibanki, send a head above the bamboo to guide us! …Just one! You''re confusing the fireflies!”'
+line:kg.wriggle.invite.cheer: “Got it! Three, two… Hey, wait! We said together!”
+line:kg.wriggle.invite.done: The lights dart through the barrage. |{0}| joins the party.
+line:kg.wriggle.rest.reply: '|{0}|  “Catch your breath behind that rock. I''ll keep watch! Move when the lights go out. They''ll have their backs to you.”'
+line:kg.wriggle.rest.done: The lights go out. Kagerou sprints along the bank. Heal 15 life and gain 15 <sprite="Point" name="Power">.

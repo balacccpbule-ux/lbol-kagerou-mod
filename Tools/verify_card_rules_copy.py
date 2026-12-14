@@ -5,6 +5,45 @@ import yaml
 ROOT=Path(__file__).resolve().parents[1]
 LANGS=('ZhHans','ZhHant','En','Ja','Ko')
 
+def encounter_issues(directory):
+    """Validate script keys and format arguments independently of any one translation."""
+    schema={'EncounterDialog':{},'WriggleDialog':{}}
+    for event,keys in [('rinnosuke','notice option leave ask explain pick bye'),
+                       ('kogasa','option yelp delight blush boast helpless walk'),
+                       ('invite.mystia','opening verse echo hum invite option decline hurry farewell goodbye '
+                        'ask reply whisper cheer applause join sendoff aside.solo aside.lights aside.duet '
+                        'aside.wriggle aside.rumia aside.sekibanki aside.wakasa aside.kogasa aside.medicine aside.yuuka'),
+                       ('invite.rumia','option ask reply aside cheer'),
+                       ('invite.medicine','option ask reply aside cheer')]:
+        for key in keys.split():
+            count=(4 if event=='rinnosuke' else 1) if key=='option' else 0
+            schema['EncounterDialog'][f'line:kg.{event}.{key}']=count
+    for key in 'intro meet opt.invite opt.rest invite.ask invite.reply aside invite.cheer invite.done rest.reply rest.done'.split():
+        schema['WriggleDialog']['line:kg.wriggle.'+key]=int(key in ('meet','opt.invite','invite.reply','aside','invite.done','rest.reply'))
+    errors=[]
+    for table,rules in schema.items():
+        for lang in LANGS:
+            path=directory/f'{table}{lang}.yaml'
+            if not path.is_file():
+                errors.append(f'{path.name}: missing event file')
+                continue
+            raw=path.read_text('utf-8-sig')
+            data=yaml.safe_load(raw)
+            if not isinstance(data,dict) or data.keys()!=rules.keys() or len(yaml.compose(raw).value)!=len(rules):
+                errors.append(f'{path.name}: invalid, duplicate or missing script keys')
+                continue
+            for key,count in rules.items():
+                text=data[key]
+                if not isinstance(text,str) or not text.strip() or '<Error' in text:
+                    errors.append(f'{path.name}:{key}: empty or invalid text')
+                    continue
+                if sorted(re.findall(r'\{(\d+)\}',text))!=list(map(str,range(count))) or re.search(r'[{}]',re.sub(r'\{\d+\}','',text)):
+                    errors.append(f'{path.name}:{key}: expected parameters 0..{count-1}')
+                sprite='Gold' if key.endswith('rinnosuke.option') else 'Power' if key.endswith(('.opt.rest','.rest.done')) else None
+                if sprite and f'<sprite="Point" name="{sprite}">' not in text:
+                    errors.append(f'{path.name}:{key}: missing {sprite} sprite')
+    return errors
+
 def adventure_issues(directory):
     errors=[]
     tables={}
@@ -104,6 +143,9 @@ def issues(root):
             if keys!=baseline:errors.append(f'{table}{language}: missing={sorted(baseline-keys)}, extra={sorted(keys-baseline)}')
     if 'KgU46' in yaml.safe_load((root/'Localization/CardsZhHans.yaml').read_text('utf-8-sig')):
         errors.extend(adventure_issues(root/'Localization'))
+        # Retain the ability to verify historical binaries that predate the table.
+        if (root/'Source/Adventures/AdventureScript.cs').exists() or any((root/'Localization').glob('EncounterDialog*.yaml')) or tuple(map(int,version.split('.')))>(0,4,91):
+            errors.extend(encounter_issues(root/'Localization'))
     return errors
 
 def main():

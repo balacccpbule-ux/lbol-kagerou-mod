@@ -1,10 +1,11 @@
-line:kg.wriggle.intro: 月色灑在竹林邊的小溪上，成群金綠色的螢火蟲正繞著蘆葦叢起舞。
-line:kg.wriggle.meet: 一道綠影從螢火中間蹦了出來——是莉格露！她托起一捧流光朝影狼招手：「喲，影狼！今晚的蟲群精神好得很呢！」
-line:kg.wriggle.opt.invite: '【一起耍起！】招呼莉格露和螢火蟲一塊兒夜遊，獲得同伴牌：|莉格露·奈特巴格|'
-line:kg.wriggle.opt.rest: '【借螢火歇腳】在溪邊借著螢光歇口氣，回復 15 點生命，獲得 15 點<sprite="Point" name="Power">'
-line:kg.wriggle.invite.ask: '「這麼熱鬧的螢火陣，光你一個蟲王獨享多可惜呀——走，跟咱一塊兒夜裡耍起去！」'
-line:kg.wriggle.invite.reply: '「嘿嘿，那敢情好！前面探路和傳信就包在我和蟲子們身上啦，保證不迷路！」'
-line:kg.wriggle.invite.cheer: '「太可靠啦！有螢火引路，今晚的月色肯定更順腳！」'
-line:kg.wriggle.invite.done: '獲得了同伴牌「|莉格露·奈特巴格|」。'
-line:kg.wriggle.rest.reply: '「好嘞，我讓螢火蟲給你照亮溪邊，順便替你把蚊子全趕走，放心歇會兒吧！」'
-line:kg.wriggle.rest.done: '回復了 15 點生命，獲得了 15 點<sprite="Point" name="Power">。'
+line:kg.wriggle.intro: 彈幕擦著狼耳掠過。影狼躍過溪石，前方岔路忽然亮起兩列螢火。
+line:kg.wriggle.meet: '|{0}|  「影狼，低頭！……呼，趕上了。聽說妳要奪回蓬萊玉枝？前面那隊妖精剛換了崗！」'
+line:kg.wriggle.opt.invite: '【一起突圍】獲得|{0}|'
+line:kg.wriggle.opt.rest: '【請她放哨】回復15生命，獲得15<sprite="Point" name="Power">'
+line:kg.wriggle.invite.ask: 「莉格露，來幫咱一把！妳去瞧瞧哪邊有空隙，讓螢火蟲回來報個信。咱倆一起衝！」
+line:kg.wriggle.invite.reply: '|{0}|  「早就派出去啦！看，右邊閃了兩下。等我把彈幕引開，妳就沿著亮光跑！」'
+line:kg.wriggle.aside: '|{0}|  「赤蠻奇，借顆腦袋到竹梢上接應！……一顆就夠啦，螢火蟲都數亂了！」'
+line:kg.wriggle.invite.cheer: 「看見啦！三、二……喂，等等咱！說好一起衝的呀！」
+line:kg.wriggle.invite.done: 螢火穿過彈幕，|{0}| 加入了隊伍。
+line:kg.wriggle.rest.reply: '|{0}|  「躲到石頭後面，先喘口氣。我替妳盯著！螢火一滅就出發，到時候她們正好背對著妳。」'
+line:kg.wriggle.rest.done: 螢火熄滅，影狼貼著溪岸疾奔而去。回復了 15 點生命，獲得了 15 點<sprite="Point" name="Power">。

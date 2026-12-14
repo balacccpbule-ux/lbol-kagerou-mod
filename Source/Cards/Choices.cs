@@ -23,7 +23,6 @@ namespace KagerouPrototype {
   private int previewBarrierPercent;
   private int previewChasePower;
   private int previewChaseSteps=1;
-  private int? firstTargetPhase;
   private bool previewRefund=true;
   private string previewForecast,previewMoonDetail;
   private string adjacentLabel;
@@ -65,18 +64,17 @@ namespace KagerouPrototype {
    // Copy the captured choice, not a fresh forecast of mutable current battle state.
    other.previewOwner=previewOwner;other.previewRules=previewRules;other.previewManualBonus=previewManualBonus;
    other.previewMaxHp=previewMaxHp;other.previewRefund=previewRefund;other.previewBarrierPercent=previewBarrierPercent;
-   other.previewChasePower=previewChasePower;other.previewChaseSteps=previewChaseSteps;other.firstTargetPhase=firstTargetPhase;
+   other.previewChasePower=previewChasePower;other.previewChaseSteps=previewChaseSteps;
    other.previewForecast=previewForecast;other.previewMoonDetail=previewMoonDetail;
    other.previewSpirit=previewSpirit;other.previewSpendDamage=previewSpendDamage;
    other.adjacentLabel=adjacentLabel;other.StayGraze=StayGraze;other.growthAllowed=growthAllowed;other.growthRotation=growthRotation;other.growthLevel=growthLevel;
    other.TargetPhase=TargetPhase;other.TargetLevel=TargetLevel;other.TargetWolfLevel=TargetWolfLevel;
   }
   public BattleRules PreviewRules {get=>previewRules;set{
-   previewRules=value;TargetPhase=Choice<8?(int?)Choice:null;firstTargetPhase=null;TargetLevel=1;previewForecast=null;previewMoonDetail=null;
+   previewRules=value;TargetPhase=Choice<8?(int?)Choice:null;TargetLevel=1;previewForecast=null;previewMoonDetail=null;
    if(Choice>=8&&Choice<=10&&value!=null){
     var chain=previewChasePower>0?value.ForecastChainedShift(Choice-7,previewManualBonus,previewChaseSteps):new[]{value.ForecastShift(Choice-7,previewManualBonus)};
     var entry=chain[chain.Length-1];
-    if(previewChasePower>0)firstTargetPhase=chain[0].Known?(int?)chain[0].Phase:null;
     previewForecast=KgVisibleState.ChoiceMoonForecast(value,chain,previewMaxHp,Choice-7,previewBarrierPercent,previewChasePower,previewOwner);
     if(value.HasMoon){TargetPhase=entry.Phase;TargetLevel=entry.Levels.Level;previewMoonDetail=KgVisibleState.MoonLevelText(entry.Levels,entry.RotationRemaining,true);}
    }else if(TargetPhase.HasValue)TargetLevel=value?.LevelDetails(TargetPhase.Value).Level??1;
@@ -84,9 +82,12 @@ namespace KagerouPrototype {
   }}
   public override string Name=>Choice>=8&&Choice<=10&&TargetPhase.HasValue?KgVisibleState.PhaseNames[TargetPhase.Value]:base.Name;
   public string MoonRoute {get {
-   string target=TargetPhase.HasValue?KgLocale.Format($"抵达|{KgVisibleState.PhaseNames[TargetPhase.Value]}|",$"Enter |{KgVisibleState.PhaseNames[TargetPhase.Value]}|"):KgLocale.Text("首相随机","Random initial phase")+(Choice>8?KgLocale.Format($"，再前进{Choice-8}相",$", then advance {Choice-8} more"):"");
-   if(previewChasePower>0)target=(firstTargetPhase.HasValue?KgLocale.Format($"先进入|{KgVisibleState.PhaseNames[firstTargetPhase.Value]}|，追月{previewChaseSteps}后",$"Enter |{KgVisibleState.PhaseNames[firstTargetPhase.Value]}|, then chase {previewChaseSteps} to "):KgLocale.Format($"追加追月{previewChaseSteps}；",$"Additional chase {previewChaseSteps}; "))+target;
-   return StringDecorator.Decorate(KgLocale.Format($"|转月|{Choice-7}\n",$"|Moonshift| {Choice-7}\n")+target+(Choice==8&&previewRefund?KgLocale.Text("\n返还1点蓝色法力","\nRefund 1 blue mana"):""));
+   int distance=Choice-7;
+   string header=Wolf055Text.Pick($"转月{distance}",$"轉月{distance}",$"Moonshift {distance}",$"転月{distance}",$"월상 전환 {distance}");
+   if(previewChasePower>0)header+=" → "+Wolf055Text.Pick($"追月{previewChaseSteps}",$"追月{previewChaseSteps}",$"Chase {previewChaseSteps}",$"追月{previewChaseSteps}",$"추월 {previewChaseSteps}");
+   string result=previewForecast?.Replace("\n\n","\n")??Wolf055Text.Pick("首相随机，奖励待定","首相隨機，獎勵待定","Random first phase, rewards unknown","初期月相はランダム。報酬は未定","첫 월상은 무작위, 보상 미정");
+   string refund=Choice==8&&previewRefund?"\n"+Wolf055Text.Pick("返还1点蓝色法力","返還1點藍色法力","Refund 1 blue mana","青マナ1点を返す","청색 마나 1 반환"):"";
+   return header+"\n"+result+refund;
   }}
   internal IEnumerable<IDisplayWord> TargetWords(){
    int? target=TargetPhase??(Choice<8?(int?)Choice:null);

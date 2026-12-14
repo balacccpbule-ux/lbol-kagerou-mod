@@ -108,7 +108,17 @@ namespace KagerouMpCompat {
   static string Epoch()=>MpBattleSync.InBattle?MpBattleSync.BattleSeed.ToString(CultureInfo.InvariantCulture):"";
   static bool Present(int id)=>id!=MpApi.LocalPlayerId&&MpSession.Get(id) is MpPlayer peer&&peer.State!=MpPlayerState.Disconnected;
   static bool Compatible(int id)=>Present(id)&&Peers.TryGetValue(id,out var hello)&&hello.Protocol==WireProtocol.Current&&hello.Version==Plugin.Version;
-  static bool AllCompatible(){var others=MpApi.Players.Where(p=>!p.IsLocal).ToArray();return others.Length>0&&others.All(p=>Compatible(p.Id));}
+  static bool AllCompatible(){
+   // Keep MpApiPlayer inside this method. LINQ lambdas emit cached delegate
+   // fields that break single-player mods which enumerate loaded types.
+   bool hasRemote=false;
+   foreach(var player in MpApi.Players){
+    if(player.IsLocal)continue;
+    if(!Compatible(player.Id))return false;
+    hasRemote=true;
+   }
+   return hasRemote;
+  }
   void EnterEpoch(string current){
    if(epoch==current)return;
    epoch=current;Views.Clear();HitSequences.Clear();RefreshMirrors(null,null);lastViewJson=null;

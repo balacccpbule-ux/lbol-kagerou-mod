@@ -1,10 +1,11 @@
-line:kg.wriggle.intro: 대나무 숲 옆 시냇가에 달빛이 쏟아지고, 금빛과 초록빛이 섞인 반딧불이 떼가 갈대밭 위에서 춤을 추고 있습니다.
-line:kg.wriggle.meet: 반딧불이 무리 사이로 폴짝 튀어나온 건 리글이었습니다! 두 손에 빛나는 반딧불이를 모아 들고 카게로에게 손을 흔듭니다. "어이, 카게로! 오늘 밤 벌레들 기운이 아주 넘쳐!"
-line:kg.wriggle.opt.invite: '[같이 신나게 놀자!] 리글과 반딧불이들을 밤놀이에 초대하고 ‘|리글 나이트버그|’를 얻습니다'
-line:kg.wriggle.opt.rest: '[반딧불이 곁에서 휴식] 시냇가에서 잠시 숨을 돌리며 체력을 15 회복하고 <sprite="Point" name="Power">를 15 얻습니다'
-line:kg.wriggle.invite.ask: '"이렇게 멋진 반딧불이 쇼를 혼자만 보기엔 아깝잖아— 자, 나랑 같이 밤놀이나 가자!"'
-line:kg.wriggle.invite.reply: '"헤헤, 좋지! 길 안내랑 전령은 나랑 벌레들한테 맡겨 둬, 절대 길 잃을 일 없을 거야!"'
-line:kg.wriggle.invite.cheer: '"든든하네! 반딧불이가 길을 밝혀 주면 오늘 밤 산책도 거뜬하겠어!"'
-line:kg.wriggle.invite.done: '동료 카드 ‘|리글 나이트버그|’를 얻었습니다.'
-line:kg.wriggle.rest.reply: '"알았어, 반딧불이로 물가를 환하게 비추고 모기도 싹 쫓아 줄게. 편히 쉬다 가!"'
-line:kg.wriggle.rest.done: '체력을 15 회복하고 <sprite="Point" name="Power">를 15 얻었습니다.'
+line:kg.wriggle.intro: 탄막이 늑대 귀를 스친다. 카게로가 징검다리를 건너자 갈림길에 반딧불이가 두 줄로 빛난다.
+line:kg.wriggle.meet: '|{0}|  “카게로, 숙여! ……휴, 늦지 않았다. 봉래의 옥가지를 되찾으러 간다며? 앞쪽 요정들이 방금 교대했어!”'
+line:kg.wriggle.opt.invite: '[함께 돌파] |{0}| 획득'
+line:kg.wriggle.opt.rest: '[망보기 부탁] 체력 15 회복, 15<sprite="Point" name="Power"> 획득'
+line:kg.wriggle.invite.ask: “리글, 좀 도와줘! 빈틈을 찾아서 반딧불이로 알려 줘. 같이 뚫고 가자!”
+line:kg.wriggle.invite.reply: '|{0}|  “벌써 보냈어! 봐, 오른쪽에서 두 번 반짝였지? 내가 탄막을 유인할 테니 빛을 따라 달려!”'
+line:kg.wriggle.aside: '|{0}|  “세키반키, 대나무 위에 머리 하나만 띄워 줘! ……하나면 돼! 반딧불이들이 헷갈리잖아!”'
+line:kg.wriggle.invite.cheer: “보여! 셋, 둘…… 야, 기다려! 같이 가기로 했잖아!”
+line:kg.wriggle.invite.done: 반딧불이가 탄막 사이를 누빈다. |{0}|가 동료가 되었다.
+line:kg.wriggle.rest.reply: '|{0}|  “바위 뒤에서 숨 좀 돌려. 내가 망볼게! 불빛이 꺼지면 출발해. 딱 그때 다들 등을 돌릴 거야.”'
+line:kg.wriggle.rest.done: 불빛이 꺼지자 카게로가 개울가를 따라 내달린다. 체력을 15 회복하고 <sprite="Point" name="Power">를 15 얻었다.

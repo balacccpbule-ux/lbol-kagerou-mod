@@ -1,0 +1,51 @@
+line:kg.rinnosuke.notice: “Oh, there are outside-world grooming tools on the corner shelf... Take a look before talking to the shopkeep?”
+line:kg.rinnosuke.option: '[Buy] Pay {0} <sprite="Point" name="Gold"> for |{1}|+ or |{2}|+. Heal {3} life.'
+line:kg.rinnosuke.leave: '[Go to the counter]'
+line:kg.rinnosuke.ask: “Shopkeep, that white roller on the shelf and the wooden brush beside it... are those really outside-world grooming tools?”
+line:kg.rinnosuke.explain: “Indeed. An anti-static bristle brush and a lint roller—quite fitting for a patron with thick fur that tends to tangle.”
+line:kg.rinnosuke.pick: “Hmm... if Kourindou vouches for it, I'll take one! Mind if I borrow a warm cup of tea while I'm here?”
+line:kg.rinnosuke.bye: “There. Neither contains silver, so you're quite safe. Now, do you have any old curios to sell?”
+line:kg.kogasa.option: '[Eek!] Gain {0}.'
+line:kg.kogasa.yelp: “Gah—!? Where did you pop out from?! My ears nearly shot right off my head...”
+line:kg.kogasa.delight: “Whoa! I actually startled a werewolf! Yay~! Take this little charm I forged myself as a souvenir!”
+line:kg.kogasa.blush: “Ahem, I was just playing along! ...Though this little charm actually feels pretty nice.”
+line:kg.kogasa.boast: “Hehe! Now you know how scary I really am!”
+line:kg.kogasa.helpless: “I really can't win with you...”
+line:kg.kogasa.walk: (The two of them walk onward arm in arm.)
+line:kg.invite.mystia.opening: Coins clink in the till. Mystia picks up the beat, tapping a bowl with a skewer. Kyouko Kasodani waves from the hill and Choujuu Gigaku strikes up a tune!
+line:kg.invite.mystia.verse: “One last skewer, piping hot! Who wants the last one, who wants the lot? ♪”
+line:kg.invite.mystia.echo: Kyouko sings back, “Who wants the lot? ♪”
+line:kg.invite.mystia.hum: “I'll take the lot! ♪ …Huh? But I'm stuffed!”
+line:kg.invite.mystia.invite: “Kagerou, your ears are keeping time! We need a low voice for the chorus. Come sing with us!”
+line:kg.invite.mystia.option: '[Sing along] Gain |{0}|.'
+line:kg.invite.mystia.decline: '[Maybe next time]'
+line:kg.invite.mystia.hurry: “One more verse and I'll order seconds! I've got to get the Jeweled Branch of Hourai back. Next time!”
+line:kg.invite.mystia.farewell: “Then this one's for you. Safe travels! ♪”
+line:kg.invite.mystia.goodbye: “Safe travels! ♪” Kyouko's echo follows Kagerou over the next two hills.
+line:kg.invite.mystia.ask: “Just one chorus! I have to get the Jeweled Branch of Hourai back, and those fairies are blocking the path again…”
+line:kg.invite.mystia.reply: “Hear that? They're clapping along! Kyouko, when Kagerou comes in, send her voice east!”
+line:kg.invite.mystia.whisper: “Then we'll slip out to the west,” Kagerou whispers. Kyouko covers her mouth. “I'd better not echo that part!”
+line:kg.invite.mystia.aside.solo: Mystia taps the bowl twice. On the third beat she points the skewer at Kagerou.
+line:kg.invite.mystia.aside.lights: Rumia plunges the stage into darkness. Wriggle's three fireflies light up one by one, right under Kagerou's nose.
+line:kg.invite.mystia.aside.duet: Wakasagihime hums from underwater. Three of Sekibanki's heads answer together. “Those three weren't me!” protests Kyouko.
+line:kg.invite.mystia.aside.wriggle: At Wriggle's cue, the fireflies blink in time with the skewer. Kagerou watches the brightest one. No coming in early this time!
+line:kg.invite.mystia.aside.rumia: Rumia puts out the lights. Kagerou pricks up her ears for the beat. “Is this how it goooes?” drifts out of the dark.
+line:kg.invite.mystia.aside.sekibanki: Sekibanki's heads pop out from behind the curtain one by one. “I only asked for ONE low voice!” cries Mystia.
+line:kg.invite.mystia.aside.wakasa: Wakasagihime pats the surface of the stream. Kagerou's ears twitch to the beat.
+line:kg.invite.mystia.aside.kogasa: Kogasa snaps her umbrella open. Kagerou squeals a high note. Kyouko copies it perfectly, gasp and all.
+line:kg.invite.mystia.aside.medicine: Medicine shakes two bells, then cups them in her hands. A beat of silence, just for Kagerou.
+line:kg.invite.mystia.aside.yuuka: The sunflowers by Yuuka turn to face the stage in unison. Kagerou whispers, “Do I have to sign autographs for that whole row?”
+line:kg.invite.mystia.cheer: “Awooooo! ♪”
+line:kg.invite.mystia.applause: The howl rolls over the eastern ridge. The fairies race after the echo, while the crowd at the stall chants, “Encore!”
+line:kg.invite.mystia.join: “You've woken up the whole crowd! Kyouko, mind the stall. I'll help Kagerou get that branch back. Encore when we return!”
+line:kg.invite.mystia.sendoff: “My turn to sing lead when you get back!” calls Kyouko. Laughing, the two slip into the bamboo along the western path.
+line:kg.invite.rumia.option: '[Take cover] Gain |{0}|.'
+line:kg.invite.rumia.ask: “Rumia, can you hide that stretch of road? I want to sneak right under their noses.”
+line:kg.invite.rumia.reply: “Is that sooo? I'm coming too. …Hold my hand, okay? That last tree was hard.”
+line:kg.invite.rumia.aside: “Kogasa, stick your umbrella out in front. Huh? Did that tree just say ‘ow’?”
+line:kg.invite.rumia.cheer: “I'll lead. My hand, Rumia. That's my tail!”
+line:kg.invite.medicine.option: '[Catch the wind] Gain |{0}|.'
+line:kg.invite.medicine.ask: “They're right behind us! Medicine, could you send them on a little detour?”
+line:kg.invite.medicine.reply: “Hear that, Su-san? Just a touch downwind. Kagerou, stay on my side, all right?”
+line:kg.invite.medicine.aside: “Wakasagihime's in the stream? Away from the water, Su-san. We'll block the other path.”
+line:kg.invite.medicine.cheer: “Achoo! …The wind turned! Quick, this way!”

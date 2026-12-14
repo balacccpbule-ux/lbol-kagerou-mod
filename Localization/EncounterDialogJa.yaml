@@ -1,0 +1,51 @@
+line:kg.rinnosuke.notice: 「あれ、棚の隅に外界のお手入れ道具が並んでる……店主さんに話しかける前にちょっと見てみる？」
+line:kg.rinnosuke.option: '【買う】{0}<sprite="Point" name="Gold">で|{1}|＋か|{2}|＋を1枚得て、ライフを{3}回復'
+line:kg.rinnosuke.leave: '【レジへ】'
+line:kg.rinnosuke.ask: 「店主さん、棚の隅にあるコロコロした白い筒と隣の木のブラシ……これって本当に外界のお手入れ道具？」
+line:kg.rinnosuke.explain: 「ああ。静電気を抑えるブラシと粘着ローラーだ。毛が豊かで絡まりやすい客には、ちょうどいいはずだよ。」
+line:kg.rinnosuke.pick: 「むむ……香霖堂のおすすめなら一つもらっていこうかな！ついでにお茶も一杯もらっていい？」
+line:kg.rinnosuke.bye: 「どうぞ。どちらも銀は使っていないから安心していい。ところで、何か売りたい道具はあるかい？」
+line:kg.kogasa.option: '【びっくり！】「{0}」を得る'
+line:kg.kogasa.yelp: 「うわっ——！？どこから出てきたのよ！耳がびっくりして逆立っちゃったじゃない……」
+line:kg.kogasa.delight: 「わあ！本当に驚いてくれたんだ！やったあ～、人狼さんまで驚かせられるなんて！お礼にこのお手製チャームをあげるね！」
+line:kg.kogasa.blush: 「こほんっ、練習に付き合ってあげただけなんだからね！……でもこのチャーム、意外と手触りがいいかも……」
+line:kg.kogasa.boast: 「へへっ、あたしの実力思い知ったでしょ！」
+line:kg.kogasa.helpless: 「まったく、しょうがないわね……」
+line:kg.kogasa.walk: （二人は腕を組んで歩いていった。）
+line:kg.invite.mystia.opening: 小銭が鳴る音に合わせて、ミスティアが串で茶碗の縁を叩く。坂の上で幽谷響子が手を振り、鳥獣伎楽のライブが始まった！
+line:kg.invite.mystia.verse: 「ほかほか最後のひと串は～、誰のものかな、誰のもの～♪」
+line:kg.invite.mystia.echo: 響子「誰のもの～♪」
+line:kg.invite.mystia.hum: 「私のもの～♪　……あれ？　もうお腹いっぱいなのに！」
+line:kg.invite.mystia.invite: 「影狼、耳まで拍子を取ってるじゃない！　サビの低音、お願いできる？」
+line:kg.invite.mystia.option: '【一緒に歌う】|{0}|を得る'
+line:kg.invite.mystia.decline: '【また今度】'
+line:kg.invite.mystia.hurry: 「これ以上歌うとおかわりしちゃうわ。早く蓬莱の玉の枝を取り返さないと。また今度ね！」
+line:kg.invite.mystia.farewell: 「じゃあ、この一節はあなたに。気をつけてね～♪」
+line:kg.invite.mystia.goodbye: 響子「気をつけてね～♪」その声は、丘を二つ越えても影狼の耳に届いた。
+line:kg.invite.mystia.ask: 「一曲だけよ！　蓬莱の玉の枝を取り返しに行くのに、また妖精たちが道をふさいでて……」
+line:kg.invite.mystia.reply: 「ほら、妖精たちも手拍子してる！　響子、影狼が歌い出したら、声を東へ飛ばして！」
+line:kg.invite.mystia.whisper: 「じゃあ西から抜けましょ」と影狼が囁く。響子が慌てて口を押さえた。「ここは真似しちゃだめだね！」
+line:kg.invite.mystia.aside.solo: ミスティアが茶碗を二度叩く。三拍目、串の先が影狼を指した。
+line:kg.invite.mystia.aside.lights: ルーミアが舞台を真っ暗にした。リグルの蛍が三匹、影狼の鼻先で一匹ずつ光る。
+line:kg.invite.mystia.aside.duet: わかさぎ姫が水の中で低く歌うと、赤蛮奇の頭が三つ声を揃えた。響子「今の三声は私じゃないよ！」
+line:kg.invite.mystia.aside.wriggle: リグルの合図で蛍が串に合わせて明滅する。影狼は一番明るい一匹を見つめた。今度こそ走らないぞ。
+line:kg.invite.mystia.aside.rumia: ルーミアが明かりを消し、影狼は耳を立てて拍子を拾う。闇の中から「こー歌うのかー？」と声がした。
+line:kg.invite.mystia.aside.sekibanki: 赤蛮奇の頭が次々とのれんから顔を出す。ミスティア「低音は一人でいいんだってば！」
+line:kg.invite.mystia.aside.wakasa: わかさぎ姫が小川の水面を叩く。影狼の耳も拍子に合わせてぴくぴく動いた。
+line:kg.invite.mystia.aside.kogasa: 小傘がぱっと傘を開き、驚いた影狼の声が裏返った。響子は息を呑む音までそっくり真似した。
+line:kg.invite.mystia.aside.medicine: メディスンが二つの鈴を鳴らし、ふっと両手で包む。影狼のために一拍だけ静かになった。
+line:kg.invite.mystia.aside.yuuka: 幽香のそばの向日葵が一斉に舞台を向く。影狼「ひょっとして、あの一列にもサインするの？」
+line:kg.invite.mystia.cheer: 「わおーんっ♪」
+line:kg.invite.mystia.applause: 遠吠えが東の山を越え、妖精たちはこだまを追って走り去った。屋台の前では「もう一曲！」の大合唱だ。
+line:kg.invite.mystia.join: 「お客さん、すっかり目が覚めちゃったね！　響子、屋台をお願い。影狼と玉の枝を取り返してくる。アンコールは帰ってからね！」
+line:kg.invite.mystia.sendoff: 響子「帰ってきたら今度は私が主役だからねー！」二人は笑いながら西の小道から竹林へ滑り込んだ。
+line:kg.invite.rumia.option: '【闇に隠れる】|{0}|を得る'
+line:kg.invite.rumia.ask: 「ルーミア、あの道を隠せる？　目の前をこっそり通りたくて。」
+line:kg.invite.rumia.reply: 「そーなのかー。じゃあ私も行くー。……手をつないでね、さっきの木、硬かったし。」
+line:kg.invite.rumia.aside: 「小傘、傘をもうちょっと前に出してー。あれ、木が痛いって言った？」
+line:kg.invite.rumia.cheer: 「じゃ、私が案内するわ。手よ、そこは尻尾！」
+line:kg.invite.medicine.option: '【風を読む】|{0}|を得る'
+line:kg.invite.medicine.ask: 「もう追いつかれそう……メディスン、ここでちょっと遠回りさせられる？」
+line:kg.invite.medicine.reply: 「スーさん、聞いた？　風下にほんの少しだけよ。影狼はこっちにいてね。」
+line:kg.invite.medicine.aside: 「わかさぎ姫が川にいるの？　スーさん、水辺はだめ。別の道をふさごう。」
+line:kg.invite.medicine.cheer: 「くしゅん！　……風向きが変わった！　こっち、走って！」
