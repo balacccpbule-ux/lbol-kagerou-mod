@@ -14,6 +14,7 @@ using LBoL.Presentation.UI.Panels;
 using LBoL.Presentation.UI.Widgets;
 using UnityEngine;
 using Object = UnityEngine.Object;
+using static KagerouPrototype.CardMotionSettings;
 
 namespace KagerouPrototype
 {
@@ -114,18 +115,70 @@ namespace KagerouPrototype
 
         static IEnumerator Empty() { yield break; }
 
-        // CardWidget.Exile also plays CardExile synchronously. Let the first
-        // face play the cue and keep each native cover, shader and particle burst.
-        [ThreadStatic] static bool duplicateExileSound;
+        // Only AutoExile hands us actions. A manual selection, another mod or an
+        // ordinary ExileManyCardAction for the exact same cards is left alone.
+        static readonly ConditionalWeakTable<ExileCardAction, RestWave> RestExiles = new ConditionalWeakTable<ExileCardAction, RestWave>();
+        internal sealed class RestWave
+        {
+            internal bool Started;
+            internal ExileCardAction Mark(ExileCardAction action)
+            {
+                RestExiles.Add(action, this);
+                return action;
+            }
+        }
+
+        internal static bool IsAutomaticExile(ExileCardAction action) =>
+            !action.IsCanceled && action.TransitionType == CardTransitionType.Normal &&
+            ((action.Args.Card is KgRestCard && RestExiles.TryGetValue(action, out _)) ||
+             (action.SourceZone == CardZone.FollowArea && action.Args.Card is KgFumoSummerFlower flower &&
+              flower.CurrentAutoPlay?.Args.Card == flower));
+
+        internal enum Feedback { Native, First, Duplicate }
+        [ThreadStatic] static Feedback feedback;
+        internal static Feedback CurrentFeedback => feedback;
+
+        [HarmonyPostfix, HarmonyPatch(typeof(CardUi), "ViewExileCard")]
+        static void Batch(ExileCardAction action, ref IEnumerator __result)
+        {
+            if (Mode == CardMotionMode.Original || __result == null || !(action.Battle?.Player is KgImaizumiKagerou)
+                || !IsAutomaticExile(action)) return;
+            RestExiles.TryGetValue(action, out var wave);
+            __result = ShowAutomatic(__result, wave);
+        }
+
+        static IEnumerator ShowAutomatic(IEnumerator native, RestWave wave)
+        {
+            // Only the synchronous step can see this flag. Never leave it set
+            // while suspended, even if another viewer runs in the same frame.
+            try
+            {
+                while (true)
+                {
+                    var previous = feedback;
+                    bool more;
+                    try
+                    {
+                        feedback = wave?.Started == true ? Feedback.Duplicate : Feedback.First;
+                        more = native.MoveNext();
+                    }
+                    finally { feedback = previous; }
+                    if (!more) { if (wave != null) wave.Started = true; yield break; }
+                    yield return native.Current;
+                }
+            }
+            finally { (native as IDisposable)?.Dispose(); }
+        }
+
         internal static ExileCoverEffect StartNativeExile(CardWidget widget, bool first)
         {
-            bool previous = duplicateExileSound;
-            try { duplicateExileSound |= !first; return widget.Exile(); }
-            finally { duplicateExileSound = previous; }
+            var previous = feedback;
+            try { feedback = first ? Feedback.First : Feedback.Duplicate; return widget.Exile(); }
+            finally { feedback = previous; }
         }
 
         [HarmonyPrefix, HarmonyPatch(typeof(AudioManager), nameof(AudioManager.PlayUi))]
-        static bool PlayUi(string key) => !duplicateExileSound || key != "CardExile";
+        static bool PlayUi(string key) => feedback != Feedback.Duplicate || key != "CardExile";
 
         [HarmonyPostfix, HarmonyPatch(typeof(CardUi), nameof(CardUi.LeaveBattle))]
         static void Leave(CardUi __instance)
@@ -141,7 +194,8 @@ namespace KagerouPrototype
     {
         internal const string StripName = "Kagerou Auto Fur";
         const int Columns = 6, Capacity = 2 * Columns;
-        const float EnterTime = .14f, ReadTime = .38f;
+        static float EnterTime => Choose(.14f, .07f, .05f);
+        static float ReadTime => Choose(.38f, .24f, .21f);
         readonly List<CardWidget> tiles = new List<CardWidget>(Capacity);
         readonly List<CardWidget> burning = new List<CardWidget>(Capacity);
         RectTransform area;

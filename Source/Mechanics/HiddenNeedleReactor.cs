@@ -32,10 +32,19 @@ namespace KagerouPrototype
                 ?? Battle.DiscardZone.LastOrDefault(c => c is KgU47 && !c.IsForbidden && c.CanUse);
         }
 
+        internal PlayCardAction CurrentNeedlePursuit { get; private set; }
+
         private IEnumerable<BattleAction> ReleaseOneNeedle()
         {
             var needle = NextNeedle();
-            if (needle != null) yield return new PlayCardAction(needle);
+            if (needle == null) yield break;
+            var previous = CurrentNeedlePursuit;
+            try
+            {
+                CurrentNeedlePursuit = new PlayCardAction(needle);
+                yield return CurrentNeedlePursuit;
+            }
+            finally { CurrentNeedlePursuit = previous; }
         }
     }
 

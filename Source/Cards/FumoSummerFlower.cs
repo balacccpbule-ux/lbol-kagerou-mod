@@ -38,7 +38,7 @@ namespace KagerouPrototype {
  [EntityLogic(typeof(KgFumoSummerFlowerDef))]
  public sealed class KgFumoSummerFlower : Card {
   private static readonly ConditionalWeakTable<BattleController,FlowerManaBudget> manaBudgets=new ConditionalWeakTable<BattleController,FlowerManaBudget>();
-  bool playing;
+  internal PlayCardAction CurrentAutoPlay { get; private set; }
   protected override int AdditionalDamage=>Battle==null?0:GetSeLevel<SummerFlowerSe>();
   protected override void OnEnterBattle(BattleController battle){
    base.OnEnterBattle(battle);
@@ -47,11 +47,11 @@ namespace KagerouPrototype {
    ReactBattleEvent(battle.CardDrawn,e=>!e.IsCanceled&&e.Card==this&&Zone==CardZone.Hand?AutoPlay():null,GameEventPriority.Lowest);
   }
   IEnumerable<BattleAction> AutoPlay(){
-   if(playing||Zone!=CardZone.Hand||Battle.BattleShouldEnd||!Battle.Player.IsAlive||IsForbidden||!CanUse)yield break;
+   if(CurrentAutoPlay!=null||Zone!=CardZone.Hand||Battle.BattleShouldEnd||!Battle.Player.IsAlive||IsForbidden||!CanUse)yield break;
    var target=Battle.RandomAliveEnemy;if(target==null)yield break;
-   playing=true;
-   try{yield return new PlayCardAction(this,new UnitSelector(target));}
-   finally{playing=false;}
+   CurrentAutoPlay=new PlayCardAction(this,new UnitSelector(target));
+   try{yield return CurrentAutoPlay;}
+   finally{CurrentAutoPlay=null;}
   }
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup consumingMana,Interaction precondition){
    yield return AttackAction(selector);

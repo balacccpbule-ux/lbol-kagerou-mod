@@ -3,11 +3,17 @@
 [Touhou: Lost Branch of Legend (东方光耀夜)](https://store.steampowered.com/app/1140150/) 可玩角色模组——添加来自《东方辉针城》的竹林狼女 **今泉影狼（Imaizumi Kagerou）**。
 
 - **Steam 创意工坊 / Steam Workshop**: [https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255](https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255)
-- **当前版本 / Current Version**: `0.4.92`
+- **当前版本 / Current Version**: `0.4.93`
 - **适配环境 / Target Game**: LBoL `1.8.1` + Entity Sideloader `1.2.1`（可选兼容 `LBOLMP` 联机）
 - **支持语言 / Languages**: 简体中文 (`zh-Hans`) · 繁體中文 (`zh-Hant`) · English (`en`) · 日本語 (`ja`) · 한국어 (`ko`)
 
 ---
+
+## 自动出牌与放逐速度 / Auto-play & exile speed
+
+在 **设置 → 游戏偏好** 中选择原速、高速（默认）或极速。只调整影狼的自动出牌与自动放逐演出。手动操作和游戏全局倍速不变。
+
+Under **Settings → Gameplay → Kagerou auto-play & exile speed**, choose Normal, Fast (default), or Turbo. This setting only changes Kagerou’s automatic card animations. Manual actions and global game speed stay the same.
 
 ## 核心特色 / Features
 

@@ -80,13 +80,14 @@ namespace KagerouPrototype
             if (targets.Length == 0) yield break;
             NotifyActivating();
             var batch = new KgExileBatchPresentation(targets);
+            var wave = new KgAutoFurViews.RestWave();
             foreach (var card in batch.Cards)
             {
                 try
                 {
                     if (!Owner.IsAlive || Battle.BattleShouldEnd) yield break;
                     if (card.Zone != CardZone.Hand && card.Zone != CardZone.Draw && card.Zone != CardZone.Discard) continue;
-                    yield return batch.For(card);
+                    yield return wave.Mark(batch.For(card));
                 }
                 finally
                 {

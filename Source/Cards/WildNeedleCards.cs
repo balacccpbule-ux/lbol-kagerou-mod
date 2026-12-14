@@ -163,6 +163,7 @@ namespace KagerouPrototype
     [EntityLogic(typeof(KgU47Def))]
     public sealed class KgU47 : KgTextCard
     {
+        internal AddCardsToDrawZoneAction PursuitCopy { get; private set; }
         private sealed class BattleGrowth { internal int Damage; }
         private static readonly ConditionalWeakTable<BattleController, BattleGrowth> growthByBattle = new();
 
@@ -176,7 +177,15 @@ namespace KagerouPrototype
             if (battle.BattleShouldEnd || !battle.Player.IsAlive) yield break;
             growthByBattle.GetValue(battle, _ => new BattleGrowth()).Damage += Value1;
             foreach (var needle in battle.EnumerateAllCards().OfType<KgU47>().ToArray()) needle.NotifyChanged();
-            yield return new AddCardsToDrawZoneAction(new[] { CloneBattleCard() }, DrawZoneTarget.Random);
+            var copy = new AddCardsToDrawZoneAction(new[] { CloneBattleCard() }, DrawZoneTarget.Random);
+            if ((battle.Player as KgImaizumiKagerou)?.CurrentNeedlePursuit?.Args.Card != this)
+            {
+                yield return copy;
+                yield break;
+            }
+            var previous = PursuitCopy;
+            try { PursuitCopy = copy; yield return copy; }
+            finally { PursuitCopy = previous; }
         }
     }
 }
