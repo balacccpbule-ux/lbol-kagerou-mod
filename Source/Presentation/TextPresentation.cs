@@ -11,7 +11,7 @@ using LBoL.Core.StatusEffects;
 namespace KagerouPrototype {
  [HarmonyPatch(typeof(LBoL.Core.Cards.Card),"EnumerateDisplayWords")]
  internal static class KgConditionalTimeTooltipPatch {
-  static void Postfix(LBoL.Core.Cards.Card __instance,ref IEnumerable<IDisplayWord> __result){
+  static void Postfix(LBoL.Core.Cards.Card __instance,bool __0,ref IEnumerable<IDisplayWord> __result){
    if(__instance.GetType().Assembly!=typeof(Plugin).Assembly||__result==null)return;
    string ownText=KgTextStyle.Plain(__instance.Description);
    var words=__result.Where(word=>!(word is StatusEffect state&&state.Id=="TimeIsLimited"))
@@ -25,6 +25,7 @@ namespace KagerouPrototype {
      words[index]=route;
     }
    }
+   HandCardWords.Apply(__instance,__0,words);
    if(__instance.Id=="KgR25")foreach(var preview in words.OfType<KgVisibleState>().Where(p=>p.Owner==null))preview.PreviewTriangle=true;
    var time=Library.CreateStatusEffect("TimeIsLimited");
    string visible=KgTextStyle.Plain(__instance.Description)+"\n"+
