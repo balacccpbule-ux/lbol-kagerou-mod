@@ -17,3 +17,6 @@ KgActOneWolf:
 KgDarkModel:
   Default: 이마이즈미 카게로
   Short: 카게로
+KgMalletChampionWolf:
+  Default: 이마이즈미 카게로 (요술방망이 폭주)
+  Short: 카게로

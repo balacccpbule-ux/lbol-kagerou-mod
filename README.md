@@ -3,7 +3,7 @@
 [Touhou: Lost Branch of Legend (东方光耀夜)](https://store.steampowered.com/app/1140150/) 可玩角色模组——添加来自《东方辉针城》的竹林狼女 **今泉影狼（Imaizumi Kagerou）**。
 
 - **Steam 创意工坊 / Steam Workshop**: [https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255](https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255)
-- **当前版本 / Current Version**: `0.4.95`
+- **当前版本 / Current Version**: `0.4.96`
 - **适配环境 / Target Game**: LBoL `1.8.1` + Entity Sideloader `1.2.1`（可选兼容 `LBOLMP` 联机）
 - **支持语言 / Languages**: 简体中文 (`zh-Hans`) · 繁體中文 (`zh-Hant`) · English (`en`) · 日本語 (`ja`) · 한국어 (`ko`)
 
@@ -26,6 +26,8 @@ Under **Settings → Gameplay → Kagerou auto-play & exile speed**, choose Norm
   - 包含专属冒险事件《草根妖怪网络》《萤火夜行》，以及香霖堂、竹林劝架、因幡帝、小伞、针妙丸、深夜烧烤、夜间疾驰、奇异花园与鬼人正邪战前对白等原版事件扩展。
 - **第一幕影狼首领 / Act 1 Boss Kagerou**
   - 其他角色游玩时可在第一幕首领候选中遭遇两阶段（人形／满月狼化）首领影狼，配有专属地图图标、符卡切入动画与 BGM。
+- **终局狂暴打牌影狼首领 / Final Stage Mallet Champion Boss**
+  - 影狼持有《万宝槌的余力》击败终局鬼人正邪后，结算标题变为「异变解决？」并自动保存本局牌库快照；后续单机游玩其他自机时，最终幕首领将替换为使用上次通关牌库作战的狂化影狼（含专属 BGM、意图出牌预告与场边实卡展示）。首次遭遇后永久解锁玉匣「静月退狼」，装备后可保持原版鬼人正邪。
 - **联机兼容 / Optional Multiplayer Compatibility (`LBOLMP`)**
   - `Integration/MP/` 提供可选联机兼容桥接，支持队友手牌动态预览与联机独立平衡曲线。
 

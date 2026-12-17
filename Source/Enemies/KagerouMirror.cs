@@ -74,7 +74,7 @@ namespace KagerouPrototype {
   protected abstract bool Wolf{get;}
   public override LocalizationOption LoadLocalization()=>Loc.Model.localizationFiles;
   public override ModelOption LoadModelOptions()=>new ModelOption(UniTask.FromResult(Wolf?ArtAssets.WolfStand():ArtAssets.BattleStand()));
-  public override UniTask<Sprite> LoadSpellSprite()=>UniTask.FromResult(Wolf?ArtAssets.WolfStand(100):ArtAssets.Stand());
+  public override UniTask<Sprite> LoadSpellSprite()=>UniTask.FromResult(ArtAssets.Stand());
   public override UnitModelConfig MakeConfig(){var c=DefaultConfig();ConfigAccess.Set(c,"Type",0);ConfigAccess.Set(c,"Flip",true);ConfigAccess.Set(c,"Offset",new Vector2(0,-0.1f));ConfigAccess.Set(c,"HasSpellPortrait",true);return c;}
  }
  public sealed class KgKagerouMirrorModel:KgMirrorModelBase {protected override bool Wolf=>false;public override IdContainer GetId()=>nameof(KgKagerouMirror);}

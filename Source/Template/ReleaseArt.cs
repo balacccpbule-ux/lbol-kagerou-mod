@@ -35,6 +35,7 @@ namespace KagerouPrototype {
    {"KgWild","icon-20261029-KgWild"},
    {"KgBossHunt","icon-20261029-KgWild"},
    {"KgWolf","icon-20261029-KgWolf"},
+   {"KgMalletChampionStatus","icon-20261029-KgWolf"},
    {"KgFatigue","icon-fatigue-wolf-042"},
    {"KgRabbitHunt","icon-rabbit-sweat-back-042"},
    {"KgPendingFatigue","icon-20261029-KgPendingFatigue"},

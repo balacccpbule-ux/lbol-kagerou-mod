@@ -17,3 +17,6 @@ KgActOneWolf:
 KgDarkModel:
   Default: Kagerou Imaizumi
   Short: Kagerou
+KgMalletChampionWolf:
+  Default: Kagerou Imaizumi (Mallet Frenzy)
+  Short: Kagerou

@@ -56,10 +56,8 @@ KgPendingFatigue:
   Brief: This mechanic has been removed.
 KgCounter:
   Name: Opening Counter
-  Description: Until the start of your next turn, when an enemy attack causes no life loss, deal {Level} attack
-    damage to its source, affected by current |Spirit|.
-  Brief: Until your next turn, when an enemy attack deals no life damage to you, deal damage to that enemy equal
-    to your Opening Counter, increased by |Spirit|.
+  Description: Until the start of your next turn, when an enemy attack causes no life loss, deal {Level} attack damage to its source, affected by current |Spirit|.
+  Brief: Until your next turn, when an enemy attack deals no life damage to you, deal damage to that enemy equal to your Opening Counter, increased by |Spirit|.
 KgInvigorated:
   Name: Invigoration
   Description: Whenever you Exile a Wolf Fur, consume 1 Invigoration to gain <sprite="ManaSprite" name="C">.
@@ -157,25 +155,19 @@ KgAbilityU22:
 KgAbilityU23:
   Name: Breath from a Passing Shadow
   Description: Successful Grazes prepare Temporary Spirit for your next turn.
-  Brief: Each copy records 2 Temporary Spirit for each of the first 2 enemy attacks successfully Grazed each round,
-    or 3 when upgraded. Receive it at your next turn start. Copies count independently; Accurate or ungrazed attacks
-    do not trigger this.
+  Brief: Each copy records 2 Temporary Spirit for each of the first 2 enemy attacks successfully Grazed each round, or 3 when upgraded. Receive it at your next turn start. Copies count independently; Accurate or ungrazed attacks do not trigger this.
 KgAbilityU24:
   Name: Lunar Journal
-  Description: After the first effective manual |Moonshift| of each of your turns, draw {Level:plural one='% card'
-    other='% cards'}.
-  Brief: After the first effective manual |Moonshift| of each of your turns, draw {Level:plural one='% card' other='%
-    cards'}.
+  Description: After the first effective manual |Moonshift| of each of your turns, draw {Level:plural one='% card' other='% cards'}.
+  Brief: After the first effective manual |Moonshift| of each of your turns, draw {Level:plural one='% card' other='% cards'}.
 KgAbilityU25:
   Name: Blood Runs Wild
   Description: The first time you lose life, gain {Level} |Wildness|. Resets at the start of each of your turns.
   Brief: Gain extra |Wildness| the first time you lose life. Resets at the start of each of your turns.
 KgAbilityU26:
   Name: Rest in the Woods
-  Description: Whenever |Wolf Form| ends, gain 5 |Barrier| and 1 |Graze|; upgraded, 8 |Barrier| and 1 |Graze|. Multiple
-    copies add together.
-  Brief: Whenever |Wolf Form| ends, gain 5 |Barrier| and 1 |Graze|; upgraded, 8 |Barrier| and 1 |Graze|. Multiple
-    copies add together.
+  Description: Whenever |Wolf Form| ends, gain 5 |Barrier| and 1 |Graze|; upgraded, 8 |Barrier| and 1 |Graze|. Multiple copies add together.
+  Brief: Whenever |Wolf Form| ends, gain 5 |Barrier| and 1 |Graze|; upgraded, 8 |Barrier| and 1 |Graze|. Multiple copies add together.
 KgAbilityR13:
   Name: Boiling Beastblood
   Description: Each |Wolf Form| grants {FuryBonus} extra |Temporary Firepower| and {FuryMana}; draw {FuryDraw} cards.
@@ -216,26 +208,20 @@ KgAbilityR15:
     If no phase is active, establish a random one without claiming its reward.'
 KgAbilityR16:
   Name: Moon Beyond the Bamboo
-  Description: The first {Level:plural one='% time' other='% times'} each round you |Graze| an enemy attack, gain
-    1 green mana and 2 |Invigoration|.
-  Brief: The first {Level:plural one='% time' other='% times'} each round you |Graze| an enemy attack, gain 1 green
-    mana and 2 |Invigoration|.
+  Description: The first {Level:plural one='% time' other='% times'} each round you |Graze| an enemy attack, gain 1 green mana and 2 |Invigoration|.
+  Brief: The first {Level:plural one='% time' other='% times'} each round you |Graze| an enemy attack, gain 1 green mana and 2 |Invigoration|.
 KgAbilityR17:
   Name: Courage in Restraint
-  Description: 'At the end of your turn, if no attack cards were used this round, prepare to play each of the first
-    {Level} attack cards next turn an additional time.
+  Description: 'At the end of your turn, if no attack cards were used this round, prepare to play each of the first {Level} attack cards next turn an additional time.
 
-    Automatic attacks also count. Extra plays do not consume another charge. Attacks already repeated by another
-    effect are neither repeated nor counted.
+    Automatic attacks also count. Extra plays do not consume another charge. Attacks already repeated by another effect are neither repeated nor counted.
 
     Multiple copies add their charges together; charges last only through your immediately following turn.
 
     {RestDetail}'
-  Brief: 'After a turn with no attacks, prepare to play the first 2 attack cards next turn an additional time (3
-    when upgraded).
+  Brief: 'After a turn with no attacks, prepare to play the first 2 attack cards next turn an additional time (3 when upgraded).
 
-    Automatic attacks also count. Extra plays do not consume another charge. Attacks already repeated by another
-    effect are neither repeated nor counted.
+    Automatic attacks also count. Extra plays do not consume another charge. Attacks already repeated by another effect are neither repeated nor counted.
 
     Multiple copies add their charges together; charges last only through your immediately following turn.'
 KgAbilityR22:
@@ -288,14 +274,12 @@ KgFlowerDebt:
   Name: Flower Goddess's Pact
   Description: 'Borrowed power lasts {FlowerTurns} more turns.
 
-    If you have not won when time runs out, lose the borrowed |Firepower| and the agreed life, and gain 6 |Temporary
-    Firepower Down| and 6 |Temporary Spirit Down| for the turn.
+    If you have not won when time runs out, lose the borrowed |Firepower| and the agreed life, and gain 6 |Temporary Firepower Down| and 6 |Temporary Spirit Down| for the turn.
 
     This life loss can be lethal.'
   Brief: 'Borrowed power lasts {FlowerTurns} more turns.
 
-    If you have not won when time runs out, lose the borrowed |Firepower| and the agreed life, and gain 6 |Temporary
-    Firepower Down| and 6 |Temporary Spirit Down| for the turn.
+    If you have not won when time runs out, lose the borrowed |Firepower| and the agreed life, and gain 6 |Temporary Firepower Down| and 6 |Temporary Spirit Down| for the turn.
 
     This life loss can be lethal.'
 KgRotationRule:
@@ -347,24 +331,15 @@ KgAbilityR26:
 KgBankedSpirit:
   Name: Bank Spirit
   Description: Gain {Level} Temporary Spirit at the start of your next turn.
-  Brief: Choose up to the stated amount of available Temporary Spirit to remove now and regain next turn, after
-    Fatigue and the natural moon reward. You may bank zero. This card calculates Block after banking. Banking does
-    not trigger Chasing the Moon. Cleared after combat.
+  Brief: Choose up to the stated amount of available Temporary Spirit to remove now and regain next turn, after Fatigue and the natural moon reward. You may bank zero. This card calculates Block after banking. Banking does not trigger Chasing the Moon. Cleared after combat.
 KgSpiritSpendRule:
   Name: Temporary Attribute Conversion
-  Description: Available temporary attributes are the smaller of the positive temporary status and the current total
-    attribute, with a minimum of 0.
-  Brief: Spend only the available positive temporary attribute, leaving permanent attributes and negative statuses
-    unchanged. Leftover points below a conversion threshold are still spent. Damage uses the amount actually paid;
-    multiple targets pay once, repeated plays pay again. Swapping exchanges available Temporary Firepower and Temporary
-    Spirit; it does not copy either value.
+  Description: Available temporary attributes are the smaller of the positive temporary status and the current total attribute, with a minimum of 0.
+  Brief: Spend only the available positive temporary attribute, leaving permanent attributes and negative statuses unchanged. Leftover points below a conversion threshold are still spent. Damage uses the amount actually paid; multiple targets pay once, repeated plays pay again. Swapping exchanges available Temporary Firepower and Temporary Spirit; it does not copy either value.
 KgPreparedRule:
   Name: Preparation
   Description: Retention and cost preparation rules.
-  Brief: 'Keep for Later: Retain another non-X card. If retained until next turn, its first normal play costs 1
-    less generic mana. This discount does not stack on the same card and expires at turn end. Plan Ahead: put a
-    non-X card from the discard pile on top; its next normal play costs 1 generic mana, or 0 when upgraded, then
-    restores its cost. Automatic plays do not consume these discounts.'
+  Brief: 'Keep for Later: Retain another non-X card. If retained until next turn, its first normal play costs 1 less generic mana. This discount does not stack on the same card and expires at turn end. Plan Ahead: put a non-X card from the discard pile on top; its next normal play costs 1 generic mana, or 0 when upgraded, then restores its cost. Automatic plays do not consume these discounts.'
 KgFriendRule:
   Name: Sekibanki’s Pursuit
   Description: Before each hit, target the enemy with the lowest current life.
@@ -384,9 +359,7 @@ KgFurRule:
 KgAbilityR11:
   Name: Breathing with the Moon
   Description: Gain Temporary Spirit on entering distinct moon phases manually each turn.
-  Brief: Each copy grants 1 Temporary Spirit for each of the first 2 distinct manual destinations each turn, or
-    3 when upgraded. Natural entries, skipped phases and repeated rewards do not count. Copies track independently
-    and reset at your next turn start.
+  Brief: Each copy grants 1 Temporary Spirit for each of the first 2 distinct manual destinations each turn, or 3 when upgraded. Natural entries, skipped phases and repeated rewards do not count. Copies track independently and reset at your next turn start.
 KgDelayedManaLoss:
   Name: Mana Drain
   Description: At the start of your next turn, randomly lose {Level} mana.
@@ -535,3 +508,11 @@ KgReserveRule:
   Name: Reserve
   Description: Choose Attack, Defense, or Skill. At the start of next turn, move a random card of that type from the draw pile to your hand; draw 1 if none exist.
   Brief: Choose Attack, Defense, or Skill to deliver from your draw pile at the start of next turn (or draw 1 if none exist).
+KgMalletChampionStatus:
+  Name: Echo of Your Past Self
+  Description: 'Archetype: {Archetype} ({MechanismState})
+
+    Plays using your last Mallet Echo Kagerou deck that defeated Seija (Draw {DrawCount} | Hand {HandCount} | Discard {DiscardCount} | Exile {ExileCount}).
+
+    Uses fair boss scaling (3/4/5/6 mana, up to 4-5 plays per turn) and telegraphs planned cards in intentions. Playing or exiling gifted Wolf Fur reduces her Temporary Firepower by 1.'
+  Brief: Plays your last Mallet Echo Kagerou victory deck with telegraphed card intentions.

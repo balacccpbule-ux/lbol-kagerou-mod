@@ -19,9 +19,12 @@ namespace KagerouPrototype
         internal static SpriteRenderer GetSpriteRenderer(UnitView view) =>
             view == null ? null : SpriteRendererField?.GetValue(view) as SpriteRenderer;
 
+        internal static bool SupportsRibbons(LBoL.Core.Units.Unit unit) =>
+            unit is KgImaizumiKagerou || unit is Enemies.KgMalletChampion;
+
         internal static void Attach(UnitView view)
         {
-            if (view == null || !(view.Unit is KgImaizumiKagerou)) return;
+            if (view == null || !SupportsRibbons(view.Unit)) return;
             var controller = view.GetComponent<KgMalletEyeRibbonController>() ?? view.gameObject.AddComponent<KgMalletEyeRibbonController>();
             controller.Bind(view);
         }
@@ -99,7 +102,7 @@ namespace KagerouPrototype
         {
             static void Postfix(UnitView __instance, ref UniTask __result)
             {
-                if (!(__instance.Unit is KgImaizumiKagerou)) return;
+                if (!SupportsRibbons(__instance.Unit)) return;
                 if (__result.Status.IsCompleted())
                 {
                     Attach(__instance);
@@ -133,10 +136,23 @@ namespace KagerouPrototype
             static IEnumerator RefreshPlayerRibbons()
             {
                 yield return null;
-                var player = GameMaster.Instance?.CurrentGameRun?.Player;
-                if (player == null) yield break;
-                var view = GameDirector.GetUnit(player);
-                if (view != null) Attach(view);
+                var run = GameMaster.Instance?.CurrentGameRun;
+                var player = run?.Player;
+                if (player != null)
+                {
+                    var view = GameDirector.GetUnit(player);
+                    if (view != null) Attach(view);
+                }
+                var enemies = run?.Battle?.AllAliveEnemies;
+                if (enemies != null)
+                {
+                    foreach (var enemy in enemies)
+                    {
+                        if (!SupportsRibbons(enemy)) continue;
+                        var eView = GameDirector.GetUnit(enemy);
+                        if (eView != null) Attach(eView);
+                    }
+                }
             }
         }
     }
@@ -145,10 +161,10 @@ namespace KagerouPrototype
     {
         const int PointCount = 20;
 
-        static readonly Vector2 HumanLeftEye = new Vector2(0.010f, 0.743f);
-        static readonly Vector2 HumanRightEye = new Vector2(0.150f, 0.759f);
-        static readonly Vector2 WolfLeftEye = new Vector2(0.162f, 0.710f);
-        static readonly Vector2 WolfRightEye = new Vector2(0.270f, 0.695f);
+        static readonly Vector2 HumanLeftEye = new Vector2(0.019f, 0.761f);
+        static readonly Vector2 HumanRightEye = new Vector2(0.159f, 0.775f);
+        static readonly Vector2 WolfLeftEye = new Vector2(0.148f, 0.750f);
+        static readonly Vector2 WolfRightEye = new Vector2(0.302f, 0.776f);
 
         UnitView unitView;
         SpriteRenderer unitRenderer;
@@ -246,9 +262,10 @@ namespace KagerouPrototype
             EnsureVisuals();
             if (root == null) return;
 
-            bool show = unitView.Unit is KgImaizumiKagerou wolf
+            bool isBossChampion = unitView.Unit is Enemies.KgMalletChampion boss && boss.IsAlive;
+            bool show = (isBossChampion || (unitView.Unit is KgImaizumiKagerou wolf
                 && wolf.IsAlive
-                && wolf.HasExhibit<KgMalletEcho>()
+                && wolf.HasExhibit<KgMalletEcho>()))
                 && unitRenderer.enabled
                 && unitRenderer.sprite != null
                 && unitRenderer.sprite != ArtAssets.DarkBattleStand();
@@ -270,9 +287,15 @@ namespace KagerouPrototype
             rightGlint.sortingLayerID = layer;
             rightGlint.sortingOrder = order + 3;
 
-            bool isWolf = unitRenderer.sprite == ArtAssets.WolfStand();
+            bool isWolf = isBossChampion || unitRenderer.sprite == ArtAssets.WolfStand();
             Vector2 leftOrigin = isWolf ? WolfLeftEye : HumanLeftEye;
             Vector2 rightOrigin = isWolf ? WolfRightEye : HumanRightEye;
+            float dir = unitRenderer.flipX ? 1f : -1f;
+            if (unitRenderer.flipX)
+            {
+                leftOrigin.x = -leftOrigin.x;
+                rightOrigin.x = -rightOrigin.x;
+            }
 
             float t = Time.time;
             float glintAlpha = 0.34f + 0.09f * Mathf.Sin(t * 2.8f);
@@ -281,8 +304,8 @@ namespace KagerouPrototype
             leftGlint.color = new Color(1.0f, 0.20f, 0.26f, glintAlpha);
             rightGlint.color = new Color(1.0f, 0.20f, 0.26f, glintAlpha);
 
-            UpdateRibbon(leftRibbon, leftPoints, leftOrigin, 0.84f, 0.0f, t);
-            UpdateRibbon(rightRibbon, rightPoints, rightOrigin, 0.94f, 1.35f, t);
+            UpdateRibbon(leftRibbon, leftPoints, leftOrigin, 0.84f, 0.0f, t, dir);
+            UpdateRibbon(rightRibbon, rightPoints, rightOrigin, 0.94f, 1.35f, t, dir);
         }
 
         static void SyncSorting(LineRenderer lr, int layerId, int order)
@@ -291,12 +314,12 @@ namespace KagerouPrototype
             if (lr.sortingOrder != order) lr.sortingOrder = order;
         }
 
-        static void UpdateRibbon(LineRenderer lr, Vector3[] pts, Vector2 origin, float length, float phase, float t)
+        static void UpdateRibbon(LineRenderer lr, Vector3[] pts, Vector2 origin, float length, float phase, float t, float dir)
         {
             for (int i = 0; i < PointCount; i++)
             {
                 float u = (float)i / (PointCount - 1);
-                float dx = -u * length;
+                float dx = dir * u * length;
                 float drift = (Mathf.Sin(t * 2.5f - u * 4.2f + phase) * 0.056f
                     + Mathf.Sin(t * 1.4f - u * 2.1f + phase * 1.7f) * 0.026f) * Mathf.Pow(u, 1.15f);
                 float dy = 0.13f * u + drift;

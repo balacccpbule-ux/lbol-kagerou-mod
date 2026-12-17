@@ -520,3 +520,11 @@ KgReserveRule:
   Name: 予約
   Description: 攻撃・防御・スキルのいずれかを指定する。次のターン開始時、山札からその種別のカード1枚をランダムに手札に加え、なければ1枚引く。
   Brief: 指定した種別のカードを次のターン開始時に山札から手札へ届ける（なければ1枚引く）。
+KgMalletChampionStatus:
+  Name: 過去の自分
+  Description: 'スタイル：{Archetype}（{MechanismState}）
+
+    前回「打ち出の小槌の余力」を携えて正邪を撃破した影狼のデッキで戦う（山札 {DrawCount}｜手札 {HandCount}｜捨て札 {DiscardCount}｜廃棄 {ExileCount}）。
+
+    ボス向け調整（3/4/5/6マナ・最大4〜5枚）で毎ターン事前に使用カードを予告する。狼化で加えられた狼の毛を使用・廃棄すると臨時火力を1減らせる。'
+  Brief: 前回の小槌撃破デッキで戦い、次の使用カードを意図に予告する。

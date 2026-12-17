@@ -524,3 +524,11 @@ KgReserveRule:
   Name: 预约
   Description: 指定攻击、防御或技能牌。下回合开始时，从抽牌堆随机将一张该类型的牌加入手牌；找不到则抽一张牌。
   Brief: 指定一种牌类型，下回合开始时从抽牌堆随机将该类型的牌加入手牌，找不到则抽一张牌。
+KgMalletChampionStatus:
+  Name: 过去的自己
+  Description: '流派：{Archetype}（{MechanismState}）
+
+    使用上次影狼持《万宝槌的余力》击败正邪时的牌库作战（抽牌 {DrawCount}｜手牌 {HandCount}｜弃牌 {DiscardCount}｜放逐 {ExileCount}）。
+
+    每回合按费用成长（3/4/5/6 费，至多出 4–5 张牌）与终局折算规则提前规划出牌并在意图预告；狼化塞入的手动狼毛打出或放逐时可削减其 1 点暂得火力。'
+  Brief: 使用上次影狼持万宝槌击败正邪时的牌库作战，提前在意图预告下回合出牌。

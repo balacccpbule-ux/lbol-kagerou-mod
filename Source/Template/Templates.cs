@@ -17,6 +17,7 @@ namespace KagerouPrototype
         public static readonly BatchLocalization Status = new BatchLocalization(Plugin.TextFiles, typeof(StatusEffectTemplate), "StatusEffects");
         public static readonly BatchLocalization Enemy = new BatchLocalization(Plugin.TextFiles, typeof(EnemyUnitTemplate), "EnemyUnit");
         public static readonly BatchLocalization Spell = new BatchLocalization(Plugin.TextFiles, typeof(SpellTemplate), "Spell");
+        public static readonly BatchLocalization JadeBox = new BatchLocalization(Plugin.TextFiles, typeof(JadeBoxTemplate), "JadeBox", LBoL.Core.Locale.En, true);
     }
     public abstract class KgCardTemplate : CardTemplate
     {
