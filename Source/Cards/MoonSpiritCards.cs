@@ -46,7 +46,9 @@ namespace KagerouPrototype {
      case "C22":foreach(var a in Shoot(selector,1))yield return a;break;
      case "C23":
       foreach(var a in Shoot(selector,1))yield return a;
-      if(p!=null&&(p.Rules.PassedMoonThisTurn(2)||p.Rules.PassedMoonThisTurn(4)))yield return Buff<TempSpirit>(N(2,3));break;
+      if(p==null||Battle.BattleShouldEnd)break;
+      if(p.Rules.PassedMoonThisTurn(2)||p.Rules.PassedMoonThisTurn(4))yield return Buff<TempSpirit>(N(2,3));
+      break;
      case "C25":foreach(var a in Shoot(selector,1))yield return a;if(p!=null)foreach(var a in p.MoveMoon())yield return a;break;
      case "C24":
       if(p!=null)foreach(var a in p.SpendSpirit(p.AvailableSpirit,n=>spent=n))yield return a;

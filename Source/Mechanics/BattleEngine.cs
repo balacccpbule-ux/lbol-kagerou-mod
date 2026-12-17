@@ -88,7 +88,6 @@ namespace KagerouPrototype {
    bool wolf=Rules.IsWolf;grazes=0;exilesThisTurn=0;moonDraw=bloodUsed=false;
    var moon=Rules.BeginTurn(HasStatusEffect<KgAbilityR26>()?4:-1);BeginSolitude();var entry=CaptureMoon(moon);
    foreach(var a in SyncRebirth())yield return a;
-   var counter=GetStatusEffect<KgCounter>();if(counter!=null)yield return new RemoveStatusEffectAction(counter);
    if(wolf&&!Rules.IsWolf){
     yield return PerformAction.TransformModel(this,MidnightPrank.HumanModelId(this));
     int u26=Ability("U26");if(u26>0){int sh=U26Shield,gr=u26;if(sh>0)yield return new CastBlockShieldAction(this,0,sh,BlockShieldType.Direct);if(gr>0)yield return new ApplyStatusEffectAction<Graze>(this,gr);}
@@ -159,8 +158,6 @@ namespace KagerouPrototype {
     grazes++;if(Ability("U23")>0){MoonSpirit.Graze();foreach(var a in SyncMoonSpirit())yield return a;}
     if(grazes<=Ability("R16")){yield return new GainManaAction(new ManaGroup{Green=1});Rules.AddInvigoration(2);yield return new ApplyStatusEffectAction<KgInvigorated>(this,2);}
    }
-   int counter=GetStatusEffect<KgCounter>()?.Level??0;
-   if(e.DamageInfo.Damage<=0&&counter>0&&enemy.IsAlive)yield return SelectedCardPresentation.Counter(this,enemy,DamageInfo.Attack(Math.Max(0,counter+TotalSpirit)));
   }
   public IEnumerable<BattleAction> MoveMoon(int delta=1,int target=-1)=>MoveMoonCore(delta,target,true);
   public IEnumerable<BattleAction> Moonflip(){
@@ -320,7 +317,7 @@ namespace KagerouPrototype {
    foreach(var a in SetState(typeof(KgPendingFatigue),Rules.PendingFatigue))yield return a;
    foreach(var a in SetState(typeof(KgInvigorated),Rules.Invigoration))yield return a;
    for(int i=0;i<PhaseStatusTypes.Length;i++)foreach(var a in SetState(PhaseStatusTypes[i],Rules.Phase==i?Rules.Grade(i)+1:0))yield return a;
-   foreach(var card in Battle.HandZone.Where(c=>c is KgU44||c is KgU50).ToArray())card.NotifyChanged();
+   foreach(var card in Battle.HandZone.Where(c=>c is KgI03||c is KgU44||c is KgU50).ToArray())card.NotifyChanged();
   }
   private IEnumerable<BattleAction> SetState(Type type,int n){var s=GetStatusEffect(type);if(n<=0){if(s!=null)yield return new RemoveStatusEffectAction(s);}else if(s==null)yield return new ApplyStatusEffectAction(type,this,n);else s.Level=n;}
  }

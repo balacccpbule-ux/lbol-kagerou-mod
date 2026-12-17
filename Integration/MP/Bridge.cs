@@ -26,7 +26,7 @@ namespace KagerouMpCompat {
  public sealed class Bridge : MonoBehaviour {
   const string Prefix=Plugin.Guid+".mp.v1.";
   const BindingFlags All=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
-  static readonly string[] NumericKeys={"Damage","Block","Shield","ActiveDamage","UltimateDamage","PassiveDamage","RoarPowerReduction","BloodFangStrikes","SecondActiveDamage","FurAvailable","JournalMaxHp"};
+  static readonly string[] NumericKeys={"Damage","Block","Shield","ActiveDamage","UltimateDamage","PassiveDamage","RoarPowerReduction","BloodFangStrikes","SecondActiveDamage","FurAvailable","JournalMaxHp","SummonShield","PassiveShield","ActiveBlock","UltimateShield"};
   static readonly Regex SafeNumber=new Regex(@"^(?:<color=#[0-9a-fA-F]{6,8}>)?-?\d+(?:</color>)?$",RegexOptions.Compiled);
   sealed class ViewCache {public ViewSnapshot Data;public float At;}
   sealed class Tag {public int Owner;public string Key;public bool BaseCall,BasePermanent,BaseGlimmer;}
@@ -172,6 +172,7 @@ namespace KagerouMpCompat {
     if(card.GetType().Assembly!=typeof(Plugin).Assembly&&!KgSummonImprints.Has(card)&&!KgGlimmer.Has(card))continue;
     var values=new List<NumericView>();
     foreach(string key in NumericKeys){
+     if((key=="SummonShield"||key=="PassiveShield"||key=="ActiveBlock"||key=="UltimateShield")&&card.Id!="KgU28")continue;
      if(key=="JournalMaxHp"&&card.Id!="KgU48")continue;
      if(key=="FurAvailable"&&card.Id!="KgR19")continue;
      if(key=="RoarPowerReduction"&&card.Id!="KgC05")continue;
@@ -287,10 +288,6 @@ namespace KagerouMpCompat {
    if(entity is KgAbilityU43&&key=="ProgressDetail"){__result=KgAbilityU43.FormatProgress(view?.NeedleProgress);return false;}
    if(entity is KgAbilityU45&&key=="Progress"){__result=view?.MoonMomentumProgress??"";return false;}
    if(entity is KgAbilityU45&&key=="ProgressDetail"){__result=KgAbilityU43.FormatProgress(view?.MoonMomentumProgress);return false;}
-   if(entity is KgFriendCard friend&&(key=="SupportPreview"||key=="FumoTurnPreview")){
-    var state=view==null?null:CardFor(friend,view);
-    __result=state==null?"":key=="SupportPreview"?friend.SupportPreviewFor(state.Loyalty,state.Fumo):friend.FumoTurnPreviewFor(state.Loyalty,state.Summoned&&state.Zone==(int)CardZone.Hand,state.Fumo);return false;
-   }
    if(entity is Card card&&NumericKeys.Contains(key)){__result=view==null?"?":CardFor(card,view)?.Values.FirstOrDefault(x=>x.Key==key)?.Value??"?";return false;}
    if(!(entity is KgVisibleState))return true;
    switch(key){

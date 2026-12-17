@@ -366,9 +366,9 @@ KgPreparedRule:
     non-X card from the discard pile on top; its next normal play costs 1 generic mana, or 0 when upgraded, then
     restores its cost. Automatic plays do not consume these discounts.'
 KgFriendRule:
-  Name: Teammate Skills
-  Description: Unity and skill timing.
-  Brief: Summoned teammates retained in hand trigger their passive at the end of your turn and gain the Unity shown on their button. Active and ultimate skills pay the displayed Unity; ultimates remove the teammate from combat. Sekibanki selects the lowest-life enemy again before each hit.
+  Name: Sekibanki’s Pursuit
+  Description: Before each hit, target the enemy with the lowest current life.
+  Brief: Before each hit, target the enemy with the lowest current life.
 KgFurRule:
   Name: Automatic Wolf Fur
   Description: 'Automatically pays its cost and plays on entering the hand.

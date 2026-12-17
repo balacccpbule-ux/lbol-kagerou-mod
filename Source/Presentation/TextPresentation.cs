@@ -15,6 +15,8 @@ namespace KagerouPrototype {
    if(__instance.GetType().Assembly!=typeof(Plugin).Assembly||__result==null)return;
    string ownText=KgTextStyle.Plain(__instance.Description);
    var words=__result.Where(word=>!(word is StatusEffect state&&state.Id=="TimeIsLimited"))
+    // Keep the native counter and skill costs, omit the extra Unity glossary on our cards.
+    .Where(word=>!(word is KeywordDisplayWord unity&&unity.Keyword==LBoL.Base.Keyword.Loyalty))
     .Where(word=>!(word is KeywordDisplayWord keyword&&(keyword.Keyword==LBoL.Base.Keyword.Block||keyword.Keyword==LBoL.Base.Keyword.Shield))||ownText.Contains(word.Name)).ToList();
    // A card preview describes its own effect; never change the real player state.
    if(__instance is KgU50 turning){

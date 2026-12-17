@@ -8,8 +8,12 @@ KgI02:
   UpgradedDescription: 獲得 {Block} 點|格擋|。
 KgI03:
   Name: 爪擊
-  Description: 造成{Damage}點傷害{TextValue1}次。
-  UpgradedDescription: 造成{Damage}點傷害{TextValue1}次。
+  Description: '造成{Damage}點傷害{TextValue1}次。
+
+    本回合已主動|轉月|時，每段傷害增加{ClawMoonBonus}點。'
+  UpgradedDescription: '造成{Damage}點傷害{TextValue1}次。
+
+    本回合已主動|轉月|時，每段傷害增加{ClawMoonBonus}點。'
 KgI04:
   Name: 交錯
   Description: '|光影變換|。'
@@ -40,16 +44,16 @@ KgI07:
     抽3張牌。'
 KgC01:
   Name: 交錯利爪
-  Description: 造成 {Damage} 點傷害 {TextValue1} 次。
-  UpgradedDescription: 造成 {Damage} 點傷害 {TextValue1} 次。
+  Description: '造成 {Damage} 點傷害 {TextValue1} 次。
+
+    若未造成生命傷害，對目標施加1回合|易傷|。'
+  UpgradedDescription: '造成 {Damage} 點傷害 {TextValue1} 次。
+
+    若未造成生命傷害，對目標施加1回合|易傷|。'
 KgC02:
   Name: 橫掃
-  Description: '對所有敵人造成 {Damage} 點傷害。
-
-    打出時若有至少2名敵人，抽1張牌。'
-  UpgradedDescription: '對所有敵人造成 {Damage} 點傷害。
-
-    打出時若有至少2名敵人，抽1張牌。'
+  Description: 對所有敵人造成{Damage}點傷害。
+  UpgradedDescription: 對所有敵人造成{Damage}點傷害。
 KgC03:
   Name: 獠牙「渴望鮮血的狼牙」
   Description: '造成{Damage}點傷害{BloodFangStrikes}次。
@@ -120,16 +124,16 @@ KgC09:
     |輪轉|3。'
 KgC10:
   Name: 刺竹護身
-  Description: '失去 {TextValue1} 點生命。
+  Description: '失去{ThornLifeCost}點生命。
 
-    獲得 {Block} 點|格擋|。
+    獲得{Block}點|格擋|。
 
-    抽1張牌。'
-  UpgradedDescription: '失去 {TextValue1} 點生命。
+    獲得{ThornFirepower}點|暫得火力|。'
+  UpgradedDescription: '失去{ThornLifeCost}點生命。
 
-    獲得 {Block} 點|格擋|。
+    獲得{Block}點|格擋|。
 
-    抽1張牌。'
+    獲得{ThornFirepower}點|暫得火力|。'
 KgC11:
   Name: 綢繆
   Description: '獲得 {Block} 點|格擋|。
@@ -306,8 +310,16 @@ KgU09:
     |輪轉|5。'
 KgU10:
   Name: 衛護螢光
-  Description: 獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
-  UpgradedDescription: 獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
+  Description: '獲得 {Block} 點|格擋|。
+
+    獲得 {Shield} 點|護盾|。
+
+    已召喚同伴在手牌中時，獲得{OpeningCounterAmount}點|伺隙反擊|。'
+  UpgradedDescription: '獲得 {Block} 點|格擋|。
+
+    獲得 {Shield} 點|護盾|。
+
+    已召喚同伴在手牌中時，獲得{OpeningCounterAmount}點|伺隙反擊|。'
 KgU11:
   Name: 獸性迴護
   Description: '獲得 {Block} 點|格擋|。
@@ -441,29 +453,29 @@ KgU27:
   Description: '{FriendS}造成 {Damage} 點傷害 {TextValue1} 次。
 
     {FriendP}回合結束時，對一個隨機敵人造成{PassiveDamage}點傷害。'
-  ExtraDescription1: '{FriendA}對生命最低的敵人造成 {ActiveDamage} 點傷害。{SupportPreview}'
-  ExtraDescription3: '{FriendU}對生命最低的敵人造成 {UltimateDamage} 點傷害 {TextValue1} 次。抽 {TextValue2} 張牌。{SupportPreview}'
+  ExtraDescription1: '{FriendA}對生命最低的敵人造成 {ActiveDamage} 點傷害。'
+  ExtraDescription3: '{FriendU}對生命最低的敵人造成 {UltimateDamage} 點傷害 {TextValue1} 次。抽 {TextValue2} 張牌。'
   UpgradedDescription: '{FriendS}造成 {Damage} 點傷害 {TextValue1} 次。
 
     {FriendP}回合結束時，對一個隨機敵人造成{PassiveDamage}點傷害。'
-  UpgradedExtraDescription1: '{FriendA}對生命最低的敵人造成 {ActiveDamage} 點傷害。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}對生命最低的敵人造成 {UltimateDamage} 點傷害 {TextValue1} 次。抽 {TextValue2} 張牌。{SupportPreview}'
-  ExtraDescription2: '{FriendA2}對所有敵人造成{SecondActiveDamage}點傷害。施加1回合|易傷|。{SupportPreview}'
-  UpgradedExtraDescription2: '{FriendA2}對所有敵人造成{SecondActiveDamage}點傷害。施加1回合|易傷|。{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}對生命最低的敵人造成 {ActiveDamage} 點傷害。'
+  UpgradedExtraDescription3: '{FriendU}對生命最低的敵人造成 {UltimateDamage} 點傷害 {TextValue1} 次。抽 {TextValue2} 張牌。'
+  ExtraDescription2: '{FriendA2}對所有敵人造成{SecondActiveDamage}點傷害。施加1回合|易傷|。'
+  UpgradedExtraDescription2: '{FriendA2}對所有敵人造成{SecondActiveDamage}點傷害。施加1回合|易傷|。'
 KgU28:
   Name: 若鷺姬
-  Description: '{FriendS}獲得 {TextValue1} 點|護盾|。
+  Description: '{FriendS}獲得 {SummonShield} 點|護盾|。
 
-    {FriendP}回合結束時，獲得 {TextValue2} 點|護盾|。'
-  ExtraDescription1: '{FriendA}獲得 {TextValue3} 點|格擋|和 {TextValue4} 層|閃避|。{SupportPreview}'
-  ExtraDescription3: '{FriendU}獲得 {TextValue5} 點|護盾|。獲得 {TextValue6} 層|振奮|。{SupportPreview}'
-  UpgradedDescription: '{FriendS}獲得 {TextValue1} 點|護盾|。
+    {FriendP}回合結束時，獲得 {PassiveShield} 點|護盾|。'
+  ExtraDescription1: '{FriendA}獲得 {ActiveBlock} 點|格擋|和 {TextValue4} 層|閃避|。'
+  ExtraDescription3: '{FriendU}獲得 {UltimateShield} 點|護盾|。獲得 {TextValue6} 層|振奮|。'
+  UpgradedDescription: '{FriendS}獲得 {SummonShield} 點|護盾|。
 
-    {FriendP}回合結束時，獲得 {TextValue2} 點|護盾|。'
-  UpgradedExtraDescription1: '{FriendA}獲得 {TextValue3} 點|格擋|和 {TextValue4} 層|閃避|。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}獲得 {TextValue5} 點|護盾|。獲得 {TextValue6} 層|振奮|。{SupportPreview}'
-  ExtraDescription2: '{FriendA2}獲得{SecondActiveSpirit}點|暫得靈力|。|光影變換|。{SupportPreview}'
-  UpgradedExtraDescription2: '{FriendA2}獲得{SecondActiveSpirit}點|暫得靈力|。|光影變換|。{SupportPreview}'
+    {FriendP}回合結束時，獲得 {PassiveShield} 點|護盾|。'
+  UpgradedExtraDescription1: '{FriendA}獲得 {ActiveBlock} 點|格擋|和 {TextValue4} 層|閃避|。'
+  UpgradedExtraDescription3: '{FriendU}獲得 {UltimateShield} 點|護盾|。獲得 {TextValue6} 層|振奮|。'
+  ExtraDescription2: '{FriendA2}獲得{SecondActiveSpirit}點|暫得靈力|。|光影變換|。'
+  UpgradedExtraDescription2: '{FriendA2}獲得{SecondActiveSpirit}點|暫得靈力|。|光影變換|。'
 KgR01:
   Name: 牙符「月下的犬齒」
   Description: '造成{Damage}點傷害2次。
@@ -502,12 +514,12 @@ KgR05:
   UpgradedDescription: 獲得 {TextValue1} 層|閃避|和 {Shield} 點|護盾|。
 KgR06:
   Name: 月下庇護
-  Description: '獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
+  Description: '獲得 {Block} 點|格擋|和 {Shield} 點|護盾|。
 
     |輪轉| {TextValue2} 。
 
     |轉月| {TextValue3} 。'
-  UpgradedDescription: '獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
+  UpgradedDescription: '獲得 {Block} 點|格擋|和 {Shield} 點|護盾|。
 
     |輪轉| {TextValue2} 。
 
@@ -626,9 +638,9 @@ KgR18:
 
     召喚後移入棄牌堆。
 
-    {FriendP}回合結束時，獲得{OneGreenMana}，抽{PassiveDraw}張牌。|放逐|手牌中的 {PassiveExileCount} 張狀態牌。{FumoTurnPreview}'
-  ExtraDescription1: '{FriendA}將一張|魔炮|加入手中，它|暫塑|為{FreeMana}。{SupportPreview}'
-  ExtraDescription3: '{FriendU}強制消滅一個隨機敵人。{SupportPreview}'
+    {FriendP}回合結束時，獲得{OneGreenMana}，抽{PassiveDraw}張牌。|放逐|手牌中的 {PassiveExileCount} 張狀態牌。'
+  ExtraDescription1: '{FriendA}將一張|魔炮|加入手中，它|暫塑|為{FreeMana}。'
+  ExtraDescription3: '{FriendU}強制消滅一個隨機敵人。'
   UpgradedDescription: '{FriendS}永久移除本場和牌組中的所有|狼毛|（含放逐區）。
 
     |放逐|手牌、抽牌堆和棄牌堆中的所有狀態牌和厄運牌。
@@ -637,9 +649,9 @@ KgR18:
 
     召喚後移入棄牌堆。
 
-    {FriendP}回合結束時，獲得{OneGreenMana}，抽{PassiveDraw}張牌。|放逐|手牌中的 {PassiveExileCount} 張狀態牌。{FumoTurnPreview}'
-  UpgradedExtraDescription1: '{FriendA}將一張|魔炮+|加入手中，它|暫塑|為{FreeMana}。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}強制消滅一個隨機敵人。{SupportPreview}'
+    {FriendP}回合結束時，獲得{OneGreenMana}，抽{PassiveDraw}張牌。|放逐|手牌中的 {PassiveExileCount} 張狀態牌。'
+  UpgradedExtraDescription1: '{FriendA}將一張|魔炮+|加入手中，它|暫塑|為{FreeMana}。'
+  UpgradedExtraDescription3: '{FriendU}強制消滅一個隨機敵人。'
 KgR19:
   Name: 織“毛”衣
   Description: '|放逐|抽牌堆、棄牌堆和手牌中的所有|狼毛|。
@@ -670,16 +682,16 @@ KgR21:
   UpgradedDescription: 每回合前 {TextValue1} 次|放逐|時，獲得 {TextValue2} 點紅色法力。
 KgT02:
   Name: 狼毛衣
-  Description: 獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
-  UpgradedDescription: 獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
+  Description: 獲得 {Block} 點|格擋|和 {Shield} 點|護盾|。
+  UpgradedDescription: 獲得 {Block} 點|格擋|和 {Shield} 點|護盾|。
 KgT03:
   Name: 狼毛衣
-  Description: 獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
-  UpgradedDescription: 獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
+  Description: 獲得 {Block} 點|格擋|和 {Shield} 點|護盾|。
+  UpgradedDescription: 獲得 {Block} 點|格擋|和 {Shield} 點|護盾|。
 KgT04:
   Name: 狼毛衣
-  Description: 獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
-  UpgradedDescription: 獲得 {Block} 點|格擋|和 {TextValue1} 點|護盾|。
+  Description: 獲得 {Block} 點|格擋|和 {Shield} 點|護盾|。
+  UpgradedDescription: 獲得 {Block} 點|格擋|和 {Shield} 點|護盾|。
 KgT05:
   Name: 狼毛
   Description: '獲得 {FurPowerAmount} 點<sprite="Point" name="Power">。
@@ -800,10 +812,10 @@ KgC23:
   Name: 借光爪
   Description: '造成{Damage}點傷害。
 
-    若本回合經過|上弦月|或|滿月|，打出後獲得{TextValue1}點|暫得靈力|。'
+    若本回合曾經過|上弦月|或|滿月|，獲得{TextValue1}點|暫得靈力|。'
   UpgradedDescription: '造成{Damage}點傷害。
 
-    若本回合經過|上弦月|或|滿月|，打出後獲得{TextValue1}點|暫得靈力|。'
+    若本回合曾經過|上弦月|或|滿月|，獲得{TextValue1}點|暫得靈力|。'
 KgC24:
   Name: 斂息步
   Description: '消耗所有|可用暫得靈力|。
@@ -1154,10 +1166,14 @@ KgU44:
   Name: 月照歸枝
   Description: '造成{Damage}點傷害。
 
-    獲得本回合|轉月|次數{BarrierPerShift}倍的|護盾|，受|靈力|加成。'
+    獲得本回合|轉月|次數{BarrierPerShift}倍的|護盾|，受|靈力|加成。
+
+    本回合已|轉月|至少2次時，結算後此牌獲得|靈光|。'
   UpgradedDescription: '造成{Damage}點傷害。
 
-    獲得本回合|轉月|次數{BarrierPerShift}倍的|護盾|，受|靈力|加成。'
+    獲得本回合|轉月|次數{BarrierPerShift}倍的|護盾|，受|靈力|加成。
+
+    本回合已|轉月|至少2次時，結算後此牌獲得|靈光|。'
 KgC30:
   Name: 月下疾行
   Description: '|轉月|1兩次。'
@@ -1268,10 +1284,10 @@ KgU52:
   UpgradedDescription: |-
     {FriendS}獲得 6 點<sprite="Point" name="Power">。
     {FriendP}對一名有攻擊意圖的隨機敵人施加 {PassiveDown} 點|暫失火力|。
-  ExtraDescription1: '{FriendA}獲得 {ActivePower} 點<sprite="Point" name="Power">。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}獲得 {ActivePower} 點<sprite="Point" name="Power">。{SupportPreview}'
-  ExtraDescription3: '{FriendU}回復 4 點生命，獲得 {UltimatePower} 點<sprite="Point" name="Power">。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}回復 4 點生命，獲得 {UltimatePower} 點<sprite="Point" name="Power">。{SupportPreview}'
+  ExtraDescription1: '{FriendA}獲得 {ActivePower} 點<sprite="Point" name="Power">。'
+  UpgradedExtraDescription1: '{FriendA}獲得 {ActivePower} 點<sprite="Point" name="Power">。'
+  ExtraDescription3: '{FriendU}回復 4 點生命，獲得 {UltimatePower} 點<sprite="Point" name="Power">。'
+  UpgradedExtraDescription3: '{FriendU}回復 4 點生命，獲得 {UltimatePower} 點<sprite="Point" name="Power">。'
 KgU53:
   Name: 多多良小傘
   Description: |-
@@ -1280,10 +1296,10 @@ KgU53:
   UpgradedDescription: |-
     {FriendS}對目標施加 1 回合|虛弱|。
     {FriendP}回合開始時，隨機|升級|一張手牌。
-  ExtraDescription1: '{FriendA}選擇一張手牌並|升級|。若升級成功，對一名隨機敵人施加 {ActiveVulnerable} 回合|易傷|。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}選擇一張手牌並|升級|。若升級成功，對一名隨機敵人施加 {ActiveVulnerable} 回合|易傷|。{SupportPreview}'
-  ExtraDescription3: '{FriendU}|升級|其餘所有手牌，對所有敵人施加 1 回合|虛弱|。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}|升級|其餘所有手牌，對所有敵人施加 1 回合|虛弱|。{SupportPreview}'
+  ExtraDescription1: '{FriendA}選擇一張手牌並|升級|。若升級成功，對一名隨機敵人施加 {ActiveVulnerable} 回合|易傷|。'
+  UpgradedExtraDescription1: '{FriendA}選擇一張手牌並|升級|。若升級成功，對一名隨機敵人施加 {ActiveVulnerable} 回合|易傷|。'
+  ExtraDescription3: '{FriendU}|升級|其餘所有手牌，對所有敵人施加 1 回合|虛弱|。'
+  UpgradedExtraDescription3: '{FriendU}|升級|其餘所有手牌，對所有敵人施加 1 回合|虛弱|。'
 KgU54:
   Name: 露米婭
   Description: |-
@@ -1292,12 +1308,12 @@ KgU54:
   UpgradedDescription: |-
     {FriendS}失去 2 點生命，獲得 1 層|閃避|。
     {FriendP}若本回合你失去過生命，對生命最低的敵人造成 {PassiveDamage} 點傷害。
-  ExtraDescription1: '{FriendA}失去 2 點生命，對目標造成 {ActiveDamage} 點傷害。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}失去 2 點生命，對目標造成 {ActiveDamage} 點傷害。{SupportPreview}'
-  ExtraDescription2: '{FriendA2}對所有敵人造成 {SecondActiveDamage} 點傷害。本回合你每實際失去 1 點生命，傷害增加 1 點。{SupportPreview}'
-  UpgradedExtraDescription2: '{FriendA2}對所有敵人造成 {SecondActiveDamage} 點傷害。本回合與上回合你每實際失去 1 點生命，傷害增加 2 點。{SupportPreview}'
-  ExtraDescription3: '{FriendU}本回合你的所有攻擊具有|吸血|。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}本回合你的所有攻擊具有|吸血|。{SupportPreview}'
+  ExtraDescription1: '{FriendA}失去 2 點生命，對目標造成 {ActiveDamage} 點傷害。'
+  UpgradedExtraDescription1: '{FriendA}失去 2 點生命，對目標造成 {ActiveDamage} 點傷害。'
+  ExtraDescription2: '{FriendA2}對所有敵人造成 {SecondActiveDamage} 點傷害。本回合你每實際失去 1 點生命，傷害增加 1 點。'
+  UpgradedExtraDescription2: '{FriendA2}對所有敵人造成 {SecondActiveDamage} 點傷害。本回合與上回合你每實際失去 1 點生命，傷害增加 2 點。'
+  ExtraDescription3: '{FriendU}本回合你的所有攻擊具有|吸血|。'
+  UpgradedExtraDescription3: '{FriendU}本回合你的所有攻擊具有|吸血|。'
 KgU55:
   Name: 梅蒂欣·梅蘭可莉
   Description: |-
@@ -1306,10 +1322,10 @@ KgU55:
   UpgradedDescription: |-
     {FriendS}對目標施加 3 層|中毒|。
     {FriendP}對在場所有單位施加 2 層|中毒|，額外對所有敵人施加 1 層|中毒|。
-  ExtraDescription1: '{FriendA}對自己施加 5 層|中毒|，下回合開始時獲得等同於當前|中毒|層數的|火力|。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}對自己施加 5 層|中毒|，回復 5 點生命，下回合開始時獲得等同於當前|中毒|層數的|火力|。{SupportPreview}'
-  ExtraDescription3: '{FriendU}將自身所有|中毒|等量轉移給每個敵人，立刻觸發一次所有敵人的|中毒|，回復等同於此次|中毒|造成傷害的 100% 的生命。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}將自身所有|中毒|等量轉移給每個敵人，立刻觸發一次所有敵人的|中毒|，回復等同於此次|中毒|造成傷害的 200% 的生命。{SupportPreview}'
+  ExtraDescription1: '{FriendA}對自己施加 5 層|中毒|，下回合開始時獲得等同於當前|中毒|層數的|火力|。'
+  UpgradedExtraDescription1: '{FriendA}對自己施加 5 層|中毒|，回復 5 點生命，下回合開始時獲得等同於當前|中毒|層數的|火力|。'
+  ExtraDescription3: '{FriendU}將自身所有|中毒|等量轉移給每個敵人，立刻觸發一次所有敵人的|中毒|，回復等同於此次|中毒|造成傷害的 100% 的生命。'
+  UpgradedExtraDescription3: '{FriendU}將自身所有|中毒|等量轉移給每個敵人，立刻觸發一次所有敵人的|中毒|，回復等同於此次|中毒|造成傷害的 200% 的生命。'
 KgU56:
   Name: 莉格露·奈特巴格
   Description: |-
@@ -1318,10 +1334,10 @@ KgU56:
   UpgradedDescription: |-
     {FriendS}|占卜| 2。
     {FriendP}若本回合收到|預約|牌，|占卜| 2。
-  ExtraDescription1: '{FriendA}|預約|攻擊、防禦或技能牌。下回合開始時，從抽牌堆隨機將一張該類型的牌加入手牌；找不到則抽一張牌。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}|預約|攻擊、防禦或技能牌。下回合開始時，從抽牌堆隨機將一張該類型的牌加入手牌；找不到則抽一張牌。{SupportPreview}'
-  ExtraDescription3: '{FriendU}從抽牌堆選擇至多 2 張牌加入手牌。下回合開始時|占卜| 3。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}從抽牌堆選擇至多 2 張牌加入手牌。下回合開始時|占卜| 3。{SupportPreview}'
+  ExtraDescription1: '{FriendA}|預約|攻擊、防禦或技能牌。下回合開始時，從抽牌堆隨機將一張該類型的牌加入手牌；找不到則抽一張牌。'
+  UpgradedExtraDescription1: '{FriendA}|預約|攻擊、防禦或技能牌。下回合開始時，從抽牌堆隨機將一張該類型的牌加入手牌；找不到則抽一張牌。'
+  ExtraDescription3: '{FriendU}從抽牌堆選擇至多 2 張牌加入手牌。下回合開始時|占卜| 3。'
+  UpgradedExtraDescription3: '{FriendU}從抽牌堆選擇至多 2 張牌加入手牌。下回合開始時|占卜| 3。'
 KgInsectAttack:
   Name: 攻擊
   Description: 下個我方回合開始時按預約送牌或占卜。

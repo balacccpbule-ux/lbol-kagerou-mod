@@ -252,7 +252,7 @@ public sealed class KgFatigueDef : KgStatusTemplate { protected override string 
 public sealed class KgPendingFatigueDef : KgStatusTemplate { protected override string StatusArt => "status-fatigue"; }
 [EntityLogic(typeof(KgPendingFatigueDef))] public sealed class KgPendingFatigue : KgVisibleState { }
 public sealed class KgCounterDef : KgStatusTemplate { protected override string StatusArt => "status-counter"; }
-[EntityLogic(typeof(KgCounterDef))] public sealed class KgCounter : KgVisibleState { }
+[EntityLogic(typeof(KgCounterDef))] public sealed partial class KgCounter : KgVisibleState { }
 public sealed class KgPhase0Def : KgStatusTemplate { protected override string StatusArt => "moon-0"; }
 [EntityLogic(typeof(KgPhase0Def))] public sealed class KgPhase0 : KgVisibleState { }
 public sealed class KgPhase1Def : KgStatusTemplate { protected override string StatusArt => "moon-1"; }

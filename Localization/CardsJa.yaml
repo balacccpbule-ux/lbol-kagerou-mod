@@ -8,8 +8,12 @@ KgI02:
   UpgradedDescription: '|ブロック|{Block}を得る。'
 KgI03:
   Name: 爪撃
-  Description: '{Damage}ダメージを{TextValue1}回与える。'
-  UpgradedDescription: '{Damage}ダメージを{TextValue1}回与える。'
+  Description: '{Damage}ダメージを{TextValue1}回与える。
+
+    このターンに自分で|転月|していれば、各攻撃のダメージを{ClawMoonBonus}増やす。'
+  UpgradedDescription: '{Damage}ダメージを{TextValue1}回与える。
+
+    このターンに自分で|転月|していれば、各攻撃のダメージを{ClawMoonBonus}増やす。'
 KgI04:
   Name: 交錯
   Description: '|光影転換|。'
@@ -40,16 +44,16 @@ KgI07:
     カードを3枚引く。'
 KgC01:
   Name: 交差する爪
-  Description: '{Damage}ダメージを{TextValue1}回与える。'
-  UpgradedDescription: '{Damage}ダメージを{TextValue1}回与える。'
+  Description: '{Damage}ダメージを{TextValue1}回与える。
+
+    どちらの攻撃でもライフを減らせなければ、対象に|弱体|を1ターン与える。'
+  UpgradedDescription: '{Damage}ダメージを{TextValue1}回与える。
+
+    どちらの攻撃でもライフを減らせなければ、対象に|弱体|を1ターン与える。'
 KgC02:
   Name: 薙ぎ払い
-  Description: '敵全体に{Damage}ダメージを与える。
-
-    使用時に敵が2体以上いるなら、カードを1枚引く。'
-  UpgradedDescription: '敵全体に{Damage}ダメージを与える。
-
-    使用時に敵が2体以上いるなら、カードを1枚引く。'
+  Description: 敵全体に{Damage}ダメージを与える。
+  UpgradedDescription: 敵全体に{Damage}ダメージを与える。
 KgC03:
   Name: 狼牙「血に餓えたウルフファング」
   Description: '{Damage}ダメージを{BloodFangStrikes}回与える。
@@ -120,16 +124,16 @@ KgC09:
     |月巡|3。'
 KgC10:
   Name: 棘竹の守り
-  Description: 'ライフを{TextValue1}失う。
+  Description: 'ライフを{ThornLifeCost}失う。
 
     |ブロック|{Block}を得る。
 
-    カードを1枚引く。'
-  UpgradedDescription: 'ライフを{TextValue1}失う。
+    |臨時火力|{ThornFirepower}を得る。'
+  UpgradedDescription: 'ライフを{ThornLifeCost}失う。
 
     |ブロック|{Block}を得る。
 
-    カードを1枚引く。'
+    |臨時火力|{ThornFirepower}を得る。'
 KgC11:
   Name: 備え
   Description: '|ブロック|{Block}を得る。
@@ -306,8 +310,12 @@ KgU09:
     |月巡|5。'
 KgU10:
   Name: 守りの蛍火
-  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
-  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+  Description: '|ブロック|{Block}と|バリア|{Shield}を得る。
+
+    手札に召喚済みのパートナーがいる場合、|隙を突く反撃|{OpeningCounterAmount}を得る。'
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{Shield}を得る。
+
+    手札に召喚済みのパートナーがいる場合、|隙を突く反撃|{OpeningCounterAmount}を得る。'
 KgU11:
   Name: 獣性の守護
   Description: '|ブロック|{Block}を得る。
@@ -444,26 +452,26 @@ KgU27:
   UpgradedDescription: '{FriendS}{Damage}ダメージを{TextValue1}回与える。
 
     {FriendP}ターン終了時、ランダムな敵に{PassiveDamage}ダメージを与える。'
-  ExtraDescription1: '{FriendA}ライフが最も低い敵に{ActiveDamage}ダメージを与える。{SupportPreview}'
-  ExtraDescription3: '{FriendU}ライフが最も低い敵に{UltimateDamage}ダメージを{TextValue1}回与える。カードを{TextValue2}枚引く。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}ライフが最も低い敵に{ActiveDamage}ダメージを与える。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}ライフが最も低い敵に{UltimateDamage}ダメージを{TextValue1}回与える。カードを{TextValue2}枚引く。{SupportPreview}'
-  ExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。|弱体|1ターンを与える。{SupportPreview}'
-  UpgradedExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。|弱体|1ターンを与える。{SupportPreview}'
+  ExtraDescription1: '{FriendA}ライフが最も低い敵に{ActiveDamage}ダメージを与える。'
+  ExtraDescription3: '{FriendU}ライフが最も低い敵に{UltimateDamage}ダメージを{TextValue1}回与える。カードを{TextValue2}枚引く。'
+  UpgradedExtraDescription1: '{FriendA}ライフが最も低い敵に{ActiveDamage}ダメージを与える。'
+  UpgradedExtraDescription3: '{FriendU}ライフが最も低い敵に{UltimateDamage}ダメージを{TextValue1}回与える。カードを{TextValue2}枚引く。'
+  ExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。|弱体|1ターンを与える。'
+  UpgradedExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。|弱体|1ターンを与える。'
 KgU28:
   Name: わかさぎ姫
-  Description: '{FriendS}|バリア|{TextValue1}を得る。
+  Description: '{FriendS}|バリア|{SummonShield}を得る。
 
-    {FriendP}ターン終了時、|バリア|{TextValue2}を得る。'
-  UpgradedDescription: '{FriendS}|バリア|{TextValue1}を得る。
+    {FriendP}ターン終了時、|バリア|{PassiveShield}を得る。'
+  UpgradedDescription: '{FriendS}|バリア|{SummonShield}を得る。
 
-    {FriendP}ターン終了時、|バリア|{TextValue2}を得る。'
-  ExtraDescription1: '{FriendA}|ブロック|{TextValue3}と|グレイズ|{TextValue4}を得る。{SupportPreview}'
-  ExtraDescription3: '{FriendU}|バリア|{TextValue5}を得る。|奮起|{TextValue6}を得る。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}|ブロック|{TextValue3}と|グレイズ|{TextValue4}を得る。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}|バリア|{TextValue5}を得る。|奮起|{TextValue6}を得る。{SupportPreview}'
-  ExtraDescription2: '{FriendA2}|臨時霊力|{SecondActiveSpirit}を得る。|光影転換|。{SupportPreview}'
-  UpgradedExtraDescription2: '{FriendA2}|臨時霊力|{SecondActiveSpirit}を得る。|光影転換|。{SupportPreview}'
+    {FriendP}ターン終了時、|バリア|{PassiveShield}を得る。'
+  ExtraDescription1: '{FriendA}|ブロック|{ActiveBlock}と|グレイズ|{TextValue4}を得る。'
+  ExtraDescription3: '{FriendU}|バリア|{UltimateShield}を得る。|奮起|{TextValue6}を得る。'
+  UpgradedExtraDescription1: '{FriendA}|ブロック|{ActiveBlock}と|グレイズ|{TextValue4}を得る。'
+  UpgradedExtraDescription3: '{FriendU}|バリア|{UltimateShield}を得る。|奮起|{TextValue6}を得る。'
+  ExtraDescription2: '{FriendA2}|臨時霊力|{SecondActiveSpirit}を得る。|光影転換|。'
+  UpgradedExtraDescription2: '{FriendA2}|臨時霊力|{SecondActiveSpirit}を得る。|光影転換|。'
 KgR01:
   Name: 牙符「月下の犬歯」
   Description: '{Damage}ダメージを2回与える。
@@ -502,12 +510,12 @@ KgR05:
   UpgradedDescription: '|グレイズ|{TextValue1}と|バリア|{Shield}を得る。'
 KgR06:
   Name: 月下の庇護
-  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。
+  Description: '|ブロック|{Block}と|バリア|{Shield}を得る。
 
     |月巡|{TextValue2}。
 
     |転月|{TextValue3}。'
-  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{Shield}を得る。
 
     |月巡|{TextValue2}。
 
@@ -634,7 +642,7 @@ KgR18:
 
     召喚後、このカードを捨て札に移す。
 
-    {FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。{FumoTurnPreview}'
+    {FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。'
   UpgradedDescription: '{FriendS}廃棄領域を含むこの戦闘とデッキから、全ての|狼の毛|を永久に取り除く。
 
     手札、山札、捨て札の状態異常カードと厄災カードを全て|廃棄|する。
@@ -643,15 +651,15 @@ KgR18:
 
     召喚後、このカードを捨て札に移す。
 
-    {FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。{FumoTurnPreview}'
+    {FriendP}ターン終了時、{OneGreenMana}を得て、カードを{PassiveDraw}枚引く。手札の状態異常カードを{PassiveExileCount}枚|廃棄|する。'
   ExtraDescription1: '{FriendA}|魔砲|1枚を手札に加える。
 
-    |臨時コスト|は{FreeMana}。{SupportPreview}'
-  ExtraDescription3: '{FriendU}ランダムな敵1体を強制的に倒す。{SupportPreview}'
+    |臨時コスト|は{FreeMana}。'
+  ExtraDescription3: '{FriendU}ランダムな敵1体を強制的に倒す。'
   UpgradedExtraDescription1: '{FriendA}|魔砲+|1枚を手札に加える。
 
-    |臨時コスト|は{FreeMana}。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}ランダムな敵1体を強制的に倒す。{SupportPreview}'
+    |臨時コスト|は{FreeMana}。'
+  UpgradedExtraDescription3: '{FriendU}ランダムな敵1体を強制的に倒す。'
 KgR19:
   Name: 「毛」糸編み
   Description: '山札、捨て札、手札の|狼の毛|を全て|廃棄|する。
@@ -686,16 +694,16 @@ KgR21:
   UpgradedDescription: 毎ターン、最初の{TextValue1}回|廃棄|したとき、{TextValue2}点の赤マナを得る。
 KgT02:
   Name: 狼毛のセーター
-  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
-  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+  Description: '|ブロック|{Block}と|バリア|{Shield}を得る。'
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{Shield}を得る。'
 KgT03:
   Name: 狼毛のセーター
-  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
-  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+  Description: '|ブロック|{Block}と|バリア|{Shield}を得る。'
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{Shield}を得る。'
 KgT04:
   Name: 狼毛のセーター
-  Description: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
-  UpgradedDescription: '|ブロック|{Block}と|バリア|{TextValue1}を得る。'
+  Description: '|ブロック|{Block}と|バリア|{Shield}を得る。'
+  UpgradedDescription: '|ブロック|{Block}と|バリア|{Shield}を得る。'
 KgT05:
   Name: 狼の毛
   Description: '<sprite="Point" name="Power">{FurPowerAmount}を得る。
@@ -816,10 +824,10 @@ KgC23:
   Name: 光を借りる爪
   Description: '{Damage}ダメージを与える。
 
-    このターンに|上弦の月|か|満月|を通過していれば、使用後に|臨時霊力|{TextValue1}を得る。'
+    このターンに|上弦の月|か|満月|を通過していれば|臨時霊力|{TextValue1}を得る。'
   UpgradedDescription: '{Damage}ダメージを与える。
 
-    このターンに|上弦の月|か|満月|を通過していれば、使用後に|臨時霊力|{TextValue1}を得る。'
+    このターンに|上弦の月|か|満月|を通過していれば|臨時霊力|{TextValue1}を得る。'
 KgC24:
   Name: 息を収める歩み
   Description: '|使用可能な臨時霊力|を全て消費する。
@@ -1176,10 +1184,14 @@ KgU44:
   Name: 月光の帰り枝
   Description: '{Damage}ダメージを与える。
 
-    このターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。'
+    このターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。
+
+    このターンに2回以上|転月|していれば、解決後、このカードは|霊光|を得る。'
   UpgradedDescription: '{Damage}ダメージを与える。
 
-    このターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。'
+    このターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。
+
+    このターンに2回以上|転月|していれば、解決後、このカードは|霊光|を得る。'
 KgC30:
   Name: 月下の疾走
   Description: '|転月|1を2回行う。'
@@ -1290,10 +1302,10 @@ KgU52:
   UpgradedDescription: |-
     {FriendS}<sprite="Point" name="Power">を6得る。
     {FriendP}攻撃予告のあるランダムな敵1体に|一時火力低下|を{PassiveDown}与える。
-  ExtraDescription1: '{FriendA}<sprite="Point" name="Power">を{ActivePower}得る。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}<sprite="Point" name="Power">を{ActivePower}得る。{SupportPreview}'
-  ExtraDescription3: '{FriendU}ライフを4回復し、<sprite="Point" name="Power">を{UltimatePower}得る。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}ライフを4回復し、<sprite="Point" name="Power">を{UltimatePower}得る。{SupportPreview}'
+  ExtraDescription1: '{FriendA}<sprite="Point" name="Power">を{ActivePower}得る。'
+  UpgradedExtraDescription1: '{FriendA}<sprite="Point" name="Power">を{ActivePower}得る。'
+  ExtraDescription3: '{FriendU}ライフを4回復し、<sprite="Point" name="Power">を{UltimatePower}得る。'
+  UpgradedExtraDescription3: '{FriendU}ライフを4回復し、<sprite="Point" name="Power">を{UltimatePower}得る。'
 KgU53:
   Name: 多々良小傘
   Description: |-
@@ -1302,10 +1314,10 @@ KgU53:
   UpgradedDescription: |-
     {FriendS}対象に|弱体|を1ターン与える。
     {FriendP}ターン開始時、手札のカード1枚をランダムに|アップグレード|する。
-  ExtraDescription1: '{FriendA}手札のカード1枚を選んで|アップグレード|する。成功した場合、ランダムな敵1体に|脆弱|を{ActiveVulnerable}ターン与える。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}手札のカード1枚を選んで|アップグレード|する。成功した場合、ランダムな敵1体に|脆弱|を{ActiveVulnerable}ターン与える。{SupportPreview}'
-  ExtraDescription3: '{FriendU}他の手札をすべて|アップグレード|し、敵全体に|弱体|を1ターン与える。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}他の手札をすべて|アップグレード|し、敵全体に|弱体|を1ターン与える。{SupportPreview}'
+  ExtraDescription1: '{FriendA}手札のカード1枚を選んで|アップグレード|する。成功した場合、ランダムな敵1体に|脆弱|を{ActiveVulnerable}ターン与える。'
+  UpgradedExtraDescription1: '{FriendA}手札のカード1枚を選んで|アップグレード|する。成功した場合、ランダムな敵1体に|脆弱|を{ActiveVulnerable}ターン与える。'
+  ExtraDescription3: '{FriendU}他の手札をすべて|アップグレード|し、敵全体に|弱体|を1ターン与える。'
+  UpgradedExtraDescription3: '{FriendU}他の手札をすべて|アップグレード|し、敵全体に|弱体|を1ターン与える。'
 KgU54:
   Name: ルーミア
   Description: |-
@@ -1314,12 +1326,12 @@ KgU54:
   UpgradedDescription: |-
     {FriendS}ライフを2失い、|グレイズ|を1得る。
     {FriendP}このターンにライフを失っていた場合、最もライフの低い敵に{PassiveDamage}ダメージを与える。
-  ExtraDescription1: '{FriendA}ライフを2失い、対象に{ActiveDamage}ダメージを与える。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}ライフを2失い、対象に{ActiveDamage}ダメージを与える。{SupportPreview}'
-  ExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。このターンに失ったライフ1ごとにダメージ+1。{SupportPreview}'
-  UpgradedExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。このターンと前ターンに失ったライフ1ごとにダメージ+2。{SupportPreview}'
-  ExtraDescription3: '{FriendU}このターン中、自分のすべての攻撃に|吸血|を付与する。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}このターン中、自分のすべての攻撃に|吸血|を付与する。{SupportPreview}'
+  ExtraDescription1: '{FriendA}ライフを2失い、対象に{ActiveDamage}ダメージを与える。'
+  UpgradedExtraDescription1: '{FriendA}ライフを2失い、対象に{ActiveDamage}ダメージを与える。'
+  ExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。このターンに失ったライフ1ごとにダメージ+1。'
+  UpgradedExtraDescription2: '{FriendA2}敵全体に{SecondActiveDamage}ダメージを与える。このターンと前ターンに失ったライフ1ごとにダメージ+2。'
+  ExtraDescription3: '{FriendU}このターン中、自分のすべての攻撃に|吸血|を付与する。'
+  UpgradedExtraDescription3: '{FriendU}このターン中、自分のすべての攻撃に|吸血|を付与する。'
 KgU55:
   Name: メディスン・メランコリー
   Description: |-
@@ -1328,10 +1340,10 @@ KgU55:
   UpgradedDescription: |-
     {FriendS}対象に|毒|を3与える。
     {FriendP}場にいるすべてのユニットに|毒|を2与え、さらに敵全体に|毒|を1与える。
-  ExtraDescription1: '{FriendA}自分に|毒|を5与える。次のターン開始時、その時点の|毒|と同じ値の|火力|を得る。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}自分に|毒|を5与え、ライフを5回復する。次のターン開始時、その時点の|毒|と同じ値の|火力|を得る。{SupportPreview}'
-  ExtraDescription3: '{FriendU}自分の|毒|をすべて取り除き、同量を各敵に与えて敵全体の|毒|を1回即時発動し、そのダメージの100%分ライフを回復する。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}自分の|毒|をすべて取り除き、同量を各敵に与えて敵全体の|毒|を1回即時発動し、そのダメージの200%分ライフを回復する。{SupportPreview}'
+  ExtraDescription1: '{FriendA}自分に|毒|を5与える。次のターン開始時、その時点の|毒|と同じ値の|火力|を得る。'
+  UpgradedExtraDescription1: '{FriendA}自分に|毒|を5与え、ライフを5回復する。次のターン開始時、その時点の|毒|と同じ値の|火力|を得る。'
+  ExtraDescription3: '{FriendU}自分の|毒|をすべて取り除き、同量を各敵に与えて敵全体の|毒|を1回即時発動し、そのダメージの100%分ライフを回復する。'
+  UpgradedExtraDescription3: '{FriendU}自分の|毒|をすべて取り除き、同量を各敵に与えて敵全体の|毒|を1回即時発動し、そのダメージの200%分ライフを回復する。'
 KgU56:
   Name: リグル・ナイトバグ
   Description: |-
@@ -1340,10 +1352,10 @@ KgU56:
   UpgradedDescription: |-
     {FriendS}|占術|2。
     {FriendP}このターンに|予約|したカードが届いていた場合、|占術|2。
-  ExtraDescription1: '{FriendA}攻撃・防御・スキルのいずれかを|予約|する。次のターン開始時、山札からその種別のカード1枚をランダムに手札に加え、なければ1枚引く。{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}攻撃・防御・スキルのいずれかを|予約|する。次のターン開始時、山札からその種別のカード1枚をランダムに手札に加え、なければ1枚引く。{SupportPreview}'
-  ExtraDescription3: '{FriendU}山札からカードを2枚まで選んで手札に加える。次のターン開始時、|占術|3。{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}山札からカードを2枚まで選んで手札に加える。次のターン開始時、|占術|3。{SupportPreview}'
+  ExtraDescription1: '{FriendA}攻撃・防御・スキルのいずれかを|予約|する。次のターン開始時、山札からその種別のカード1枚をランダムに手札に加え、なければ1枚引く。'
+  UpgradedExtraDescription1: '{FriendA}攻撃・防御・スキルのいずれかを|予約|する。次のターン開始時、山札からその種別のカード1枚をランダムに手札に加え、なければ1枚引く。'
+  ExtraDescription3: '{FriendU}山札からカードを2枚まで選んで手札に加える。次のターン開始時、|占術|3。'
+  UpgradedExtraDescription3: '{FriendU}山札からカードを2枚まで選んで手札に加える。次のターン開始時、|占術|3。'
 KgInsectAttack:
   Name: 攻撃
   Description: 次の自分のターン開始時に予約を実行する。

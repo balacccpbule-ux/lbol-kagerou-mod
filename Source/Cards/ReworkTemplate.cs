@@ -7,11 +7,11 @@ namespace KagerouPrototype {
   public int D,UD,H=1,UH=1,B,UB,S,US;
   static readonly Dictionary<string,CardNumbers> values=new Dictionary<string,CardNumbers>();
   static CardNumbers(){
-   Damage("U50",7,10);Damage("I01",10,14);Damage("I03",3,5,2);Damage("C01",5,7,2);Damage("C02",8,12);Damage("C03",1,1,3,4);Damage("C04",5,7,2);Damage("C06",1,1,5);
+   Damage("U50",7,10);Damage("I01",10,14);Damage("I03",3,5,2);Damage("C01",5,7,2);Damage("C02",8,8);Damage("C03",1,1,3,4);Damage("C04",5,7,2);Damage("C06",1,1,5);
    Damage("C21",10,15);Damage("U01",7,7,2);Damage("U02",5,7,2);Damage("U04",12,16);Damage("U05",8,10,2);Damage("U06",1,1);Damage("U07",8,12);Damage("U31",8,10);
    Damage("R01",6,8,2);Damage("R02",1,1);Damage("R03",0,0);Damage("R04",10,14);Damage("R23",5,5,2,3);
    Damage("C22",6,8);Damage("C23",7,10);Damage("C25",6,9);Damage("U33",8,11);Block("R10",5,8);
-   Block("I02",10,13);Block("I06",6,0);Shield("I06",0,6);Block("C07",15,25);Block("C08",5,8);Block("C09",5,8);Block("C10",14,20);Block("C11",12,18);
+   Block("I02",10,13);Block("I06",6,0);Shield("I06",0,6);Block("C07",15,25);Block("C08",5,8);Block("C09",5,8);Block("C10",14,14);Block("C11",12,18);
    Block("U09",6,9);Block("U11",10,14);Block("U12",8,12);Block("U13",12,16);Block("C18",5,10);
    Block("U10",6,9);Block("R06",6,8);Block("C20",6,9);Damage("T01",0,5);Damage("T06",5,5,1);
    Block("T02",6,8);Shield("T02",3,4);Block("T03",10,13);Shield("T03",5,7);Block("T04",14,18);Shield("T04",7,10);
@@ -91,7 +91,7 @@ namespace KagerouPrototype {
    if(Slot=="C17")ConfigAccess.Set(c,"UpgradedKeywords",kw|Keyword.Initial);
    if(Slot=="C26")ConfigAccess.Set(c,"UpgradedKeywords",kw|Keyword.Replenish);
    if(Slot=="C06")ConfigAccess.Set(c,"UpgradedKeywords",kw|Keyword.Accuracy);
-   if(Slot=="C02"||Slot=="U06")ConfigAccess.Set(c,"UpgradedKeywords",kw|Keyword.Accuracy);
+   if(Slot=="U06")ConfigAccess.Set(c,"UpgradedKeywords",kw|Keyword.Accuracy);
    if(Slot=="R28")ConfigAccess.Set(c,"UpgradedKeywords",kw&~Keyword.Exile);
    if(Slot=="T05"){ConfigAccess.Set(c,"ImageId","WolfFur");ConfigAccess.Set(c,"Illustrator","DD");ConfigAccess.Set(c,"IsUpgradable",false);ConfigAccess.Set(c,"EmptyDescription",false);ConfigAccess.Set(c,"ToolPlayableTimes",3);}
    var effects=new List<string>();
@@ -99,11 +99,14 @@ namespace KagerouPrototype {
    if(d.Text.Contains("狼化"))effects.Add("KgWolf");
    if(d.Text.Contains("疲惫"))effects.Add("KgFatigue");
    if(Slot=="U09")effects.Add("KgInvigorated");
-   if(d.Kind=="Friend")effects.Add("KgFriendRule");
+   if(Slot=="C01")effects.Add("Vulnerable");
+   // Retargeting is unique to Sekibanki.
+   if(Slot=="U27")effects.Add("KgFriendRule");
    if(Slot=="U28"){effects.Add("TempSpirit");effects.Add("KgMoonflipRule");}
    if(Slot=="U27")effects.Add("Vulnerable");
    if(Slot=="T05")effects.Add("KgFurRule");
-   if(Slot=="U13")effects.Add("KgCounter");
+   if(Slot=="C10")effects.Add("TempFirepower");
+   if(Slot=="U13"||Slot=="U10")effects.Add("KgCounter");
    if(d.Text.Contains("留息"))effects.Add("KgBankedSpirit");
    if(d.Text.Contains("可用暂得"))effects.Add("KgSpiritSpendRule");
    if(Slot=="R11"||Slot=="U23")effects.Add("KgAbility"+Slot);
@@ -133,7 +136,6 @@ namespace KagerouPrototype {
    }
    if(Slot=="T06"){ConfigAccess.Set(c,"Keywords",Keyword.Retain|Keyword.Exile|Keyword.Accuracy);ConfigAccess.Set(c,"UpgradedKeywords",Keyword.Retain|Keyword.Exile|Keyword.Accuracy);}
    KgTextData.AddTooltips(c,"Kg"+Slot);
-   if(Slot=="C18"){ConfigAccess.Set(c,"RelativeKeyword",c.RelativeKeyword|Keyword.Loyalty);ConfigAccess.Set(c,"UpgradedRelativeKeyword",c.UpgradedRelativeKeyword|Keyword.Loyalty);}
    if(Slot=="U38"){
     ConfigAccess.Set(c,"RelativeEffects",new List<string>{"KgSenYoAttackTurn","KgSenYoDefenseTurn"});
     ConfigAccess.Set(c,"UpgradedRelativeEffects",new List<string>{"KgSenYoAttackHold","KgSenYoDefenseHold"});

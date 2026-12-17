@@ -12,7 +12,11 @@ using LBoL.Core.Battle.BattleActions;
 using LBoL.Core.Battle.Interactions;
 namespace KagerouPrototype {
  public abstract partial class KgReworkCard:KgTextCard {
-  public override void Initialize(){base.Initialize();if(Id=="KgR01")KgSummonImprints.Grant(this,true);}
+  public override void Initialize(){
+   base.Initialize();
+   if(Id=="KgR01")KgSummonImprints.Grant(this,true);
+   if(this is KgC23)KgGlimmer.Grant(this);
+  }
   protected override void OnEnterBattle(BattleController battle){
    base.OnEnterBattle(battle);if(Id!="KgR19")return;
    void Changed(CardEventArgs e){if(e.Card!=null&&IsFur(e.Card))NotifyChanged();}
@@ -39,7 +43,11 @@ namespace KagerouPrototype {
   public static string FurAvailabilityText(int n)=>Wolf055Text.Pick($"当前可处理：{n}张狼毛。",$"當前可處理：{n}張狼毛。",$"Wolf Fur available: {n}.",$"処理できる狼の毛：{n}枚。",$"처리 가능한 늑대 털: {n}장.");
   public int VisitedMoons=>Player?.Rules?.DistinctMoonsThisTurn??0;
   private int PendingBreakDamage;
-  protected override int AdditionalDamage=>Slot=="C06"&&IsUpgraded?(Battle?.Player.TotalFirepower??0):Slot=="R23"?2*(Battle?.ExileZone.Count??0):Slot=="U31"?(VisitedMoons+(Player?.Rules?.DistinctMoonsLastTurn??0))*MoonDamageFactor:Slot=="R01"&&Wolf?N(6,8)*(Player?.Rules?.MaxTurnWolfCount??0):Slot=="R03"?PendingBreakDamage:LunarAdditional;
+  public int ThornLifeCost=>5;
+  public int ThornFirepower=>N(3,5);
+  public int ClawMoonBonus=>2;
+  public int OpeningCounterAmount=>N(2,3);
+  protected override int AdditionalDamage=>Slot=="I03"&&Player?.Rules?.ManualCount>0?ClawMoonBonus:Slot=="C06"&&IsUpgraded?(Battle?.Player.TotalFirepower??0):Slot=="R23"?2*(Battle?.ExileZone.Count??0):Slot=="U31"?(VisitedMoons+(Player?.Rules?.DistinctMoonsLastTurn??0))*MoonDamageFactor:Slot=="R01"&&Wolf?N(6,8)*(Player?.Rules?.MaxTurnWolfCount??0):Slot=="R03"?PendingBreakDamage:LunarAdditional;
   private Card Choice(int n){var card=(KgChoiceCard)Library.CreateCard("KgChoice"+n);card.ConfigurePreview(Player,Slot=="U18");if(n==32)card.ConfigureStay(1);if(Slot=="R08"&&n<8)card.ConfigureGrowth(Player?.LunarProgress.CanUpgrade(n)??true,TextValue3);return card;}
   private MiniSelectCardInteraction Choose(IEnumerable<int> ids)=>new MiniSelectCardInteraction(ids.Select(Choice)){Source=this};
   protected IEnumerable<BattleAction> Shoot(UnitSelector selector,int hits,List<DamageAction> results=null){
@@ -65,7 +73,7 @@ namespace KagerouPrototype {
     if(p!=null)foreach(var a in p.MoveMoon(N(1,2)))yield return a;
     if(IsUpgraded)yield return new CastBlockShieldAction(unit,Shield);else yield return new CastBlockShieldAction(unit,Block);yield break;
    }
-   bool sweepDraw=Slot=="C02"&&Battle.AllAliveEnemies.Count()>=2;
+   bool protectingFriend=Slot=="U10"&&Battle.HandZone.Any(c=>c.CardType==CardType.Friend&&c.Summoned);
    if(Slot=="U08"){
     var strike=AttackAction(selector,Damage,new GunPair("Instant.2",GunType.Single));SelectedCardPresentation.TagHit("KgC01",0,strike);yield return strike;
    }
@@ -73,7 +81,11 @@ namespace KagerouPrototype {
    var shots=new List<DamageAction>();
    if(Slot=="U01"){var foe=selector.GetEnemy(Battle);yield return new LoseBlockShieldAction(foe,foe.Block,foe.Shield);}
    if(Slot=="R03"){var foe=selector.GetEnemy(Battle);int cap=N(20,30);int pb=Math.Min(foe.Block,cap),ps=Math.Min(foe.Shield,cap);var strip=new LoseBlockShieldAction(foe,pb,ps);yield return strip;PendingBreakDamage=strip.IsCanceled?0:(int)(strip.Args.Block+strip.Args.Shield);}
-   if(Slot=="U07"||Slot=="C10")yield return LoseLifeAction(Slot=="C10"?1:2);
+   if(Slot=="U07")yield return LoseLifeAction(2);
+   if(Slot=="C10"){
+    yield return LoseLifeAction(ThornLifeCost);
+    if(!unit.IsAlive||Battle.BattleShouldEnd)yield break;
+   }
    if(Slot=="U05"&&p!=null){foreach(var action in p.ExtendMoon(N(3,5),this))yield return action;var step=Choose(Enumerable.Range(8,N(2,3)));yield return new InteractionAction(step);int distance=((KgChoiceCard)step.SelectedCard).Choice-7;foreach(var a in p.MoveMoon(distance))yield return a;}
    if(Slot=="R23"){
     var eligible=Battle.DrawZone.Concat(Battle.DiscardZone).Where(card=>!KgExileImmunity.IsProtected(card)).ToArray();
@@ -98,11 +110,24 @@ namespace KagerouPrototype {
    if(nums.B>0&&(Slot!="C11"||!Wolf))yield return new CastBlockShieldAction(unit,Block);
    if(nums.S>0&&((Slot!="C11"&&Slot!="U11")||Wolf))yield return new CastBlockShieldAction(unit,Shield);
    switch(Slot){
+    case "C01":
+     // A canceled or missing strike is not a blocked hit. Rabbit repeats
+     // that actually damaged the target already contribute to lifeHit.
+     if(!Battle.BattleShouldEnd&&!lifeHit&&shots.Count==Hits&&
+        shots.All(s=>!s.IsCanceled&&s.DamageArgs.Any(e=>!e.IsCanceled))){
+      var victim=selector.GetEnemy(Battle);
+      if(victim!=null&&victim.IsAlive)yield return DebuffAction<Vulnerable>(victim,duration:1);
+     }
+     break;
+    case "U10":
+     if(protectingFriend&&!Battle.BattleShouldEnd)yield return Buff<KgCounter>(OpeningCounterAmount);
+     break;
     case "C06":
      foreach(var effect in unit.StatusEffects.Where(s=>s is Firepower||s is TempFirepower).ToArray())yield return new RemoveStatusEffectAction(effect);
      break;
-    case "C10":if(!Battle.BattleShouldEnd)yield return new DrawManyCardAction(1);break;
-    case "C02":if(sweepDraw&&!Battle.BattleShouldEnd)yield return new DrawManyCardAction(1);break;
+    case "C10":
+     if(!Battle.BattleShouldEnd)yield return Buff<TempFirepower>(ThornFirepower);
+     break;
     case "I04":if(p!=null)foreach(var a in p.Moonflip())yield return a;break;
     case "I05":yield return Buff<TempFirepower>(N(2,3));if(IsUpgraded){foreach(var a in DrawAttack(1))yield return a;}else yield return new DrawManyCardAction(1);break;
     case "I07":yield return LoseLifeAction(1);if(IsUpgraded)yield return LoseLifeAction(1);yield return new DrawManyCardAction(N(2,3));break;

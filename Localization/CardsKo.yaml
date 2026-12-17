@@ -8,8 +8,12 @@ KgI02:
   UpgradedDescription: 방어를 {Block} 얻습니다.
 KgI03:
   Name: 발톱 공격
-  Description: 피해를 {Damage}씩 {TextValue1}회 줍니다.
-  UpgradedDescription: 피해를 {Damage}씩 {TextValue1}회 줍니다.
+  Description: '피해를 {Damage}씩 {TextValue1}회 줍니다.
+
+    이번 턴에 직접 |월상 전환|을 했다면 타격마다 피해가 {ClawMoonBonus} 증가합니다.'
+  UpgradedDescription: '피해를 {Damage}씩 {TextValue1}회 줍니다.
+
+    이번 턴에 직접 |월상 전환|을 했다면 타격마다 피해가 {ClawMoonBonus} 증가합니다.'
 KgI04:
   Name: 교차
   Description: '|명암 전환|.'
@@ -40,16 +44,16 @@ KgI07:
     카드를 3장 뽑습니다.'
 KgC01:
   Name: 교차하는 발톱
-  Description: 피해를 {Damage}씩 {TextValue1}번 줍니다.
-  UpgradedDescription: 피해를 {Damage}씩 {TextValue1}번 줍니다.
+  Description: '피해를 {Damage}씩 {TextValue1}번 줍니다.
+
+    두 공격 모두 체력을 줄이지 못했다면 대상에게 |취약|을 1턴 부여합니다.'
+  UpgradedDescription: '피해를 {Damage}씩 {TextValue1}번 줍니다.
+
+    두 공격 모두 체력을 줄이지 못했다면 대상에게 |취약|을 1턴 부여합니다.'
 KgC02:
   Name: 휩쓸기
-  Description: '모든 적에게 피해를 {Damage} 줍니다.
-
-    사용할 때 살아 있는 적이 2명 이상이었다면 카드를 1장 뽑습니다.'
-  UpgradedDescription: '모든 적에게 피해를 {Damage} 줍니다.
-
-    사용할 때 살아 있는 적이 2명 이상이었다면 카드를 1장 뽑습니다.'
+  Description: 모든 적에게 피해를 {Damage} 줍니다.
+  UpgradedDescription: 모든 적에게 피해를 {Damage} 줍니다.
 KgC03:
   Name: 송곳니「피를 갈구하는 늑대의 송곳니」
   Description: '피해를 {Damage}씩 {BloodFangStrikes}회 줍니다.
@@ -116,16 +120,16 @@ KgC09:
     방어를 {Block}, |월륜|을 3 얻습니다.'
 KgC10:
   Name: 가시덤불 은신처
-  Description: '체력을 {TextValue1} 잃습니다.
+  Description: '체력을 {ThornLifeCost} 잃습니다.
 
     방어를 {Block} 얻습니다.
 
-    카드를 1장 뽑습니다.'
-  UpgradedDescription: '체력을 {TextValue1} 잃습니다.
+    |일시 화력|을 {ThornFirepower} 얻습니다.'
+  UpgradedDescription: '체력을 {ThornLifeCost} 잃습니다.
 
     방어를 {Block} 얻습니다.
 
-    카드를 1장 뽑습니다.'
+    |일시 화력|을 {ThornFirepower} 얻습니다.'
 KgC11:
   Name: 미리 대비하기
   Description: '방어를 {Block} 얻습니다.
@@ -298,8 +302,12 @@ KgU09:
     |월륜| 5.'
 KgU10:
   Name: 수호의 반딧불
-  Description: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
-  UpgradedDescription: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  Description: '방어를 {Block}, |보호막|을 {Shield} 얻습니다.
+
+    손패에 소환된 동료가 있다면 |틈새 반격|을 {OpeningCounterAmount} 얻습니다.'
+  UpgradedDescription: '방어를 {Block}, |보호막|을 {Shield} 얻습니다.
+
+    손패에 소환된 동료가 있다면 |틈새 반격|을 {OpeningCounterAmount} 얻습니다.'
 KgU11:
   Name: 본능적인 방어
   Description: '방어를 {Block} 얻습니다.
@@ -429,29 +437,29 @@ KgU27:
   Description: '{FriendS}피해를 {Damage}씩 {TextValue1}번 줍니다.
 
     {FriendP}내 턴 종료 시: 무작위 적에게 피해를 {PassiveDamage} 줍니다.'
-  ExtraDescription1: '{FriendA}체력이 가장 낮은 적에게 피해를 {ActiveDamage} 줍니다.{SupportPreview}'
-  ExtraDescription3: '{FriendU}체력이 가장 낮은 적에게 피해를 {UltimateDamage}씩 {TextValue1}번 줍니다. 카드를 {TextValue2}장 뽑습니다.{SupportPreview}'
+  ExtraDescription1: '{FriendA}체력이 가장 낮은 적에게 피해를 {ActiveDamage} 줍니다.'
+  ExtraDescription3: '{FriendU}체력이 가장 낮은 적에게 피해를 {UltimateDamage}씩 {TextValue1}번 줍니다. 카드를 {TextValue2}장 뽑습니다.'
   UpgradedDescription: '{FriendS}피해를 {Damage}씩 {TextValue1}번 줍니다.
 
     {FriendP}내 턴 종료 시: 무작위 적에게 피해를 {PassiveDamage} 줍니다.'
-  UpgradedExtraDescription1: '{FriendA}체력이 가장 낮은 적에게 피해를 {ActiveDamage} 줍니다.{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}체력이 가장 낮은 적에게 피해를 {UltimateDamage}씩 {TextValue1}번 줍니다. 카드를 {TextValue2}장 뽑습니다.{SupportPreview}'
-  ExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 주고 |취약|을 1턴 부여합니다.{SupportPreview}'
-  UpgradedExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 주고 |취약|을 1턴 부여합니다.{SupportPreview}'
+  UpgradedExtraDescription1: '{FriendA}체력이 가장 낮은 적에게 피해를 {ActiveDamage} 줍니다.'
+  UpgradedExtraDescription3: '{FriendU}체력이 가장 낮은 적에게 피해를 {UltimateDamage}씩 {TextValue1}번 줍니다. 카드를 {TextValue2}장 뽑습니다.'
+  ExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 주고 |취약|을 1턴 부여합니다.'
+  UpgradedExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 주고 |취약|을 1턴 부여합니다.'
 KgU28:
   Name: 와카사기히메
-  Description: '{FriendS}|보호막|을 {TextValue1} 얻습니다.
+  Description: '{FriendS}|보호막|을 {SummonShield} 얻습니다.
 
-    {FriendP}내 턴 종료 시: |보호막|을 {TextValue2} 얻습니다.'
-  ExtraDescription1: '{FriendA}방어를 {TextValue3}, |그레이즈|를 {TextValue4} 얻습니다.{SupportPreview}'
-  ExtraDescription3: '{FriendU}|보호막|을 {TextValue5}, |활기|를 {TextValue6} 얻습니다.{SupportPreview}'
-  UpgradedDescription: '{FriendS}|보호막|을 {TextValue1} 얻습니다.
+    {FriendP}내 턴 종료 시: |보호막|을 {PassiveShield} 얻습니다.'
+  ExtraDescription1: '{FriendA}방어를 {ActiveBlock}, |그레이즈|를 {TextValue4} 얻습니다.'
+  ExtraDescription3: '{FriendU}|보호막|을 {UltimateShield}, |활기|를 {TextValue6} 얻습니다.'
+  UpgradedDescription: '{FriendS}|보호막|을 {SummonShield} 얻습니다.
 
-    {FriendP}내 턴 종료 시: |보호막|을 {TextValue2} 얻습니다.'
-  UpgradedExtraDescription1: '{FriendA}방어를 {TextValue3}, |그레이즈|를 {TextValue4} 얻습니다.{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}|보호막|을 {TextValue5}, |활기|를 {TextValue6} 얻습니다.{SupportPreview}'
-  ExtraDescription2: '{FriendA2}|일시 영력|을 {SecondActiveSpirit} 얻습니다. |명암 전환|.{SupportPreview}'
-  UpgradedExtraDescription2: '{FriendA2}|일시 영력|을 {SecondActiveSpirit} 얻습니다. |명암 전환|.{SupportPreview}'
+    {FriendP}내 턴 종료 시: |보호막|을 {PassiveShield} 얻습니다.'
+  UpgradedExtraDescription1: '{FriendA}방어를 {ActiveBlock}, |그레이즈|를 {TextValue4} 얻습니다.'
+  UpgradedExtraDescription3: '{FriendU}|보호막|을 {UltimateShield}, |활기|를 {TextValue6} 얻습니다.'
+  ExtraDescription2: '{FriendA2}|일시 영력|을 {SecondActiveSpirit} 얻습니다. |명암 전환|.'
+  UpgradedExtraDescription2: '{FriendA2}|일시 영력|을 {SecondActiveSpirit} 얻습니다. |명암 전환|.'
 KgR01:
   Name: 아부「달 아래의 송곳니」
   Description: '피해를 {Damage}씩 2회 줍니다.
@@ -494,12 +502,12 @@ KgR05:
   UpgradedDescription: '|그레이즈|를 {TextValue1}, |보호막|을 {Shield} 얻습니다.'
 KgR06:
   Name: 달빛 안식처
-  Description: '방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  Description: '방어를 {Block}, |보호막|을 {Shield} 얻습니다.
 
     |월륜| {TextValue2}.
 
     |월상 전환| {TextValue3}.'
-  UpgradedDescription: '방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  UpgradedDescription: '방어를 {Block}, |보호막|을 {Shield} 얻습니다.
 
     |월륜| {TextValue2}.
 
@@ -618,11 +626,11 @@ KgR18:
 
     소환 후 이 카드를 버린 카드 더미로 옮깁니다.
 
-    {FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손패에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.{FumoTurnPreview}'
+    {FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손패에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.'
   ExtraDescription1: '{FriendA}|마포|를 손패에 넣습니다.
 
-    그 카드의 일시 코스트는 {FreeMana}입니다.{SupportPreview}'
-  ExtraDescription3: '{FriendU}무작위 적 1명을 강제로 처치합니다.{SupportPreview}'
+    그 카드의 일시 코스트는 {FreeMana}입니다.'
+  ExtraDescription3: '{FriendU}무작위 적 1명을 강제로 처치합니다.'
   UpgradedDescription: '{FriendS}소멸 더미를 포함한 이번 전투와 덱의 모든 |늑대 털|을 영구적으로 제거합니다.
 
     손패, 뽑을 카드 더미, 버린 카드 더미의 모든 상태 카드와 액운 카드를 |소멸|시킵니다.
@@ -631,11 +639,11 @@ KgR18:
 
     소환 후 이 카드를 버린 카드 더미로 옮깁니다.
 
-    {FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손패에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.{FumoTurnPreview}'
+    {FriendP}내 턴 종료 시: {OneGreenMana}를 얻고 카드를 {PassiveDraw}장 뽑습니다. 손패에서 상태 카드 {PassiveExileCount}장을 |소멸|시킵니다.'
   UpgradedExtraDescription1: '{FriendA}|마포+|를 손패에 넣습니다.
 
-    그 카드의 일시 코스트는 {FreeMana}입니다.{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}무작위 적 1명을 강제로 처치합니다.{SupportPreview}'
+    그 카드의 일시 코스트는 {FreeMana}입니다.'
+  UpgradedExtraDescription3: '{FriendU}무작위 적 1명을 강제로 처치합니다.'
 KgR19:
   Name: ‘털’ 스웨터 뜨기
   Description: '뽑을 카드 더미, 버린 카드 더미와 손패의 모든 |늑대털|을 |소멸|시킵니다.
@@ -670,16 +678,16 @@ KgR21:
   UpgradedDescription: 매 턴 처음 {TextValue1}번 카드를 |소멸|시키면 각각 적색 마나 {TextValue2}를 얻습니다.
 KgT02:
   Name: 늑대털 옷
-  Description: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
-  UpgradedDescription: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  Description: 방어를 {Block}, |보호막|을 {Shield} 얻습니다.
+  UpgradedDescription: 방어를 {Block}, |보호막|을 {Shield} 얻습니다.
 KgT03:
   Name: 늑대털 옷
-  Description: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
-  UpgradedDescription: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  Description: 방어를 {Block}, |보호막|을 {Shield} 얻습니다.
+  UpgradedDescription: 방어를 {Block}, |보호막|을 {Shield} 얻습니다.
 KgT04:
   Name: 늑대털 옷
-  Description: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
-  UpgradedDescription: 방어를 {Block}, |보호막|을 {TextValue1} 얻습니다.
+  Description: 방어를 {Block}, |보호막|을 {Shield} 얻습니다.
+  UpgradedDescription: 방어를 {Block}, |보호막|을 {Shield} 얻습니다.
 KgT05:
   Name: 늑대털
   Description: '<sprite="Point" name="Power">를 {FurPowerAmount} 얻습니다.
@@ -800,10 +808,10 @@ KgC23:
   Name: 빛을 빌린 발톱
   Description: '피해를 {Damage} 줍니다.
 
-    이번 턴에 |상현달| 또는 |보름달|을 지나왔다면 사용 후 |일시 영력|을 {TextValue1} 얻습니다.'
+    이번 턴에 |상현달|이나 |보름달|을 지났다면 |일시 영력|을 {TextValue1} 얻습니다.'
   UpgradedDescription: '피해를 {Damage} 줍니다.
 
-    이번 턴에 |상현달| 또는 |보름달|을 지나왔다면 사용 후 |일시 영력|을 {TextValue1} 얻습니다.'
+    이번 턴에 |상현달|이나 |보름달|을 지났다면 |일시 영력|을 {TextValue1} 얻습니다.'
 KgC24:
   Name: 숨을 모으는 발걸음
   Description: '|사용 가능한 일시 영력|을 전부 소모합니다.
@@ -1149,10 +1157,14 @@ KgU44:
   Name: 달빛의 귀환
   Description: '피해를 {Damage} 줍니다.
 
-    이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다.'
+    이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다.
+
+    이번 턴에 |월상 전환|을 2회 이상 했다면 효과 처리 후 이 카드가 |영광|을 얻습니다.'
   UpgradedDescription: '피해를 {Damage} 줍니다.
 
-    이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다.'
+    이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다.
+
+    이번 턴에 |월상 전환|을 2회 이상 했다면 효과 처리 후 이 카드가 |영광|을 얻습니다.'
 KgC30:
   Name: 달빛 질주
   Description: '|월상 전환| 1을 2회 합니다.'
@@ -1263,10 +1275,10 @@ KgU52:
   UpgradedDescription: |-
     {FriendS}<sprite="Point" name="Power">를 6 얻습니다.
     {FriendP}공격 의도가 있는 무작위 적 1명에게 |임시 화력 감소|를 {PassiveDown} 부여합니다.
-  ExtraDescription1: '{FriendA}<sprite="Point" name="Power">를 {ActivePower} 얻습니다.{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}<sprite="Point" name="Power">를 {ActivePower} 얻습니다.{SupportPreview}'
-  ExtraDescription3: '{FriendU}체력을 4 회복하고 <sprite="Point" name="Power">를 {UltimatePower} 얻습니다.{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}체력을 4 회복하고 <sprite="Point" name="Power">를 {UltimatePower} 얻습니다.{SupportPreview}'
+  ExtraDescription1: '{FriendA}<sprite="Point" name="Power">를 {ActivePower} 얻습니다.'
+  UpgradedExtraDescription1: '{FriendA}<sprite="Point" name="Power">를 {ActivePower} 얻습니다.'
+  ExtraDescription3: '{FriendU}체력을 4 회복하고 <sprite="Point" name="Power">를 {UltimatePower} 얻습니다.'
+  UpgradedExtraDescription3: '{FriendU}체력을 4 회복하고 <sprite="Point" name="Power">를 {UltimatePower} 얻습니다.'
 KgU53:
   Name: 타타라 코가사
   Description: |-
@@ -1275,10 +1287,10 @@ KgU53:
   UpgradedDescription: |-
     {FriendS}대상에게 |약화|를 1턴 부여합니다.
     {FriendP}턴 시작 시 손에 있는 무작위 카드 1장을 |강화|합니다.
-  ExtraDescription1: '{FriendA}손에서 카드 1장을 선택해 |강화|합니다. 강화에 성공하면 무작위 적 1명에게 |취약|을 {ActiveVulnerable}턴 부여합니다.{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}손에서 카드 1장을 선택해 |강화|합니다. 강화에 성공하면 무작위 적 1명에게 |취약|을 {ActiveVulnerable}턴 부여합니다.{SupportPreview}'
-  ExtraDescription3: '{FriendU}손의 나머지 카드를 모두 |강화|하고 모든 적에게 |약화|를 1턴 부여합니다.{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}손의 나머지 카드를 모두 |강화|하고 모든 적에게 |약화|를 1턴 부여합니다.{SupportPreview}'
+  ExtraDescription1: '{FriendA}손에서 카드 1장을 선택해 |강화|합니다. 강화에 성공하면 무작위 적 1명에게 |취약|을 {ActiveVulnerable}턴 부여합니다.'
+  UpgradedExtraDescription1: '{FriendA}손에서 카드 1장을 선택해 |강화|합니다. 강화에 성공하면 무작위 적 1명에게 |취약|을 {ActiveVulnerable}턴 부여합니다.'
+  ExtraDescription3: '{FriendU}손의 나머지 카드를 모두 |강화|하고 모든 적에게 |약화|를 1턴 부여합니다.'
+  UpgradedExtraDescription3: '{FriendU}손의 나머지 카드를 모두 |강화|하고 모든 적에게 |약화|를 1턴 부여합니다.'
 KgU54:
   Name: 루미아
   Description: |-
@@ -1287,12 +1299,12 @@ KgU54:
   UpgradedDescription: |-
     {FriendS}체력을 2 잃고 |그레이즈|를 1 얻습니다.
     {FriendP}이번 턴에 체력을 잃었다면 체력이 가장 낮은 적에게 피해를 {PassiveDamage} 줍니다.
-  ExtraDescription1: '{FriendA}체력을 2 잃고 대상에게 피해를 {ActiveDamage} 줍니다.{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}체력을 2 잃고 대상에게 피해를 {ActiveDamage} 줍니다.{SupportPreview}'
-  ExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 줍니다. 이번 턴에 잃은 체력 1마다 피해가 1 증가합니다.{SupportPreview}'
-  UpgradedExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 줍니다. 이번 턴과 지난 턴에 잃은 체력 1마다 피해가 2 증가합니다.{SupportPreview}'
-  ExtraDescription3: '{FriendU}이번 턴 동안 내 모든 공격이 |흡혈|을 얻습니다.{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}이번 턴 동안 내 모든 공격이 |흡혈|을 얻습니다.{SupportPreview}'
+  ExtraDescription1: '{FriendA}체력을 2 잃고 대상에게 피해를 {ActiveDamage} 줍니다.'
+  UpgradedExtraDescription1: '{FriendA}체력을 2 잃고 대상에게 피해를 {ActiveDamage} 줍니다.'
+  ExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 줍니다. 이번 턴에 잃은 체력 1마다 피해가 1 증가합니다.'
+  UpgradedExtraDescription2: '{FriendA2}모든 적에게 피해를 {SecondActiveDamage} 줍니다. 이번 턴과 지난 턴에 잃은 체력 1마다 피해가 2 증가합니다.'
+  ExtraDescription3: '{FriendU}이번 턴 동안 내 모든 공격이 |흡혈|을 얻습니다.'
+  UpgradedExtraDescription3: '{FriendU}이번 턴 동안 내 모든 공격이 |흡혈|을 얻습니다.'
 KgU55:
   Name: 메디슨 멜랑콜리
   Description: |-
@@ -1301,10 +1313,10 @@ KgU55:
   UpgradedDescription: |-
     {FriendS}대상에게 |중독|을 3 부여합니다.
     {FriendP}전장의 모든 유닛에게 |중독|을 2 부여하고, 모든 적에게 추가로 |중독|을 1 부여합니다.
-  ExtraDescription1: '{FriendA}자신에게 |중독|을 5 부여합니다. 다음 턴 시작 시 현재 |중독| 수치만큼 |화력|을 얻습니다.{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}자신에게 |중독|을 5 부여하고 체력을 5 회복합니다. 다음 턴 시작 시 현재 |중독| 수치만큼 |화력|을 얻습니다.{SupportPreview}'
-  ExtraDescription3: '{FriendU}자신의 모든 |중독|을 각 적에게 동일하게 옮기고 모든 적의 |중독|을 즉시 1회 발동하며, 그 피해량의 100%만큼 체력을 회복합니다.{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}자신의 모든 |중독|을 각 적에게 동일하게 옮기고 모든 적의 |중독|을 즉시 1회 발동하며, 그 피해량의 200%만큼 체력을 회복합니다.{SupportPreview}'
+  ExtraDescription1: '{FriendA}자신에게 |중독|을 5 부여합니다. 다음 턴 시작 시 현재 |중독| 수치만큼 |화력|을 얻습니다.'
+  UpgradedExtraDescription1: '{FriendA}자신에게 |중독|을 5 부여하고 체력을 5 회복합니다. 다음 턴 시작 시 현재 |중독| 수치만큼 |화력|을 얻습니다.'
+  ExtraDescription3: '{FriendU}자신의 모든 |중독|을 각 적에게 동일하게 옮기고 모든 적의 |중독|을 즉시 1회 발동하며, 그 피해량의 100%만큼 체력을 회복합니다.'
+  UpgradedExtraDescription3: '{FriendU}자신의 모든 |중독|을 각 적에게 동일하게 옮기고 모든 적의 |중독|을 즉시 1회 발동하며, 그 피해량의 200%만큼 체력을 회복합니다.'
 KgU56:
   Name: 리글 나이트버그
   Description: |-
@@ -1313,10 +1325,10 @@ KgU56:
   UpgradedDescription: |-
     {FriendS}|예지| 2.
     {FriendP}이번 턴에 |예약| 카드를 받았다면 |예지| 2.
-  ExtraDescription1: '{FriendA}공격, 방어 또는 스킬 카드를 |예약|합니다. 다음 턴 시작 시 뽑을 카드 더미에서 해당 유형의 무작위 카드 1장을 손으로 가져오며, 없으면 1장 뽑습니다.{SupportPreview}'
-  UpgradedExtraDescription1: '{FriendA}공격, 방어 또는 스킬 카드를 |예약|합니다. 다음 턴 시작 시 뽑을 카드 더미에서 해당 유형의 무작위 카드 1장을 손으로 가져오며, 없으면 1장 뽑습니다.{SupportPreview}'
-  ExtraDescription3: '{FriendU}뽑을 카드 더미에서 카드를 최대 2장 선택해 손으로 가져옵니다. 다음 턴 시작 시 |예지| 3.{SupportPreview}'
-  UpgradedExtraDescription3: '{FriendU}뽑을 카드 더미에서 카드를 최대 2장 선택해 손으로 가져옵니다. 다음 턴 시작 시 |예지| 3.{SupportPreview}'
+  ExtraDescription1: '{FriendA}공격, 방어 또는 스킬 카드를 |예약|합니다. 다음 턴 시작 시 뽑을 카드 더미에서 해당 유형의 무작위 카드 1장을 손으로 가져오며, 없으면 1장 뽑습니다.'
+  UpgradedExtraDescription1: '{FriendA}공격, 방어 또는 스킬 카드를 |예약|합니다. 다음 턴 시작 시 뽑을 카드 더미에서 해당 유형의 무작위 카드 1장을 손으로 가져오며, 없으면 1장 뽑습니다.'
+  ExtraDescription3: '{FriendU}뽑을 카드 더미에서 카드를 최대 2장 선택해 손으로 가져옵니다. 다음 턴 시작 시 |예지| 3.'
+  UpgradedExtraDescription3: '{FriendU}뽑을 카드 더미에서 카드를 최대 2장 선택해 손으로 가져옵니다. 다음 턴 시작 시 |예지| 3.'
 KgInsectAttack:
   Name: 공격
   Description: 다음 내 턴 시작 시 예약을 실행합니다.

@@ -34,7 +34,7 @@ namespace KagerouPrototype
     [EntityLogic(typeof(KgC01Def))] public sealed class KgC01 : KgReworkCard { }
 
     public sealed class KgC02Def : KgReworkTemplate { protected override string Slot => "C02"; }
-    [EntityLogic(typeof(KgC02Def))] public sealed class KgC02 : KgReworkCard { }
+    [EntityLogic(typeof(KgC02Def))] public sealed class KgC02 : KgSweepCard { }
 
     public sealed class KgC03Def : KgReworkTemplate { protected override string Slot => "C03"; }
     [EntityLogic(typeof(KgC03Def))] public sealed class KgC03 : KgReworkCard { }

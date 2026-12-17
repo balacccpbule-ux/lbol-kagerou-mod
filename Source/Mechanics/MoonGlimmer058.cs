@@ -45,7 +45,18 @@ namespace KagerouPrototype {
    for(int i=0;i<times && !battle.BattleShouldEnd;i++)
     foreach(var a in SelectOne(battle,(GameEntity)status??source,false))yield return a;
   }
-  public static void Clear(Card card){var mark=card?.GetCustomKeyword(nameof(KgGlimmerRule));if(mark!=null){card.RemoveCustomKeyword(mark);card.NotifyChanged();}}
+  internal static void ApplyAttack(DamageDealingEventArgs e,Unit player,Card card){
+   if(e.IsCanceled||e.Source!=player||e.ActionSource!=card||e.DamageInfo.DamageType!=DamageType.Attack||
+      card.Battle!=player.Battle||!Has(card))return;
+   e.DamageInfo=e.DamageInfo.IncreaseBy(player.TotalSpirit);
+   e.AddModifier(card);
+  }
+  public static void Clear(Card card){
+   // The base card and its upgrade can have different intrinsic imprints.
+   if(card is KgC23||(card is KgC02&&card.IsUpgraded))return;
+   var mark=card?.GetCustomKeyword(nameof(KgGlimmerRule));
+   if(mark!=null){card.RemoveCustomKeyword(mark);card.NotifyChanged();}
+  }
  }
  public sealed class KgGlimmerRuleDef:KgStatusTemplate {
   protected override string StatusArt=>"icon058-glimmer";
@@ -76,8 +87,7 @@ namespace KagerouPrototype {
   }
   void RefreshGlimmer(){if(Battle!=null)foreach(var c in Battle.HandZone.Where(KgGlimmer.Has).ToArray())c.NotifyChanged();}
   void GlimmerDamage(DamageDealingEventArgs e){
-   if(e.IsCanceled||e.Source!=this||e.DamageInfo.DamageType!=DamageType.Attack||!(e.ActionSource is Card c)||c.Battle!=Battle||!KgGlimmer.Has(c))return;
-   e.DamageInfo=e.DamageInfo.IncreaseBy(TotalSpirit);e.AddModifier(c);
+   if(e.ActionSource is Card c)KgGlimmer.ApplyAttack(e,this,c);
   }
   void GlimmerDefense(BlockShieldEventArgs e){
    if(e.IsCanceled||e.Target!=this||!(e.ActionSource is Card c)||c.Battle!=Battle||!KgGlimmer.Has(c))return;

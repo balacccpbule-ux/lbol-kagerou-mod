@@ -15,6 +15,11 @@ namespace KagerouPrototype {
   public override void Initialize(){base.Initialize();FriendTargetFix.Sync(this);}
   protected override void OnEnterBattle(BattleController battle){base.OnEnterBattle(battle);FriendTargetFix.Sync(this);}
   public string FlowerMemoryName=>Library.CreateCard("TodayYesterday").Name;
+  // Use the same typed values for native hover calculation and resolution.
+  public ShieldInfo SummonShield=>new ShieldInfo(TextValue1);
+  public ShieldInfo PassiveShield=>new ShieldInfo(TextValue2);
+  public BlockInfo ActiveBlock=>new BlockInfo(TextValue3);
+  public ShieldInfo UltimateShield=>new ShieldInfo(TextValue5);
   public int PassiveExileCount=>N(1,2);
   public int BorrowPower=>N(8,10);
   public int StrongPower=>N(14,18);
@@ -63,7 +68,7 @@ namespace KagerouPrototype {
      if(!Battle.BattleShouldEnd)foreach(var action in ExileHandStatuses())yield return action;
     }
     else if(Sekibanki){var shot=AttackAction(Battle.RandomAliveEnemy,PassiveDamage,GunName);SelectedCardPresentation.TagSekibankiHit(shot,0);yield return shot;}
-    else yield return new CastBlockShieldAction(Battle.Player,new ShieldInfo(N(2,5)));
+    else yield return new CastBlockShieldAction(Battle.Player,PassiveShield);
   }
   private IEnumerable<BattleAction> ExileHandStatuses(){
    var available=Battle.HandZone.Where(card=>card.CardType==CardType.Status).ToArray();
@@ -95,7 +100,7 @@ namespace KagerouPrototype {
    else if(Yuuka){
     foreach(var action in YuukaPurgeFur())yield return action;
    }
-   else yield return new CastBlockShieldAction(Battle.Player,new ShieldInfo(N(6,9)));
+   else yield return new CastBlockShieldAction(Battle.Player,SummonShield);
   }
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup mana,Interaction precondition){
    var token=(precondition as MiniSelectCardInteraction)?.SelectedCard?.FriendToken??FriendToken.Active;
@@ -120,7 +125,7 @@ namespace KagerouPrototype {
      var cannon=Library.CreateCard("KgT06");if(IsUpgraded)cannon.Upgrade();
      cannon.SetTurnCost(ManaGroup.Empty);yield return new AddCardsToHandAction(cannon);
     }
-    else{yield return new CastBlockShieldAction(Battle.Player,new BlockInfo(N(8,12)));yield return new ApplyStatusEffectAction<Graze>(Battle.Player,1);}
+    else{yield return new CastBlockShieldAction(Battle.Player,ActiveBlock);yield return new ApplyStatusEffectAction<Graze>(Battle.Player,1);}
     yield break;
    }
    Loyalty+=UltimateCost;UltimateUsed=true;
@@ -133,7 +138,7 @@ namespace KagerouPrototype {
      yield return new ForceKillAction(Battle.Player,target).SetSource(this);
     }
    }else{
-    yield return new CastBlockShieldAction(Battle.Player,new ShieldInfo(N(16,24)));
+    yield return new CastBlockShieldAction(Battle.Player,UltimateShield);
     if(Battle.Player is KgImaizumiKagerou p){p.Rules.AddInvigoration(N(4,5));foreach(var a in p.SyncStates())yield return a;}
    }
   }
