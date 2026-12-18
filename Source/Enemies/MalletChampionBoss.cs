@@ -37,9 +37,10 @@ namespace KagerouPrototype.Enemies
             var c = KgActOneBossDef.Clone(basis);
             ConfigAccess.Set(c, "Id", IdName);
             ConfigAccess.Set(c, "ModleName", "KgMalletChampionWolf");
-            ConfigAccess.Set(c, "MaxHp", basis.MaxHp + 60);
-            if (basis.MaxHpHard.HasValue) ConfigAccess.Set(c, "MaxHpHard", basis.MaxHpHard.Value + 80);
-            if (basis.MaxHpLunatic.HasValue) ConfigAccess.Set(c, "MaxHpLunatic", basis.MaxHpLunatic.Value + 100);
+            // True Final Stage Superboss HP pool (with LimitedDamage 300 & Blood Moon Phase 2 at <=50%).
+            ConfigAccess.Set(c, "MaxHp", 820);
+            ConfigAccess.Set(c, "MaxHpHard", 980);
+            ConfigAccess.Set(c, "MaxHpLunatic", 1120);
             ConfigAccess.Set(c, "IsPreludeOpponent", false);
             ConfigAccess.Set(c, "OnlyLore", false);
             ConfigAccess.Set(c, "Type", EnemyType.Boss);
@@ -176,8 +177,15 @@ namespace KagerouPrototype.Enemies
         public MalletChampionEngine Engine { get; private set; }
         public ChampionPlannedTurn PlannedTurn { get; private set; }
         private int _pendingFur;
+        private readonly HashSet<Card> _counterFur = new HashSet<Card>();
         private bool _triangleRecoilNextTurn;
         private int _plannedRound = -1;
+        private bool _executingTurn;
+        private int _pendingEndTurnPower;
+        private int _pendingEndTurnSpirit;
+        private int _pendingCleanseCount;
+        private bool _pendingFullCleanse;
+        private int _moonMasteryWardThisTurn;
 
         public override UnitName GetName() => UnitNameTable.GetName("KgMalletChampionWolf", Config?.NarrativeColor);
 
@@ -186,8 +194,14 @@ namespace KagerouPrototype.Enemies
             base.OnEnterBattle(battle);
             MalletChampionStore.MarkEncounteredChampion();
             _pendingFur = 0;
+            _counterFur.Clear();
             _triangleRecoilNextTurn = false;
             _plannedRound = -1;
+            _executingTurn = false;
+            _pendingEndTurnPower = 0;
+            _pendingEndTurnSpirit = 0;
+            _pendingCleanseCount = 0;
+            _pendingFullCleanse = false;
             PlannedTurn = null;
             MalletChampionStore.TryLoad(out var snap);
             ulong seed = GameRun != null ? (ulong)GameRun.FinalBossSeed : 20261218UL;
@@ -197,7 +211,7 @@ namespace KagerouPrototype.Enemies
             ReactBattleEvent(battle.Player.TurnStarted, DeliverBossFur);
             ReactBattleEvent(battle.CardUsed, OnPlayerCounterFur);
             ReactBattleEvent(battle.CardExiled, OnPlayerExileFur);
-            HandleBattleEvent(DamageReceived, OnBossHurt);
+            ReactBattleEvent(DamageReceived, OnBossHurt);
             HandleBattleEvent(battle.BattleEnded, _ => BossCardShowcase.ClearAll());
         }
 
@@ -205,8 +219,7 @@ namespace KagerouPrototype.Enemies
         {
             yield return PerformAction.Sfx("Wolf");
             yield return new ApplyStatusEffectAction<LimitedDamage>(this, null, null, null, 300, 0.5f);
-            // Final-stage Mallet Echo baseline: strong enough to rival and defeat Seija while keeping Turn 1 fair.
-            yield return new ApplyStatusEffectAction<Firepower>(this, 3);
+            yield return new ApplyStatusEffectAction<Firepower>(this, Engine.OpeningPower);
             yield return new ApplyStatusEffectAction<Spirit>(this, 2);
             yield return new ApplyStatusEffectAction<KgMalletChampionStatus>(this, count: Engine.DrawPile.Count);
 
@@ -234,11 +247,48 @@ namespace KagerouPrototype.Enemies
             RefreshStatus();
         }
 
-        private void OnBossHurt(DamageEventArgs args)
+        private IEnumerable<BattleAction> OnBossHurt(DamageEventArgs args)
         {
-            if (Engine == null || Engine.IsTypeB || !IsAlive || args.IsCanceled || args.DamageInfo.Damage <= 0) return;
-            Engine.AddWildnessAndCheckWolfShift(1);
-            _plannedRound = -1;
+            if (Engine == null || !IsAlive || Battle.BattleShouldEnd ||
+                args.IsCanceled || args.DamageInfo.Damage <= 0) yield break;
+
+            if (!Engine.IsTypeB)
+            {
+                bool shifted = Engine.AddWildnessAndCheckWolfShift(1);
+                // Do not redraw or change an already advertised attack after taking a hit.
+                Engine.RefreshWolfForecast();
+                if (shifted)
+                    foreach (var action in PerformWolfShift(deferStatusChanges: _executingTurn)) yield return action;
+            }
+
+            // Blood Moon Overdrive (Phase 2) awakens once at <= 50% HP for both Type A and Type B.
+            // Permanent Firepower/Spirit gains are queued to the post-attack epilogue so current
+            // advertised intention numbers remain 100% exact.
+            if (!Engine.PhaseTwoActive && IsAlive && Hp <= MaxHp / 2)
+            {
+                Engine.ActivatePhaseTwo();
+                yield return PerformAction.Sfx("Wolf");
+                string phase2Line = Pick(
+                    "血月升到中天了……万宝槌的余力彻底失控，把上回没挥完的爪子全还给你！",
+                    "血月升到中天了……萬寶槌的餘力徹底失控，把上回沒揮完的爪子全還給你！",
+                    "The blood moon hits zenith... The mallet's echo is unleashed—take every claw I left behind!",
+                    "血の満月が天頂へ……打ち出の小槌の余力が完全に暴走したわ、前回の爪を全部返してあげる！",
+                    "붉은 만월이 천정에 떴어…… 요술방망이의 여력이 완전히 폭주했어, 지난번의 발톱을 전부 돌려주지!");
+                yield return PerformAction.Chat(this, phase2Line, 3.0f, waitTime: 0.3f);
+                yield return new CastBlockShieldAction(this, 30, 20, BlockShieldType.Direct, cast: false);
+                _pendingEndTurnPower += 3;
+                _pendingEndTurnSpirit += 1;
+                if (_executingTurn)
+                {
+                    _pendingFullCleanse = true;
+                }
+                else
+                {
+                    foreach (var debuff in StatusEffects.Where(se => se != null && se.Type == StatusEffectType.Negative).ToList())
+                        yield return new RemoveStatusEffectAction(debuff);
+                }
+            }
+
             RefreshStatus();
         }
 
@@ -251,22 +301,32 @@ namespace KagerouPrototype.Enemies
             int room = Math.Min(count, Math.Max(0, Battle.MaxHand - Battle.HandZone.Count));
             if (room > 0) yield return new AddCardsToHandAction(fur.Take(room));
             if (room < count) yield return new AddCardsToDiscardAction(fur.Skip(room));
-            int created = fur.Count(c => c.Battle == Battle);
-            if (created > 0) yield return new GainManaAction(new ManaGroup { Colorless = created });
+            int delivered = 0;
+            foreach (var card in fur)
+            {
+                if (card.Battle != Battle || (card.Zone != CardZone.Hand && card.Zone != CardZone.Discard)) continue;
+                _counterFur.Add(card);
+                delivered++;
+            }
+            if (delivered == 0) yield break;
+            // TempFirepower expires on the owner's TurnEnded. Grant it AFTER that
+            // event, with the actual fur, so the player has a full response window.
+            yield return new ApplyStatusEffectAction<TempFirepower>(this, delivered);
+            yield return new GainManaAction(new ManaGroup { Colorless = delivered });
         }
 
-        private IEnumerable<BattleAction> OnPlayerCounterFur(CardUsingEventArgs args)
-        {
-            if (!(args.Card is KgBossFur) || !IsAlive || Battle.BattleShouldEnd) yield break;
-            if (HasStatusEffect<TempFirepower>())
-                yield return new ApplyStatusEffectAction<TempFirepowerNegative>(this, 1);
-        }
+        private IEnumerable<BattleAction> OnPlayerCounterFur(CardUsingEventArgs args) =>
+            CounterFur(args.Card, args.IsCanceled);
 
-        private IEnumerable<BattleAction> OnPlayerExileFur(CardEventArgs args)
+        private IEnumerable<BattleAction> OnPlayerExileFur(CardEventArgs args) =>
+            CounterFur(args.Card, args.IsCanceled);
+
+        private IEnumerable<BattleAction> CounterFur(Card card, bool canceled)
         {
-            if (!(args.Card is KgBossFur) || !IsAlive || Battle.BattleShouldEnd) yield break;
-            if (HasStatusEffect<TempFirepower>())
-                yield return new ApplyStatusEffectAction<TempFirepowerNegative>(this, 1);
+            // Playing this Exile card raises both CardExiled and CardUsed.
+            if (canceled || !(card is KgBossFur) || !_counterFur.Remove(card) ||
+                !IsAlive || Battle.BattleShouldEnd || !HasStatusEffect<TempFirepower>()) yield break;
+            yield return new ApplyStatusEffectAction<TempFirepowerNegative>(this, 1);
         }
 
         protected override IEnumerable<IEnemyMove> GetTurnMoves()
@@ -284,36 +344,40 @@ namespace KagerouPrototype.Enemies
                 ? PlannedTurn.Steps[0].DisplayName()
                 : GetMove(0);
 
-            // Primary move executes the full planned card sequence so actions stay strictly ordered.
-            if (PlannedTurn.AttackHitCount > 0)
+            // Use the same locked attack groups as execution. Native intention
+            // widgets still apply live status modifiers (e.g. Weak and fur).
+            bool first = true;
+            int displayed = 0;
+            foreach (var step in PlannedTurn.Steps)
             {
-                int hits = Math.Max(1, PlannedTurn.AttackHitCount);
-                int perHit = Math.Max(1, (int)Math.Round((double)PlannedTurn.TotalAttackDamage / hits));
-                Intention primary = PlannedTurn.HasSpellCutIn
-                    ? Intention.SpellCard(moveTitle, perHit, hits, isAccuracy: PlannedTurn.HasAccuracy)
-                    : Intention.Attack(perHit, hits, isAccuracy: PlannedTurn.HasAccuracy).WithMoveName(moveTitle);
-                yield return new SimpleEnemyMove(primary, ExecutePlannedTurn());
+                if (!PlannedTurn.Attacks.TryGetValue(step, out var attack)) continue;
+                var intent = step.IsSpellCutIn
+                    ? Intention.SpellCard(step.DisplayName(), attack.Damage, attack.Hits, isAccuracy: step.IsAccuracy)
+                    : Intention.Attack(attack.Damage, attack.Hits, isAccuracy: step.IsAccuracy).WithMoveName(step.DisplayName());
+                yield return new SimpleEnemyMove(intent, first ? ExecutePlannedTurn() : NoOp());
+                first = false;
+                displayed++;
             }
-            else if (PlannedTurn.HasSpellCutIn)
+            bool defense = PlannedTurn.TotalBlock + PlannedTurn.TotalShield > 0;
+            if (first)
             {
-                yield return new SimpleEnemyMove(Intention.SpellCard(moveTitle), ExecutePlannedTurn());
+                var main = PlannedTurn.HasSpellCutIn ? Intention.SpellCard(moveTitle)
+                    : (defense ? Intention.Defend() : Intention.PositiveEffect()).WithMoveName(moveTitle);
+                yield return new SimpleEnemyMove(main, ExecutePlannedTurn());
+                displayed++;
             }
-            else if (PlannedTurn.TotalBlock + PlannedTurn.TotalShield > 0)
+            if (defense && !first && displayed < 4)
             {
-                yield return new SimpleEnemyMove(Intention.Defend().WithMoveName(moveTitle), ExecutePlannedTurn());
-            }
-            else
-            {
-                yield return new SimpleEnemyMove(Intention.PositiveEffect().WithMoveName(moveTitle), ExecutePlannedTurn());
-            }
-
-            // Secondary visual intentions so the player sees Defend / Buff / Debuff clearly alongside Attack.
-            if (PlannedTurn.AttackHitCount > 0 && (PlannedTurn.TotalBlock + PlannedTurn.TotalShield) > 0)
                 yield return new SimpleEnemyMove(Intention.Defend(), NoOp());
-            if (PlannedTurn.HasBuff && (PlannedTurn.AttackHitCount > 0 || (PlannedTurn.TotalBlock + PlannedTurn.TotalShield) > 0))
-                yield return new SimpleEnemyMove(Intention.PositiveEffect(), NoOp());
-            if (PlannedTurn.HasDebuff)
+                displayed++;
+            }
+            if (PlannedTurn.HasDebuff && displayed < 4)
+            {
                 yield return new SimpleEnemyMove(Intention.NegativeEffect(), NoOp());
+                displayed++;
+            }
+            if (PlannedTurn.HasBuff && (!first || defense) && displayed < 4)
+                yield return new SimpleEnemyMove(Intention.PositiveEffect(), NoOp());
         }
 
         private static IEnumerable<BattleAction> NoOp() { yield break; }
@@ -322,134 +386,223 @@ namespace KagerouPrototype.Enemies
         {
             if (PlannedTurn == null || !IsAlive || Battle.BattleShouldEnd) yield break;
 
-            if (_triangleRecoilNextTurn)
+            _executingTurn = true;
+            _moonMasteryWardThisTurn = 0;
+            try
             {
-                _triangleRecoilNextTurn = false;
-                yield return new ApplyStatusEffectAction<Vulnerable>(this, 0, 1);
-            }
-
-            // Final-stage inevitability: +2 Firepower every 2 turns so Boss Kagerou outscales stall and Seija's DragonBall clock.
-            if (Engine.TurnCount >= 2 && Engine.TurnCount % 2 == 0)
-                yield return new ApplyStatusEffectAction<Firepower>(this, 2);
-
-            // Type B natural moon step at start of Boss turn.
-            if (Engine.IsTypeB && Engine.AdvanceMoonAndCheckWolfShift(1))
-            {
-                foreach (var act in PerformWolfShift()) yield return act;
-            }
-
-            int defenseApplied = 0;
-            bool wolfTriggered = false;
-
-            for (int i = 0; i < PlannedTurn.Steps.Count; i++)
-            {
-                if (!IsAlive || Battle.BattleShouldEnd || Battle.Player.IsDead) break;
-                var step = PlannedTurn.Steps[i];
-
-                // Pop up real CardWidget beside Boss Kagerou.
-                float wait = BossCardShowcase.Show(step.PreviewCard, i, step.IsExile);
-                yield return new EnemyMoveAction(this, step.DisplayName());
-                if (wait > 0.05f)
-                    yield return PerformAction.Wait(Math.Min(wait, 0.42f), unscale: true);
-
-                if (step.IsSpellCutIn)
+                if (_triangleRecoilNextTurn)
                 {
-                    string spellId = step.CardId == "KgR25" ? nameof(KgTriangleFangSpell) : nameof(KgBossFullMoonShift);
-                    yield return PerformAction.Spell(this, spellId);
-                    if (step.CardId == "KgR25") _triangleRecoilNextTurn = true;
+                    _triangleRecoilNextTurn = false;
+                    yield return new ApplyStatusEffectAction<Vulnerable>(this, 0, 1);
                 }
 
-                if (step.TempFirepowerGain > 0)
-                    yield return new ApplyStatusEffectAction<TempFirepower>(this, step.TempFirepowerGain);
-                if (step.FirepowerGain > 0)
-                    yield return new ApplyStatusEffectAction<Firepower>(this, step.FirepowerGain);
-                if (step.TempSpiritGain > 0)
-                    yield return new ApplyStatusEffectAction<TempSpirit>(this, step.TempSpiritGain);
-                if (step.GrazeGain > 0)
-                    yield return new ApplyStatusEffectAction<Graze>(this, step.GrazeGain);
-                if (step.HealAmount > 0)
-                    yield return new HealAction(this, this, step.HealAmount);
+                if (PlannedTurn.Steps.Count == 0)
+                    yield return new CastBlockShieldAction(this, PlannedTurn.TotalBlock, 0, BlockShieldType.Direct, cast: false);
 
-                if (step.IsStripDefense && (Battle.Player.Block > 0 || Battle.Player.Shield > 0))
-                    yield return new LoseBlockShieldAction(Battle.Player, Battle.Player.Block, Battle.Player.Shield);
-
-                if (step.ScaledDamagePerHit > 0 && step.HitCount > 0)
+                // Type B natural moon step at start of Boss turn.
+                if (Engine.IsTypeB)
                 {
-                    int hits = step.CardId == "KgR01"
-                        ? Math.Min(5, 3 + Engine.TotalWolfCount)
-                        : step.HitCount;
-                    string gun = step.IsMelonSeeds
-                        ? GunNameID.GetGunFromId(400)
-                        : hits >= 2 ? GunNameID.ClawStrike : GunNameID.SweepStrike;
-                    foreach (var hit in AttackActions(null, gun, step.ScaledDamagePerHit, hits, isAccuracy: step.IsAccuracy))
-                        yield return hit;
+                    bool naturalShift = Engine.AdvanceMoonAndCheckWolfShift(1);
+                    foreach (var act in ApplyMoonMasteryBonus()) yield return act;
+                    if (naturalShift)
+                        foreach (var act in PerformWolfShift(deferStatusChanges: true)) yield return act;
                 }
 
-                if (step.VulnerableApply > 0 && !Battle.Player.IsDead)
-                    yield return new ApplyStatusEffectAction<Vulnerable>(Battle.Player, 0, step.VulnerableApply);
-                if (step.WeakApply > 0 && !Battle.Player.IsDead)
-                    yield return new ApplyStatusEffectAction<Weak>(Battle.Player, 0, step.WeakApply);
+                int defenseApplied = 0;
+                bool stripped = false;
+                int vulnerable = 0, weak = 0;
+                bool wolfTriggered = false;
+                int stripCap = Engine.StripBlockCap;
+                int defCap = Engine.MaxDefensePerTurn;
 
-                if (step.ScaledBlock > 0 || step.ScaledShield > 0)
+                for (int i = 0; i < PlannedTurn.Steps.Count; i++)
                 {
-                    int room = Math.Max(0, MalletChampionEngine.MaxDefensePerTurn - defenseApplied);
-                    int blk = Math.Min(step.ScaledBlock, room);
-                    int shd = Math.Min(step.ScaledShield, Math.Max(0, room - blk));
-                    if (blk > 0 || shd > 0)
+                    if (!IsAlive || Battle.BattleShouldEnd || Battle.Player.IsDead) break;
+                    var step = PlannedTurn.Steps[i];
+
+                    // Pop up real CardWidget beside Boss Kagerou.
+                    float wait = BossCardShowcase.Show(step.PreviewCard, i, step.IsExile);
+                    yield return new EnemyMoveAction(this, step.DisplayName());
+                    if (wait > 0.05f)
+                        yield return PerformAction.Wait(Math.Min(wait, 0.42f), unscale: true);
+
+                    if (step.IsSpellCutIn)
                     {
-                        defenseApplied += blk + shd;
-                        yield return new CastBlockShieldAction(this, blk, shd, BlockShieldType.Normal, cast: true);
+                        string spellId = step.CardId == "KgR25" ? nameof(KgTriangleFangSpell) : nameof(KgBossFullMoonShift);
+                        yield return PerformAction.Spell(this, spellId);
+                        if (step.CardId == "KgR25") _triangleRecoilNextTurn = true;
+                    }
+
+                    if (step.TempSpiritGain > 0)
+                        yield return new ApplyStatusEffectAction<TempSpirit>(this, step.TempSpiritGain);
+                    if (step.GrazeGain > 0)
+                        yield return new ApplyStatusEffectAction<Graze>(this, step.GrazeGain);
+                    if (step.HealAmount > 0)
+                        yield return new HealAction(this, this, step.HealAmount);
+
+                    if (step.Category == ChampionCardCategory.Setup && step.FirepowerGain > 0)
+                    {
+                        int claimed = Engine.TryClaimAbilityPower(step.FirepowerGain);
+                        if (claimed > 0) _pendingEndTurnPower += claimed;
+                    }
+
+                    if (step.IsStripDefense && !stripped && Battle.Player.Block > 0)
+                    {
+                        stripped = true;
+                        yield return new LoseBlockShieldAction(Battle.Player, Math.Min(stripCap, Battle.Player.Block), 0);
+                    }
+
+                    if (PlannedTurn.Attacks.TryGetValue(step, out var attack))
+                    {
+                        int hits = attack.Hits;
+                        string gun = step.IsMelonSeeds
+                            ? GunNameID.GetGunFromId(400)
+                            : hits >= 2 ? GunNameID.ClawStrike : GunNameID.SweepStrike;
+                        foreach (var hit in AttackActions(null, gun, attack.Damage, hits, isAccuracy: step.IsAccuracy))
+                            yield return hit;
+                    }
+
+                    // Apply debuffs after the chain. A newly applied Vulnerable
+                    // must not silently magnify later hits of the advertised attack.
+                    vulnerable = Math.Max(vulnerable, step.VulnerableApply);
+                    weak = Math.Max(weak, step.WeakApply);
+
+                    if (step.ScaledBlock > 0 || step.ScaledShield > 0)
+                    {
+                        int room = Math.Max(0, defCap - defenseApplied);
+                        int blk = Math.Min(step.ScaledBlock, room);
+                        int shd = Math.Min(step.ScaledShield, Math.Max(0, room - blk));
+                        if (blk > 0 || shd > 0)
+                        {
+                            defenseApplied += blk + shd;
+                            yield return new CastBlockShieldAction(this, blk, shd, BlockShieldType.Normal, cast: true);
+                        }
+                    }
+
+                    if (step.DrawCount > 0)
+                        Engine.DrawCards(step.DrawCount);
+
+                    if (step.IsFullMoon)
+                    {
+                        if (Engine.AdvanceMoonAndCheckWolfShift(0, jumpToFullMoon: true))
+                            wolfTriggered = true;
+                        if (Engine.IsTypeB)
+                            foreach (var act in ApplyMoonMasteryBonus()) yield return act;
+                    }
+                    else if (step.MoonShifts > 0)
+                    {
+                        if (Engine.AdvanceMoonAndCheckWolfShift(step.MoonShifts))
+                            wolfTriggered = true;
+                        if (defenseApplied + 4 <= defCap)
+                        {
+                            defenseApplied += 4;
+                            yield return new CastBlockShieldAction(this, 0, 4, BlockShieldType.Direct, cast: false);
+                        }
+                        if (Engine.IsTypeB)
+                            foreach (var act in ApplyMoonMasteryBonus()) yield return act;
+                    }
+
+                    int wildGain = step.WildnessGain + (step.ScaledDamagePerHit > 0 ? 2 : 0);
+                    if (!Engine.IsTypeB && wildGain > 0 && Engine.AddWildnessAndCheckWolfShift(wildGain))
+                        wolfTriggered = true;
+
+                    Engine.CommitCardPlay(step);
+                    RefreshStatus();
+
+                    if (wolfTriggered && IsAlive && !Battle.BattleShouldEnd)
+                    {
+                        wolfTriggered = false;
+                        foreach (var act in PerformWolfShift(deferStatusChanges: true)) yield return act;
                     }
                 }
 
-                if (step.DrawCount > 0)
-                    Engine.DrawCards(step.DrawCount);
-
-                if (step.IsFullMoon)
+                // === Post-Attack Epilogue (ALL AttackActions have already resolved) ===
+                if (IsAlive && !Battle.BattleShouldEnd && !Battle.Player.IsDead)
                 {
-                    if (Engine.AdvanceMoonAndCheckWolfShift(0, jumpToFullMoon: true))
-                        wolfTriggered = true;
-                }
-                else if (step.MoonShifts > 0)
-                {
-                    if (Engine.AdvanceMoonAndCheckWolfShift(step.MoonShifts))
-                        wolfTriggered = true;
-                    // Small Moon Phase bonus on shift
-                    yield return new CastBlockShieldAction(this, 0, 4, BlockShieldType.Direct, cast: false);
-                }
+                    if (vulnerable > 0)
+                        yield return new ApplyStatusEffectAction<Vulnerable>(Battle.Player, 0, vulnerable);
+                    if (weak > 0)
+                        yield return new ApplyStatusEffectAction<Weak>(Battle.Player, 0, weak);
 
-                int wildGain = step.WildnessGain + (step.ScaledDamagePerHit > 0 ? 2 : 0);
-                if (!Engine.IsTypeB && wildGain > 0 && Engine.AddWildnessAndCheckWolfShift(wildGain))
-                    wolfTriggered = true;
+                    if (_pendingFullCleanse)
+                    {
+                        _pendingFullCleanse = false;
+                        _pendingCleanseCount = 0;
+                        foreach (var debuff in StatusEffects.Where(se => se != null && se.Type == StatusEffectType.Negative).ToList())
+                            yield return new RemoveStatusEffectAction(debuff);
+                    }
+                    else if (_pendingCleanseCount > 0)
+                    {
+                        int toCleanse = _pendingCleanseCount;
+                        _pendingCleanseCount = 0;
+                        foreach (var debuff in StatusEffects.Where(se => se != null && se.Type == StatusEffectType.Negative).Take(toCleanse).ToList())
+                            yield return new RemoveStatusEffectAction(debuff);
+                    }
 
-                Engine.CommitCardPlay(step);
-                RefreshStatus();
+                    if (PlannedTurn.WillMalletSurge)
+                        _pendingEndTurnPower += 2;
 
-                if (wolfTriggered && IsAlive && !Battle.BattleShouldEnd)
-                {
-                    wolfTriggered = false;
-                    foreach (var act in PerformWolfShift()) yield return act;
+                    if (_pendingEndTurnPower > 0)
+                    {
+                        int gain = _pendingEndTurnPower;
+                        _pendingEndTurnPower = 0;
+                        yield return new ApplyStatusEffectAction<Firepower>(this, gain);
+                    }
+                    if (_pendingEndTurnSpirit > 0)
+                    {
+                        int gain = _pendingEndTurnSpirit;
+                        _pendingEndTurnSpirit = 0;
+                        yield return new ApplyStatusEffectAction<Spirit>(this, gain);
+                    }
                 }
             }
-
+            finally
+            {
+                _executingTurn = false;
+            }
             _plannedRound = -1;
             RefreshStatus();
         }
 
-        private IEnumerable<BattleAction> PerformWolfShift()
+        private IEnumerable<BattleAction> ApplyMoonMasteryBonus()
+        {
+            if (Engine == null || !Engine.IsTypeB || !IsAlive || Battle.BattleShouldEnd) yield break;
+            int idx = Engine.MoonPhase;
+            if (idx < 0 || idx >= Engine.PermanentMoonLevels.Length) yield break;
+            int lvl = Engine.PermanentMoonLevels[idx];
+            if (lvl <= 0) yield break;
+
+            int shield = Math.Min(12 - _moonMasteryWardThisTurn, lvl * 3);
+            if (shield > 0)
+            {
+                _moonMasteryWardThisTurn += shield;
+                yield return new CastBlockShieldAction(this, 0, shield, BlockShieldType.Direct, cast: false);
+            }
+            int heal = Math.Min(6, lvl * 2);
+            if (heal > 0)
+                yield return new HealAction(this, this, heal);
+        }
+
+        private IEnumerable<BattleAction> PerformWolfShift(bool deferStatusChanges)
         {
             yield return PerformAction.Sfx("Wolf");
-            // Cleanse negative debuffs (Weak/Vulnerable/Fragil) on Wolf Shift, matching Stage 4 boss resilience.
-            foreach (var debuff in StatusEffects.Where(se => se != null && se.Type == StatusEffectType.Negative).ToList())
-                yield return new RemoveStatusEffectAction(debuff);
-            Engine?.BurnUnplayableStatusCards(2);
-            Engine?.ManifestFeralClawIfThin();
-            yield return new HealAction(this, this, 25);
-            yield return new CastBlockShieldAction(this, 16, 12, BlockShieldType.Normal, cast: false);
-            yield return new ApplyStatusEffectAction<Firepower>(this, 2);
-            yield return new ApplyStatusEffectAction<TempFirepower>(this, 2);
-            _pendingFur = Math.Min(3, _pendingFur + 2);
-            _plannedRound = -1;
+            Engine.BurnUnplayableStatusCards(2);
+            Engine.ManifestFeralClawIfThin();
+            yield return new HealAction(this, this, Engine.ShiftHeal);
+            yield return new CastBlockShieldAction(this, Engine.ShiftBlock,
+                Engine.ShiftShield, BlockShieldType.Direct, cast: false);
+            _pendingFur = Math.Min(2, _pendingFur + 2);
+            _pendingEndTurnPower += 1;
+            if (deferStatusChanges)
+            {
+                _pendingCleanseCount++;
+            }
+            else
+            {
+                var firstDebuff = StatusEffects.FirstOrDefault(se => se != null && se.Type == StatusEffectType.Negative);
+                if (firstDebuff != null)
+                    yield return new RemoveStatusEffectAction(firstDebuff);
+            }
             RefreshStatus();
         }
 

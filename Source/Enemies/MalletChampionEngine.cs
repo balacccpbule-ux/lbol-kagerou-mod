@@ -67,13 +67,18 @@ namespace KagerouPrototype.Enemies
         public List<ChampionDeckCard> Steps = new List<ChampionDeckCard>();
         public int TotalAttackDamage;
         public int AttackHitCount;
-        public bool HasAccuracy;
+        // Locked at intent creation. Never recalculate hit counts from live wolf
+        // counters while executing, and never modify the deck copy for next turn.
+        internal readonly Dictionary<ChampionDeckCard, (int Damage, int Hits)> Attacks =
+            new Dictionary<ChampionDeckCard, (int, int)>();
         public int TotalBlock;
         public int TotalShield;
         public bool HasBuff;
         public bool HasDebuff;
         public bool HasSpellCutIn;
         public bool WillWolfShift;
+        public bool WillMalletSurge;
+        public bool PhaseTwoSnapshot;
     }
 
     /// <summary>
@@ -83,16 +88,23 @@ namespace KagerouPrototype.Enemies
     /// </summary>
     public sealed class MalletChampionEngine
     {
-        public const int MaxPlaysPerTurn = 5;
+        public const int MaxPlaysPerTurn = 6;
         public const int DrawPerTurn = 5;
-        public const int MaxDefensePerTurn = 44;
+        public const int MaxDefensePerTurnP1 = 26;
+        public const int MaxDefensePerTurnP2 = 34;
+        public const int MaxAbilityPower = 5;
+        public const int ShiftHealA = 14, ShiftBlockA = 14, ShiftShieldA = 8;
+        public const int ShiftHealB = 12, ShiftBlockB = 10, ShiftShieldB = 12;
 
         public readonly List<ChampionDeckCard> DrawPile = new List<ChampionDeckCard>();
         public readonly List<ChampionDeckCard> Hand = new List<ChampionDeckCard>();
         public readonly List<ChampionDeckCard> DiscardPile = new List<ChampionDeckCard>();
         public readonly List<ChampionDeckCard> ExilePile = new List<ChampionDeckCard>();
 
+        public GameDifficulty Difficulty { get; }
         public bool IsTypeB { get; }
+        public bool PhaseTwoActive { get; private set; }
+        public int AbilityPowerGained { get; private set; }
         public int TurnCount { get; private set; }
         public int Wildness { get; private set; }
         public int WildThreshold => 8 + Math.Min(6, TotalWolfCount * 2);
@@ -100,6 +112,14 @@ namespace KagerouPrototype.Enemies
         public int MoonPhase { get; private set; }
         public int[] PermanentMoonLevels { get; }
         public int DifficultyScalePercent { get; }
+        public int OpeningPower => OpeningPowerFor(Difficulty);
+        public int MaxDefensePerTurn => PhaseTwoActive ? MaxDefensePerTurnP2 : MaxDefensePerTurnP1;
+        public int ShiftHeal => IsTypeB ? ShiftHealB : ShiftHealA;
+        public int ShiftBlock => IsTypeB ? ShiftBlockB : ShiftBlockA;
+        public int ShiftShield => IsTypeB ? ShiftShieldB : ShiftShieldA;
+        public int StripBlockCap => PhaseTwoActive ? 18 : 12;
+        public int RegroupBlock => PhaseTwoActive ? 24 : 16;
+        public int MaxHits => PhaseTwoActive ? 10 : 8;
         public ChampionPlannedTurn CurrentPlan { get; private set; }
 
         private readonly RandomGen _rng;
@@ -107,15 +127,16 @@ namespace KagerouPrototype.Enemies
 
         public MalletChampionEngine(MalletChampionSnapshot snapshot, ulong seed, GameDifficulty difficulty)
         {
+            Difficulty = difficulty;
             IsTypeB = snapshot?.IsTypeB ?? false;
             PermanentMoonLevels = snapshot?.permanentMoonLevels != null && snapshot.permanentMoonLevels.Length == 8
                 ? (int[])snapshot.permanentMoonLevels.Clone()
                 : new int[8];
             DifficultyScalePercent = difficulty switch
             {
-                GameDifficulty.Lunatic => 112,
-                GameDifficulty.Hard => 105,
-                GameDifficulty.Easy => 88,
+                GameDifficulty.Lunatic => 130,
+                GameDifficulty.Hard => 115,
+                GameDifficulty.Easy => 82,
                 _ => 100
             };
             _rng = new RandomGen(seed ^ 0x4B474D43UL);
@@ -144,9 +165,60 @@ namespace KagerouPrototype.Enemies
             Shuffle(DrawPile);
         }
 
-        public static int ManaBudgetForTurn(int turnNumber) => turnNumber <= 1 ? 3 : turnNumber == 2 ? 4 : turnNumber == 3 ? 5 : 6;
+        public void ActivatePhaseTwo() { PhaseTwoActive = true; }
 
-        public static int PlayLimitForTurn(int turnNumber) => turnNumber <= 3 ? 4 : MaxPlaysPerTurn;
+        public int TryClaimAbilityPower(int amount)
+        {
+            if (amount <= 0) return 0;
+            int grant = Math.Min(amount, Math.Max(0, MaxAbilityPower - AbilityPowerGained));
+            AbilityPowerGained += grant;
+            return grant;
+        }
+
+        public static int OpeningPowerFor(GameDifficulty difficulty) => difficulty switch
+        {
+            GameDifficulty.Easy => 2,
+            GameDifficulty.Hard => 4,
+            GameDifficulty.Lunatic => 5,
+            _ => 3
+        };
+
+        public static int ManaBudgetForTurn(int turnNumber) => ManaBudgetForTurn(turnNumber, false);
+        public static int ManaBudgetForTurn(int turnNumber, bool phaseTwo) =>
+            (turnNumber <= 1 ? 4 : turnNumber == 2 ? 5 : 6) + (phaseTwo ? 1 : 0);
+
+        public static int PlayLimitForTurn(int turnNumber) => PlayLimitForTurn(turnNumber, false);
+        public static int PlayLimitForTurn(int turnNumber, bool phaseTwo) =>
+            (turnNumber <= 2 ? 4 : 5) + (phaseTwo ? 1 : 0);
+
+        public bool WillTriggerMalletSurge(int turnNumber) =>
+            PhaseTwoActive ? turnNumber >= 2 : (turnNumber >= 2 && turnNumber % 2 == 0);
+
+        // Cap the base chain including OpeningPower. Later permanent Firepower
+        // scaling (Mallet Surge / Abilities / Wolf Shift / Phase 2) stacks natively
+        // in both intention display and execution so Forecast == Unblocked HpLost.
+        internal int AttackLimit(int turn)
+        {
+            int raw = turn <= 1 ? 30
+                : turn == 2 ? 42
+                : turn == 3 ? 52
+                : turn <= 5 ? 62
+                : 70 + 5 * ((turn - 6) / 2);
+            double scaled = raw * DifficultyScalePercent / 100.0;
+            if (PhaseTwoActive) scaled *= 1.25;
+            return (int)Math.Round(scaled);
+        }
+
+        private static bool StepMoon(ref int phase, int steps)
+        {
+            bool full = false;
+            for (int i = 0; i < steps; i++)
+            {
+                phase = (phase + 1) % 8;
+                full |= phase == 4;
+            }
+            return full;
+        }
 
         public void BurnUnplayableStatusCards(int maxCount)
         {
@@ -173,9 +245,9 @@ namespace KagerouPrototype.Enemies
             int playable = DrawPile.Count(c => c.EffectiveCost < 99)
                          + Hand.Count(c => c.EffectiveCost < 99)
                          + DiscardPile.Count(c => c.EffectiveCost < 99);
-            if (playable < 16)
+            if (playable < 14)
             {
-                string id = TotalWolfCount % 3 == 0 ? "KgR01" : "KgC01";
+                string id = TotalWolfCount % 2 == 0 ? "KgR01" : "KgC01";
                 DiscardPile.Add(BuildDeckCard(id, true, 1, DifficultyScalePercent));
             }
         }
@@ -196,10 +268,10 @@ namespace KagerouPrototype.Enemies
             }
 
             BurnUnplayableStatusCards(1);
-            DrawCards(TurnCount >= 5 ? 6 : DrawPerTurn);
+            DrawCards(PhaseTwoActive ? 7 : (TurnCount >= 4 ? 6 : DrawPerTurn));
 
-            int baseMana = ManaBudgetForTurn(TurnCount);
-            int playLimit = PlayLimitForTurn(TurnCount);
+            int baseMana = ManaBudgetForTurn(TurnCount, PhaseTwoActive);
+            int playLimit = PlayLimitForTurn(TurnCount, PhaseTwoActive);
             int availMana = baseMana;
             int bonusManaEarned = 0;
             bool needDefense = bossMaxHp > 0 && bossHp * 100 < bossMaxHp * 62;
@@ -207,22 +279,17 @@ namespace KagerouPrototype.Enemies
             var plan = new ChampionPlannedTurn
             {
                 TurnNumber = TurnCount,
-                ManaBudget = baseMana
+                ManaBudget = baseMana,
+                WillMalletSurge = WillTriggerMalletSurge(TurnCount),
+                PhaseTwoSnapshot = PhaseTwoActive
             };
 
             // Copy hand references for tactical ordering without mutating Hand until CommitCardPlay.
             var remaining = new List<ChampionDeckCard>(Hand);
             int plannedDefense = 0;
-            int simWild = Wildness;
-            int simMoon = MoonPhase;
-            bool simWolf = false;
-
-            // Type B natural moon rotation at turn start.
-            if (IsTypeB)
-            {
-                simMoon = (simMoon + 1) % 8;
-                if (simMoon == 4) simWolf = true;
-            }
+            int attackRoom = AttackLimit(TurnCount);
+            int boost = Math.Min(4, (TurnCount - 1) / 2) + (PhaseTwoActive ? 2 : 0);
+            int Hits(ChampionDeckCard c) => c.CardId == "KgR01" ? Math.Min(6, 3 + TotalWolfCount) : c.HitCount;
 
             while (plan.Steps.Count < playLimit && remaining.Count > 0)
             {
@@ -231,7 +298,9 @@ namespace KagerouPrototype.Enemies
 
                 foreach (var c in remaining)
                 {
-                    if (c.EffectiveCost > availMana) continue;
+                    if (c.EffectiveCost >= 99 || c.EffectiveCost > availMana) continue;
+                    if (c.ScaledDamagePerHit > 0 &&
+                        (plan.AttackHitCount + Hits(c) > MaxHits || attackRoom < (OpeningPower + 1) * Hits(c))) continue;
                     if ((c.ScaledBlock + c.ScaledShield) > 0 && c.ScaledDamagePerHit == 0 && plannedDefense >= MaxDefensePerTurn)
                         continue;
 
@@ -258,14 +327,17 @@ namespace KagerouPrototype.Enemies
                     plan.ManaBudget += grant;
                 }
 
+                // Fold setup bonuses into this chain's base hits once. Status
+                // modifiers (including Weak and fur) are applied natively in both paths.
+                boost = Math.Min(8, boost + best.TempFirepowerGain + best.FirepowerGain);
                 if (best.ScaledDamagePerHit > 0 && best.HitCount > 0)
                 {
-                    int hits = best.HitCount;
-                    if (best.CardId == "KgR01")
-                        hits = Math.Min(5, 3 + TotalWolfCount);
-                    plan.TotalAttackDamage += best.ScaledDamagePerHit * hits;
+                    int hits = Hits(best);
+                    int power = Math.Min(best.ScaledDamagePerHit + boost, attackRoom / hits - OpeningPower);
+                    plan.Attacks.Add(best, (power, hits));
+                    attackRoom -= (power + OpeningPower) * hits;
+                    plan.TotalAttackDamage += power * hits;
                     plan.AttackHitCount += hits;
-                    if (best.IsAccuracy) plan.HasAccuracy = true;
                 }
 
                 if (best.ScaledBlock > 0)
@@ -294,50 +366,28 @@ namespace KagerouPrototype.Enemies
                 if (best.IsSpellCutIn)
                     plan.HasSpellCutIn = true;
 
-                if (best.WildnessGain > 0)
-                    simWild += best.WildnessGain;
-                if (best.ScaledDamagePerHit > 0)
-                    simWild += 2;
-                if (best.IsFullMoon)
-                {
-                    simMoon = 4;
-                    simWolf = true;
-                }
-                else if (best.MoonShifts > 0)
-                {
-                    simMoon = (simMoon + best.MoonShifts) % 8;
-                    if (simMoon == 4) simWolf = true;
-                }
-                if (!IsTypeB && simWild >= WildThreshold)
-                    simWolf = true;
             }
 
-            // Guarantee the Boss always does something meaningful even on a bricked hand.
-            if (plan.Steps.Count == 0 && Hand.Count > 0)
-            {
-                var fallback = Hand.OrderBy(c => c.EffectiveCost).First();
-                plan.Steps.Add(fallback);
-                if (fallback.ScaledDamagePerHit > 0)
-                {
-                    plan.TotalAttackDamage += fallback.ScaledDamagePerHit * Math.Max(1, fallback.HitCount);
-                    plan.AttackHitCount += Math.Max(1, fallback.HitCount);
-                }
-                else
-                {
-                    plan.TotalBlock += Math.Max(8, fallback.ScaledBlock);
-                }
-            }
-
-            if (simWolf)
-            {
-                plan.WillWolfShift = true;
-                plan.HasSpellCutIn = true;
-                plan.TotalBlock += 16;
-                plan.TotalShield += 12;
-            }
-
+            // An all-curse hand is an explicit recovery action. No fake card
+            // is consumed, exiled or played for free.
+            if (plan.Steps.Count == 0) plan.TotalBlock = RegroupBlock;
             CurrentPlan = plan;
+            RefreshWolfForecast();
             return plan;
+        }
+
+        internal void RefreshWolfForecast()
+        {
+            if (CurrentPlan == null) return;
+            int moon = MoonPhase, wild = Wildness;
+            bool shift = IsTypeB && StepMoon(ref moon, 1);
+            foreach (var c in CurrentPlan.Steps)
+            {
+                if (c.IsFullMoon) shift = true;
+                else if (c.MoonShifts > 0) shift |= StepMoon(ref moon, c.MoonShifts);
+                wild += c.WildnessGain + (c.ScaledDamagePerHit > 0 ? 2 : 0);
+            }
+            CurrentPlan.WillWolfShift = _wolfShiftsThisTurn == 0 && (shift || (!IsTypeB && wild >= WildThreshold));
         }
 
         private static int ScoreCard(ChampionDeckCard c, ChampionPlannedTurn soFar, bool needDefense, int playerHp, int plannedDefense)
@@ -394,8 +444,7 @@ namespace KagerouPrototype.Enemies
 
         public void CommitCardPlay(ChampionDeckCard card)
         {
-            if (card == null) return;
-            Hand.Remove(card);
+            if (card == null || !Hand.Remove(card)) return;
             if (card.IsExile) ExilePile.Add(card);
             else DiscardPile.Add(card);
         }
@@ -415,13 +464,10 @@ namespace KagerouPrototype.Enemies
                 return TryTriggerWolfShiftForced();
             }
             if (steps <= 0) return false;
-            bool hitFull = false;
-            for (int i = 0; i < steps; i++)
-            {
-                MoonPhase = (MoonPhase + 1) % 8;
-                if (MoonPhase == 4) hitFull = true;
-            }
-            return hitFull && TryTriggerWolfShiftForced();
+            int phase = MoonPhase;
+            bool full = StepMoon(ref phase, steps);
+            MoonPhase = phase;
+            return full && TryTriggerWolfShiftForced();
         }
 
         public bool TryConsumeWolfShift()
@@ -544,6 +590,13 @@ namespace KagerouPrototype.Enemies
                 FallbackName = cardId
             };
 
+            if (cfg.Type == CardType.Status || cfg.Type == CardType.Misfortune)
+            {
+                card.Category = ChampionCardCategory.Setup;
+                card.EffectiveCost = 99;
+                return card;
+            }
+
             // Signature Kagerou cards first
             switch (cardId)
             {
@@ -554,37 +607,37 @@ namespace KagerouPrototype.Enemies
                     card.IsExile = true;
                     card.EffectiveCost = Math.Min(3, Math.Max(2, effCost));
                     card.HitCount = 3;
-                    card.ScaledDamagePerHit = Scale(upgraded ? 14 : 12, 1f, 10, 16, diffPct);
-                    card.TempFirepowerGain = 3;
+                    card.ScaledDamagePerHit = Scale(upgraded ? 16 : 14, 1f, 12, 22, diffPct);
+                    card.TempFirepowerGain = 4;
                     return card;
 
                 case "KgR01": // Blood Fang
                     card.Category = ChampionCardCategory.Finisher;
                     card.HitCount = 3;
-                    card.ScaledDamagePerHit = Scale(upgraded ? 8 : 7, 1f, 6, 11, diffPct);
-                    card.WildnessGain = 2;
+                    card.ScaledDamagePerHit = Scale(upgraded ? 10 : 8, 1f, 7, 14, diffPct);
+                    card.WildnessGain = 3;
                     return card;
 
                 case "KgU01": // 裂甲之爪 (Armor-break claw)
                     card.Category = ChampionCardCategory.Debuff;
                     card.IsStripDefense = true;
                     card.HitCount = 2;
-                    card.ScaledDamagePerHit = Scale(9, 0.85f, 6, 11, diffPct);
+                    card.ScaledDamagePerHit = Scale(11, 0.90f, 8, 15, diffPct);
                     return card;
 
                 case "KgR07": // 咆哮「满月的远吠」 (Full Moon Howl)
                     card.Category = ChampionCardCategory.Setup;
                     card.IsFullMoon = true;
                     card.IsSpellCutIn = true;
-                    card.TempFirepowerGain = upgraded ? 3 : 2;
-                    card.VulnerableApply = 1;
+                    card.TempFirepowerGain = upgraded ? 4 : 3;
+                    card.VulnerableApply = 2;
                     return card;
 
                 case "KgR02": // 瓜子弹幕！ (Melon Seed Barrage)
                     card.Category = ChampionCardCategory.Attack;
                     card.IsMelonSeeds = true;
                     card.HitCount = upgraded ? 7 : 6;
-                    card.ScaledDamagePerHit = Scale(4, 1f, 3, 5, diffPct);
+                    card.ScaledDamagePerHit = Scale(5, 1f, 4, 8, diffPct);
                     return card;
 
                 case "KgI05": // Sharpen Claws
@@ -628,10 +681,10 @@ namespace KagerouPrototype.Enemies
             if (cfg.Type == CardType.Friend)
             {
                 card.Category = ChampionCardCategory.Companion;
-                card.ScaledDamagePerHit = Scale(Math.Max(10, rawDmg), 0.65f, 6, 16, diffPct);
-                card.HitCount = 1;
-                card.ScaledBlock = Scale(8, 1f, 6, 12, diffPct);
-                card.TempFirepowerGain = 1;
+                card.ScaledDamagePerHit = Scale(Math.Max(9, rawDmg), 0.72f, 6, 14, diffPct);
+                card.HitCount = 2;
+                card.ScaledShield = Scale(10, 1f, 8, 16, diffPct);
+                card.TempFirepowerGain = 2;
                 card.IsExile = true;
                 return card;
             }
@@ -640,9 +693,9 @@ namespace KagerouPrototype.Enemies
             {
                 card.Category = ChampionCardCategory.Setup;
                 card.FirepowerGain = 1;
-                card.TempSpiritGain = 1;
+                card.TempSpiritGain = 2;
                 card.WildnessGain = 2;
-                card.ScaledShield = Scale(6, 1f, 5, 10, diffPct);
+                card.ScaledShield = Scale(10, 1f, 8, 16, diffPct);
                 return card;
             }
 
@@ -650,13 +703,12 @@ namespace KagerouPrototype.Enemies
             {
                 card.Category = ChampionCardCategory.Attack;
                 int hits = rawVal1 >= 2 && rawVal1 <= 5 && rawDmg <= 12 ? rawVal1 : 1;
-                int perHit = Scale(Math.Max(10, rawDmg), 0.68f, 6, 28, diffPct);
-                // Cap total single-card base damage to keep Stage 4 fair and strategic.
-                if (perHit * hits > 42) perHit = Math.Max(6, 42 / hits);
+                int perHit = Scale(Math.Max(10, rawDmg), 0.75f, 7, 32, diffPct);
+                if (perHit * hits > 56) perHit = Math.Max(7, 56 / hits);
                 card.HitCount = hits;
                 card.ScaledDamagePerHit = perHit;
-                if (rawBlock > 0) card.ScaledBlock = Scale(rawBlock, 0.65f, 4, 14, diffPct);
-                if (rawShield > 0) card.ScaledShield = Scale(rawShield, 0.65f, 4, 14, diffPct);
+                if (rawBlock > 0) card.ScaledBlock = Scale(rawBlock, 0.72f, 5, 18, diffPct);
+                if (rawShield > 0) card.ScaledShield = Scale(rawShield, 0.72f, 5, 18, diffPct);
                 return card;
             }
 
@@ -668,14 +720,6 @@ namespace KagerouPrototype.Enemies
                 if (card.ScaledBlock == 0 && card.ScaledShield == 0)
                     card.ScaledBlock = Scale(10, 0.75f, 6, 14, diffPct);
                 if (cardId == "KgC15" || cardId == "KgC26") card.GrazeGain = 1;
-                return card;
-            }
-
-            // Skill / Status / Misfortune fallback
-            if (cfg.Type == CardType.Status || cfg.Type == CardType.Misfortune)
-            {
-                card.Category = ChampionCardCategory.Setup;
-                card.EffectiveCost = 99; // Unplayable curse/status clogs Boss hand just like a real player!
                 return card;
             }
 

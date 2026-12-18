@@ -5,7 +5,6 @@ using LBoL.Base;
 using LBoL.Core;
 using LBoL.Core.SaveData;
 using LBoL.EntityLib.Stages.NormalStages;
-using LBoL.Presentation;
 using UnityEngine;
 
 namespace KagerouPrototype.Enemies
@@ -29,58 +28,36 @@ namespace KagerouPrototype.Enemies
             return MalletChampionStore.HasSnapshot();
         }
 
+        // Restore constructs the map before Player and JadeBoxes exist. The icon
+        // reads GameMap.BossId, not a property on the boss node. Keep the path.
+        private static readonly System.Reflection.FieldInfo MapBoss =
+            AccessTools.Field(typeof(GameMap), "<BossId>k__BackingField");
+
+        private static void SyncStage(FinalStage stage, bool replace)
+        {
+            if (stage == null) return;
+            string current = stage.Boss?.Id;
+            if (current != "Seija" && current != KgMalletChampionDef.IdName) return;
+            string target = replace ? KgMalletChampionDef.IdName : "Seija";
+            if (current == target) return;
+            var entry = Library.GetEnemyGroupEntry(target);
+            if (entry != null) ConfigAccess.Set<Stage>(stage, nameof(Stage.Boss), entry);
+        }
+
         internal static void ApplyToRun(GameRunController run)
         {
-            if (run == null) return;
-
-            if (HasNoFinalWolfJadeBox(run))
-            {
-                var seija = Library.GetEnemyGroupEntry("Seija");
-                if (seija != null)
-                {
-                    if (run.Stages != null)
-                    {
-                        foreach (var stage in run.Stages.OfType<FinalStage>())
-                        {
-                            if (string.Equals(stage.Boss?.Id, KgMalletChampionDef.IdName, StringComparison.Ordinal))
-                                ConfigAccess.Set<Stage>(stage, nameof(Stage.Boss), seija);
-                        }
-                    }
-                    if (run.CurrentStage is FinalStage curStage &&
-                        string.Equals(curStage.Boss?.Id, KgMalletChampionDef.IdName, StringComparison.Ordinal))
-                    {
-                        ConfigAccess.Set<Stage>(curStage, nameof(Stage.Boss), seija);
-                        var bossNode = run.CurrentMap?.BossNode;
-                        if (bossNode != null)
-                        {
-                            try { ConfigAccess.Set(bossNode, "BossId", "Seija"); }
-                            catch { }
-                        }
-                    }
-                }
-                return;
-            }
-
-            if (!ShouldReplaceFinalBoss(run)) return;
-            var entry = Library.GetEnemyGroupEntry(KgMalletChampionDef.IdName);
-            if (entry == null) return;
-
+            if (run?.Player == null) return;
+            bool replace = ShouldReplaceFinalBoss(run);
             if (run.Stages != null)
-            {
-                foreach (var stage in run.Stages.OfType<FinalStage>())
-                    ConfigAccess.Set<Stage>(stage, nameof(Stage.Boss), entry);
-            }
-
-            if (run.CurrentStage is FinalStage curFinal)
-            {
-                ConfigAccess.Set<Stage>(curFinal, nameof(Stage.Boss), entry);
-                var bossNode = run.CurrentMap?.BossNode;
-                if (bossNode != null)
-                {
-                    try { ConfigAccess.Set(bossNode, "BossId", KgMalletChampionDef.IdName); }
-                    catch { }
-                }
-            }
+                foreach (var stage in run.Stages.OfType<FinalStage>()) SyncStage(stage, replace);
+            if (!(run.CurrentStage is FinalStage current)) return;
+            SyncStage(current, replace);
+            var map = run.CurrentMap;
+            var target = current.Boss?.Id;
+            if (map == null || map.BossId == target ||
+                (target != "Seija" && target != KgMalletChampionDef.IdName)) return;
+            if (MapBoss == null) throw new MissingFieldException("GameMap", "<BossId>k__BackingField");
+            MapBoss.SetValue(map, target);
         }
 
         [HarmonyPostfix, HarmonyPatch(typeof(GameRunController), nameof(GameRunController.Create))]
@@ -103,11 +80,8 @@ namespace KagerouPrototype.Enemies
             try
             {
                 if (__instance == null) return;
-                var run = __instance.GameRun ?? GameMaster.Instance?.CurrentGameRun;
-                if (!ShouldReplaceFinalBoss(run)) return;
-                var entry = Library.GetEnemyGroupEntry(KgMalletChampionDef.IdName);
-                if (entry != null)
-                    ConfigAccess.Set<Stage>(__instance, nameof(Stage.Boss), entry);
+                var run = __instance.GameRun;
+                if (run?.Player != null) SyncStage(__instance, ShouldReplaceFinalBoss(run));
             }
             catch (Exception e) { Debug.LogWarning("[Kagerou MalletChampion] CreateMap patch failed: " + e.Message); }
         }
@@ -118,11 +92,8 @@ namespace KagerouPrototype.Enemies
             try
             {
                 if (__instance == null) return;
-                var run = __instance.GameRun ?? GameMaster.Instance?.CurrentGameRun;
-                if (!ShouldReplaceFinalBoss(run)) return;
-                var entry = Library.GetEnemyGroupEntry(KgMalletChampionDef.IdName);
-                if (entry != null)
-                    ConfigAccess.Set<Stage>(__instance, nameof(Stage.Boss), entry);
+                var run = __instance.GameRun;
+                if (run?.Player != null) SyncStage(__instance, ShouldReplaceFinalBoss(run));
             }
             catch (Exception e)
             {

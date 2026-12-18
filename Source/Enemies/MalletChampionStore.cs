@@ -84,7 +84,11 @@ namespace KagerouPrototype.Enemies
             return Path.Combine(baseDir, "KagerouMalletChampion.yaml");
         }
 
-        public static bool HasSnapshot() => TryLoad(out var snap) && snap != null && snap.cards != null && snap.cards.Count > 0;
+        private static bool Usable(MalletChampionSnapshot snap) =>
+            snap?.schema == 1 && snap.cards != null &&
+            snap.cards.Any(c => !string.IsNullOrWhiteSpace(c?.id));
+
+        public static bool HasSnapshot() => TryLoad(out _);
 
         public static bool HasEncounteredChampion() => TryLoad(out var snap) && snap != null && snap.encounteredChampion;
 
@@ -107,7 +111,7 @@ namespace KagerouPrototype.Enemies
                 if (string.IsNullOrWhiteSpace(raw)) return false;
                 var deserializer = new DeserializerBuilder().IgnoreUnmatchedProperties().Build();
                 var parsed = deserializer.Deserialize<MalletChampionSnapshot>(raw);
-                if (parsed == null || parsed.cards == null || parsed.cards.Count == 0) return false;
+                if (!Usable(parsed)) return false;
                 snapshot = parsed;
                 return true;
             }
@@ -120,7 +124,7 @@ namespace KagerouPrototype.Enemies
 
         public static bool SaveSnapshot(MalletChampionSnapshot snapshot)
         {
-            if (snapshot == null || snapshot.cards == null || snapshot.cards.Count == 0) return false;
+            if (!Usable(snapshot)) return false;
             try
             {
                 string path = ResolvePath();
@@ -128,7 +132,17 @@ namespace KagerouPrototype.Enemies
                 if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
                 var serializer = new SerializerBuilder().Build();
                 string yaml = serializer.Serialize(snapshot);
-                File.WriteAllText(path, yaml, new UTF8Encoding(false));
+                string temp = path + "." + Guid.NewGuid().ToString("N") + ".tmp";
+                try
+                {
+                    File.WriteAllText(temp, yaml, new UTF8Encoding(false));
+                    if (File.Exists(path)) File.Replace(temp, path, null);
+                    else File.Move(temp, path);
+                }
+                finally
+                {
+                    if (File.Exists(temp)) File.Delete(temp);
+                }
                 return true;
             }
             catch (Exception e)

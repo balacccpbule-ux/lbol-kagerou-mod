@@ -514,5 +514,7 @@ KgMalletChampionStatus:
 
     Plays using your last Mallet Echo Kagerou deck that defeated Seija (Draw {DrawCount} | Hand {HandCount} | Discard {DiscardCount} | Exile {ExileCount}).
 
-    Uses fair boss scaling (3/4/5/6 mana, up to 4-5 plays per turn) and telegraphs planned cards in intentions. Playing or exiling gifted Wolf Fur reduces her Temporary Firepower by 1.'
-  Brief: Plays your last Mallet Echo Kagerou victory deck with telegraphed card intentions.
+    Phase 1 scales 4/5/6 mana (4–5 plays) and gains +2 Firepower after every 2nd turn. At <=50% HP, Blood Moon Overdrive triggers: cleanses debuffs, gains 30 Block & 20 Shield, then enters 7 mana, 6 plays, and +2 Firepower every turn.
+
+    Kagerou gains 1 Temporary Firepower per Wolf Fur you receive. Playing or exiling that card cancels 1 point, once per card.'
+  Brief: Plays your last Mallet Echo victory deck, awakens Blood Moon Overdrive at half HP, and telegraphs exact card sequences.
