@@ -14,7 +14,7 @@ namespace KagerouPrototype {
   public ManaGroup ReturnMana=>new ManaGroup{Philosophy=1};
   public int ReflectionAmount=>IsUpgraded?20:10;
   public int RecoveryPerHit=>1;
-  public int MoonDamageFactor=>IsUpgraded?6:5;
+  public int MoonDamageFactor=>IsUpgraded?4:3;
   public ManaGroup PreparedMana=>IsUpgraded?ManaGroup.Empty:OneAnyMana;
  }
  public abstract partial class KgFriendCard {

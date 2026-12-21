@@ -15,10 +15,12 @@ namespace KagerouPrototype {
   public override void Initialize(){
    base.Initialize();
    if(Id=="KgR01")KgSummonImprints.Grant(this,true);
-   if(this is KgC23)KgGlimmer.Grant(this);
+   if(Id=="KgI03"||Id=="KgH17")KgDispatchImprints.Grant(this);
+
   }
   protected override void OnEnterBattle(BattleController battle){
-   base.OnEnterBattle(battle);if(Id!="KgR19")return;
+   base.OnEnterBattle(battle);
+   if(this is KgC02||this is KgC23)RefreshSpiritPreview(battle);if(Id!="KgR19")return;
    void Changed(CardEventArgs e){if(e.Card!=null&&IsFur(e.Card))NotifyChanged();}
    void Added(CardsEventArgs e){if(e.Cards.Any(IsFur))NotifyChanged();}
    HandleBattleEvent(battle.CardsAddedToHand,Added);HandleBattleEvent(battle.CardsAddedToDrawZone,e=>{if(e.Cards.Any(IsFur))NotifyChanged();});HandleBattleEvent(battle.CardsAddedToDiscard,Added);HandleBattleEvent(battle.CardsAddedToExile,Added);
@@ -33,10 +35,9 @@ namespace KagerouPrototype {
   private int N(int n,int u)=>IsUpgraded?u:n;
   public int Hits=>IsUpgraded?CardNumbers.For(Slot).UH:CardNumbers.For(Slot).H;
   public int RoarPowerReduction=>Player?.Rules?.TurnWolfCount??0;
-  public override bool CanUse=>Slot=="R19"?Battle!=null&&FurCards().Any():
-   Slot=="R08"?Player?.Rules?.HasMoon==true:
+  public override bool CanUse=>Slot.StartsWith("H")||Slot=="R09"?CanOrder:Slot=="R19"?Battle!=null&&FurCards().Any():
    Slot=="U30"?Battle!=null&&Battle.DiscardZone.Any(c=>!c.IsXCost):true;
-  public override string CantUseMessage=>Slot=="R19"?KgLocale.Text("抽牌堆、弃牌堆和手牌中至少需要1张狼毛","Requires at least 1 Wolf Fur in the draw pile, discard pile or hand"):Slot=="R08"?KgLocale.Text("需要拥有月相","Requires an active moon phase"):Slot=="U30"?KgLocale.Text("弃牌堆中需要一张非X费用的牌","Requires a non-X-cost card in the discard pile"):base.CantUseMessage;
+  public override string CantUseMessage=>Slot.StartsWith("H")||Slot=="R09"?OrderReason:Slot=="R19"?KgLocale.Text("抽牌堆、弃牌堆和手牌中至少需要1张狼毛","Requires at least 1 Wolf Fur in the draw pile, discard pile or hand"):Slot=="U30"?KgLocale.Text("弃牌堆中需要一张非X费用的牌","Requires a non-X-cost card in the discard pile"):base.CantUseMessage;
   private IEnumerable<Card> FurCards()=>Battle.DrawZone.Concat(Battle.DiscardZone).Concat(Battle.HandZone).Where(IsFur);
   public int FurAvailable=>Battle==null?0:FurCards().Count();
   public string FurAvailability=>Battle==null?"":FurAvailabilityText(FurAvailable);
@@ -47,8 +48,8 @@ namespace KagerouPrototype {
   public int ThornFirepower=>N(3,5);
   public int ClawMoonBonus=>2;
   public int OpeningCounterAmount=>N(2,3);
-  protected override int AdditionalDamage=>Slot=="I03"&&Player?.Rules?.ManualCount>0?ClawMoonBonus:Slot=="C06"&&IsUpgraded?(Battle?.Player.TotalFirepower??0):Slot=="R23"?2*(Battle?.ExileZone.Count??0):Slot=="U31"?(VisitedMoons+(Player?.Rules?.DistinctMoonsLastTurn??0))*MoonDamageFactor:Slot=="R01"&&Wolf?N(6,8)*(Player?.Rules?.MaxTurnWolfCount??0):Slot=="R03"?PendingBreakDamage:LunarAdditional;
-  private Card Choice(int n){var card=(KgChoiceCard)Library.CreateCard("KgChoice"+n);card.ConfigurePreview(Player,Slot=="U18");if(n==32)card.ConfigureStay(1);if(Slot=="R08"&&n<8)card.ConfigureGrowth(Player?.LunarProgress.CanUpgrade(n)??true,TextValue3);return card;}
+  protected override int AdditionalDamage=>this is KgC23||this is KgC02&&IsUpgraded?(Battle?.Player.TotalSpirit??0):Slot=="C06"&&IsUpgraded?(Battle?.Player.TotalFirepower??0):Slot=="R23"?2*(Battle?.ExileZone.Count??0):Slot=="U31"?(VisitedMoons+(Player?.Rules?.DistinctMoonsLastTurn??0))*MoonDamageFactor:Slot=="R01"&&Wolf?N(6,8)*(Player?.Rules?.MaxTurnWolfCount??0):Slot=="R03"?PendingBreakDamage:LunarAdditional;
+  private Card Choice(int n){var card=(KgChoiceCard)Library.CreateCard("KgChoice"+n);card.ConfigurePreview(Player,Slot=="U18");if(n==32)card.ConfigureStay(1);return card;}
   private MiniSelectCardInteraction Choose(IEnumerable<int> ids)=>new MiniSelectCardInteraction(ids.Select(Choice)){Source=this};
   protected IEnumerable<BattleAction> Shoot(UnitSelector selector,int hits,List<DamageAction> results=null){
    // Independent shots always finish their visual lifecycle, including an early kill or mid-hit transformation.
@@ -61,6 +62,12 @@ namespace KagerouPrototype {
    }
   }
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup consumingMana,Interaction precondition){
+   // Compatibility for old decks, matching the other retired slots.
+   if(Slot=="U16"||Slot=="R15"){yield return new DrawManyCardAction(1);yield break;}
+   if(Slot.StartsWith("H")||Slot=="I03"||Slot=="R09"){
+    foreach(var action in HuntActions(selector))yield return action;
+    yield break;
+   }
    var rally=Slot=="C18"?new CompanionRally062(Battle):null;
    if(Slot=="T05"){yield return new GainPowerAction(FurPowerAmount);yield break;}
    if(Slot=="C03"){
@@ -70,8 +77,8 @@ namespace KagerouPrototype {
    if(LunarActionsHandled){foreach(var action in LunarActions(selector))yield return action;yield break;}
    var p=Player;var unit=Battle.Player;var nums=CardNumbers.For(Slot);
    if(Slot=="I06"){
-    if(p!=null)foreach(var a in p.MoveMoon(N(1,2)))yield return a;
-    if(IsUpgraded)yield return new CastBlockShieldAction(unit,Shield);else yield return new CastBlockShieldAction(unit,Block);yield break;
+    if(p!=null)foreach(var a in p.MoveMoon())yield return a;
+    yield return new CastBlockShieldAction(unit,Block);yield break;
    }
    bool protectingFriend=Slot=="U10"&&Battle.HandZone.Any(c=>c.CardType==CardType.Friend&&c.Summoned);
    if(Slot=="U08"){
@@ -86,7 +93,7 @@ namespace KagerouPrototype {
     yield return LoseLifeAction(ThornLifeCost);
     if(!unit.IsAlive||Battle.BattleShouldEnd)yield break;
    }
-   if(Slot=="U05"&&p!=null){foreach(var action in p.ExtendMoon(N(3,5),this))yield return action;var step=Choose(Enumerable.Range(8,N(2,3)));yield return new InteractionAction(step);int distance=((KgChoiceCard)step.SelectedCard).Choice-7;foreach(var a in p.MoveMoon(distance))yield return a;}
+   if(Slot=="U05"&&p!=null){var step=Choose(Enumerable.Range(8,N(2,3)));yield return new InteractionAction(step);int distance=((KgChoiceCard)step.SelectedCard).Choice-7;foreach(var a in p.MoveMoon(distance))yield return a;}
    if(Slot=="R23"){
     var eligible=Battle.DrawZone.Concat(Battle.DiscardZone).Where(card=>!KgExileImmunity.IsProtected(card)).ToArray();
     var selected=eligible.SampleMany(Math.Min(N(3,5),eligible.Length),GameRun.BattleRng).ToArray();
@@ -128,7 +135,8 @@ namespace KagerouPrototype {
     case "C10":
      if(!Battle.BattleShouldEnd)yield return Buff<TempFirepower>(ThornFirepower);
      break;
-    case "I04":if(p!=null)foreach(var a in p.Moonflip())yield return a;break;
+    case "I04":
+     if(p!=null){foreach(var a in p.CallWolves(1))yield return a;foreach(var a in p.Moonflip())yield return a;}break;
     case "I05":yield return Buff<TempFirepower>(N(2,3));if(IsUpgraded){foreach(var a in DrawAttack(1))yield return a;}else yield return new DrawManyCardAction(1);break;
     case "I07":yield return LoseLifeAction(1);if(IsUpgraded)yield return LoseLifeAction(1);yield return new DrawManyCardAction(N(2,3));break;
     case "C04":
@@ -148,34 +156,32 @@ namespace KagerouPrototype {
     case "C12":yield return Buff<TempFirepower>(N(3,4));
      var hideBatch=new KgExileBatchPresentation(FurCards().Take(N(1,2)));
      bool hidFur=false;foreach(var hiddenFur in hideBatch.Cards){var hide=hideBatch.For(hiddenFur);yield return hide;if(!hide.IsCanceled)hidFur=true;}if(hidFur){yield return Buff<Graze>(1);if(!Battle.BattleShouldEnd)yield return new DrawManyCardAction(1);}break;
-    case "C13":yield return new ScryAction(new ScryInfo(N(3,5)));yield return new DrawManyCardAction(1);if(p!=null&&!Battle.BattleShouldEnd)foreach(var a in p.ExtendMoon(N(1,2),this))yield return a;break;
+    case "C13":yield return new ScryAction(new ScryInfo(N(3,5)));yield return new DrawManyCardAction(1);break;
     case "C14":if(p!=null)foreach(var a in p.MoveMoon())yield return a;yield return new DrawManyCardAction(N(1,2));break;
     case "C15":yield return Buff<Graze>(1);yield return new DrawManyCardAction(N(1,2));break;
-    case "C16":if(p!=null){foreach(var a in p.ExtendMoon(N(3,5),this))yield return a;foreach(var a in p.MoveMoon(N(1,2)))yield return a;}yield return new DrawManyCardAction(N(1,2));break;
+    case "C16":if(p!=null){foreach(var a in p.MoveMoon(N(1,2)))yield return a;}yield return new DrawManyCardAction(N(1,2));break;
     case "U03":yield return new AddCardsToHandAction(Enumerable.Range(0,N(2,3)).Select(_=>Library.CreateCard("KgT01")));break;
     case "U02":if(lifeHit&&selector.GetEnemy(Battle).IsAlive){var foe=selector.GetEnemy(Battle);yield return DebuffAction<Vulnerable>(foe,duration:N(1,2));yield return DebuffAction<Weak>(foe,duration:N(1,2));}break;
-    case "U09":if(p!=null){p.Rules.AddInvigoration(N(2,3));foreach(var a in p.ExtendMoon(N(3,5),this))yield return a;foreach(var a in p.SyncStates())yield return a;}break;
+    case "U09":if(p!=null){p.Rules.AddInvigoration(N(2,3));foreach(var a in p.SyncStates())yield return a;}break;
     case "U07":yield return Buff<Firepower>(N(1,2));break;
     case "U08":yield return new ApplyStatusEffectAction<LBoL.EntityLib.StatusEffects.Basic.Reflect>(unit,ReflectionAmount);break;
     case "U13":yield return Buff<KgCounter>(N(3,5));break;
     case "U14":yield return LoseLifeAction(1);yield return LoseLifeAction(1);yield return Buff<TempFirepower>(N(3,4));yield return new DrawManyCardAction(N(1,2));break;
     case "U15":if(p!=null)foreach(var a in p.MoveMoon(target:p.RandomPhase()))yield return a;yield return new DrawManyCardAction(N(1,2));break;
-    case "U16":if(p!=null)foreach(var a in p.ExtendMoon(N(3,5),this))yield return a;break;
     case "U17":yield return new DrawManyCardAction(N(1,2));
      var hand=Battle.HandZone.Where(c=>c!=this&&!c.IsXCost).ToArray();if(hand.Length>0){var keep=new SelectCardInteraction(0,1,hand){Source=this};yield return new InteractionAction(keep);foreach(var c in keep.SelectedCards)p?.MarkForTonight(c);}break;
     case "U18":if(p!=null){var step=Choose(Enumerable.Range(8,N(2,3)));yield return new InteractionAction(step);int distance=((KgChoiceCard)step.SelectedCard).Choice-7;foreach(var a in p.MoveMoon(distance))yield return a;if(distance==1)yield return new GainManaAction(new ManaGroup{Blue=1});if(distance>0)yield return new ApplyStatusEffectAction<TempSpirit>(unit,distance);}break;
     case "U19":if(p!=null){p.Rules.AddInvigoration(N(2,3));foreach(var a in p.SyncStates())yield return a;}yield return new DrawManyCardAction(1);break;
     case "U21":yield return new GainManaAction(new ManaGroup{Red=N(2,3),Blue=N(2,3)});yield return new LockRandomTurnManaAction(N(1,2));break;
-    case "U31":if(p?.Rules.HasMoon==true&&(p.Rules.Phase==0||p.Rules.Phase==4))yield return Buff<Graze>(1);break;
+    case "U31":
+     if(p?.Pack!=null&&(p.Rules.Phase==0||p.Rules.Phase==4))
+      foreach(var a in p.PackVolley())yield return a;
+     break;
     case "R03":yield return Buff<Graze>(N(1,2));break;
     case "R05":yield return Buff<Graze>(TextValue1);break;
-    case "R06":if(p!=null){foreach(var a in p.ExtendMoon(N(5,8),this))yield return a;foreach(var a in p.MoveMoon())yield return a;}break;
+    case "R06":if(p!=null){foreach(var a in p.MoveMoon())yield return a;}break;
     case "R07":if(p!=null)foreach(var a in p.MoveMoon(target:4))yield return a;break;
-    case "R09":if(p!=null){p.Rules.GrantMoonMemory(p.Rules.HasMoon?p.Rules.Phase:p.RandomPhase(),N(1,2));foreach(var a in p.SyncStates())yield return a;}yield break;
-    case "R10":if(p!=null&&p.Rules.HasMoon){int phase=p.Rules.Phase;foreach(var a in p.Grow(phase,1))yield return a;if(IsUpgraded)foreach(var a in p.ExtendMoon(2,this))yield return a;
-     var colors=new[]{ManaColor.Colorless,ManaColor.White,ManaColor.Blue,ManaColor.Black,ManaColor.Red,ManaColor.Green,ManaColor.Philosophy};
-     for(int i=0;i<2;i++){var available=Enumerable.Range(0,7).Where(x=>Battle.BattleMana[colors[x]]>0).Select(x=>14+x).ToList();if(available.Count==0)break;available.Insert(0,13);var pay=Choose(available);yield return new InteractionAction(pay);int choice=((KgChoiceCard)pay.SelectedCard).Choice;if(choice==13)break;var mana=new ManaGroup();mana[colors[choice-14]]=1;yield return KgEffectManaPayment.Create(mana,this);foreach(var a in p.ExtendMoon(1,this))yield return a;}
-    }break;
+    case "R10":yield return new DrawManyCardAction(1);break;
     case "C19":foreach(var a in CleanFur(N(2,3)))yield return a;break;
     case "C20":foreach(var a in CleanFur(N(2,3)))yield return a;break;
     case "U30":{
@@ -234,7 +240,6 @@ namespace KagerouPrototype {
     }
     if(Slot=="R13"&&p!=null)p.RegisterFury(!alreadyApplied);
     if(Slot=="R22"&&p!=null){p.RegisterGrooming(IsUpgraded,!alreadyApplied);foreach(var a in p.GrantGroomingInvigoration(level))yield return a;}
-    if(Slot=="R15"&&p!=null){p.Rules.GrantInfiniteRotation(p.Rules.HasMoon?p.Rules.Phase:p.RandomPhase());p.GetStatusEffect<KgAbilityR15>().Level=1;foreach(var a in p.SyncStates())yield return a;}
    }
   }
   private IEnumerable<BattleAction> DrawAttack(int count,bool freeAndExile=false){

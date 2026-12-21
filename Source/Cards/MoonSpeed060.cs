@@ -11,12 +11,15 @@ using LBoLEntitySideloader.Attributes;
 namespace KagerouPrototype {
  public abstract class KgMoonSpeedTemplate:KgReworkTemplate {
   protected override string Art=>base.Art;
-  public override CardConfig MakeConfig(){var c=base.MakeConfig();if(Slot=="C30"){ConfigAccess.Set(c,"Keywords",Keyword.Exile);ConfigAccess.Set(c,"UpgradedKeywords",Keyword.Exile);}ConfigAccess.Set(c,"RelativeEffects",KgRuleLinks.WithParents(new[]{"KgMoonShiftRule"}));ConfigAccess.Set(c,"UpgradedRelativeEffects",c.RelativeEffects);return c;}
+  public override CardConfig MakeConfig(){var c=base.MakeConfig();if(Slot=="C30"){ConfigAccess.Set(c,"Keywords",Keyword.Exile);ConfigAccess.Set(c,"UpgradedKeywords",Keyword.Exile);}ConfigAccess.Set(c,"RelativeEffects",KgRuleLinks.WithParents(Slot=="C30"?new[]{"KgHuntingPack","KgMoonShiftRule"}:new[]{"KgMoonShiftRule"}));ConfigAccess.Set(c,"UpgradedRelativeEffects",c.RelativeEffects);return c;}
  }
  public sealed class KgC30Def:KgMoonSpeedTemplate{protected override string Slot=>"C30";}
  public sealed class KgU45Def:KgMoonSpeedTemplate{protected override string Slot=>"U45";}
  [EntityLogic(typeof(KgC30Def))]public sealed class KgC30:KgTextCard {
-  protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){if(Battle.Player is KgImaizumiKagerou p)for(int i=0;i<2&&!Battle.BattleShouldEnd;i++)foreach(var a in p.MoveMoon())yield return a;}
+  protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){if(Battle.Player is KgImaizumiKagerou p){
+   for(int i=0;i<2&&!Battle.BattleShouldEnd;i++)foreach(var a in p.MoveMoon())yield return a;
+   p.Pack?.Rally();p.UpdatePack();
+  }}
  }
  [EntityLogic(typeof(KgU45Def))]public sealed class KgU45:KgTextCard {
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){var a=new ApplyStatusEffectAction<KgAbilityU45>(Battle.Player,1);yield return a;if(!a.IsCanceled)Battle.Player.GetStatusEffect<KgAbilityU45>()?.Register(IsUpgraded);}

@@ -23,6 +23,8 @@ namespace KagerouPrototype.Enemies
     {
         public string id;
         public bool upgraded;
+        public bool summon;
+        public bool dispatch;
         public int upgradeCounter;
     }
 
@@ -37,6 +39,7 @@ namespace KagerouPrototype.Enemies
         public string seed;
         public int maxHp;
         public int[] permanentMoonLevels;
+        public int[] huntMarks, olderHuntMarks;
         public string[] exhibits;
         public bool encounteredChampion;
         public List<MalletChampionCardEntry> cards = new List<MalletChampionCardEntry>();
@@ -85,7 +88,7 @@ namespace KagerouPrototype.Enemies
         }
 
         private static bool Usable(MalletChampionSnapshot snap) =>
-            snap?.schema == 1 && snap.cards != null &&
+            snap != null && (snap.schema == 1 || snap.schema == 2) && snap.cards != null &&
             snap.cards.Any(c => !string.IsNullOrWhiteSpace(c?.id));
 
         public static bool HasSnapshot() => TryLoad(out _);
@@ -161,14 +164,16 @@ namespace KagerouPrototype.Enemies
                 bool alreadyEncountered = HasEncounteredChampion();
                 var snapshot = new MalletChampionSnapshot
                 {
-                    schema = 1,
+                    schema = 2,
                     version = Plugin.Version,
                     savedUtc = DateTime.UtcNow.ToString("O"),
                     playerType = run.PlayerType.ToString(),
                     difficulty = run.Difficulty.ToString(),
                     seed = run.RootSeed.ToString(),
                     maxHp = player.MaxHp,
-                    permanentMoonLevels = player.LunarProgress != null
+                    huntMarks = player.MoonMode ? (int[])player.LunarProgress.Marks.Clone() : null,
+                    olderHuntMarks = player.MoonMode ? (int[])player.LunarProgress.OlderMarks.Clone() : null,
+                    permanentMoonLevels = !player.MoonMode && player.LunarProgress != null
                         ? (int[])player.LunarProgress.Copy().Levels.Clone()
                         : new int[8],
                     exhibits = player.Exhibits != null
@@ -187,6 +192,8 @@ namespace KagerouPrototype.Enemies
                         {
                             id = card.Id,
                             upgraded = card.IsUpgraded,
+                            summon = KgSummonImprints.Permanent(card),
+                            dispatch = KgDispatchImprints.Has(card),
                             upgradeCounter = card.UpgradeCounter ?? 0
                         });
                     }

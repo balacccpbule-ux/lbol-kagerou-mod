@@ -22,6 +22,7 @@ namespace KagerouPrototype.Enemies
     {
         public string CardId;
         public bool Upgraded;
+        internal bool Summon, Dispatch, Flip;
         public int UpgradeCounter;
         public int EffectiveCost;
         public bool IsExile;
@@ -71,6 +72,9 @@ namespace KagerouPrototype.Enemies
         // counters while executing, and never modify the deck copy for next turn.
         internal readonly Dictionary<ChampionDeckCard, (int Damage, int Hits)> Attacks =
             new Dictionary<ChampionDeckCard, (int, int)>();
+        internal readonly Dictionary<ChampionDeckCard,(int Damage,int Hits)> Bites =
+            new Dictionary<ChampionDeckCard,(int,int)>();
+        internal int HuntFire;
         public int TotalBlock;
         public int TotalShield;
         public bool HasBuff;
@@ -110,7 +114,7 @@ namespace KagerouPrototype.Enemies
         public int WildThreshold => 8 + Math.Min(6, TotalWolfCount * 2);
         public int TotalWolfCount { get; private set; }
         public int MoonPhase { get; private set; }
-        public int[] PermanentMoonLevels { get; }
+        internal ChampionHunt Hunt { get; }
         public int DifficultyScalePercent { get; }
         public int OpeningPower => OpeningPowerFor(Difficulty);
         public int MaxDefensePerTurn => PhaseTwoActive ? MaxDefensePerTurnP2 : MaxDefensePerTurnP1;
@@ -129,9 +133,6 @@ namespace KagerouPrototype.Enemies
         {
             Difficulty = difficulty;
             IsTypeB = snapshot?.IsTypeB ?? false;
-            PermanentMoonLevels = snapshot?.permanentMoonLevels != null && snapshot.permanentMoonLevels.Length == 8
-                ? (int[])snapshot.permanentMoonLevels.Clone()
-                : new int[8];
             DifficultyScalePercent = difficulty switch
             {
                 GameDifficulty.Lunatic => 130,
@@ -142,6 +143,7 @@ namespace KagerouPrototype.Enemies
             _rng = new RandomGen(seed ^ 0x4B474D43UL);
             MoonPhase = IsTypeB ? _rng.NextInt(0, 7) : 0;
 
+            if (IsTypeB) Hunt = new ChampionHunt(snapshot, MoonPhase);
             var entries = snapshot?.cards;
             if (entries != null && entries.Count > 0)
             {
@@ -149,14 +151,20 @@ namespace KagerouPrototype.Enemies
                 {
                     if (entry == null || string.IsNullOrWhiteSpace(entry.id)) continue;
                     var built = BuildDeckCard(entry.id, entry.upgraded, entry.upgradeCounter, DifficultyScalePercent);
-                    if (built != null) DrawPile.Add(built);
+                    if (built != null)
+                    {
+                        if (IsTypeB) ChampionHunt.Configure(built);
+                        built.Summon = entry.summon;
+                        built.Dispatch = IsTypeB && entry.dispatch && built.ScaledDamagePerHit>0;
+                        DrawPile.Add(built);
+                    }
                 }
             }
 
             if (DrawPile.Count == 0)
             {
                 // Ultimate safety net if snapshot was somehow corrupted.
-                for (int i = 0; i < 4; i++) DrawPile.Add(BuildDeckCard("KgI03", true, 1, DifficultyScalePercent));
+                for (int i = 0; i < 4; i++) DrawPile.Add(FallbackClaw());
                 for (int i = 0; i < 3; i++) DrawPile.Add(BuildDeckCard("KgI02", true, 1, DifficultyScalePercent));
                 DrawPile.Add(BuildDeckCard("KgI05", true, 1, DifficultyScalePercent));
                 DrawPile.Add(BuildDeckCard("KgC01", true, 1, DifficultyScalePercent));
@@ -252,7 +260,7 @@ namespace KagerouPrototype.Enemies
             }
         }
 
-        public ChampionPlannedTurn PlanNextTurn(int bossHp, int bossMaxHp, int playerHp)
+        public ChampionPlannedTurn PlanNextTurn(int bossHp, int bossMaxHp, int playerHp, int? firepower = null)
         {
             TurnCount++;
             _wolfShiftsThisTurn = 0;
@@ -278,6 +286,7 @@ namespace KagerouPrototype.Enemies
 
             var plan = new ChampionPlannedTurn
             {
+                HuntFire = Math.Max(0, firepower ?? OpeningPower),
                 TurnNumber = TurnCount,
                 ManaBudget = baseMana,
                 WillMalletSurge = WillTriggerMalletSurge(TurnCount),
@@ -286,6 +295,7 @@ namespace KagerouPrototype.Enemies
 
             // Copy hand references for tactical ordering without mutating Hand until CommitCardPlay.
             var remaining = new List<ChampionDeckCard>(Hand);
+            var hunt = Hunt?.Forecast(plan.HuntFire, TurnCount > 1);
             int plannedDefense = 0;
             int attackRoom = AttackLimit(TurnCount);
             int boost = Math.Min(4, (TurnCount - 1) / 2) + (PhaseTwoActive ? 2 : 0);
@@ -298,7 +308,7 @@ namespace KagerouPrototype.Enemies
 
                 foreach (var c in remaining)
                 {
-                    if (c.EffectiveCost >= 99 || c.EffectiveCost > availMana) continue;
+                    if (c.EffectiveCost >= 99 || c.EffectiveCost > availMana || hunt?.Eligible(c) == false) continue;
                     if (c.ScaledDamagePerHit > 0 &&
                         (plan.AttackHitCount + Hits(c) > MaxHits || attackRoom < (OpeningPower + 1) * Hits(c))) continue;
                     if ((c.ScaledBlock + c.ScaledShield) > 0 && c.ScaledDamagePerHit == 0 && plannedDefense >= MaxDefensePerTurn)
@@ -319,9 +329,11 @@ namespace KagerouPrototype.Enemies
                 availMana -= best.EffectiveCost;
                 plan.ManaUsed += best.EffectiveCost;
 
-                if (best.ManaGain > 0 && bonusManaEarned < 2)
+                var order = hunt?.Play(best);
+                int grantable = best.ManaGain + (order?.Mana ?? 0);
+                if (grantable > 0 && bonusManaEarned < 2)
                 {
-                    int grant = Math.Min(best.ManaGain, 2 - bonusManaEarned);
+                    int grant = Math.Min(grantable, 2 - bonusManaEarned);
                     availMana += grant;
                     bonusManaEarned += grant;
                     plan.ManaBudget += grant;
@@ -333,11 +345,30 @@ namespace KagerouPrototype.Enemies
                 if (best.ScaledDamagePerHit > 0 && best.HitCount > 0)
                 {
                     int hits = Hits(best);
-                    int power = Math.Min(best.ScaledDamagePerHit + boost, attackRoom / hits - OpeningPower);
+                    int reserve = order != null && order.Bites.Count > 0 && plan.AttackHitCount + hits < MaxHits &&
+                        attackRoom >= (hits + 1) * (OpeningPower + 1) ? OpeningPower + 1 : 0;
+                    int power = Math.Min(best.ScaledDamagePerHit + boost, (attackRoom - reserve) / hits - OpeningPower);
                     plan.Attacks.Add(best, (power, hits));
                     attackRoom -= (power + OpeningPower) * hits;
                     plan.TotalAttackDamage += power * hits;
                     plan.AttackHitCount += hits;
+                }
+
+                // One additional, locked intention per order. Cap the volley using
+                // the same hit and attack budgets as all other champion actions.
+                if (order != null && order.Bites.Count > 0)
+                {
+                    int hits = Math.Min(order.Bites.Count, Math.Min(MaxHits - plan.AttackHitCount,
+                        attackRoom / (OpeningPower + 1)));
+                    if (hits > 0)
+                    {
+                        int per = Math.Max(1, order.Bites.Take(hits).Sum() / hits - Math.Min(OpeningPower, plan.HuntFire));
+                        per = Math.Min(per, attackRoom / hits - OpeningPower);
+                        plan.Bites.Add(best, (per, hits));
+                        plan.AttackHitCount += hits;
+                        plan.TotalAttackDamage += per * hits;
+                        attackRoom -= (per + OpeningPower) * hits;
+                    }
                 }
 
                 if (best.ScaledBlock > 0)
@@ -380,10 +411,12 @@ namespace KagerouPrototype.Enemies
         {
             if (CurrentPlan == null) return;
             int moon = MoonPhase, wild = Wildness;
-            bool shift = IsTypeB && StepMoon(ref moon, 1);
+            if(IsTypeB) moon=(moon+1)%8;
+            bool shift = false;
             foreach (var c in CurrentPlan.Steps)
             {
-                if (c.IsFullMoon) shift = true;
+                if (c.IsFullMoon) { shift = true; if(IsTypeB) moon=4; }
+                else if (IsTypeB && c.Flip) { moon=(moon+4)%8; shift |= moon==4; }
                 else if (c.MoonShifts > 0) shift |= StepMoon(ref moon, c.MoonShifts);
                 wild += c.WildnessGain + (c.ScaledDamagePerHit > 0 ? 2 : 0);
             }
@@ -449,6 +482,25 @@ namespace KagerouPrototype.Enemies
             else DiscardPile.Add(card);
         }
 
+        private ChampionDeckCard FallbackClaw()
+        {
+            var c = BuildDeckCard("KgI03", true, 1, DifficultyScalePercent);
+            if (IsTypeB) ChampionHunt.Configure(c);
+            return c;
+        }
+
+        internal void StartHunt(ChampionPlannedTurn plan)
+        {
+            Hunt.Start(plan.HuntFire, TurnCount > 1);
+            MoonPhase = Hunt.Phase;
+        }
+        internal ChampionHunt.Result PlayHunt(ChampionDeckCard card)
+        {
+            var result = Hunt.Play(card);
+            MoonPhase = Hunt.Phase;
+            return result;
+        }
+
         public bool AddWildnessAndCheckWolfShift(int delta)
         {
             if (delta <= 0) return false;
@@ -497,7 +549,7 @@ namespace KagerouPrototype.Enemies
             if (totalPlayable < 4)
             {
                 for (int k = 0; k < 3; k++)
-                    DrawPile.Add(BuildDeckCard("KgI03", true, 1, DifficultyScalePercent));
+                    DrawPile.Add(FallbackClaw());
                 Shuffle(DrawPile);
             }
 
@@ -583,7 +635,7 @@ namespace KagerouPrototype.Enemies
                 Upgraded = upgraded,
                 UpgradeCounter = upgradeCounter,
                 EffectiveCost = effCost,
-                IsExile = kw.HasFlag(Keyword.Exile) || kw.HasFlag(Keyword.Ethereal) || cfg.Type == CardType.Ability,
+                IsExile = kw.HasFlag(Keyword.Disposable) || kw.HasFlag(Keyword.Exile) || kw.HasFlag(Keyword.Ethereal) || cfg.Type == CardType.Ability,
                 IsRetain = kw.HasFlag(Keyword.Retain),
                 IsAccuracy = kw.HasFlag(Keyword.Accuracy),
                 PreviewCard = preview,

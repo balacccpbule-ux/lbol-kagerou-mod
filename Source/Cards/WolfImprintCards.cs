@@ -35,16 +35,20 @@ namespace KagerouPrototype {
  public sealed class KgU41Def:KgWolfImprintTemplate {protected override string Slot=>"U41";}
  public sealed class KgR30Def:KgWolfImprintTemplate {protected override string Slot=>"R30";}
  public sealed class KgU42Def:KgWolfImprintTemplate {protected override string Slot=>"U42";}
- [EntityLogic(typeof(KgR29Def))] public sealed class KgR29:DisposableCard {
-  Card[] Targets()=>GameRun?.BaseDeck.Where(c=>c.InstanceId!=InstanceId&&!KgSummonImprints.Permanent(c)).ToArray()??Array.Empty<Card>();
-  public override bool CanUse=>Targets().Length>0;
-  public override string CantUseMessage=>KgLocale.Text("没有可永久刻印的其他牌","No other card can receive a permanent imprint");
+ [EntityLogic(typeof(KgR29Def))] public sealed class KgR29:KgPermanentImprintCard {}
+ public abstract class KgDispatchImprintCard:KgPermanentImprintCard {}
+ public abstract class KgPermanentImprintCard:DisposableCard {
+  bool Dispatch=>Id=="KgH36";
+  Card[] Targets()=>GameRun?.BaseDeck.Where(c=>c.InstanceId!=InstanceId&&(Dispatch?KgDispatchImprints.Eligible(c):!KgSummonImprints.Permanent(c))).ToArray()??Array.Empty<Card>();
+  public override bool CanUse=>(!Dispatch||GameRun?.Player is KgImaizumiKagerou p&&p.MoonMode)&&Targets().Length>0;
+  public override string CantUseMessage=>Dispatch?Wolf055Text.Pick("没有可赋予派遣的攻击牌","沒有可賦予派遣的攻擊牌","No Attack can gain Dispatch","派遣を付与できる攻撃カードがない","출격을 부여할 공격 카드가 없습니다"):KgLocale.Text("没有可永久刻印的其他牌","No other card can receive a permanent imprint");
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){
    var options=Targets();if(options.Length==0)yield break;
    var pick=new SelectCardInteraction(1,1,options){Source=this};yield return new InteractionAction(pick);
    var chosen=pick.SelectedCards?.FirstOrDefault();
    if(chosen==null||!options.Contains(chosen)||!GameRun.BaseDeck.Contains(chosen))yield break;
-   KgSummonImprints.GrantPermanent(GameRun,chosen);
+   if(Dispatch)KgDispatchImprints.GrantPermanent(GameRun,chosen);
+   else KgSummonImprints.GrantPermanent(GameRun,chosen);
    if(IsUpgraded)yield return new GainManaAction(new ManaGroup{Philosophy=2});
   }
   public override IEnumerable<BattleAction> AfterUseAction()=>Finish(false);

@@ -96,7 +96,7 @@ namespace KagerouPrototype {
   }
   private struct MoonEntry {public MoonReward Reward;public int Extra,WolfLevel;}
   private MoonEntry CaptureMoon(MoonReward r){
-   var entry=new MoonEntry{Reward=r,WolfLevel=MoonMode?r.Grade+1:Rules.NextWolfLevel};
+   var entry=new MoonEntry{Reward=r,WolfLevel=Rules.NextWolfLevel};
    if(r.Valid&&!Rules.EnemyPhase){
     var imprint=GetStatusEffect<KgAbilityR14>();
     entry.Extra=MoonPairs.Enter(r.Phase,imprint?.Level??0);
@@ -113,7 +113,7 @@ namespace KagerouPrototype {
    if(!entry.Reward.Valid||!IsAlive||Battle.BattleShouldEnd)yield break;
    // Only real entry earns these; mirror rewards above never re-enter the phase.
    int chaseFire=Ability("R24");if(chaseFire>0)yield return new ApplyStatusEffectAction<LBoL.Core.StatusEffects.TempFirepower>(this,chaseFire);
-   var high=MoonBenefits.High(entry.Reward.Grade+1);
+   var high=Pack==null?MoonBenefits.High(entry.Reward.Grade+1):default;
    if(high.Philosophy>0)yield return new GainManaAction(new ManaGroup{Philosophy=high.Philosophy});
    if(high.Invincible>0)yield return new ApplyStatusEffectAction<LBoL.Core.StatusEffects.Invincible>(this,duration:1,startAutoDecreasing:!(natural||PendingTurnStartDecay));
    if(high.ExtraTurns>0&&Rules.ClaimMoonExtraTurn(entry.Reward.Grade+1)){
@@ -122,7 +122,7 @@ namespace KagerouPrototype {
     yield return extra;
     if(!extra.IsCanceled&&(GetStatusEffect<LBoL.Core.StatusEffects.ExtraTurn>()?.Level??0)>before){Rules.ArmMoonPenalty();Record("moon_extra_turn_granted",$"phase={entry.Reward.Phase};level={entry.Reward.Grade+1};round={Rules.Round}",1);}
    }
-   if(entry.Reward.Phase==4)foreach(var a in GrantFullMoonGlimmer())yield return a;
+
   }
  }
  [HarmonyPatch(typeof(StartPlayerTurnAction),"GetPhases")]

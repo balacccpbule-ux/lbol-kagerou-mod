@@ -7,17 +7,13 @@ KgI02:
   Description: 방어를 {Block} 얻습니다.
   UpgradedDescription: 방어를 {Block} 얻습니다.
 KgI03:
-  Name: 발톱 공격
-  Description: '피해를 {Damage}씩 {TextValue1}회 줍니다.
-
-    이번 턴에 직접 |월상 전환|을 했다면 타격마다 피해가 {ClawMoonBonus} 증가합니다.'
-  UpgradedDescription: '피해를 {Damage}씩 {TextValue1}회 줍니다.
-
-    이번 턴에 직접 |월상 전환|을 했다면 타격마다 피해가 {ClawMoonBonus} 증가합니다.'
+  Name: "협동 사냥"
+  Description: "피해를 {Damage} 준다."
+  UpgradedDescription: "피해를 {Damage} 준다."
 KgI04:
-  Name: 교차
-  Description: '|명암 전환|.'
-  UpgradedDescription: '|명암 전환|.'
+  Name: "무리 소집"
+  Description: "늑대 1마리를 소환한다.\n|명암 전환|."
+  UpgradedDescription: "늑대 1마리를 소환한다.\n|명암 전환|."
 KgI05:
   Name: 발톱 갈기
   Description: '|일시 화력|을 2 얻습니다.
@@ -27,13 +23,9 @@ KgI05:
 
     공격 카드를 1장 뽑습니다.'
 KgI06:
-  Name: 달 바라보기
-  Description: '|월상 전환| {TextValue1}.
-
-    방어를 {Block} 얻습니다.'
-  UpgradedDescription: '|월상 전환| {TextValue1}.
-
-    |보호막|을 {Shield} 얻습니다.'
+  Name: "달빛 파수"
+  Description: "|월상 전환| 1.\n|방어|를 {Block} 얻는다."
+  UpgradedDescription: "|월상 전환| 1.\n|방어|를 {Block} 얻는다."
 KgI07:
   Name: 피의 맛
   Description: '체력을 1 잃습니다.
@@ -51,9 +43,9 @@ KgC01:
 
     두 공격 모두 체력을 줄이지 못했다면 대상에게 |취약|을 1턴 부여합니다.'
 KgC02:
-  Name: 휩쓸기
-  Description: 모든 적에게 피해를 {Damage} 줍니다.
-  UpgradedDescription: 모든 적에게 피해를 {Damage} 줍니다.
+  Name: "휩쓸기"
+  Description: "모든 적에게 피해를 {Damage} 준다."
+  UpgradedDescription: "모든 적에게 피해를 {Damage} 준다. |영력|의 영향을 받는다."
 KgC03:
   Name: 송곳니「피를 갈구하는 늑대의 송곳니」
   Description: '피해를 {Damage}씩 {BloodFangStrikes}회 줍니다.
@@ -111,13 +103,9 @@ KgC08:
   Description: 방어를 {Block}, |그레이즈|를 {TextValue1} 얻습니다.
   UpgradedDescription: 방어를 {Block}, |그레이즈|를 {TextValue1} 얻습니다.
 KgC09:
-  Name: 달의 수호
-  Description: '선택: 현재 월상에 머물러 |그레이즈|를 {TextValue1} 얻고 카드를 1장 뽑습니다. 또는 |월상 전환| 1.
-
-    방어를 {Block}, |월륜|을 2 얻습니다.'
-  UpgradedDescription: '선택: 현재 월상에 머물러 |그레이즈|를 {TextValue1} 얻고 카드를 1장 뽑습니다. 또는 |월상 전환| 1.
-
-    방어를 {Block}, |월륜|을 3 얻습니다.'
+  Name: "달의 수호"
+  Description: "선택: 현재 월상에 머물러 |그레이즈|를 {TextValue1} 얻고 카드를 1장 뽑습니다. 또는 |월상 전환| 1.\n방어를 {Block} 얻습니다."
+  UpgradedDescription: "선택: 현재 월상에 머물러 |그레이즈|를 {TextValue1} 얻고 카드를 1장 뽑습니다. 또는 |월상 전환| 1.\n방어를 {Block} 얻습니다."
 KgC10:
   Name: 가시덤불 은신처
   Description: '체력을 {ThornLifeCost} 잃습니다.
@@ -151,17 +139,9 @@ KgC12:
 
     1장 이상 |소멸|시켰다면 |그레이즈|를 {TextValue3} 얻고 카드를 1장 뽑습니다.'
 KgC13:
-  Name: 바람에 귀 기울이기
-  Description: '|예지| 3.
-
-    카드를 1장 뽑습니다.
-
-    |월륜|을 1 얻습니다.'
-  UpgradedDescription: '|예지| 5.
-
-    카드를 1장 뽑습니다.
-
-    |월륜|을 2 얻습니다.'
+  Name: "바람에 귀 기울이기"
+  Description: "|예지| 3.\n카드를 1장 뽑습니다."
+  UpgradedDescription: "|예지| 5.\n카드를 1장 뽑습니다."
 KgC14:
   Name: 달빛 목욕
   Description: '|월상 전환| {TextValue1}.
@@ -179,17 +159,9 @@ KgC15:
 
     카드를 {TextValue2}장 뽑습니다.'
 KgC16:
-  Name: 봐, 달이야!
-  Description: '|월륜| 3.
-
-    |월상 전환| 1.
-
-    카드를 1장 뽑습니다.'
-  UpgradedDescription: '|월륜| 5.
-
-    |월상 전환| 2.
-
-    카드를 2장 뽑습니다.'
+  Name: "봐, 달이야!"
+  Description: "|월상 전환| 1.\n카드를 1장 뽑습니다."
+  UpgradedDescription: "|월상 전환| 2.\n카드를 2장 뽑습니다."
 KgC17:
   Name: 늑대의 길
   Description: '|늑대화|할 때마다 추가로 |화력|을 1 얻습니다.'
@@ -243,17 +215,9 @@ KgU04:
 
     |그레이즈|를 {TextValue1} 얻습니다.'
 KgU05:
-  Name: 낭부「스타 링 파운스」
-  Description: '|월륜| 3.
-
-    |월상 전환| {TextValue1} 또는 {TextValue2}를 선택합니다.
-
-    피해를 {Damage}씩 {TextValue3}번 줍니다.'
-  UpgradedDescription: '|월륜| 5.
-
-    |월상 전환| {TextValue1}, {TextValue2}, {TextValue3} 중 하나를 선택합니다.
-
-    피해를 {Damage}씩 {TextValue4}번 줍니다.'
+  Name: "낭부「스타 링 파운스」"
+  Description: "|월상 전환| {TextValue1} 또는 {TextValue2}를 선택합니다.\n피해를 {Damage}씩 {TextValue3}번 줍니다."
+  UpgradedDescription: "|월상 전환| {TextValue1}, {TextValue2}, {TextValue3} 중 하나를 선택합니다.\n피해를 {Damage}씩 {TextValue4}번 줍니다."
 KgU06:
   Name: 산데베이전
   Description: '|그레이즈|를 {GrazeGain} 얻습니다.
@@ -293,13 +257,9 @@ KgU08:
 
     |반사|를 {ReflectionAmount} 얻습니다.'
 KgU09:
-  Name: 야간 순찰
-  Description: '방어를 {Block}, |활기|를 2 얻습니다.
-
-    |월륜| 3.'
-  UpgradedDescription: '방어를 {Block}, |활기|를 3 얻습니다.
-
-    |월륜| 5.'
+  Name: "야간 순찰"
+  Description: "방어를 {Block}, |활기|를 2 얻습니다."
+  UpgradedDescription: "방어를 {Block}, |활기|를 3 얻습니다."
 KgU10:
   Name: 수호의 반딧불
   Description: '방어를 {Block}, |보호막|을 {Shield} 얻습니다.
@@ -357,9 +317,9 @@ KgU15:
 
     |월상 전환| {TextValue2}.'
 KgU16:
-  Name: 달 바라보기
-  Description: '|월륜| {TextValue1}.'
-  UpgradedDescription: '|월륜| {TextValue1}.'
+  Name: "달 바라보기"
+  Description: "카드를 1장 뽑는다."
+  UpgradedDescription: "카드를 1장 뽑는다."
 KgU17:
   Name: 남겨 기르기
   Description: '카드를 {TextValue1}장 뽑습니다.
@@ -501,17 +461,9 @@ KgR05:
   Description: '|그레이즈|를 {TextValue1}, |보호막|을 {Shield} 얻습니다.'
   UpgradedDescription: '|그레이즈|를 {TextValue1}, |보호막|을 {Shield} 얻습니다.'
 KgR06:
-  Name: 달빛 안식처
-  Description: '방어를 {Block}, |보호막|을 {Shield} 얻습니다.
-
-    |월륜| {TextValue2}.
-
-    |월상 전환| {TextValue3}.'
-  UpgradedDescription: '방어를 {Block}, |보호막|을 {Shield} 얻습니다.
-
-    |월륜| {TextValue2}.
-
-    |월상 전환| {TextValue3}.'
+  Name: "달빛 안식처"
+  Description: "방어를 {Block}, |보호막|을 {Shield} 얻습니다.\n|월상 전환| {TextValue3}."
+  UpgradedDescription: "방어를 {Block}, |보호막|을 {Shield} 얻습니다.\n|월상 전환| {TextValue3}."
 KgR07:
   Name: 포효「만월의 울부짖음」
   Description: '|보름달|에 진입합니다.
@@ -525,17 +477,13 @@ KgR07:
 
     능동적인 |월상 전환| {TextValue1}회로 셉니다.'
 KgR08:
-  Name: 달에 새기다
-  Description: '현재 또는 대립 월상을 영구적으로 {TextValue1}레벨 올립니다. 최대 {TextValue2}레벨.
-
-    이미 최대라면 |월륜|을 {TextValue3} 얻습니다.'
-  UpgradedDescription: '현재 또는 대립 월상을 영구적으로 {TextValue1}레벨 올립니다. 최대 {TextValue2}레벨.
-
-    이미 최대라면 |월륜|을 {TextValue3} 얻습니다.'
+  Name: "달에 새기다"
+  Description: "현재 월상에 |송곳니|, |귀환|, |빛| 중 하나 각인을 영구히 새긴다."
+  UpgradedDescription: "현재 월상에 |송곳니|, |귀환|, |빛| 중 하나 각인을 영구히 새긴다."
 KgR09:
-  Name: 달그림자의 극의
-  Description: 이번 전투에서 모든 월상의 기본 레벨을 1 올립니다.
-  UpgradedDescription: 이번 전투에서 모든 월상의 기본 레벨을 2 올립니다.
+  Name: "달그림자의 극의"
+  Description: "직접 월상에 진입할 때마다 최저 위력의 늑대에게 위력 +1.\n|명암 전환|."
+  UpgradedDescription: "직접 월상에 진입할 때마다 최저 위력의 늑대에게 위력 +1.\n|명암 전환|."
 KgR10:
   Name: 대나무 사이의 한숨
   Description: '|영력 비축| 최대 {TextValue1}.
@@ -573,9 +521,9 @@ KgR14:
 
     각 쌍마다 턴당 1회.'
 KgR15:
-  Name: 지지 않는 달
-  Description: '|무한 월륜|.'
-  UpgradedDescription: '|무한 월륜|.'
+  Name: "지지 않는 달"
+  Description: "카드를 1장 뽑는다."
+  UpgradedDescription: "카드를 1장 뽑는다."
 KgR16:
   Name: 대숲 너머의 달
   Description: 매 라운드 처음 2번 적의 공격을 |그레이즈|하면 녹색 마나 1과 |활기| 2를 얻습니다.
@@ -709,17 +657,9 @@ KgR22:
 
     카드를 {TextValue2}장 |소멸|시킬 때마다 카드를 1장 뽑습니다.'
 KgU31:
-  Name: 월상을 넘나드는 사냥
-  Description: '피해를 {Damage} 줍니다.
-
-    이번 턴과 지난 턴 각각 진입한 월상의 종류마다 피해가 {MoonDamageFactor} 증가합니다.
-
-    |신월| 또는 |보름달|이면 |그레이즈|를 1 얻습니다.'
-  UpgradedDescription: '피해를 {Damage} 줍니다.
-
-    이번 턴과 지난 턴 각각 진입한 월상의 종류마다 피해가 {MoonDamageFactor} 증가합니다.
-
-    |신월| 또는 |보름달|이면 |그레이즈|를 1 얻습니다.'
+  Name: "월상을 넘나드는 사냥"
+  Description: "피해를 {Damage} 줍니다.\n이번 턴과 지난 턴 각각 진입한 월상의 종류마다 피해가 {MoonDamageFactor} 증가합니다.\n신월 또는 보름달이면 공격 태세인 늑대들이 차례로 체력이 가장 낮은 적을 노린다."
+  UpgradedDescription: "피해를 {Damage} 줍니다.\n이번 턴과 지난 턴 각각 진입한 월상의 종류마다 피해가 {MoonDamageFactor} 증가합니다.\n신월 또는 보름달이면 공격 태세인 늑대들이 차례로 체력이 가장 낮은 적을 노린다."
 KgR23:
   Name: 자연으로 돌아가다
   Description: '뽑을 카드 더미와 버린 카드 더미를 합쳐 무작위 카드 {TextValue1}장을 |소멸|시킵니다.
@@ -805,13 +745,9 @@ KgC22:
 
     피해에 |영력| 보정을 2배로 적용합니다.'
 KgC23:
-  Name: 빛을 빌린 발톱
-  Description: '피해를 {Damage} 줍니다.
-
-    이번 턴에 |상현달|이나 |보름달|을 지났다면 |일시 영력|을 {TextValue1} 얻습니다.'
-  UpgradedDescription: '피해를 {Damage} 줍니다.
-
-    이번 턴에 |상현달|이나 |보름달|을 지났다면 |일시 영력|을 {TextValue1} 얻습니다.'
+  Name: "빛을 빌린 발톱"
+  Description: "피해를 {Damage} 준다. |영력|의 영향을 받는다.\n이번 턴에 |상현달|이나 |보름달|을 지났다면 |일시 영력|을 {TextValue1} 얻습니다."
+  UpgradedDescription: "피해를 {Damage} 준다. |영력|의 영향을 받는다.\n이번 턴에 |상현달|이나 |보름달|을 지났다면 |일시 영력|을 {TextValue1} 얻습니다."
 KgC24:
   Name: 숨을 모으는 발걸음
   Description: '|사용 가능한 일시 영력|을 전부 소모합니다.
@@ -829,13 +765,9 @@ KgC25:
 
     |월상 전환| {TextValue1}.'
 KgU32:
-  Name: 달과 그림자 함께
-  Description: '|월상 전환| {TextValue1}.
-
-    도착한 월상에서 |그레이즈|를 얻었다면 |일시 영력|을 {TextValue2} 얻습니다.'
-  UpgradedDescription: '|월상 전환| {TextValue1}.
-
-    도착한 월상에서 |그레이즈|를 얻었다면 |일시 영력|을 {TextValue2} 얻습니다.'
+  Name: "달과 그림자 함께"
+  Description: "|월상 전환| 1.\n현재 늑대 전원의 위력 +{TextValue2}."
+  UpgradedDescription: "|월상 전환| 1.\n현재 늑대 전원의 위력 +{TextValue2}."
 KgU33:
   Name: 달을 가르는 일격
   Description: '|일시 영력|을 전부 소모합니다. 1마다 피해가 {TextValue1} 증가합니다.
@@ -1005,17 +937,9 @@ KgC26:
 
     |그레이즈|를 1 얻습니다.'
 KgC27:
-  Name: 대숲 위로 뜨는 달
-  Description: '청색 마나 2를 얻습니다.
-
-    카드를 1장 뽑습니다.
-
-    |월륜|을 1 얻습니다.'
-  UpgradedDescription: '청색 마나 2를 얻습니다.
-
-    카드를 1장 뽑습니다.
-
-    |월륜|을 3 얻습니다.'
+  Name: "대숲 위로 뜨는 달"
+  Description: "청색 마나 2를 얻습니다.\n카드를 1장 뽑는다."
+  UpgradedDescription: "청색 마나 2를 얻습니다.\n카드를 2장 뽑는다."
 KgC28:
   Name: 잿속에서 되찾기
   Description: '|소멸| 영역의 카드 1장을 손패로 되돌립니다.
@@ -1029,9 +953,9 @@ KgC28:
 
     사용 후 이 카드를 이번 전투에서 제거합니다.'
 KgU34:
-  Name: 하룻밤의 월명
-  Description: 성장 가능한 월상 1개의 레벨을 영구적으로 1 올립니다. 최대 3레벨.
-  UpgradedDescription: 성장 가능한 월상 1개의 레벨을 영구적으로 1 올립니다. 최대 3레벨.
+  Name: "하룻밤의 월명"
+  Description: "원하는 월상에 |빛| 각인을 영구히 새긴다."
+  UpgradedDescription: "원하는 월상에 |빛| 각인을 영구히 새긴다."
 KgU35:
   Name: 하룻밤 뒤의 답례
   Description: '|소멸| 영역의 카드를 최대 2장 뽑을 카드 더미 맨 위에 놓습니다.
@@ -1154,21 +1078,13 @@ KgC29:
 
     이번 턴에 |월상 전환|을 2회 이상 했다면 |부적|을 1 얻습니다.'
 KgU44:
-  Name: 달빛의 귀환
-  Description: '피해를 {Damage} 줍니다.
-
-    이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다.
-
-    이번 턴에 |월상 전환|을 2회 이상 했다면 효과 처리 후 이 카드가 |영광|을 얻습니다.'
-  UpgradedDescription: '피해를 {Damage} 줍니다.
-
-    이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다.
-
-    이번 턴에 |월상 전환|을 2회 이상 했다면 효과 처리 후 이 카드가 |영광|을 얻습니다.'
+  Name: "달빛의 귀환"
+  Description: "피해를 {Damage} 준다.\n이번 턴에 |월상 전환|을 2회 이상 했다면 피해가 |영력|의 영향을 받는다.\n이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다."
+  UpgradedDescription: "피해를 {Damage} 준다.\n이번 턴에 |월상 전환|을 2회 이상 했다면 피해가 |영력|의 영향을 받는다.\n이번 턴의 |월상 전환| 횟수의 {BarrierPerShift}배만큼 |보호막|을 얻습니다. |영력|의 영향을 받습니다."
 KgC30:
-  Name: 달빛 질주
-  Description: '|월상 전환| 1을 2회 합니다.'
-  UpgradedDescription: '|월상 전환| 1을 2회 합니다.'
+  Name: "달빛 질주"
+  Description: "|월상 전환| 1을 2회 합니다.\n떠난 늑대를 전부 복귀시킨다."
+  UpgradedDescription: "|월상 전환| 1을 2회 합니다.\n떠난 늑대를 전부 복귀시킨다."
 KgU45:
   Name: 달을 쫓는 여세
   Description: 자신의 턴마다 처음 1회 공격 카드를 사용한 후 |월상 전환| 1.
@@ -1339,14 +1255,13 @@ KgInsectSkill:
   Name: 스킬
   Description: 다음 내 턴 시작 시 예약을 실행합니다.
 KgU57:
-  Name: 흐르는 영광
-  Description: 다른 효과로 |영광|이 부여될 때마다 공격·방어 손패 1장을 선택해 |영광|을 부여합니다.
-  UpgradedDescription: |-
-    공격·방어 손패 1장을 선택해 |영광|을 부여합니다.
-    다른 효과로 |영광|이 부여될 때마다 공격·방어 손패 1장을 선택해 |영광|을 부여합니다.
+  Name: "달의 잔광"
+  Description: "카드를 1장 뽑는다."
+  UpgradedDescription: "카드를 1장 뽑는다."
 KgU58:
-  Name: 맑은 달빛
-  Description: 공격·방어 손패 1장을 선택해 |영광|을 부여합니다.
+  Name: "맑은 달빛"
+  Description: "카드를 1장 뽑는다."
+  UpgradedDescription: "카드를 1장 뽑는다."
 KgR31:
   Name: 차경구현
   Description: 카게로우 희귀 스킬 또는 4종의 콜라보 희귀 스킬 중 무작위 3장 가운데 1장을 선택해 손으로 가져옵니다. 그 카드는 이번 턴 비용이 0이 되고 |소멸|과 |휘발성|을 얻습니다.
@@ -1378,3 +1293,150 @@ KgU59:
   Name: 지치지 않아!
   Description: 이번 전투 동안 모든 |잠깐의 휴식|을 자동으로 |소멸|시킵니다.
   UpgradedDescription: 이번 전투 동안 모든 |잠깐의 휴식|을 자동으로 |소멸|시킵니다.
+KgDispatchChoice:
+  Name: "그림자 늑대"
+  Description: "위력 {Might}"
+KgH01:
+  Name: "고독한 늑대"
+  Description: "가장 강한 늑대만 남기고 상한을 1로 만든다. 현재 및 기본 위력 +10. 이후 위력 증가량과 화력에 따른 위력 보너스가 2배가 된다.\n보름달에 직접 진입한다."
+  UpgradedDescription: "가장 강한 늑대만 남기고 상한을 1로 만든다. 현재 및 기본 위력 +10. 이후 위력 증가량과 화력에 따른 위력 보너스가 2배가 된다.\n보름달에 직접 진입한다."
+KgH02:
+  Name: "우두머리"
+  Description: "최강의 늑대 위력 +2. 가장 강한 늑대부터 출격한다."
+  UpgradedDescription: "최강의 늑대 위력 +2. 가장 강한 늑대부터 출격한다."
+KgH03:
+  Name: "충견"
+  Description: "매 턴 처음 복귀한 늑대는 위력을 유지한다.\n|명암 전환|."
+  UpgradedDescription: "매 턴 처음 복귀한 늑대는 위력을 유지한다.\n|명암 전환|."
+KgH04:
+  Name: "연이은 복귀"
+  Description: "턴 시작 시 늑대 1마리를 추가로 복귀시킨다.\n늑대 1마리를 복귀시킨다."
+  UpgradedDescription: "턴 시작 시 늑대 1마리를 추가로 복귀시킨다.\n늑대 1마리를 복귀시킨다."
+KgH05:
+  Name: "메아리"
+  Description: "출격할 때마다 남은 늑대 전원의 위력 +1."
+  UpgradedDescription: "출격할 때마다 남은 늑대 전원의 위력 +1."
+KgH06:
+  Name: "공평하게"
+  Description: "턴 종료 시 가장 약한 늑대의 위력 +3."
+  UpgradedDescription: "턴 종료 시 가장 약한 늑대의 위력 +3."
+KgH07:
+  Name: "달빛 춤"
+  Description: "매 턴 처음 그레이즈 성공 시 늑대 1마리를 복귀시킨다.\n|명암 전환|."
+  UpgradedDescription: "매 턴 처음 그레이즈 성공 시 늑대 1마리를 복귀시킨다.\n|명암 전환|."
+KgH08:
+  Name: "틈새 공략"
+  Description: "그레이즈 성공 시 가장 약한 늑대의 위력 +2."
+  UpgradedDescription: "그레이즈 성공 시 가장 약한 늑대의 위력 +2."
+KgH09:
+  Name: "흩어지는 무리"
+  Description: "매 턴 처음 마지막 늑대를 출격시키면 그레이즈를 1 얻는다.\n체력이 가장 낮은 적에게 늑대 1마리를 출격시킨다."
+  UpgradedDescription: "매 턴 처음 마지막 늑대를 출격시키면 그레이즈를 1 얻는다.\n체력이 가장 낮은 적에게 늑대 1마리를 출격시킨다."
+KgH10:
+  Name: "편애"
+  Description: "턴 종료 시 가장 강한 늑대의 위력 +2."
+  UpgradedDescription: "턴 종료 시 가장 강한 늑대의 위력 +2."
+KgH11:
+  Name: "포위망"
+  Description: "다른 늑대가 1마리 있을 때마다 물기 피해 +2.\n체력이 가장 낮은 적에게 늑대 1마리를 출격시킨다."
+  UpgradedDescription: "다른 늑대가 1마리 있을 때마다 물기 피해 +2.\n체력이 가장 낮은 적에게 늑대 1마리를 출격시킨다."
+KgH12:
+  Name: "일사불란"
+  Description: "늑대가 2마리 이상이고 모두 위력이 같으면 한 번 더 문다.\n|명암 전환|."
+  UpgradedDescription: "늑대가 2마리 이상이고 모두 위력이 같으면 한 번 더 문다.\n|명암 전환|."
+KgH13:
+  Name: "뒤처지지 마"
+  Description: "복귀하는 늑대의 위력 +2.\n늑대 1마리를 복귀시킨다."
+  UpgradedDescription: "복귀하는 늑대의 위력 +2.\n늑대 1마리를 복귀시킨다."
+KgH14:
+  Name: "달각인·송곳니"
+  Description: "현재 월상에 |송곳니| 각인을 영구히 새긴다."
+  UpgradedDescription: "현재 월상에 |송곳니| 각인을 영구히 새긴다."
+KgH15:
+  Name: "달각인·귀환"
+  Description: "현재 월상에 |귀환| 각인을 영구히 새긴다."
+  UpgradedDescription: "현재 월상에 |귀환| 각인을 영구히 새긴다."
+KgH16:
+  Name: "달각인·빛"
+  Description: "현재 월상에 |빛| 각인을 영구히 새긴다."
+  UpgradedDescription: "현재 월상에 |빛| 각인을 영구히 새긴다."
+KgH17:
+  Name: "물어!"
+  Description: "피해를 {Damage} 준다.\n출격에 성공하면 대상의 일시 화력을 2 감소시킨다."
+  UpgradedDescription: "피해를 {Damage} 준다.\n출격에 성공하면 대상의 일시 화력을 2 감소시킨다."
+KgH18:
+  Name: "엄호해 줘!"
+  Description: "공격 태세인 늑대 1마리를 물리고 방어를 {Block} 얻는다."
+  UpgradedDescription: "공격 태세인 늑대 1마리를 물리고 방어를 {Block} 얻는다."
+KgH19:
+  Name: "그림자 속으로"
+  Description: "공격 태세인 늑대 1마리를 물리고 그레이즈를 1 얻는다."
+  UpgradedDescription: "공격 태세인 늑대 1마리를 물리고 그레이즈를 1 얻는다."
+KgH20:
+  Name: "몰이사냥"
+  Description: "피해를 {Damage} 준다.\n대상에게 공격 태세인 늑대를 모두 출격시킨다."
+  UpgradedDescription: "피해를 {Damage} 준다.\n대상에게 공격 태세인 늑대를 모두 출격시킨다."
+KgH21:
+  Name: "내 지휘에 따라"
+  Description: "손에서 낸 카드로 늑대 1마리를 출격시키거나 물릴 때 직접 고른다."
+  UpgradedDescription: "손에서 낸 카드로 늑대 1마리를 출격시키거나 물릴 때 직접 고른다."
+KgH22:
+  Name: "무리 확장"
+  Description: "늑대 기본 상한을 4로 하고 1마리를 부른다.\n고독한 늑대에겐 무효."
+  UpgradedDescription: "늑대 기본 상한을 4로 하고 1마리를 부른다.\n고독한 늑대에겐 무효."
+KgH23:
+  Name: "일격필살"
+  Description: "매 턴 처음 위력 10 이상인 늑대를 출격시키면 한 번 더 문다.\n보름달에 직접 진입한다."
+  UpgradedDescription: "매 턴 처음 위력 10 이상인 늑대를 출격시키면 한 번 더 문다.\n보름달에 직접 진입한다."
+KgH24:
+  Name: "앞다투어"
+  Description: "늑대가 상한에 도달하고 모두 대기 중일 때, 초과 소환 1마리마다 체력이 가장 낮은 적에게 늑대 1마리를 출격시킨다."
+  UpgradedDescription: "늑대가 상한에 도달하고 모두 대기 중일 때, 초과 소환 1마리마다 체력이 가장 낮은 적에게 늑대 1마리를 출격시킨다."
+KgH25:
+  Name: "그림자처럼"
+  Description: "턴마다 한 번, 늑대를 보내지 않는 공격 카드가 적중하면 다음 늑대가 위력만큼 추격 피해를 주고 남는다."
+  UpgradedDescription: "턴마다 한 번, 늑대를 보내지 않는 공격 카드가 적중하면 다음 늑대가 위력만큼 추격 피해를 주고 남는다."
+KgH26:
+  Name: "경계"
+  Description: "다음 늑대의 위력을 2 올리고 |방어 반격| 태세로 바꾼다.\n전원 |방어 반격| 중이면 대신 1마리를 공격 태세로 바꾼다."
+  UpgradedDescription: "다음 늑대의 위력을 2 올리고 |방어 반격| 태세로 바꾼다.\n전원 |방어 반격| 중이면 대신 1마리를 공격 태세로 바꾼다."
+KgH27:
+  Name: "함께 서는 보초"
+  Description: "공격 태세 늑대 최대 2마리를 |방어 반격| 태세로 바꾼다."
+  UpgradedDescription: "공격 태세 늑대 최대 2마리를 |방어 반격| 태세로 바꾼다."
+KgH28:
+  Name: "이에는 이"
+  Description: "|방어 반격| 피해가 3 증가한다."
+  UpgradedDescription: "|방어 반격| 피해가 3 증가한다."
+KgH29:
+  Name: "교대 근무"
+  Description: "매 턴 첫 |방어 반격| 후 늑대 1마리를 복귀시킨다."
+  UpgradedDescription: "매 턴 첫 |방어 반격| 후 늑대 1마리를 복귀시킨다."
+KgH30:
+  Name: "바람 읽기"
+  Description: "매 턴 첫 방어 카드 사용 후 다음 늑대가 |방어 반격| 태세가 된다."
+  UpgradedDescription: "매 턴 첫 방어 카드 사용 후 다음 늑대가 |방어 반격| 태세가 된다."
+KgH31:
+  Name: "두 달의 빛"
+  Description: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 1 얻고 카드를 1장 뽑는다."
+  UpgradedDescription: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 1 얻고 카드를 1장 뽑는다."
+KgH32:
+  Name: "부름에 응답해"
+  Description: "매 턴 |호응|이 있는 카드를 처음 사용한 후 늑대 1마리를 소환한다."
+  UpgradedDescription: "매 턴 |호응|이 있는 카드를 처음 사용한 후 늑대 1마리를 소환한다."
+KgH33:
+  Name: "잔영"
+  Description: "매 턴 처음 출격한 늑대가 같은 위력의 |방어 반격| 분신을 남긴다. 슬롯을 차지하지 않으며 다음 턴 시작 시 사라진다."
+  UpgradedDescription: "매 턴 처음 출격한 늑대가 같은 위력의 |방어 반격| 분신을 남긴다. 슬롯을 차지하지 않으며 다음 턴 시작 시 사라진다."
+KgH34:
+  Name: "달빛 집결"
+  Description: "이번 턴에 늑대 상한이 1 증가한다(최대 5). 늑대 1마리를 소환한다."
+  UpgradedDescription: "이번 턴에 늑대 상한이 1 증가한다(최대 5). 늑대 1마리를 소환한다."
+KgH35:
+  Name: "연속 물기"
+  Description: "늑대 1마리를 출격시켜 대상을 2회 연속 문다."
+  UpgradedDescription: "늑대 1마리를 출격시켜 대상을 3회 연속 문다."
+KgH36:
+  Name: "발톱의 명령"
+  Description: "덱의 공격 카드 1장에 |출격|을 영구 부여한다."
+  UpgradedDescription: "덱의 공격 카드 1장에 |출격|을 영구 부여한다.\n<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">를 얻습니다."

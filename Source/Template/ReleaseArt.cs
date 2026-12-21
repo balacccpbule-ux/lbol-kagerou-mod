@@ -8,7 +8,7 @@ namespace KagerouPrototype {
    {"KgAbilityU49","icon-U49-opening"},
    {"KgSummonRule","icon058-call"},{"KgAbilityU41","icon058-rational"},
    {"KgAbilityU42","icon058-beast"},{"KgAbilityR30","icon058-return"},
-   {"KgGlimmerRule","icon058-glimmer"},{"KgAbilityU43","icon058-needle"},
+   {"KgAbilityU43","icon058-needle"},
    {"KgSenYoAttackTurn","icon-20261029-KgRotationRule"},{"KgSenYoAttackHold","icon-20261029-KgRotationRule"},
    {"KgSenYoDefenseTurn","icon-20261029-KgRotationRule"},{"KgSenYoDefenseHold","icon-20261029-KgRotationRule"},
    {"KgYuukaFumo","exhibit-yuuka-fumo-0436"},

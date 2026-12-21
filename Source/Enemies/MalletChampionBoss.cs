@@ -167,8 +167,25 @@ namespace KagerouPrototype.Enemies
         public string MechanismState => Boss?.Engine == null
             ? ""
             : Boss.Engine.IsTypeB
-                ? KgVisibleState.PhaseNames[Boss.Engine.MoonPhase]
+                ? HuntDetails(Boss.Engine)
                 : $"{Boss.Engine.Wildness}/{Boss.Engine.WildThreshold}";
+
+        private static string HuntDetails(MalletChampionEngine engine)
+        {
+            var hunt = engine.Hunt;
+            var pack = hunt.Pack;
+            int phase = engine.MoonPhase;
+            string line = KgVisibleState.PhaseNames[phase] + " · " +
+                Pick("狼影", "狼影", "Wolves", "狼影", "늑대 그림자") + " " + pack.Ready + "/" + pack.Capacity;
+            for (int i = 0; i < pack.Count; i++)
+                if (pack.Present(i))
+                    line += "  " + (pack.Guarding(i) ? Pick("防反", "防反", "Guard", "反撃", "반격") : "") + pack.Display(i);
+            if(pack.Present(MoonPack.Echo))
+                line+=" · "+Pick("残影","殘影","Afterimage","残影","잔영")+" "+pack.Display(MoonPack.Echo);
+            foreach (int mark in new[]{hunt.Marks.OlderMarks[phase],hunt.Marks.Marks[phase]})
+                if (mark > 0) line += "\n" + PackMoonText.Mark(mark, pack);
+            return line;
+        }
     }
 
     [EntityLogic(typeof(KgMalletChampionDef))]
@@ -185,7 +202,7 @@ namespace KagerouPrototype.Enemies
         private int _pendingEndTurnSpirit;
         private int _pendingCleanseCount;
         private bool _pendingFullCleanse;
-        private int _moonMasteryWardThisTurn;
+
 
         public override UnitName GetName() => UnitNameTable.GetName("KgMalletChampionWolf", Config?.NarrativeColor);
 
@@ -211,8 +228,53 @@ namespace KagerouPrototype.Enemies
             ReactBattleEvent(battle.Player.TurnStarted, DeliverBossFur);
             ReactBattleEvent(battle.CardUsed, OnPlayerCounterFur);
             ReactBattleEvent(battle.CardExiled, OnPlayerExileFur);
+            if (Engine.IsTypeB) RegisterPackDefense(battle);
             ReactBattleEvent(DamageReceived, OnBossHurt);
             HandleBattleEvent(battle.BattleEnded, _ => BossCardShowcase.ClearAll());
+        }
+
+        private sealed class GuardedHit { internal int Wolf, Might; }
+
+        private void RegisterPackDefense(BattleController battle)
+        {
+            var hunt = Engine.Hunt;
+            var pack = hunt.Pack;
+            var intercepted = new ConditionalWeakTable<DamageEventArgs, GuardedHit>();
+            HandleBattleEvent(DamageTaking, e =>
+            {
+                var hit = e.DamageInfo;
+                if (e.IsCanceled || e.Target != this || e.Source != battle.Player ||
+                    hit.DamageType != DamageType.Attack || hit.IsGrazed || hit.Damage <= 0) return;
+                int i = pack.Interceptor;
+                if (i < 0) return;
+                hunt.Fire = TotalFirepower;
+                int might = pack.Effective(i);
+                intercepted.Add(e, new GuardedHit { Wolf = i, Might = might });
+                e.DamageInfo = hit.ReduceActualDamageBy(might);
+                e.AddModifier(this);
+            }, GameEventPriority.Lowest);
+            IEnumerable<BattleAction> Respond(DamageEventArgs e)
+            {
+                if (e.IsCanceled || e.Target != this || e.Source != battle.Player) yield break;
+                if (e.DamageInfo.IsGrazed) { pack.Dodge(); RefreshStatus(); yield break; }
+                if (!intercepted.TryGetValue(e, out var guard)) yield break;
+                intercepted.Remove(e);
+                if (!pack.Guarding(guard.Wolf)) yield break;
+                pack.Disarm(guard.Wolf);
+                try
+                {
+                    if (IsAlive && !battle.BattleShouldEnd && e.Source.IsAlive)
+                        yield return new DamageAction(this, e.Source,
+                            global::KagerouPrototype.KgImaizumiKagerou.WolfHit(e.Source, pack.CounterDamage(guard.Might)));
+                }
+                finally
+                {
+                    pack.Depart(guard.Wolf);
+                    if (IsAlive && !battle.BattleShouldEnd && pack.Claim(29)) pack.Recall();
+                    RefreshStatus();
+                }
+            }
+            ReactBattleEvent(DamageReceived, Respond, GameEventPriority.Highest);
         }
 
         private IEnumerable<BattleAction> OnBattleStarted(GameEventArgs args)
@@ -335,7 +397,7 @@ namespace KagerouPrototype.Enemies
             int round = Battle != null ? Battle.RoundCounter : -2;
             if (PlannedTurn == null || _plannedRound != round)
             {
-                PlannedTurn = Engine.PlanNextTurn(Hp, MaxHp, Battle?.Player?.Hp ?? 80);
+                PlannedTurn = Engine.PlanNextTurn(Hp, MaxHp, Battle?.Player?.Hp ?? 80, TotalFirepower);
                 _plannedRound = round;
                 RefreshStatus();
             }
@@ -350,13 +412,23 @@ namespace KagerouPrototype.Enemies
             int displayed = 0;
             foreach (var step in PlannedTurn.Steps)
             {
-                if (!PlannedTurn.Attacks.TryGetValue(step, out var attack)) continue;
-                var intent = step.IsSpellCutIn
-                    ? Intention.SpellCard(step.DisplayName(), attack.Damage, attack.Hits, isAccuracy: step.IsAccuracy)
-                    : Intention.Attack(attack.Damage, attack.Hits, isAccuracy: step.IsAccuracy).WithMoveName(step.DisplayName());
-                yield return new SimpleEnemyMove(intent, first ? ExecutePlannedTurn() : NoOp());
-                first = false;
-                displayed++;
+                if (PlannedTurn.Attacks.TryGetValue(step, out var attack))
+                {
+                    var intent = step.IsSpellCutIn
+                        ? Intention.SpellCard(step.DisplayName(), attack.Damage, attack.Hits, isAccuracy: step.IsAccuracy)
+                        : Intention.Attack(attack.Damage, attack.Hits, isAccuracy: step.IsAccuracy).WithMoveName(step.DisplayName());
+                    yield return new SimpleEnemyMove(intent, first ? ExecutePlannedTurn() : NoOp());
+                    first = false;
+                    displayed++;
+                }
+                if (PlannedTurn.Bites.TryGetValue(step, out var bite))
+                {
+                    var intent = Intention.Attack(bite.Damage,bite.Hits).WithMoveName(
+                        Pick("狼影扑咬","狼影撲咬","Wolf bite","狼影の噛みつき","늑대 물기"));
+                    yield return new SimpleEnemyMove(intent, first ? ExecutePlannedTurn() : NoOp());
+                    first = false;
+                    displayed++;
+                }
             }
             bool defense = PlannedTurn.TotalBlock + PlannedTurn.TotalShield > 0;
             if (first)
@@ -387,7 +459,7 @@ namespace KagerouPrototype.Enemies
             if (PlannedTurn == null || !IsAlive || Battle.BattleShouldEnd) yield break;
 
             _executingTurn = true;
-            _moonMasteryWardThisTurn = 0;
+
             try
             {
                 if (_triangleRecoilNextTurn)
@@ -399,14 +471,8 @@ namespace KagerouPrototype.Enemies
                 if (PlannedTurn.Steps.Count == 0)
                     yield return new CastBlockShieldAction(this, PlannedTurn.TotalBlock, 0, BlockShieldType.Direct, cast: false);
 
-                // Type B natural moon step at start of Boss turn.
-                if (Engine.IsTypeB)
-                {
-                    bool naturalShift = Engine.AdvanceMoonAndCheckWolfShift(1);
-                    foreach (var act in ApplyMoonMasteryBonus()) yield return act;
-                    if (naturalShift)
-                        foreach (var act in PerformWolfShift(deferStatusChanges: true)) yield return act;
-                }
+                // Natural movement never triggers an active reward or transformation.
+                if (Engine.IsTypeB) Engine.StartHunt(PlannedTurn);
 
                 int defenseApplied = 0;
                 bool stripped = false;
@@ -482,12 +548,22 @@ namespace KagerouPrototype.Enemies
                     if (step.DrawCount > 0)
                         Engine.DrawCards(step.DrawCount);
 
-                    if (step.IsFullMoon)
+                    if (Engine.IsTypeB)
+                    {
+                        var order = Engine.PlayHunt(step);
+                        if (order.Graze > 0) yield return new ApplyStatusEffectAction<Graze>(this, order.Graze);
+                        if (order.Draw > 0) Engine.DrawCards(order.Draw);
+                        if (PlannedTurn.Bites.TryGetValue(step, out var bite) && !Battle.BattleShouldEnd)
+                            foreach (var hit in AttackActions(null, GunNameID.ClawStrike, bite.Damage, bite.Hits))
+                                yield return hit;
+                        if (order.Weaken > 0 && !Battle.BattleShouldEnd)
+                            yield return new ApplyStatusEffectAction<TempFirepowerNegative>(Battle.Player,order.Weaken);
+                        if (Engine.Hunt.EnteredFull && Engine.TryTriggerWolfShiftForced()) wolfTriggered=true;
+                    }
+                    else if (step.IsFullMoon)
                     {
                         if (Engine.AdvanceMoonAndCheckWolfShift(0, jumpToFullMoon: true))
                             wolfTriggered = true;
-                        if (Engine.IsTypeB)
-                            foreach (var act in ApplyMoonMasteryBonus()) yield return act;
                     }
                     else if (step.MoonShifts > 0)
                     {
@@ -498,8 +574,6 @@ namespace KagerouPrototype.Enemies
                             defenseApplied += 4;
                             yield return new CastBlockShieldAction(this, 0, 4, BlockShieldType.Direct, cast: false);
                         }
-                        if (Engine.IsTypeB)
-                            foreach (var act in ApplyMoonMasteryBonus()) yield return act;
                     }
 
                     int wildGain = step.WildnessGain + (step.ScaledDamagePerHit > 0 ? 2 : 0);
@@ -516,6 +590,7 @@ namespace KagerouPrototype.Enemies
                     }
                 }
 
+                Engine.Hunt?.Pack.End();
                 // === Post-Attack Epilogue (ALL AttackActions have already resolved) ===
                 if (IsAlive && !Battle.BattleShouldEnd && !Battle.Player.IsDead)
                 {
@@ -562,25 +637,6 @@ namespace KagerouPrototype.Enemies
             }
             _plannedRound = -1;
             RefreshStatus();
-        }
-
-        private IEnumerable<BattleAction> ApplyMoonMasteryBonus()
-        {
-            if (Engine == null || !Engine.IsTypeB || !IsAlive || Battle.BattleShouldEnd) yield break;
-            int idx = Engine.MoonPhase;
-            if (idx < 0 || idx >= Engine.PermanentMoonLevels.Length) yield break;
-            int lvl = Engine.PermanentMoonLevels[idx];
-            if (lvl <= 0) yield break;
-
-            int shield = Math.Min(12 - _moonMasteryWardThisTurn, lvl * 3);
-            if (shield > 0)
-            {
-                _moonMasteryWardThisTurn += shield;
-                yield return new CastBlockShieldAction(this, 0, shield, BlockShieldType.Direct, cast: false);
-            }
-            int heal = Math.Min(6, lvl * 2);
-            if (heal > 0)
-                yield return new HealAction(this, this, heal);
         }
 
         private IEnumerable<BattleAction> PerformWolfShift(bool deferStatusChanges)

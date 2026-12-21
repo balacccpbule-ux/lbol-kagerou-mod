@@ -20,7 +20,7 @@ namespace KagerouPrototype
         public override CardConfig MakeConfig()
         {
             var c = base.MakeConfig();
-            bool hidden = Slot.StartsWith("L") || Slot.StartsWith("T");
+            bool hidden = Slot == "U57" || Slot == "U58" || Slot.StartsWith("L") || Slot.StartsWith("T");
             ConfigAccess.Set(c, "HideMesuem", hidden);
             ConfigAccess.Set(c, "FindInBattle", !hidden);
             ConfigAccess.Set(c, "IsPooled", !hidden);
@@ -39,10 +39,6 @@ namespace KagerouPrototype
             if (Slot == "L03") {
                 ConfigAccess.Set(c,"RelativeKeyword",Keyword.Disposable);
                 ConfigAccess.Set(c,"UpgradedRelativeKeyword",Keyword.Disposable);
-            }
-            if (Slot == "U57" || Slot == "U58") {
-                ConfigAccess.Set(c,"RelativeEffects",new List<string>{nameof(KgGlimmerRule)});
-                ConfigAccess.Set(c,"UpgradedRelativeEffects",c.RelativeEffects);
             }
             if (Slot == "L01") {
                 ConfigAccess.Set(c,"RelativeEffects",new List<string>{"Graze"});
@@ -79,12 +75,6 @@ namespace KagerouPrototype
     public sealed class KgT12Def : KgMoonLinkTemplate { protected override string Slot => "T12"; }
     [EntityLogic(typeof(KgT12Def))] public sealed class KgT12 : KgMoonLinkCard { }
 
-    public sealed class KgPassingLightDef : KgStatusTemplate
-    {
-        protected override string StatusArt => "icon058-glimmer";
-    }
-    [EntityLogic(typeof(KgPassingLightDef))]
-    public sealed class KgPassingLight : KgVisibleState { }
 
     internal static class MoonLinkPool
     {
@@ -111,12 +101,9 @@ namespace KagerouPrototype
         {
             var player=Battle.Player;
             switch (Id) {
-                case "KgU57":
-                    yield return new ApplyStatusEffectAction<KgPassingLight>(player,level:1);
-                    if(IsUpgraded) foreach(var a in KgGlimmer.SelectOne(Battle,this,false)) yield return a;
-                    break;
-                case "KgU58":
-                    foreach(var a in KgGlimmer.SelectOne(Battle,this,true)) yield return a;
+                // Compatibility only for old decks. These cards can no longer roll.
+                case "KgU57": case "KgU58":
+                    yield return new DrawManyCardAction(1);
                     break;
                 case "KgR31":
                     var candidates=MoonLinkPool.Draw(GameRun,MoonLinkPool.Choices(),IsUpgraded?5:3).ToList();

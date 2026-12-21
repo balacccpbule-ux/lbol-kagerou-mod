@@ -22,6 +22,10 @@ namespace KagerouPrototype {
    for(int phase=0;phase<8;phase++){
     var forecast=rules.ForecastTarget(phase,owner.ManualMoonBonus);int level=forecast.Levels.Level;
     int temporary=MoonBenefits.LunarStat(level),permanent=MoonBenefits.PermanentStatAmount(level);var rewards=new List<string>();
+    if(rules.MoonMode){
+     result[phase]=new Row{Phase=phase,Level=0,Text=PackMoonText.Tile(phase,rules.Progress.Marks[phase],rules.Progress.OlderMarks[phase],owner.Pack)};
+     continue;
+    }
     switch(phase){
      case 0:case 2:
       rewards.Add((phase==0?Pick("暂得灵力","暫得靈力","Temp Spirit","臨時霊力","일시 영력"):Pick("暂得火力","暫得火力","Temp FP","臨時火力","일시 화력"))+" +"+N(temporary));
@@ -61,28 +65,30 @@ namespace KagerouPrototype {
   const float Gap=32;
   EntityTooltipWidget widget;RectTransform nativeRoot,panel;KgImaizumiKagerou owner;
   readonly TextMeshProUGUI[] labels=new TextMeshProUGUI[8];TextMeshProUGUI caption;
-  readonly Image[] markers=new Image[8];MoonWheelLines062 lines;float nextRefresh;bool displaying;
-  static readonly Vector2[] locations={new Vector2(0,500),new Vector2(430,420),new Vector2(540,0),new Vector2(430,-420),new Vector2(0,-500),new Vector2(-430,-420),new Vector2(-540,0),new Vector2(-430,420)};
+  readonly MoonPlate[] markers=new MoonPlate[8];MoonWheelLines062 lines;float nextRefresh;bool displaying;
+  static readonly Vector2[] locations={new Vector2(0,492),new Vector2(430,420),new Vector2(526,0),new Vector2(430,-420),new Vector2(0,-492),new Vector2(-430,-420),new Vector2(-526,0),new Vector2(-430,420)};
   public bool Displaying=>displaying;
   public IEnumerable<TextMeshProUGUI> RewardLabels=>labels.Where(x=>x!=null);
   static RectTransform Rect(string name,Transform parent,Vector2 size,Vector2 position){
    var go=new GameObject(name,typeof(RectTransform));var rect=go.GetComponent<RectTransform>();rect.SetParent(parent,false);rect.anchorMin=rect.anchorMax=rect.pivot=new Vector2(.5f,.5f);rect.sizeDelta=size;rect.anchoredPosition=position;return rect;
   }
-  static Image Background(RectTransform rect,Color color){var image=rect.gameObject.AddComponent<Image>();image.color=color;image.raycastTarget=false;return image;}
+  static MoonPlate Plate(RectTransform rect,int style){
+   var plate=rect.gameObject.AddComponent<MoonPlate>();plate.SetStyle(style);plate.raycastTarget=false;return plate;
+  }
   static TextMeshProUGUI Text(RectTransform rect,TextMeshProUGUI reference,float font){
    var text=rect.gameObject.AddComponent<TextMeshProUGUI>();text.font=reference.font;text.fontSharedMaterial=reference.fontSharedMaterial;text.fontSize=font;text.enableAutoSizing=false;text.alignment=TextAlignmentOptions.Center;text.textWrappingMode=TextWrappingModes.Normal;text.overflowMode=TextOverflowModes.Overflow;text.color=Color.white;text.raycastTarget=false;return text;
   }
   void Create(TextMeshProUGUI reference){
-   panel=Rect("KgMoonWheel062",transform,new Vector2(Width,Height),Vector2.zero);Background(panel,new Color(.045f,.065f,.09f,.98f));
+   panel=Rect("KgMoonWheel062",transform,new Vector2(Width,Height),Vector2.zero);Plate(panel,MoonPlate.Board);
    var group=panel.gameObject.AddComponent<CanvasGroup>();group.interactable=false;group.blocksRaycasts=false;
    var drawing=Rect("PhaseLinks",panel,new Vector2(Width,Height),Vector2.zero);lines=drawing.gameObject.AddComponent<MoonWheelLines062>();lines.raycastTarget=false;
    for(int i=0;i<8;i++){
-    var tile=Rect("Phase"+i,panel,new Vector2(400,320),locations[i]);markers[i]=Background(tile,new Color(.12f,.18f,.24f,.7f));
-    var label=Rect("Rewards",tile,new Vector2(392,314),Vector2.zero);labels[i]=Text(label,reference,54);labels[i].enableAutoSizing=true;labels[i].fontSizeMin=46;labels[i].fontSizeMax=54;
-    var iconRect=Rect("MoonIcon"+i,panel,new Vector2(96,96),MoonWheelLines062.Point(i,290));var icon=iconRect.gameObject.AddComponent<Image>();icon.sprite=ArtAssets.Icon(ReleaseArt.IconFor("KgPhase"+i,"moon"));icon.preserveAspect=true;icon.raycastTarget=false;
+    var tile=Rect("Phase"+i,panel,new Vector2(394,306),locations[i]);markers[i]=Plate(tile,MoonPlate.Idle);
+    var label=Rect("Rewards",tile,new Vector2(370,284),Vector2.zero);labels[i]=Text(label,reference,54);labels[i].enableAutoSizing=true;labels[i].fontSizeMin=46;labels[i].fontSizeMax=54;
+    var iconRect=Rect("MoonIcon"+i,panel,new Vector2(94,94),MoonWheelLines062.Point(i,278));var icon=iconRect.gameObject.AddComponent<Image>();icon.sprite=ArtAssets.Icon(ReleaseArt.IconFor("KgPhase"+i,"moon"));icon.preserveAspect=true;icon.raycastTarget=false;
    }
-   var center=Rect("Legend",panel,new Vector2(380,270),Vector2.zero);Background(center,new Color(.045f,.065f,.09f,1));
-   caption=Text(Rect("LegendText",center,new Vector2(372,262),Vector2.zero),reference,42);
+   var center=Rect("Legend",panel,new Vector2(392,274),Vector2.zero);Plate(center,MoonPlate.Hub);
+   caption=Text(Rect("LegendText",center,new Vector2(362,248),Vector2.zero),reference,42);
   }
   public void Show(EntityTooltipWidget target,KgImaizumiKagerou player){
    widget=target;owner=player;nativeRoot=(RectTransform)AccessTools.Field(typeof(EntityTooltipWidget),"root").GetValue(widget);
@@ -110,30 +116,33 @@ namespace KagerouPrototype {
    int chase=route.Length>1&&route[1].Known&&route[1].Valid?route[1].Phase:-1;
    for(int i=0;i<8;i++){
     if(labels[i].text!=rows[i].Text)labels[i].text=rows[i].Text;
-    markers[i].color=i==rules.Phase?new Color(.33f,.27f,.12f,.98f)
-     :i==first?new Color(.06f,.32f,.32f,.98f):i==chase?new Color(.30f,.15f,.36f,.98f):new Color(.09f,.13f,.18f,.82f);
+    markers[i].SetStyle(i==rules.Phase?MoonPlate.Current:i==first?MoonPlate.Next:i==chase?MoonPlate.Chase:MoonPlate.Idle);
    }
    string next=first<0?"?":KgVisibleState.PhaseNames[first];
    string path="<color=#80FFED>"+next+"</color>"+(chase<0?"":"\n<color=#EDB5FF>→ "+KgVisibleState.PhaseNames[chase]+"</color>");
    string title=Wolf055Text.Pick("转月1","轉月1","Moonshift 1","転月1","월상 전환 1");
    string key=Wolf055Text.Pick("基础奖励 · 连线为对相","基礎獎勵 · 連線為對相","Base rewards · FP = Firepower\nLines = opposites","基本報酬・線の両端は対","기본 보상 · 선은 반대 월상");
+   if(owner.MoonMode){
+    caption.text="<line-height=48><size=43>"+title+"\n"+path+"</size>\n<size=38><color=#FFD194>"+PackMoonText.PathOnly+"</color></size></line-height>";
+    return;
+   }
    caption.text="<line-height=40><size=36>"+title+"\n"+path+"</size>\n<size=29>"+key+"</size></line-height>";
   }
  }
 
  public sealed class MoonWheelLines062:Graphic {
-  static readonly Color[] pairs={new Color(.48f,.84f,.95f,.65f),new Color(.86f,.76f,.55f,.65f),new Color(.72f,.85f,.59f,.65f),new Color(.83f,.67f,.91f,.65f)};
+  static readonly Color ink=new Color(.82f,.65f,.41f,.55f),gold=new Color(.98f,.83f,.58f,.97f);
   public static Vector2 Point(float index,float radius){float a=index*Mathf.PI/4;return new Vector2(Mathf.Sin(a)*radius,Mathf.Cos(a)*radius);}
   static void Line(VertexHelper vh,Vector2 a,Vector2 b,float thickness,Color color){
    Vector2 d=(b-a).normalized,n=new Vector2(-d.y,d.x)*thickness/2;int offset=vh.currentVertCount;
    vh.AddVert(a+n,color,Vector2.zero);vh.AddVert(b+n,color,Vector2.zero);vh.AddVert(b-n,color,Vector2.zero);vh.AddVert(a-n,color,Vector2.zero);vh.AddTriangle(offset,offset+1,offset+2);vh.AddTriangle(offset,offset+2,offset+3);
   }
   protected override void OnPopulateMesh(VertexHelper vh){
-   vh.Clear();for(int i=0;i<4;i++)Line(vh,Point(i,290),Point(i+4,290),4,pairs[i]);
+   vh.Clear();for(int i=0;i<4;i++)Line(vh,Point(i,236),Point(i+4,236),3,ink);
    for(int i=0;i<8;i++){
-    for(int j=0;j<10;j++){float t=i+.2f+j*.06f;Line(vh,Point(t,290),Point(t+.06f,290),5,new Color(.7f,.78f,.85f,.85f));}
-    Vector2 tip=Point(i+.8f,290),before=Point(i+.75f,290),direction=(tip-before).normalized,normal=new Vector2(-direction.y,direction.x);
-    Line(vh,tip,tip-direction*24+normal*12,5,Color.white);Line(vh,tip,tip-direction*24-normal*12,5,Color.white);
+    for(int j=0;j<10;j++){float t=i+.245f+j*.051f;Line(vh,Point(t,278),Point(t+.051f,278),4,gold);}
+    Vector2 tip=Point(i+.755f,278),before=Point(i+.705f,278),direction=(tip-before).normalized,normal=new Vector2(-direction.y,direction.x);
+    Line(vh,tip,tip-direction*24+normal*11,5,gold);Line(vh,tip,tip-direction*24-normal*11,5,gold);
    }
   }
  }

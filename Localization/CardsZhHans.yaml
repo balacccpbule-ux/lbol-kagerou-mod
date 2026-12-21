@@ -7,17 +7,13 @@ KgI02:
   Description: 获得 {Block} 点|格挡|。
   UpgradedDescription: 获得 {Block} 点|格挡|。
 KgI03:
-  Name: 爪击
-  Description: '造成{Damage}点伤害{TextValue1}次。
-
-    本回合已主动|转月|时，每段伤害增加{ClawMoonBonus}点。'
-  UpgradedDescription: '造成{Damage}点伤害{TextValue1}次。
-
-    本回合已主动|转月|时，每段伤害增加{ClawMoonBonus}点。'
+  Name: "合猎"
+  Description: "造成{Damage}点伤害。"
+  UpgradedDescription: "造成{Damage}点伤害。"
 KgI04:
-  Name: 交错
-  Description: '|光影变换|。'
-  UpgradedDescription: '|光影变换|。'
+  Name: "呼群"
+  Description: "召唤1只狼影。\n|光影变换|。"
+  UpgradedDescription: "召唤1只狼影。\n|光影变换|。"
 KgI05:
   Name: 磨爪
   Description: '获得2点|暂得火力|。
@@ -27,13 +23,9 @@ KgI05:
 
     抽1张攻击牌。'
 KgI06:
-  Name: 望月
-  Description: '|转月|{TextValue1}。
-
-    获得{Block}点|格挡|。'
-  UpgradedDescription: '|转月|{TextValue1}。
-
-    获得{Shield}点|护盾|。'
+  Name: "月下守望"
+  Description: "|转月|1。\n获得{Block}点|格挡|。"
+  UpgradedDescription: "|转月|1。\n获得{Block}点|格挡|。"
 KgI07:
   Name: 试血
   Description: '失去1点生命。
@@ -51,9 +43,9 @@ KgC01:
 
     若未造成生命伤害，对目标施加1回合|易伤|。'
 KgC02:
-  Name: 横扫
-  Description: 对所有敌人造成{Damage}点伤害。
-  UpgradedDescription: 对所有敌人造成{Damage}点伤害。
+  Name: "横扫"
+  Description: "对所有敌人造成{Damage}点伤害。"
+  UpgradedDescription: "对所有敌人造成{Damage}点伤害，受|灵力|加成。"
 KgC03:
   Name: 獠牙「渴望鲜血的狼牙」
   Description: '造成{Damage}点伤害{BloodFangStrikes}次。
@@ -111,17 +103,9 @@ KgC08:
   Description: 获得 {Block} 点|格挡|和 {TextValue1} 层|闪避|。
   UpgradedDescription: 获得 {Block} 点|格挡|和 {TextValue1} 层|闪避|。
 KgC09:
-  Name: 循月而守
-  Description: '选择：停留、获得{TextValue1}层|闪避|并抽1张牌；或|转月|1。
-
-    获得{Block}点|格挡|。
-
-    |轮转|2。'
-  UpgradedDescription: '选择：停留、获得{TextValue1}层|闪避|并抽1张牌；或|转月|1。
-
-    获得{Block}点|格挡|。
-
-    |轮转|3。'
+  Name: "循月而守"
+  Description: "选择：停留、获得{TextValue1}层|闪避|并抽1张牌；或|转月|1。\n获得{Block}点|格挡|。"
+  UpgradedDescription: "选择：停留、获得{TextValue1}层|闪避|并抽1张牌；或|转月|1。\n获得{Block}点|格挡|。"
 KgC10:
   Name: 刺竹护身
   Description: '失去{ThornLifeCost}点生命。
@@ -155,17 +139,9 @@ KgC12:
 
     若放逐了牌，获得 {TextValue3} 层|闪避|并抽1张牌。'
 KgC13:
-  Name: 听风
-  Description: '|占卜|3。
-
-    抽1张牌。
-
-    |轮转|1。'
-  UpgradedDescription: '|占卜|5。
-
-    抽1张牌。
-
-    |轮转|2。'
+  Name: "听风"
+  Description: "|占卜|3。\n抽1张牌。"
+  UpgradedDescription: "|占卜|5。\n抽1张牌。"
 KgC14:
   Name: 沐月
   Description: '|转月| {TextValue1} 。
@@ -183,17 +159,9 @@ KgC15:
 
     抽 {TextValue2} 张牌。'
 KgC16:
-  Name: 看，月亮！
-  Description: '|轮转|3。
-
-    |转月|1。
-
-    抽1张牌。'
-  UpgradedDescription: '|轮转|5。
-
-    |转月|2。
-
-    抽2张牌。'
+  Name: "看，月亮！"
+  Description: "|转月|1。\n抽1张牌。"
+  UpgradedDescription: "|转月|2。\n抽2张牌。"
 KgC17:
   Name: 狼行
   Description: 每次|狼化|时，额外获得1点|火力|。
@@ -251,17 +219,9 @@ KgU04:
 
     获得 {TextValue1} 层|闪避|。'
 KgU05:
-  Name: 狼符「星环猛扑」
-  Description: '|轮转|3。
-
-    选择|转月| {TextValue1} 或|转月| {TextValue2} 。
-
-    造成 {Damage} 点伤害 {TextValue3} 次。'
-  UpgradedDescription: '|轮转|5。
-
-    选择|转月| {TextValue1} 、|转月| {TextValue2} 或|转月| {TextValue3} 。
-
-    造成 {Damage} 点伤害 {TextValue4} 次。'
+  Name: "狼符「星环猛扑」"
+  Description: "选择|转月| {TextValue1} 或|转月| {TextValue2} 。\n造成 {Damage} 点伤害 {TextValue3} 次。"
+  UpgradedDescription: "选择|转月| {TextValue1} 、|转月| {TextValue2} 或|转月| {TextValue3} 。\n造成 {Damage} 点伤害 {TextValue4} 次。"
 KgU06:
   Name: 时安撕危碳
   Description: '获得{GrazeGain}层|闪避|。
@@ -301,13 +261,9 @@ KgU08:
 
     获得{ReflectionAmount}点|反射|。'
 KgU09:
-  Name: 巡夜
-  Description: '获得{Block}点|格挡|和2层|振奋|。
-
-    |轮转|3。'
-  UpgradedDescription: '获得{Block}点|格挡|和3层|振奋|。
-
-    |轮转|5。'
+  Name: "巡夜"
+  Description: "获得{Block}点|格挡|和2层|振奋|。"
+  UpgradedDescription: "获得{Block}点|格挡|和3层|振奋|。"
 KgU10:
   Name: 卫护萤光
   Description: '获得 {Block} 点|格挡|。
@@ -369,9 +325,9 @@ KgU15:
 
     |转月| {TextValue2} 。'
 KgU16:
-  Name: 望月
-  Description: '|轮转| {TextValue1} 。'
-  UpgradedDescription: '|轮转| {TextValue1} 。'
+  Name: "望月"
+  Description: "抽1张牌。"
+  UpgradedDescription: "抽1张牌。"
 KgU17:
   Name: 留养
   Description: '抽{TextValue1}张牌。
@@ -513,17 +469,9 @@ KgR05:
   Description: 获得 {TextValue1} 层|闪避|和 {Shield} 点|护盾|。
   UpgradedDescription: 获得 {TextValue1} 层|闪避|和 {Shield} 点|护盾|。
 KgR06:
-  Name: 月下庇护
-  Description: '获得 {Block} 点|格挡|和 {Shield} 点|护盾|。
-
-    |轮转| {TextValue2} 。
-
-    |转月| {TextValue3} 。'
-  UpgradedDescription: '获得 {Block} 点|格挡|和 {Shield} 点|护盾|。
-
-    |轮转| {TextValue2} 。
-
-    |转月| {TextValue3} 。'
+  Name: "月下庇护"
+  Description: "获得 {Block} 点|格挡|和 {Shield} 点|护盾|。\n|转月| {TextValue3} 。"
+  UpgradedDescription: "获得 {Block} 点|格挡|和 {Shield} 点|护盾|。\n|转月| {TextValue3} 。"
 KgR07:
   Name: 咆哮「满月的远吠」
   Description: '进入|满月|；
@@ -537,17 +485,13 @@ KgR07:
 
     计为 {TextValue1} 次主动|转月|。'
 KgR08:
-  Name: 刻月
-  Description: '选择当前或|相对月相|，永久升 {TextValue1} 级，最高 {TextValue2} 级。
-
-    已达上限时，改为|轮转| {TextValue3} 。'
-  UpgradedDescription: '选择当前或|相对月相|，永久升 {TextValue1} 级，最高 {TextValue2} 级。
-
-    已达上限时，改为|轮转| {TextValue3} 。'
+  Name: "刻月"
+  Description: "为当前月相永久刻入|牙|、|归|或|明|。"
+  UpgradedDescription: "为当前月相永久刻入|牙|、|归|或|明|。"
 KgR09:
-  Name: 月影极意
-  Description: 本场战斗，所有月相的基础等级增加1级。
-  UpgradedDescription: 本场战斗，所有月相的基础等级增加2级。
+  Name: "月影极意"
+  Description: "每次主动入相，威最低的狼影获得1点威。\n|光影变换|。"
+  UpgradedDescription: "每次主动入相，威最低的狼影获得1点威。\n|光影变换|。"
 KgR10:
   Name: 竹隙调息
   Description: '|留息|至多 {TextValue1} 点。
@@ -585,9 +529,9 @@ KgR14:
 
     每组每回合一次。'
 KgR15:
-  Name: 不落之月
-  Description: '|无限轮转|。'
-  UpgradedDescription: '|无限轮转|。'
+  Name: "不落之月"
+  Description: "抽1张牌。"
+  UpgradedDescription: "抽1张牌。"
 KgR16:
   Name: 月隐竹深
   Description: 每轮前2次成功|闪避|敌方攻击时，获得1点绿色法力，获得2点|振奋|。
@@ -713,17 +657,9 @@ KgR22:
 
     每|放逐|{TextValue2}张牌，抽1张牌。'
 KgU31:
-  Name: 逐相连猎
-  Description: '造成{Damage}点伤害。
-
-    本回合与上回合每进入一种不同月相，伤害提高{MoonDamageFactor}点。
-
-    处于|新月|或|满月|时，获得1层|闪避|。'
-  UpgradedDescription: '造成{Damage}点伤害。
-
-    本回合与上回合每进入一种不同月相，伤害提高{MoonDamageFactor}点。
-
-    处于|新月|或|满月|时，获得1层|闪避|。'
+  Name: "逐相连猎"
+  Description: "造成{Damage}点伤害。\n本回合与上回合每进入一种不同月相，伤害提高{MoonDamageFactor}点。\n处于|新月|或|满月|时，派遣所有攻击姿态的狼影，依次攻击生命最低的敌人。"
+  UpgradedDescription: "造成{Damage}点伤害。\n本回合与上回合每进入一种不同月相，伤害提高{MoonDamageFactor}点。\n处于|新月|或|满月|时，派遣所有攻击姿态的狼影，依次攻击生命最低的敌人。"
 KgR23:
   Name: 回归自然
   Description: '从抽牌堆和弃牌堆中随机|放逐| {TextValue1} 张牌。
@@ -809,13 +745,9 @@ KgC22:
 
     伤害额外受到2倍|灵力|加成。'
 KgC23:
-  Name: 借光爪
-  Description: '造成{Damage}点伤害。
-
-    若本回合曾经过|上弦月|或|满月|，获得{TextValue1}点|暂得灵力|。'
-  UpgradedDescription: '造成{Damage}点伤害。
-
-    若本回合曾经过|上弦月|或|满月|，获得{TextValue1}点|暂得灵力|。'
+  Name: "借光爪"
+  Description: "造成{Damage}点伤害，受|灵力|加成。\n若本回合曾经过|上弦月|或|满月|，获得{TextValue1}点|暂得灵力|。"
+  UpgradedDescription: "造成{Damage}点伤害，受|灵力|加成。\n若本回合曾经过|上弦月|或|满月|，获得{TextValue1}点|暂得灵力|。"
 KgC24:
   Name: 敛息步
   Description: '消耗所有|可用暂得灵力|。
@@ -833,13 +765,9 @@ KgC25:
 
     |转月| {TextValue1} 。'
 KgU32:
-  Name: 月影相随
-  Description: '|转月| {TextValue1} 。
-
-    若终点的入相奖励给予|闪避|，获得 {TextValue2} 点|暂得灵力|。'
-  UpgradedDescription: '|转月| {TextValue1} 。
-
-    若终点的入相奖励给予|闪避|，获得 {TextValue2} 点|暂得灵力|。'
+  Name: "月影相随"
+  Description: "|转月|1。\n在场狼影的威+{TextValue2}。"
+  UpgradedDescription: "|转月|1。\n在场狼影的威+{TextValue2}。"
 KgU33:
   Name: 折月击
   Description: '消耗所有|暂得灵力|，每点使伤害增加{TextValue1}点。
@@ -1011,17 +939,9 @@ KgC26:
 
     获得1层|闪避|。'
 KgC27:
-  Name: 月上竹梢
-  Description: '获得2点蓝色法力。
-
-    抽1张牌。
-
-    |轮转|1。'
-  UpgradedDescription: '获得2点蓝色法力。
-
-    抽1张牌。
-
-    |轮转|3。'
+  Name: "月上竹梢"
+  Description: "获得2点蓝色法力。\n抽1张牌。"
+  UpgradedDescription: "获得2点蓝色法力。\n抽2张牌。"
 KgC28:
   Name: 灰中拾遗
   Description: '从|放逐|区选择1张牌加入手中。
@@ -1035,9 +955,9 @@ KgC28:
 
     使用后移出本场战斗。'
 KgU34:
-  Name: 一夜月铭
-  Description: 选择一个未满级的月相，使其永久升1级，最高3级。
-  UpgradedDescription: 选择一个未满级的月相，使其永久升1级，最高3级。
+  Name: "一夜月铭"
+  Description: "选择一个月相，永久刻入|明|。"
+  UpgradedDescription: "选择一个月相，永久刻入|明|。"
 KgU35:
   Name: 隔夜回札
   Description: '从|放逐|区选择至多2张牌置于抽牌堆顶。
@@ -1163,21 +1083,13 @@ KgC29:
 
     若本回合已|转月|至少2次，获得1层|护身符|。'
 KgU44:
-  Name: 月照归枝
-  Description: '造成{Damage}点伤害。
-
-    获得本回合|转月|次数{BarrierPerShift}倍的|护盾|，受|灵力|加成。
-
-    本回合已|转月|至少2次时，结算后此牌获得|灵光|。'
-  UpgradedDescription: '造成{Damage}点伤害。
-
-    获得本回合|转月|次数{BarrierPerShift}倍的|护盾|，受|灵力|加成。
-
-    本回合已|转月|至少2次时，结算后此牌获得|灵光|。'
+  Name: "月照归枝"
+  Description: "造成{Damage}点伤害。\n本回合已|转月|至少2次时，伤害受|灵力|加成。\n获得本回合|转月|次数{BarrierPerShift}倍的|护盾|，受|灵力|加成。"
+  UpgradedDescription: "造成{Damage}点伤害。\n本回合已|转月|至少2次时，伤害受|灵力|加成。\n获得本回合|转月|次数{BarrierPerShift}倍的|护盾|，受|灵力|加成。"
 KgC30:
-  Name: 月下疾行
-  Description: '|转月|1两次。'
-  UpgradedDescription: '|转月|1两次。'
+  Name: "月下疾行"
+  Description: "|转月|1两次。\n召回所有离场狼影。"
+  UpgradedDescription: "|转月|1两次。\n召回所有离场狼影。"
 KgU45:
   Name: 逐月余势
   Description: 每个自己的回合，前1次打出攻击牌后，|转月|1。
@@ -1348,14 +1260,13 @@ KgInsectSkill:
   Name: 技能
   Description: 下个我方回合开始时按预约送牌或占卜。
 KgU57:
-  Name: 流光相授
-  Description: 每当其他效果赋予|灵光|时，再选一张攻击或防御手牌赋予|灵光|。
-  UpgradedDescription: |-
-    立即选一张攻击或防御手牌赋予|灵光|。
-    每当其他效果赋予|灵光|时，再选一张攻击或防御手牌赋予|灵光|。
+  Name: "旧月余辉"
+  Description: "抽1张牌。"
+  UpgradedDescription: "抽1张牌。"
 KgU58:
-  Name: 皎洁月光
-  Description: 选择一张攻击或防御手牌赋予|灵光|。
+  Name: "皎洁月光"
+  Description: "抽1张牌。"
+  UpgradedDescription: "抽1张牌。"
 KgR31:
   Name: 借景成真
   Description: 从随机3张影狼稀有技能牌或四组联动稀有技能牌中选择1张加入手牌，将其暂塑为0，并使其具有|放逐|、|虚无|。
@@ -1387,3 +1298,150 @@ KgU59:
   Name: 我不累！
   Description: 本场战斗中，自动|放逐|所有|休息一下|。
   UpgradedDescription: 本场战斗中，自动|放逐|所有|休息一下|。
+KgDispatchChoice:
+  Name: "狼影"
+  Description: "威 {Might}"
+KgH01:
+  Name: "孤狼"
+  Description: "仅保留威最高的狼影，上限变为1。其当前威和基础威+10。此后获得的威和火力对狼影的加成翻倍。\n主动进入|满月|。"
+  UpgradedDescription: "仅保留威最高的狼影，上限变为1。其当前威和基础威+10。此后获得的威和火力对狼影的加成翻倍。\n主动进入|满月|。"
+KgH02:
+  Name: "头狼"
+  Description: "威最高的狼影获得2点威。优先派遣威最高的狼影。"
+  UpgradedDescription: "威最高的狼影获得2点威。优先派遣威最高的狼影。"
+KgH03:
+  Name: "忠犬"
+  Description: "每回合首只归队的狼影保留离场时的威。\n|光影变换|。"
+  UpgradedDescription: "每回合首只归队的狼影保留离场时的威。\n|光影变换|。"
+KgH04:
+  Name: "前赴后继"
+  Description: "回合开始时，额外召回1只狼影。\n召回1只狼影。"
+  UpgradedDescription: "回合开始时，额外召回1只狼影。\n召回1只狼影。"
+KgH05:
+  Name: "此起彼伏"
+  Description: "每派遣1只狼影，其余在场狼影的威+1。"
+  UpgradedDescription: "每派遣1只狼影，其余在场狼影的威+1。"
+KgH06:
+  Name: "一视同仁"
+  Description: "回合结束时，威最低的狼影获得3点威。"
+  UpgradedDescription: "回合结束时，威最低的狼影获得3点威。"
+KgH07:
+  Name: "月下舞步"
+  Description: "每回合首次成功闪避攻击时，召回1只狼影。\n|光影变换|。"
+  UpgradedDescription: "每回合首次成功闪避攻击时，召回1只狼影。\n|光影变换|。"
+KgH08:
+  Name: "趁虚而入"
+  Description: "成功闪避攻击时，威最低的狼影获得2点威。"
+  UpgradedDescription: "成功闪避攻击时，威最低的狼影获得2点威。"
+KgH09:
+  Name: "狼烟四起"
+  Description: "每回合首次派遣最后1只狼影时，获得1层闪避。\n向生命最低的敌人派遣1只狼影。"
+  UpgradedDescription: "每回合首次派遣最后1只狼影时，获得1层闪避。\n向生命最低的敌人派遣1只狼影。"
+KgH10:
+  Name: "偏爱"
+  Description: "回合结束时，威最高的狼影获得2点威。"
+  UpgradedDescription: "回合结束时，威最高的狼影获得2点威。"
+KgH11:
+  Name: "群狼环伺"
+  Description: "派遣时，每有1只其他在场狼影，本次扑咬伤害+2。\n向生命最低的敌人派遣1只狼影。"
+  UpgradedDescription: "派遣时，每有1只其他在场狼影，本次扑咬伤害+2。\n向生命最低的敌人派遣1只狼影。"
+KgH12:
+  Name: "整齐划一"
+  Description: "派遣时，若在场至少2只狼影且威全部相同，额外扑咬1次。\n|光影变换|。"
+  UpgradedDescription: "派遣时，若在场至少2只狼影且威全部相同，额外扑咬1次。\n|光影变换|。"
+KgH13:
+  Name: "不许掉队"
+  Description: "狼影归队时，获得2点威。\n召回1只狼影。"
+  UpgradedDescription: "狼影归队时，获得2点威。\n召回1只狼影。"
+KgH14:
+  Name: "月刻·牙"
+  Description: "为当前月相永久刻入|牙|。"
+  UpgradedDescription: "为当前月相永久刻入|牙|。"
+KgH15:
+  Name: "月刻·归"
+  Description: "为当前月相永久刻入|归|。"
+  UpgradedDescription: "为当前月相永久刻入|归|。"
+KgH16:
+  Name: "月刻·明"
+  Description: "为当前月相永久刻入|明|。"
+  UpgradedDescription: "为当前月相永久刻入|明|。"
+KgH17:
+  Name: "咬住它！"
+  Description: "造成{Damage}点伤害。\n派遣成功时，对目标施加2点暂失火力。"
+  UpgradedDescription: "造成{Damage}点伤害。\n派遣成功时，对目标施加2点暂失火力。"
+KgH18:
+  Name: "掩护我！"
+  Description: "令1只攻击姿态的狼影离场，获得{Block}点格挡。"
+  UpgradedDescription: "令1只攻击姿态的狼影离场，获得{Block}点格挡。"
+KgH19:
+  Name: "藏进影子里"
+  Description: "令1只攻击姿态的狼影离场，获得1层闪避。"
+  UpgradedDescription: "令1只攻击姿态的狼影离场，获得1层闪避。"
+KgH20:
+  Name: "围猎"
+  Description: "造成{Damage}点伤害。\n对目标派遣所有攻击姿态的狼影。"
+  UpgradedDescription: "造成{Damage}点伤害。\n对目标派遣所有攻击姿态的狼影。"
+KgH21:
+  Name: "听我指挥"
+  Description: "用手牌派遣或撤回1只狼影时，可自行选择。"
+  UpgradedDescription: "用手牌派遣或撤回1只狼影时，可自行选择。"
+KgH22:
+  Name: "狼群壮大"
+  Description: "狼影基础上限变为4，召唤1只狼影。\n孤狼时无效。"
+  UpgradedDescription: "狼影基础上限变为4，召唤1只狼影。\n孤狼时无效。"
+KgH23:
+  Name: "一击毙命"
+  Description: "每回合首次派遣威至少为10的狼影时，额外扑咬1次。\n主动进入|满月|。"
+  UpgradedDescription: "每回合首次派遣威至少为10的狼影时，额外扑咬1次。\n主动进入|满月|。"
+KgH24:
+  Name: "争先恐后"
+  Description: "狼影已达上限且全部在场时，每多召唤1只狼影，对生命最低的敌人派遣1只狼影。"
+  UpgradedDescription: "狼影已达上限且全部在场时，每多召唤1只狼影，对生命最低的敌人派遣1只狼影。"
+KgH25:
+  Name: "如影随形"
+  Description: "每回合1次，不派遣狼影的攻击牌命中时，预备狼影追击，造成等同于威的伤害后留场。"
+  UpgradedDescription: "每回合1次，不派遣狼影的攻击牌命中时，预备狼影追击，造成等同于威的伤害后留场。"
+KgH26:
+  Name: "戒备"
+  Description: "预备狼影获得2点威，进入|防反|姿态。\n若在场狼影均为|防反|姿态，改为让1只转为攻击姿态。"
+  UpgradedDescription: "预备狼影获得2点威，进入|防反|姿态。\n若在场狼影均为|防反|姿态，改为让1只转为攻击姿态。"
+KgH27:
+  Name: "并肩守夜"
+  Description: "使至多2只攻击姿态的狼影进入|防反|姿态。"
+  UpgradedDescription: "使至多2只攻击姿态的狼影进入|防反|姿态。"
+KgH28:
+  Name: "以牙还牙"
+  Description: "|防反|额外造成3点伤害。"
+  UpgradedDescription: "|防反|额外造成3点伤害。"
+KgH29:
+  Name: "轮值"
+  Description: "每回合首次|防反|后，召回1只狼影。"
+  UpgradedDescription: "每回合首次|防反|后，召回1只狼影。"
+KgH30:
+  Name: "听风辨位"
+  Description: "每回合首次打出防御牌后，预备狼影进入|防反|姿态。"
+  UpgradedDescription: "每回合首次打出防御牌后，预备狼影进入|防反|姿态。"
+KgH31:
+  Name: "双月交辉"
+  Description: "每回合首次主动进入有2种月刻的月相时，获得1层|闪避|，抽1张牌。"
+  UpgradedDescription: "每回合首次主动进入有2种月刻的月相时，获得1层|闪避|，抽1张牌。"
+KgH32:
+  Name: "闻声而来"
+  Description: "每回合首次打出具有|召唤|的牌后，召唤1只狼影。"
+  UpgradedDescription: "每回合首次打出具有|召唤|的牌后，召唤1只狼影。"
+KgH33:
+  Name: "残影"
+  Description: "每回合首次派遣狼影时，留下1个威相同的|防反|分身。分身不占槽位，下回合开始时消失。"
+  UpgradedDescription: "每回合首次派遣狼影时，留下1个威相同的|防反|分身。分身不占槽位，下回合开始时消失。"
+KgH34:
+  Name: "月下集结"
+  Description: "本回合狼影上限+1，最多5只。召唤1只狼影。"
+  UpgradedDescription: "本回合狼影上限+1，最多5只。召唤1只狼影。"
+KgH35:
+  Name: "连咬"
+  Description: "派遣1只狼影，对目标连续扑咬2次。"
+  UpgradedDescription: "派遣1只狼影，对目标连续扑咬3次。"
+KgH36:
+  Name: "以爪为令"
+  Description: "永久赋予牌组中的1张攻击牌|派遣|。"
+  UpgradedDescription: "永久赋予牌组中的1张攻击牌|派遣|。\n获得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">。"

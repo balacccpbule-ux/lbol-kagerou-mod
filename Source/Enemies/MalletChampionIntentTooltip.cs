@@ -33,6 +33,8 @@ namespace KagerouPrototype.Enemies
                     $"Planned Cards ({plan.ManaUsed}/{plan.ManaBudget} mana): {seq}",
                     $"使用予定（{plan.ManaUsed}/{plan.ManaBudget} マナ）：{seq}",
                     $"사용 예정 카드 ({plan.ManaUsed}/{plan.ManaBudget} 마나): {seq}");
+                int bites=plan.Bites.Values.Sum(bite=>bite.Hits);
+                if(bites>0)header+=" · "+Pick("扑咬","撲咬","Bite","噛みつき","물기")+" ×"+bites;
                 string zones = Pick(
                     $"抽牌 {engine.DrawPile.Count}｜手牌 {engine.Hand.Count}｜弃牌 {engine.DiscardPile.Count}｜放逐 {engine.ExilePile.Count}",
                     $"抽牌 {engine.DrawPile.Count}｜手牌 {engine.Hand.Count}｜棄牌 {engine.DiscardPile.Count}｜放逐 {engine.ExilePile.Count}",

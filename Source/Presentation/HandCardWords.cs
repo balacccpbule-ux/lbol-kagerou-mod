@@ -85,7 +85,8 @@ namespace KagerouPrototype
                 entries=rules.ForecastTargetAndChase(4,bonus,chase>0?player.MoonChaseDistance:0);
             else
             {
-                if(card is KgI06||card is KgC16)distance=card.IsUpgraded?2:1;
+                if(card is KgI06)distance=1;
+                else if(card is KgC16)distance=card.IsUpgraded?2:1;
                 else if(card is KgU12)distance=2;
                 else if(!(card is KgC14||card is KgC25||card is KgU15||card is KgU24||
                           card is KgU32||card is KgR06||card is KgR24))return null;

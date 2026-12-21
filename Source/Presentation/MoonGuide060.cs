@@ -21,6 +21,7 @@ namespace KagerouPrototype {
   public static string LevelTable(int phase,int currentLevel,bool allowsLunarExtraTurn)=>LevelTable(phase,currentLevel,allowsLunarExtraTurn,false);
   internal static string LevelTable(int phase,int currentLevel,bool allowsLunarExtraTurn,bool moonMode){
    if(phase<0||phase>7)return "";
+   if(moonMode)return "";
    string header=Wolf055Text.Pick("当前月相各级收益","當前月相各級收益","Rewards by level for this phase","この月相のレベル別報酬","현재 월상의 레벨별 보상");
    var lines=Enumerable.Range(1,8).Select(level=>{
     string basic=phase==4?FullMoonLabel(level,moonMode):KgVisibleState.PhaseReward(phase,level-1);
@@ -28,6 +29,7 @@ namespace KagerouPrototype {
     string label=Wolf055Text.Pick($"{level}级",$"{level}級",$"Lv {level}",$"Lv {level}",$"{level}레벨");
     var row=label+Wolf055Text.Pick("：","：",": ","：",": ")+basic+extra;return level==currentLevel?"<color=#F3D378>▶</color> "+row:row;
    });
+
    if(!allowsLunarExtraTurn)return header+"：\n"+string.Join("\n",lines)+"\n"+Wolf055Text.Pick("联机：8级仅领取本相基础奖励。","聯機：8級僅領取本相基礎獎勵。","Co-op: level 8 grants only the phase’s base reward.","協力プレイ：レベル8では月相の基本報酬のみ。","협동: 8레벨에서는 해당 월상의 기본 보상만 받습니다.");
    string limit=Wolf055Text.Pick("8级额外回合每轮最多1次，开始时获得时间有限", "8級額外回合每輪最多1次，開始時獲得時間有限", "Lv 8 extra turn: once per round; Time Limit when it begins", "Lv 8の追加ターンは1巡に1回。開始時に時間制限", "8레벨 추가 턴은 라운드당 1회. 시작 시 시간 제한")+KgManaIcons.One(LBoL.Base.ManaColor.Any)+Wolf055Text.Pick("。","。",".","。",".");
    return header+"：\n"+string.Join("\n",lines)+"\n"+limit;

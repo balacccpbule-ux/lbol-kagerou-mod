@@ -11,7 +11,8 @@ namespace KagerouPrototype {
  public sealed class KgSummonKeyword:CardKeyword {
   public bool Permanent;
   public KgSummonKeyword(bool permanent=false):base(nameof(KgSummonRule)){Permanent=permanent;}
-  public override CardKeyword Clone(CloningMethod method)=>new KgSummonKeyword(Permanent);
+  public override CardKeyword Clone(CloningMethod method)=>
+   !Permanent&&method==CloningMethod.NonBattle?null:new KgSummonKeyword(Permanent);
   public override void Merge(CardKeyword other){if(other is KgSummonKeyword mark)Permanent|=mark.Permanent;}
  }
  public sealed class KgSummonSaveMark {
@@ -36,6 +37,20 @@ namespace KagerouPrototype {
   }
  }
  public sealed partial class KgImaizumiKagerou {
+  internal IEnumerable<BattleAction> OfferSummon(){
+   if(!MoonMode||Pack==null||!IsAlive||Battle.BattleShouldEnd)yield break;
+   var options=Battle.HandZone.Where(c=>!c.IsPlayTwiceToken&&!KgSummonImprints.Has(c)).ToArray();
+   if(options.Length==0)yield break;
+   var choice=new LBoL.Core.Battle.Interactions.SelectCardInteraction(0,1,options){
+     Source=this,Description=Wolf055Text.Pick("可选择1张手牌赋予召唤","可選擇1張手牌賦予召喚","Give up to 1 card in hand Call","手札を1枚まで選んで呼応を与える","손패 1장까지 선택해 호응 부여")
+   };
+   yield return new InteractionAction(choice);
+   var card=choice.SelectedCards?.FirstOrDefault();
+   if(card==null||!IsAlive||Battle.BattleShouldEnd||!options.Contains(card)||card.Zone!=CardZone.Hand||
+       card.Battle!=Battle||KgSummonImprints.Has(card))yield break;
+   KgSummonImprints.Grant(card,false);
+   Record("wolf_summon",card.Id,1);
+  }
   public IEnumerable<BattleAction> ReturnSummonedCards(){
    // All recall goes through the same keyword, before supply draws; never twice.
    var cards=Battle.DiscardZone.Where(KgSummonImprints.Has)

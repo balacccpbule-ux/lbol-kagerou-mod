@@ -37,7 +37,7 @@ namespace KagerouPrototype
         // card creation.
         internal static readonly HashSet<string> MixedPool = new HashSet<string>(StringComparer.Ordinal) {
             "C01","C02","C04","C06","C10","C15","C22","C26","C28",
-            "U02","U07","U08","U10","U14","U20","U21","U27","U36","U37",
+            "U02","U07","U08","U14","U20","U21","U27","U36","U37",
             "U52","U53","U54","U55","U56",
             "R02","R05","R20","R23"
         };
@@ -66,7 +66,9 @@ namespace KagerouPrototype
             Predicate<CardConfig> existing = filter;
             PlayerType type = __instance.PlayerType;
             string player = __instance.Player?.Id;
-            filter = config => (existing == null || existing(config)) && Allows(config, type, player);
+            bool mirror = __instance.Player is KgImaizumiKagerou kg && type==PlayerType.TypeB && kg.HasExhibit<KgMoonMirror>();
+            filter = config => (existing == null || existing(config)) && Allows(config, type, player)
+                && (config?.Id!="KgH31" || mirror);
         }
 
         /// <summary>本模组卡的机体操守；非本模组卡恒为 true。</summary>
@@ -83,6 +85,7 @@ namespace KagerouPrototype
             {
                 return true;
             }
+            if (spec.Archived) return false;
             if (playerId != Plugin.CharacterId) return MixedPool.Contains(spec.Id);
             if (spec.Pool == PoolMoon)
             {

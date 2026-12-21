@@ -194,18 +194,6 @@ KgRelativeMoonRule:
     4 steps apart: New Moon / Full Moon, Waxing Crescent / Waning Gibbous, First Quarter / Last Quarter, Waxing Gibbous / Waning Crescent.
 
     Each pair can be completed once per own turn.'
-KgAbilityR15:
-  Name: Endless Cycle
-  Description: 'Sustain |Lunar Cycle| to strengthen moon phases under its normal rules.
-
-    Lunar Cycle charges cannot fall below 5.
-
-    If no phase is active, establish a random one without claiming its reward.'
-  Brief: 'Sustain |Lunar Cycle| to strengthen moon phases under its normal rules.
-
-    Lunar Cycle charges cannot fall below 5.
-
-    If no phase is active, establish a random one without claiming its reward.'
 KgAbilityR16:
   Name: Moon Beyond the Bamboo
   Description: The first {Level:plural one='% time' other='% times'} each round you |Graze| an enemy attack, gain 1 green mana and 2 |Invigoration|.
@@ -282,36 +270,10 @@ KgFlowerDebt:
     If you have not won when time runs out, lose the borrowed |Firepower| and the agreed life, and gain 6 |Temporary Firepower Down| and 6 |Temporary Spirit Down| for the turn.
 
     This life loss can be lethal.'
-KgRotationRule:
-  Name: Lunar Cycle
-  Description: 'Spend Lunar Cycle on entry to temporarily strengthen the destination.
-
-    At 1–5 / 6–10 / 11+ charges, spend 1 / 2 / 3; each adds 1 level. Lunar Cycle adds at most 3 temporary levels to each phase.
-
-    Clears at your next turn start. Mantle''s manual-entry +1 is separate. Without Mantle, spend at most 1 per entry.
-
-    Endless Cycle keeps at least 5 charges. Charges are still spent at the cap.
-
-    {RotationDetail}'
-  Brief: 'Spend Lunar Cycle on entry to temporarily strengthen the destination.
-
-    At 1–5 / 6–10 / 11+ charges, spend 1 / 2 / 3; each adds 1 level. Lunar Cycle adds at most 3 temporary levels to each phase.
-
-    Clears at your next turn start. Mantle''s manual-entry +1 is separate. Without Mantle, spend at most 1 per entry.
-
-    Endless Cycle keeps at least 5 charges. Charges are still spent at the cap.'
 KgMoonMemory:
-  Name: Moonshadow Mastery
-  Description: 'Raises the base level of every phase for this combat and sustains the moon.
-
-    Each normal copy adds 1 level; an upgraded copy adds 2. Copies stack. The total cap is 8.
-
-    {MoonDetail}'
-  Brief: 'Raises the base level of every phase for this combat and sustains the moon.
-
-    Each normal copy adds 1 level; an upgraded copy adds 2. Copies stack. The total cap is 8.
-
-    {MoonDetail}'
+  Name: "Moonshadow Mastery"
+  Description: "On active phase entry, your weakest wolf gains 1 Might."
+  Brief: "On active phase entry, your weakest wolf gains 1 Might."
 KgMoonShiftRule:
   Name: Moonshift
   Description: '{ManualMoonForecast}
@@ -321,13 +283,9 @@ KgMoonShiftRule:
 
     Advance by the chosen distance and gain only the destination reward. Without a phase, establish a random starting phase.'
 KgAbilityR26:
-  Name: Boundless Moonshadow
-  Description: 'Enter Full Moon at the start of your turn. Reduce Wolf Fur costs and gain Spirit when playing it.
-
-    All Wolf Fur costs 0 this combat. Each one played grants 1 Spirit.'
-  Brief: 'Enter Full Moon at the start of your turn. Reduce Wolf Fur costs and gain Spirit when playing it.
-
-    All Wolf Fur costs 0 this combat. Each one played grants 1 Spirit.'
+  Name: "Boundless Moonshadow"
+  Description: "At the start of each of your turns, enter |Full Moon|.\nAll |Wolf Fur| costs 0 this combat.\nWhenever you play a |Wolf Fur|, gain 1 |Spirit|."
+  Brief: "At the start of each of your turns, enter |Full Moon|.\nAll |Wolf Fur| costs 0 this combat.\nWhenever you play a |Wolf Fur|, gain 1 |Spirit|."
 KgBankedSpirit:
   Name: Bank Spirit
   Description: Gain {Level} Temporary Spirit at the start of your next turn.
@@ -365,13 +323,9 @@ KgDelayedManaLoss:
   Description: At the start of your next turn, randomly lose {Level} mana.
   Brief: Randomly lose {Level} mana at the start of your next turn.
 KgMoonPhaseRule:
-  Name: Moon Phases
-  Brief: 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
-
-    New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
-  Description: 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
-
-    New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
+  Name: "Moon Phases"
+  Brief: "{HuntPhaseRule}"
+  Description: "{HuntPhaseRule}"
 KgRabbitHunt:
   Name: Rabbit Chase
   Description: After attacking a rabbit enemy, repeat the attack once against the same target.
@@ -432,10 +386,6 @@ KgAbilityU42:
   Name: The Beast Within
   Description: Whenever you gain Wildness, gain {Level} additional Wildness.
   Brief: Whenever you gain Wildness, gain 1 additional Wildness.
-KgGlimmerRule:
-  Name: Glimmer
-  Description: This combat, this card gains an additional |Spirit| bonus to its attack damage, Block and Barrier.
-  Brief: This combat, this card gains an additional |Spirit| bonus to its attack damage, Block and Barrier.
 KgAbilityU43:
   Name: Seize the Opening
   Description: 'Every 5 Moonshifts (3 if upgraded), put a random Attack from the draw pile into your hand. Progress carries between turns; each copy counts separately.
@@ -488,10 +438,6 @@ KgInsectNotice:
 
     {Orders}'
   Brief: Orders are fulfilled at the start of your next turn.
-KgPassingLight:
-  Name: Passing Glimmer
-  Description: Whenever another effect grants |Glimmer|, choose an Attack or Defense card in hand to grant |Glimmer| ({Level} time(s)).
-  Brief: Whenever another effect grants |Glimmer|, choose an Attack or Defense card in hand to grant |Glimmer|.
 KgAbilityU59:
   Name: I'm Not Tired!
   Description: For the rest of this combat, automatically |Exile| all copies of |Take a Breather|.
@@ -518,3 +464,131 @@ KgMalletChampionStatus:
 
     Kagerou gains 1 Temporary Firepower per Wolf Fur you receive. Playing or exiling that card cancels 1 point, once per card.'
   Brief: Plays your last Mallet Echo victory deck, awakens Blood Moon Overdrive at half HP, and telegraphs exact card sequences.
+KgHuntingPack:
+  Name: "Shadow Wolf"
+  Brief: "Only wolves in attack stance can be sent. They bite for their Might, then leave.\nFirepower increases each wolf’s Might.\nRecall 1 each turn at base Might. Gold marks the next wolf."
+  Description: "Here {Waiting}/{PackSize} · Limit {PackCap} · Available {AvailableWolves}\nOnly wolves in attack stance can be sent. They bite for their Might, then leave.\nFirepower increases each wolf’s Might.\nRecall 1 each turn at base Might. Gold marks the next wolf.\n|Counter| Cannot be sent. When an enemy attack would cost life, block up to the wolf’s Might, deal its Might to the attacker, then leave."
+KgWolfGuardRule:
+  Name: "Counter"
+  Brief: "Cannot be sent. When an enemy attack would cost life, block up to the wolf’s Might, deal its Might to the attacker, then leave."
+  Description: "Cannot be sent. When an enemy attack would cost life, block up to the wolf’s Might, deal its Might to the attacker, then leave."
+KgInscription:
+  Name: "Inscription"
+  Brief: "Each phase holds 1 mark, or 2 with the Twin Moon Mirror. The oldest mark is replaced when full."
+  Description: "Each phase holds 1 mark, or 2 with the Twin Moon Mirror. The oldest mark is replaced when full."
+KgAbilityR09:
+  Name: "Moon Mastery"
+  Brief: "On active phase entry, your weakest wolf gains 1 Might."
+  Description: "On active phase entry, your weakest wolf gains 1 Might."
+KgAbilityH01:
+  Name: "Lone Wolf"
+  Brief: "Wolf limit 1. Base Might +10. Double Might gains and the Might bonus from Firepower."
+  Description: "Wolf limit 1. Base Might +10. Double Might gains and the Might bonus from Firepower."
+KgAbilityH02:
+  Name: "Pack Leader"
+  Brief: "Send the wolf with the highest Might first."
+  Description: "Send the wolf with the highest Might first."
+KgAbilityH03:
+  Name: "Faithful Hound"
+  Brief: "The first wolf to return each turn keeps its Might."
+  Description: "The first wolf to return each turn keeps its Might."
+KgAbilityH04:
+  Name: "Reinforcements"
+  Brief: "Recall 1 extra wolf at turn start."
+  Description: "Recall 1 extra wolf at turn start."
+KgAbilityH05:
+  Name: "Rolling Howls"
+  Brief: "Whenever a wolf is sent, all wolves still here gain 1 Might."
+  Description: "Whenever a wolf is sent, all wolves still here gain 1 Might."
+KgAbilityH06:
+  Name: "No Favorites"
+  Brief: "At turn end, the weakest wolf gains 3 Might."
+  Description: "At turn end, the weakest wolf gains 3 Might."
+KgAbilityH07:
+  Name: "Moonlit Steps"
+  Brief: "Recall a wolf on the first successful Graze each turn."
+  Description: "Recall a wolf on the first successful Graze each turn."
+KgAbilityH08:
+  Name: "An Opening"
+  Brief: "On a successful Graze, the weakest wolf gains 2 Might."
+  Description: "On a successful Graze, the weakest wolf gains 2 Might."
+KgAbilityH09:
+  Name: "Vanishing Pack"
+  Brief: "Gain 1 Graze the first time each turn you send your last wolf."
+  Description: "Gain 1 Graze the first time each turn you send your last wolf."
+KgAbilityH10:
+  Name: "Favorite"
+  Brief: "At turn end, the strongest wolf gains 2 Might."
+  Description: "At turn end, the strongest wolf gains 2 Might."
+KgAbilityH11:
+  Name: "Surrounded"
+  Brief: "Bites deal 2 extra damage per other wolf present."
+  Description: "Bites deal 2 extra damage per other wolf present."
+KgAbilityH12:
+  Name: "In Step"
+  Brief: "With 2 or more wolves all at equal Might, sent wolves bite once more."
+  Description: "With 2 or more wolves all at equal Might, sent wolves bite once more."
+KgAbilityH13:
+  Name: "Keep Up"
+  Brief: "Returning wolves gain 2 Might."
+  Description: "Returning wolves gain 2 Might."
+KgAbilityH21:
+  Name: "My Orders"
+  Brief: "When a card played from hand sends or withdraws 1 wolf, choose which one."
+  Description: "When a card played from hand sends or withdraws 1 wolf, choose which one."
+KgAbilityH22:
+  Name: "Growing Pack"
+  Brief: "Wolf limit 4. Inactive with Lone Wolf."
+  Description: "Wolf limit 4. Inactive with Lone Wolf."
+KgAbilityH23:
+  Name: "Killing Blow"
+  Brief: "The first wolf sent with at least 10 Might each turn bites once more."
+  Description: "The first wolf sent with at least 10 Might each turn bites once more."
+KgAbilityH24:
+  Name: "First in Line"
+  Brief: "At the wolf limit with all wolves present, each excess call sends 1 wolf at the enemy with the least life."
+  Description: "At the wolf limit with all wolves present, each excess call sends 1 wolf at the enemy with the least life."
+KgAbilityH25:
+  Name: "In Your Shadow"
+  Brief: "Once per turn, when an Attack that sends no wolves hits, the next wolf makes a follow-up attack for damage equal to its Might and stays."
+  Description: "Once per turn, when an Attack that sends no wolves hits, the next wolf makes a follow-up attack for damage equal to its Might and stays."
+KgAbilityH28:
+  Name: "Fang for Fang"
+  Brief: "|Counter| deals 3 more damage."
+  Description: "|Counter| deals 3 more damage."
+KgAbilityH29:
+  Name: "Changing Watch"
+  Brief: "Recall 1 wolf after the first |Counter| each turn."
+  Description: "Recall 1 wolf after the first |Counter| each turn."
+KgAbilityH30:
+  Name: "Listening Guard"
+  Brief: "After the first Defense card played each turn, the next wolf enters |Counter| stance."
+  Description: "After the first Defense card played each turn, the next wolf enters |Counter| stance."
+KgAbilityH31:
+  Name: "Twin Moonlight"
+  Brief: "The first time each turn you actively enter a phase with 2 marks, gain {Level} |Graze| and draw {Level} card."
+  Description: "The first time each turn you actively enter a phase with 2 marks, gain {Level} |Graze| and draw {Level} card."
+KgAbilityH32:
+  Name: "Answer the Call"
+  Brief: "After the first card with |Call| played each turn, call 1 wolf."
+  Description: "After the first card with |Call| played each turn, call 1 wolf."
+KgMarkFang:
+  Name: "Fang"
+  Brief: "On active entry, the wolf with the lowest Might gains 2 Might."
+  Description: "On active entry, the wolf with the lowest Might gains 2 Might."
+KgMarkHome:
+  Name: "Home"
+  Brief: "On active entry, recall 1 wolf. If all are present, the strongest gains 1 Might instead."
+  Description: "On active entry, recall 1 wolf. If all are present, the strongest gains 1 Might instead."
+KgMarkLight:
+  Name: "Light"
+  Brief: "On active entry, draw 1 extra card."
+  Description: "On active entry, draw 1 extra card."
+KgAbilityH33:
+  Name: "Afterimage"
+  Brief: "The first wolf sent each turn leaves a |Counter| double with the same Might. It takes no slot and fades at the start of your next turn."
+  Description: "The first wolf sent each turn leaves a |Counter| double with the same Might. It takes no slot and fades at the start of your next turn."
+KgDispatchRule:
+  Name: "Dispatch"
+  Brief: "Each time this card attacks an enemy, send 1 wolf in attack stance at that enemy."
+  Description: "Each time this card attacks an enemy, send 1 wolf in attack stance at that enemy."

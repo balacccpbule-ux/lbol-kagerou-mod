@@ -27,6 +27,7 @@ namespace KagerouPrototype
             if (view == null || !SupportsRibbons(view.Unit)) return;
             var controller = view.GetComponent<KgMalletEyeRibbonController>() ?? view.gameObject.AddComponent<KgMalletEyeRibbonController>();
             controller.Bind(view);
+            PackStage.Install(view);
         }
 
         internal static Material SharedRibbonMaterial()

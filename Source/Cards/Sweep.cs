@@ -1,33 +1,18 @@
-using LBoL.Core;
 using LBoL.Core.Battle;
 using LBoL.Core.Cards;
 
 namespace KagerouPrototype
 {
-    public abstract class KgSweepCard : KgReworkCard
-    {
-        public override void Upgrade()
-        {
-            base.Upgrade();
-            KgGlimmer.Grant(this);
-        }
+    public abstract class KgSweepCard : KgReworkCard { }
 
-        protected override void OnEnterBattle(BattleController battle)
+    public abstract partial class KgTextCard
+    {
+        protected void RefreshSpiritPreview(BattleController battle)
         {
-            base.OnEnterBattle(battle);
-            var player = battle.Player;
-            // Kagerou already handles every enchanted card. Other characters
-            // only need the calculation and preview refresh for this copy.
-            if (player is KgImaizumiKagerou) return;
-            HandleBattleEvent(player.DamageDealing,
-                e => KgGlimmer.ApplyAttack(e, player, this), GameEventPriority.Highest);
-            void Refresh()
-            {
-                if (Zone == CardZone.Hand && KgGlimmer.Has(this)) NotifyChanged();
-            }
-            HandleBattleEvent(player.StatusEffectAdded, _ => Refresh());
-            HandleBattleEvent(player.StatusEffectRemoved, _ => Refresh());
-            HandleBattleEvent(player.StatusEffectChanged, _ => Refresh());
+            void Refresh(){ if (Zone == CardZone.Hand) NotifyChanged(); }
+            HandleBattleEvent(battle.Player.StatusEffectAdded, _=>Refresh());
+            HandleBattleEvent(battle.Player.StatusEffectRemoved, _=>Refresh());
+            HandleBattleEvent(battle.Player.StatusEffectChanged, _=>Refresh());
         }
     }
 }

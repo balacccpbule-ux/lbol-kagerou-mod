@@ -7,8 +7,6 @@ KgScarletHowl:
 
     |精准|。'
 KgSilentMoon:
-  Title: 月符
-  Content: 竹影守夜
-  Description: '主动进入|满月|。
-
-    获得 2 层|闪避|。'
+  Title: "月符"
+  Content: "月下群猎"
+  Description: "召唤1只狼影。\n召回所有离场狼影。\n主动进入|满月|。\n派遣所有攻击姿态的狼影。首只扑咬所有敌人，其余依次扑咬生命最低的敌人。\n本次出击中，每次扑咬额外造成7点伤害。"

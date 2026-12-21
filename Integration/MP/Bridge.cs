@@ -29,7 +29,7 @@ namespace KagerouMpCompat {
   static readonly string[] NumericKeys={"Damage","Block","Shield","ActiveDamage","UltimateDamage","PassiveDamage","RoarPowerReduction","BloodFangStrikes","SecondActiveDamage","FurAvailable","JournalMaxHp","SummonShield","PassiveShield","ActiveBlock","UltimateShield"};
   static readonly Regex SafeNumber=new Regex(@"^(?:<color=#[0-9a-fA-F]{6,8}>)?-?\d+(?:</color>)?$",RegexOptions.Compiled);
   sealed class ViewCache {public ViewSnapshot Data;public float At;}
-  sealed class Tag {public int Owner;public string Key;public bool BaseCall,BasePermanent,BaseGlimmer;}
+  sealed class Tag {public int Owner;public string Key;public bool BaseCall,BasePermanent,BaseDispatch;}
   static readonly Dictionary<int,Hello> Peers=new Dictionary<int,Hello>();
   static readonly Dictionary<int,ViewCache> Views=new Dictionary<int,ViewCache>();
   static readonly Dictionary<int,int> HitSequences=new Dictionary<int,int>();
@@ -76,6 +76,12 @@ namespace KagerouMpCompat {
     candidate.previousHowlOwner=KgBalanceContext.RemoteHowlUpgrade;
     KgBalanceContext.RemoteHowlUpgrade=HowlOwner;
     KgBalanceContext.Multiplayer=MultiplayerBalance;
+    KgPackShotText.RemoteShot=RemoteShot;
+    KgEtchCard.RemoteWarning=(card,kind)=>{
+     if(!MpApi.IsMultiplayer||!CardTags.TryGetValue(card,out var tag))return null;
+     var v=ViewForOwner(tag.Owner);
+     return v?.Hunt==null?"":KgEtchCard.Warning(v.Hunt.Progress,v.Phase,kind);
+    };
     instance=candidate;candidate.enabled=true;
    }catch{try{candidate.Dispose();}finally{Destroy(candidate);}throw;}
   }
@@ -98,7 +104,7 @@ namespace KagerouMpCompat {
   void Dispose(){
    if(disposed)return;disposed=true;enabled=false;
    if(ReferenceEquals(instance,this)){
-    instance=null;
+    instance=null;KgPackShotText.RemoteShot=null;KgEtchCard.RemoteWarning=null;
     if(ReferenceEquals(KgBalanceContext.Multiplayer,MultiplayerBalance))KgBalanceContext.Multiplayer=previousBalance;
     if(ReferenceEquals(KgBalanceContext.RemoteHowlUpgrade,HowlOwner))KgBalanceContext.RemoteHowlUpgrade=previousHowlOwner;
    }
@@ -121,7 +127,7 @@ namespace KagerouMpCompat {
   }
   void EnterEpoch(string current){
    if(epoch==current)return;
-   epoch=current;Views.Clear();HitSequences.Clear();RefreshMirrors(null,null);lastViewJson=null;
+   epoch=current;ClearViews();HitSequences.Clear();RefreshMirrors(null,null);lastViewJson=null;
   }
   void Update(){
    if(!MpApi.IsOnline){if(Peers.Count+Views.Count+HitSequences.Count+Mirrors.Count>0)ClearRemoteState();epoch=null;lastViewJson=null;return;}
@@ -140,8 +146,16 @@ namespace KagerouMpCompat {
     lastViewJson=json;lastViewSend=Time.unscaledTime;view.Sequence=++viewSequence;MpApi.Send(Prefix+"view",view);
    }catch(Exception e){log.LogWarning("Kagerou MP preview capture skipped: "+e.Message);nextView=Time.unscaledTime+2;}
   }
+  static void ClearViews(){
+   var ids=Views.Keys.ToArray();Views.Clear();
+   foreach(var id in ids)SyncRemoteModel(id);
+  }
+  static bool? RemoteShot(Card card){
+   if(!MpApi.IsMultiplayer||!CardTags.TryGetValue(card,out var tag))return null;
+   return ViewForOwner(tag.Owner)?.Hunt!=null;
+  }
   static void ClearRemoteState(){
-   Peers.Clear();Views.Clear();HitSequences.Clear();RefreshMirrors(null,null);
+   Peers.Clear();ClearViews();HitSequences.Clear();RefreshMirrors(null,null);
    foreach(var weak in Mirrors)if(weak.TryGetTarget(out var card))CardTags.Remove(card);
    Mirrors.Clear();
   }
@@ -169,7 +183,7 @@ namespace KagerouMpCompat {
    snapshot.MoonMomentumProgress=p.GetStatusEffect<KgAbilityU45>()?.Progress??"";
    foreach(var card in cards){
     string stem=CardStem(card);int n=counts.TryGetValue(stem,out int old)?old:0;counts[stem]=n+1;
-    if(card.GetType().Assembly!=typeof(Plugin).Assembly&&!KgSummonImprints.Has(card)&&!KgGlimmer.Has(card))continue;
+    if(card.GetType().Assembly!=typeof(Plugin).Assembly&&!KgSummonImprints.Has(card)&&!KgDispatchImprints.Has(card))continue;
     var values=new List<NumericView>();
     foreach(string key in NumericKeys){
      if((key=="SummonShield"||key=="PassiveShield"||key=="ActiveBlock"||key=="UltimateShield")&&card.Id!="KgU28")continue;
@@ -182,9 +196,11 @@ namespace KagerouMpCompat {
      if((key=="ActiveDamage"||key=="UltimateDamage"||key=="PassiveDamage"||key=="SecondActiveDamage")&&!(card is KgFriendCard))continue;
      string value=(string)format.Invoke(formatWrapper.GetValue(card),new object[]{key,null});if(SafeNumber.IsMatch(value))values.Add(new NumericView{Key=key,Value=value});
     }
-    views.Add(new CardView{Key=stem+"|"+n,Id=card.Id,Upgraded=card.IsUpgraded,Zone=(int)card.Zone,Cost=card.Cost.ToString(),Summoned=card.Summoned,Loyalty=Math.Max(0,card.Loyalty),Fumo=p.HasExhibit<KgYuukaFumo>(),Call=KgSummonImprints.Has(card),PermanentCall=KgSummonImprints.Permanent(card),Glimmer=KgGlimmer.Has(card),Values=values.ToArray()});
+    views.Add(new CardView{Key=stem+"|"+n,Id=card.Id,Upgraded=card.IsUpgraded,Zone=(int)card.Zone,Cost=card.Cost.ToString(),Summoned=card.Summoned,Loyalty=Math.Max(0,card.Loyalty),Fumo=p.HasExhibit<KgYuukaFumo>(),Call=KgSummonImprints.Has(card),PermanentCall=KgSummonImprints.Permanent(card),Dispatch=KgDispatchImprints.Has(card),Values=values.ToArray()});
     if(views.Count==512)break;
    }
+   snapshot.MoonMode=p.MoonMode;
+   if(p.MoonMode)snapshot.Hunt=new HuntView(b!=null?p.Pack:null,p.LunarProgress);
    snapshot.Cards=views.ToArray();snapshot.Pack();return snapshot;
   }
   static void ReceiveView(ViewSnapshot msg,int sender){
@@ -208,14 +224,19 @@ namespace KagerouMpCompat {
   }
   static void ApplyMirror(Card card,Tag tag,ViewSnapshot view){
    var row=view?.Cards.FirstOrDefault(c=>c.Key==tag.Key&&c.Id==card.Id&&c.Upgraded==card.IsUpgraded);
-   bool call=row?.Call??tag.BaseCall,permanent=row?.PermanentCall??tag.BasePermanent,glimmer=row?.Glimmer??tag.BaseGlimmer;
+   bool dispatch=row?.Dispatch??tag.BaseDispatch;
+   if(dispatch)KgDispatchImprints.Grant(card);
+   else if(KgDispatchImprints.Has(card)&&card.Id!="KgI03"&&card.Id!="KgH17")KgDispatchImprints.Clear(card);
+   bool call=row?.Call??tag.BaseCall,permanent=row?.PermanentCall??tag.BasePermanent;
    if(KgSummonImprints.Has(card)&&(!call||permanent!=KgSummonImprints.Permanent(card)))KgSummonImprints.Clear(card);
    if(call&&!KgSummonImprints.Has(card))KgSummonImprints.Grant(card,permanent);
-   if(glimmer)KgGlimmer.Grant(card);else KgGlimmer.Clear(card);
+
    card.NotifyChanged();
   }
   static void SyncRemoteModel(int sender){
    var unit=MpAllyUnits.GetUnit(sender);if(!(unit is KgImaizumiKagerou))return;var view=MpAllyUnits.GetView(unit);if(view==null)return;
+   var synced=ViewForOwner(sender);
+   PackStage.Mirror(view,synced?.Hunt?.Wolves,synced?.Phase??-1);
    var renderer=(SpriteRenderer)AccessTools.Field(typeof(LBoL.Presentation.Units.UnitView),"spriteRenderer").GetValue(view);if(renderer==null)return;
    var current=ViewForOwner(sender);
    bool wolf=current!=null?current.WolfTurns>0:unit.HasStatusEffect<KgWolf>();
@@ -233,7 +254,7 @@ namespace KagerouMpCompat {
   static CardView CardFor(Card card,ViewSnapshot view){
    if(CardTags.TryGetValue(card,out var tag))return view.Cards.FirstOrDefault(x=>x.Key==tag.Key&&x.Id==card.Id&&x.Upgraded==card.IsUpgraded);
    var choices=view.Cards.Where(x=>x.Id==card.Id&&x.Upgraded==card.IsUpgraded).ToArray();if(choices.Length==0)return null;
-   return choices.All(x=>x.Cost==choices[0].Cost&&x.Loyalty==choices[0].Loyalty&&x.Summoned==choices[0].Summoned&&x.Fumo==choices[0].Fumo&&x.Call==choices[0].Call&&x.PermanentCall==choices[0].PermanentCall&&x.Glimmer==choices[0].Glimmer&&x.Values.Select(v=>v.Key+v.Value).SequenceEqual(choices[0].Values.Select(v=>v.Key+v.Value)))?choices[0]:null;
+   return choices.All(x=>x.Cost==choices[0].Cost&&x.Loyalty==choices[0].Loyalty&&x.Summoned==choices[0].Summoned&&x.Fumo==choices[0].Fumo&&x.Call==choices[0].Call&&x.PermanentCall==choices[0].PermanentCall&&x.Dispatch==choices[0].Dispatch&&x.Values.Select(v=>v.Key+v.Value).SequenceEqual(choices[0].Values.Select(v=>v.Key+v.Value)))?choices[0]:null;
   }
   static void TagMirrors(int ownerPlayerId,List<Card> __result){
    if(__result==null||ownerPlayerId==MpApi.LocalPlayerId)return;var counts=new Dictionary<string,int>();
@@ -242,7 +263,7 @@ namespace KagerouMpCompat {
    foreach(var card in __result){
     FriendTargetFix.Sync(card);string stem=CardStem(card);int n=counts.TryGetValue(stem,out int old)?old:0;counts[stem]=n+1;
     if(!CardTags.TryGetValue(card,out var tag)){
-     tag=new Tag{BaseCall=KgSummonImprints.Has(card),BasePermanent=KgSummonImprints.Permanent(card),BaseGlimmer=KgGlimmer.Has(card)};
+     tag=new Tag{BaseCall=KgSummonImprints.Has(card),BasePermanent=KgSummonImprints.Permanent(card),BaseDispatch=KgDispatchImprints.Has(card)};
      CardTags.Add(card,tag);Mirrors.Add(new WeakReference<Card>(card));
     }
     tag.Owner=ownerPlayerId;tag.Key=stem+"|"+n;
@@ -260,7 +281,7 @@ namespace KagerouMpCompat {
     if(!tagged)continue;
     if(!CardTags.TryGetValue(card,out _))Mirrors.Add(new WeakReference<Card>(card));
     CardTags.Remove(card);
-    CardTags.Add(card,new Tag{Owner=who,Key=tag.Key,BaseCall=tag.BaseCall,BasePermanent=tag.BasePermanent,BaseGlimmer=tag.BaseGlimmer});
+    CardTags.Add(card,new Tag{Owner=who,Key=tag.Key,BaseCall=tag.BaseCall,BasePermanent=tag.BasePermanent,BaseDispatch=tag.BaseDispatch});
    }
   }
   static void RemoteCost(Card __instance,ref ManaGroup __result){
@@ -278,7 +299,7 @@ namespace KagerouMpCompat {
     : (live?"Description":"NonbattleDescription");
   }
   static bool FormatRemote(object __instance,string key,string format,ref string __result){
-   var entity=(GameEntity)formatEntity.GetValue(__instance);if(entity==null||entity.GetType().Assembly!=typeof(Plugin).Assembly&&!(entity is Card marked&&KgGlimmer.Has(marked))||!MpApi.IsMultiplayer||Owner(entity)==MpApi.LocalPlayerId)return true;
+   var entity=(GameEntity)formatEntity.GetValue(__instance);if(entity==null||entity.GetType().Assembly!=typeof(Plugin).Assembly||!MpApi.IsMultiplayer||Owner(entity)==MpApi.LocalPlayerId)return true;
    var view=ViewFor(entity);
    if(entity is KgReworkCard weave&&weave.Id=="KgR19"&&key=="FurAvailability"){
     var furValue=view==null?null:CardFor(weave,view)?.Values.FirstOrDefault(v=>v.Key=="FurAvailable")?.Value;
@@ -290,6 +311,30 @@ namespace KagerouMpCompat {
    if(entity is KgAbilityU45&&key=="ProgressDetail"){__result=KgAbilityU43.FormatProgress(view?.MoonMomentumProgress);return false;}
    if(entity is Card card&&NumericKeys.Contains(key)){__result=view==null?"?":CardFor(card,view)?.Values.FirstOrDefault(x=>x.Key==key)?.Value??"?";return false;}
    if(!(entity is KgVisibleState))return true;
+   if(view==null&&(key=="Waiting"||key=="AvailableWolves"||key=="PackSize"||key=="PackCap"||key=="CurrentMoon"||key=="PhaseRewardText"||key=="TargetPhaseBrief")){__result="—";return false;}
+   if(view?.Hunt is HuntView hunt){
+    var pack=hunt.Wolves;
+    int i=view.Phase;
+    if((key=="TargetPhaseBrief"||key=="PhaseRewardText")&&entity.Id.StartsWith("KgPhase")&&
+       int.TryParse(entity.Id.Substring(7),out int which)&&which>=0&&which<8){
+     __result=(key=="TargetPhaseBrief"?KgVisibleState.PhaseNames[which]+"\n":"")+
+       PackMoonText.Join(which,hunt.Progress.OlderMarks[which],hunt.Progress.Marks[which],pack);
+     return false;
+    }
+    switch(key){
+     case "Waiting":__result=pack?.Ready.ToString()??"—";return false;
+     case "AvailableWolves":__result=pack?.Available.ToString()??"—";return false;
+     case "PackSize":__result=pack?.Count.ToString()??"—";return false;
+     case "PackCap":__result=pack?.Capacity.ToString()??"—";return false;
+     case "RotationDetail":case "CurrentPhaseLevels":case "MoonDetail":__result="";return false;
+     case "CurrentMoon":__result=i<0?"":KgVisibleState.PhaseNames[i];return false;
+     case "NaturalMoonForecast":case "MoonForecast":__result=i<0?"":PackMoonText.PathOnly+" · "+KgVisibleState.PhaseNames[(i+1)%8];return false;
+     case "ManualMoonForecast":case "MoonflipForecast":
+      int phaseIndex=(i+(key=="MoonflipForecast"?4:1))%8;
+      __result=i<0?"":KgVisibleState.PhaseNames[phaseIndex]+"\n"+PackMoonText.Join(phaseIndex,hunt.Progress.OlderMarks[phaseIndex],hunt.Progress.Marks[phaseIndex],pack);
+      return false;
+    }
+   }
    switch(key){
     case "WolfHealingRule":__result=KgVisibleState.WolfHealText(view?.InCombat==true?view.WolfCount:-1);return false;
     case "WolfPowerFormula":__result=KgVisibleState.WolfPowerText(view?.ActiveWolfLevel??0);return false;

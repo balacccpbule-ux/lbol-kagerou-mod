@@ -32,10 +32,10 @@ namespace KagerouPrototype {
    var entries=KgU50.Forecast(owner,Choice);
    TargetLevel=entries[0].Levels.Level;
    TargetWolfLevel=owner.MoonMode?TargetLevel:owner.Rules.NextWolfLevel;
-   previewMoonDetail=KgVisibleState.MoonLevelText(entries[0].Levels,entries[0].RotationRemaining,true);
+   previewMoonDetail=owner.MoonMode?"":KgVisibleState.MoonLevelText(entries[0].Levels,entries[0].RotationRemaining,true);
    previewForecast=KgU50.RewardPreview(owner,entries);
   }
-  protected override string GetBaseDescription()=>adjacentLabel==null?base.GetBaseDescription():adjacentLabel+"\n"+previewForecast;
+  protected override string GetBaseDescription()=>growthAllowed.HasValue&&previewRules?.MoonMode==true?PackMoonText.Inscribe(Choice,previewRules):adjacentLabel==null?base.GetBaseDescription():adjacentLabel+"\n"+previewForecast;
   private int previewSpirit,previewSpendDamage;
   public int StayGraze{get;private set;}=1;
   public void ConfigureStay(int graze){StayGraze=graze;}
@@ -49,7 +49,7 @@ namespace KagerouPrototype {
   public string GrowthOption {get {
    if(!growthLevel.HasValue)return KgLocale.Text("永久升1级，最高3级。","Permanently raise by 1 level, up to 3.");
    int n=growthLevel.Value;
-   if(growthAllowed==false)return Wolf055Text.Pick($"永久等级 {n}/3（已满）。\n获得轮转{growthRotation}。",$"永久等級 {n}/3（已滿）。\n獲得輪轉{growthRotation}。",$"Permanent level {n}/3 (max).\nGain {growthRotation} Lunar Cycle.",$"恒久レベル {n}/3（上限）。\n月巡{growthRotation}を得る。",$"영구 레벨 {n}/3 (최대).\n월륜 {growthRotation}을 얻습니다.");
+   if(growthAllowed==false)return Wolf055Text.Pick($"永久等级 {n}/3（已满）。",$"永久等級 {n}/3（已滿）。",$"Permanent level {n}/3 (max).",$"恒久レベル {n}/3（上限）。",$"영구 레벨 {n}/3 (최대).");
    return Wolf055Text.Pick($"永久等级：{n} → {n+1}（上限3）。",$"永久等級：{n} → {n+1}（上限3）。",$"Permanent level: {n} → {n+1} (max 3).",$"恒久レベル：{n} → {n+1}（上限3）。",$"영구 레벨: {n} → {n+1} (최대 3).");
   }}
   public void ConfigureSpiritPreview(int spirit,int damage){previewSpirit=spirit;previewSpendDamage=damage;}
@@ -76,7 +76,7 @@ namespace KagerouPrototype {
     var chain=previewChasePower>0?value.ForecastChainedShift(Choice-7,previewManualBonus,previewChaseSteps):new[]{value.ForecastShift(Choice-7,previewManualBonus)};
     var entry=chain[chain.Length-1];
     previewForecast=KgVisibleState.ChoiceMoonForecast(value,chain,previewMaxHp,Choice-7,previewBarrierPercent,previewChasePower,previewOwner);
-    if(value.HasMoon){TargetPhase=entry.Phase;TargetLevel=entry.Levels.Level;previewMoonDetail=KgVisibleState.MoonLevelText(entry.Levels,entry.RotationRemaining,true);}
+    if(value.HasMoon){TargetPhase=entry.Phase;TargetLevel=entry.Levels.Level;previewMoonDetail=value.MoonMode?"":KgVisibleState.MoonLevelText(entry.Levels,entry.RotationRemaining,true);}
    }else if(TargetPhase.HasValue)TargetLevel=value?.LevelDetails(TargetPhase.Value).Level??1;
    TargetWolfLevel=value?.MoonMode==false?value.NextWolfLevel:TargetLevel;
   }}

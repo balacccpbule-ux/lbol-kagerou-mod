@@ -7,17 +7,13 @@ KgI02:
   Description: Gain {Block} |Block|.
   UpgradedDescription: Gain {Block} |Block|.
 KgI03:
-  Name: Claw Strike
-  Description: 'Deal {Damage} damage {TextValue1} times.
-
-    If you used |Moonshift| this turn, each hit deals {ClawMoonBonus} more damage.'
-  UpgradedDescription: 'Deal {Damage} damage {TextValue1} times.
-
-    If you used |Moonshift| this turn, each hit deals {ClawMoonBonus} more damage.'
+  Name: "Tandem Hunt"
+  Description: "Deal {Damage} damage."
+  UpgradedDescription: "Deal {Damage} damage."
 KgI04:
-  Name: Interplay
-  Description: '|Moonflip|.'
-  UpgradedDescription: '|Moonflip|.'
+  Name: "Pack Call"
+  Description: "Call 1 wolf.\n|Moonflip|."
+  UpgradedDescription: "Call 1 wolf.\n|Moonflip|."
 KgI05:
   Name: Sharpen Claws
   Description: 'Gain 2 |Temporary Firepower|.
@@ -27,13 +23,9 @@ KgI05:
 
     Draw 1 attack card.'
 KgI06:
-  Name: Moonwatching
-  Description: '|Moonshift| {TextValue1}.
-
-    Gain {Block} |Block|.'
-  UpgradedDescription: '|Moonshift| {TextValue1}.
-
-    Gain {Shield} |Barrier|.'
+  Name: "Moonwatch"
+  Description: "|Moonshift| 1.\nGain {Block} |Block|."
+  UpgradedDescription: "|Moonshift| 1.\nGain {Block} |Block|."
 KgI07:
   Name: Taste of Blood
   Description: 'Lose 1 life.
@@ -51,9 +43,9 @@ KgC01:
 
     If neither hit deals life damage, apply 1 |Vulnerable| to the target.'
 KgC02:
-  Name: Sweep
-  Description: Deal {Damage} damage to each enemy.
-  UpgradedDescription: Deal {Damage} damage to each enemy.
+  Name: "Sweep"
+  Description: "Deal {Damage} damage to all enemies."
+  UpgradedDescription: "Deal {Damage} damage to all enemies. |Spirit| increases this damage."
 KgC03:
   Name: Wolf Fang "Bloodthirsty Wolf Fang"
   Description: 'Deal {Damage} damage {BloodFangStrikes} times.
@@ -111,13 +103,9 @@ KgC08:
   Description: Gain {Block} |Block| and {TextValue1} |Graze|.
   UpgradedDescription: Gain {Block} |Block| and {TextValue1} |Graze|.
 KgC09:
-  Name: Lunar Guard
-  Description: 'Choose: stay, gain {TextValue1} |Graze| and draw 1 card; or |Moonshift| 1.
-
-    Gain {Block} |Block| and 2 |Lunar Cycle|.'
-  UpgradedDescription: 'Choose: stay, gain {TextValue1} |Graze| and draw 1 card; or |Moonshift| 1.
-
-    Gain {Block} |Block| and 3 |Lunar Cycle|.'
+  Name: "Lunar Guard"
+  Description: "Choose: stay, gain {TextValue1} |Graze| and draw 1 card; or |Moonshift| 1.\nGain {Block} |Block|."
+  UpgradedDescription: "Choose: stay, gain {TextValue1} |Graze| and draw 1 card; or |Moonshift| 1.\nGain {Block} |Block|."
 KgC10:
   Name: Thorny Refuge
   Description: 'Lose {ThornLifeCost} life.
@@ -151,17 +139,9 @@ KgC12:
 
     If any are |Exiled|, gain {TextValue3} |Graze| and draw 1 card.'
 KgC13:
-  Name: Listen to the Wind
-  Description: '|Scry| 3.
-
-    Draw 1 card.
-
-    Gain 1 |Lunar Cycle|.'
-  UpgradedDescription: '|Scry| 5.
-
-    Draw 1 card.
-
-    Gain 2 |Lunar Cycle|.'
+  Name: "Listen to the Wind"
+  Description: "|Scry| 3.\nDraw 1 card."
+  UpgradedDescription: "|Scry| 5.\nDraw 1 card."
 KgC14:
   Name: Moonbathing
   Description: '|Moonshift| {TextValue1}.
@@ -179,17 +159,9 @@ KgC15:
 
     Draw {TextValue2:plural one=''% card'' other=''% cards''}.'
 KgC16:
-  Name: Look, the Moon!
-  Description: '|Lunar Cycle| 3.
-
-    |Moonshift| 1.
-
-    Draw 1 card.'
-  UpgradedDescription: '|Lunar Cycle| 5.
-
-    |Moonshift| 2.
-
-    Draw 2 cards.'
+  Name: "Look, the Moon!"
+  Description: "|Moonshift| 1.\nDraw 1 card."
+  UpgradedDescription: "|Moonshift| 2.\nDraw 2 cards."
 KgC17:
   Name: Wolf's Way
   Description: Whenever you enter |Wolf Form|, gain 1 additional |Firepower|.
@@ -243,17 +215,9 @@ KgU04:
 
     Gain {TextValue1} |Graze|.'
 KgU05:
-  Name: Wolf Sign "Star Ring Pounce"
-  Description: '|Lunar Cycle| 3.
-
-    Choose |Moonshift| {TextValue1} or {TextValue2}.
-
-    Deal {Damage} damage {TextValue3:plural one=''% time'' other=''% times''}.'
-  UpgradedDescription: '|Lunar Cycle| 5.
-
-    Choose |Moonshift| {TextValue1}, {TextValue2} or {TextValue3}.
-
-    Deal {Damage} damage {TextValue4:plural one=''% time'' other=''% times''}.'
+  Name: "Wolf Sign \"Star Ring Pounce\""
+  Description: "Choose |Moonshift| {TextValue1} or {TextValue2}.\nDeal {Damage} damage {TextValue3:plural one='% time' other='% times'}."
+  UpgradedDescription: "Choose |Moonshift| {TextValue1}, {TextValue2} or {TextValue3}.\nDeal {Damage} damage {TextValue4:plural one='% time' other='% times'}."
 KgU06:
   Name: Sandevasion
   Description: 'Gain {GrazeGain} |Graze|.
@@ -293,13 +257,9 @@ KgU08:
 
     Gain {ReflectionAmount} |Reflection|.'
 KgU09:
-  Name: Night Patrol
-  Description: 'Gain {Block} |Block| and 2 |Invigoration|.
-
-    |Lunar Cycle| 3.'
-  UpgradedDescription: 'Gain {Block} |Block| and 3 |Invigoration|.
-
-    |Lunar Cycle| 5.'
+  Name: "Night Patrol"
+  Description: "Gain {Block} |Block| and 2 |Invigoration|."
+  UpgradedDescription: "Gain {Block} |Block| and 3 |Invigoration|."
 KgU10:
   Name: Guardian Fireflies
   Description: 'Gain {Block} |Block| and {Shield} |Barrier|.
@@ -357,9 +317,9 @@ KgU15:
 
     |Moonshift| {TextValue2}.'
 KgU16:
-  Name: Moonwatching
-  Description: '|Lunar Cycle| {TextValue1}.'
-  UpgradedDescription: '|Lunar Cycle| {TextValue1}.'
+  Name: "Moonwatching"
+  Description: "Draw 1 card."
+  UpgradedDescription: "Draw 1 card."
 KgU17:
   Name: Keep for Later
   Description: 'Draw {TextValue1} card.
@@ -503,17 +463,9 @@ KgR05:
   Description: Gain {TextValue1} |Graze| and {Shield} |Barrier|.
   UpgradedDescription: Gain {TextValue1} |Graze| and {Shield} |Barrier|.
 KgR06:
-  Name: Moonlit Sanctuary
-  Description: 'Gain {Block} |Block| and {Shield} |Barrier|.
-
-    |Lunar Cycle| {TextValue2}.
-
-    |Moonshift| {TextValue3}.'
-  UpgradedDescription: 'Gain {Block} |Block| and {Shield} |Barrier|.
-
-    |Lunar Cycle| {TextValue2}.
-
-    |Moonshift| {TextValue3}.'
+  Name: "Moonlit Sanctuary"
+  Description: "Gain {Block} |Block| and {Shield} |Barrier|.\n|Moonshift| {TextValue3}."
+  UpgradedDescription: "Gain {Block} |Block| and {Shield} |Barrier|.\n|Moonshift| {TextValue3}."
 KgR07:
   Name: Roar "Howling of the Full Moon"
   Description: 'Enter |Full Moon|.
@@ -527,17 +479,13 @@ KgR07:
 
     Counts as {TextValue1} manual |Moonshift|.'
 KgR08:
-  Name: Engrave the Moon
-  Description: 'Permanently raise the current or opposite moon phase by {TextValue1} level, up to {TextValue2}.
-
-    If capped, gain {TextValue3} |Lunar Cycle|.'
-  UpgradedDescription: 'Permanently raise the current or opposite moon phase by {TextValue1} level, up to {TextValue2}.
-
-    If capped, gain {TextValue3} |Lunar Cycle|.'
+  Name: "Engrave the Moon"
+  Description: "Permanently inscribe |Fang|, |Home| or |Light| on the current phase."
+  UpgradedDescription: "Permanently inscribe |Fang|, |Home| or |Light| on the current phase."
 KgR09:
-  Name: Moonshadow Mastery
-  Description: Increase the base level of all moon phases by 1 this combat.
-  UpgradedDescription: Increase the base level of all moon phases by 2 this combat.
+  Name: "Moonshadow Mastery"
+  Description: "On active phase entry, your weakest wolf gains 1 Might.\n|Moonflip|."
+  UpgradedDescription: "On active phase entry, your weakest wolf gains 1 Might.\n|Moonflip|."
 KgR10:
   Name: A Breath Between Bamboo
   Description: '|Bank Spirit| up to {TextValue1}.
@@ -580,9 +528,9 @@ KgR14:
 
     Once per pair per turn.'
 KgR15:
-  Name: The Moon Never Sets
-  Description: '|Endless Lunar Cycle|.'
-  UpgradedDescription: '|Endless Lunar Cycle|.'
+  Name: "The Moon Never Sets"
+  Description: "Draw 1 card."
+  UpgradedDescription: "Draw 1 card."
 KgR16:
   Name: Moon Beyond the Bamboo
   Description: The first 2 times each round you |Graze| an enemy attack, gain 1 green mana and gain 2 |Invigoration|.
@@ -720,17 +668,9 @@ KgR22:
 
     For every {TextValue2} cards |Exiled|, draw 1 card.'
 KgU31:
-  Name: Hunt Across the Phases
-  Description: 'Deal {Damage} damage.
-
-    Increase damage by {MoonDamageFactor} for each distinct phase entered this turn and each distinct phase entered last turn.
-
-    While in |New Moon| or |Full Moon|, gain 1 |Graze|.'
-  UpgradedDescription: 'Deal {Damage} damage.
-
-    Increase damage by {MoonDamageFactor} for each distinct phase entered this turn and each distinct phase entered last turn.
-
-    While in |New Moon| or |Full Moon|, gain 1 |Graze|.'
+  Name: "Hunt Across the Phases"
+  Description: "Deal {Damage} damage.\nIncrease damage by {MoonDamageFactor} for each distinct phase entered this turn and each distinct phase entered last turn.\nAt New or Full Moon, Send all wolves in attack stance, each at the enemy with the least life."
+  UpgradedDescription: "Deal {Damage} damage.\nIncrease damage by {MoonDamageFactor} for each distinct phase entered this turn and each distinct phase entered last turn.\nAt New or Full Moon, Send all wolves in attack stance, each at the enemy with the least life."
 KgR23:
   Name: Return to Nature
   Description: '|Exile| {TextValue1} random cards from the draw and discard piles combined.
@@ -816,13 +756,9 @@ KgC22:
 
     Damage also receives twice the |Spirit| bonus.'
 KgC23:
-  Name: Borrowed-Light Claw
-  Description: 'Deal {Damage} damage.
-
-    If you passed |First Quarter| or |Full Moon| this turn, gain {TextValue1} |Temporary Spirit|.'
-  UpgradedDescription: 'Deal {Damage} damage.
-
-    If you passed |First Quarter| or |Full Moon| this turn, gain {TextValue1} |Temporary Spirit|.'
+  Name: "Borrowed-Light Claw"
+  Description: "Deal {Damage} damage. |Spirit| increases this damage.\nIf you passed |First Quarter| or |Full Moon| this turn, gain {TextValue1} |Temporary Spirit|."
+  UpgradedDescription: "Deal {Damage} damage. |Spirit| increases this damage.\nIf you passed |First Quarter| or |Full Moon| this turn, gain {TextValue1} |Temporary Spirit|."
 KgC24:
   Name: Gathering-Breath Step
   Description: 'Spend all |Available Temporary Spirit|.
@@ -840,13 +776,9 @@ KgC25:
 
     |Moonshift| {TextValue1}.'
 KgU32:
-  Name: Moon and Shadow Together
-  Description: '|Moonshift| {TextValue1}.
-
-    If the destination phase grants |Graze|, gain {TextValue2} |Temporary Spirit|.'
-  UpgradedDescription: '|Moonshift| {TextValue1}.
-
-    If the destination phase grants |Graze|, gain {TextValue2} |Temporary Spirit|.'
+  Name: "Moon and Shadow Together"
+  Description: "|Moonshift| 1.\nPresent wolves gain {TextValue2} Might."
+  UpgradedDescription: "|Moonshift| 1.\nPresent wolves gain {TextValue2} Might."
 KgU33:
   Name: Moonbreaking Strike
   Description: 'Spend all |Temporary Spirit| to increase damage by {TextValue1} per point.
@@ -1020,17 +952,9 @@ KgC26:
 
     Gain 1 |Graze|.'
 KgC27:
-  Name: Moonrise over Bamboo
-  Description: 'Gain 2 blue mana.
-
-    Draw 1 card.
-
-    Gain 1 |Lunar Cycle|.'
-  UpgradedDescription: 'Gain 2 blue mana.
-
-    Draw 1 card.
-
-    Gain 3 |Lunar Cycle|.'
+  Name: "Moonrise over Bamboo"
+  Description: "Gain 2 blue mana.\nDraw 1 card."
+  UpgradedDescription: "Gain 2 blue mana.\nDraw 2 cards."
 KgC28:
   Name: From the Ashes
   Description: 'Return 1 card from |Exile| to your hand.
@@ -1044,9 +968,9 @@ KgC28:
 
     Remove this card from combat after use.'
 KgU34:
-  Name: Moon Inscription
-  Description: Permanently raise an eligible moon phase by 1 level, up to 3.
-  UpgradedDescription: Permanently raise an eligible moon phase by 1 level, up to 3.
+  Name: "Moon Inscription"
+  Description: "Permanently inscribe |Light| on a phase of your choice."
+  UpgradedDescription: "Permanently inscribe |Light| on a phase of your choice."
 KgU35:
   Name: An Overnight Reply
   Description: 'Put up to 2 cards from |Exile| on top of the draw pile.
@@ -1170,21 +1094,13 @@ KgC29:
 
     If you have |Moonshifted| at least twice this turn, gain 1 |Amulet|.'
 KgU44:
-  Name: Moonlit Return
-  Description: 'Deal {Damage} damage.
-
-    Gain |Barrier| equal to {BarrierPerShift} times your |Moonshift| count this turn, increased by |Spirit|.
-
-    After resolving, this card gains |Glimmer| if you used |Moonshift| at least twice this turn.'
-  UpgradedDescription: 'Deal {Damage} damage.
-
-    Gain |Barrier| equal to {BarrierPerShift} times your |Moonshift| count this turn, increased by |Spirit|.
-
-    After resolving, this card gains |Glimmer| if you used |Moonshift| at least twice this turn.'
+  Name: "Moonlit Return"
+  Description: "Deal {Damage} damage.\nIf you have used |Moonshift| at least twice this turn, |Spirit| increases this damage.\nGain |Barrier| equal to {BarrierPerShift} times your |Moonshift| count this turn, increased by |Spirit|."
+  UpgradedDescription: "Deal {Damage} damage.\nIf you have used |Moonshift| at least twice this turn, |Spirit| increases this damage.\nGain |Barrier| equal to {BarrierPerShift} times your |Moonshift| count this turn, increased by |Spirit|."
 KgC30:
-  Name: Moonlit Sprint
-  Description: '|Moonshift| 1 twice.'
-  UpgradedDescription: '|Moonshift| 1 twice.'
+  Name: "Moonlit Sprint"
+  Description: "|Moonshift| 1 twice.\nRecall all absent wolves."
+  UpgradedDescription: "|Moonshift| 1 twice.\nRecall all absent wolves."
 KgU45:
   Name: Moonward Momentum
   Description: After each of the first 1 Attacks played on your turn, |Moonshift| 1.
@@ -1355,14 +1271,13 @@ KgInsectSkill:
   Name: Skill
   Description: Orders are fulfilled at the start of your next turn.
 KgU57:
-  Name: Passing Glimmer
-  Description: Whenever another effect grants |Glimmer|, choose an Attack or Defense card in hand to grant |Glimmer|.
-  UpgradedDescription: |-
-    Choose an Attack or Defense card in hand to grant |Glimmer|.
-    Whenever another effect grants |Glimmer|, choose an Attack or Defense card in hand to grant |Glimmer|.
+  Name: "Fading Moon"
+  Description: "Draw 1 card."
+  UpgradedDescription: "Draw 1 card."
 KgU58:
-  Name: Luminous Moonlight
-  Description: Choose an Attack or Defense card in hand to grant |Glimmer|.
+  Name: "Luminous Moonlight"
+  Description: "Draw 1 card."
+  UpgradedDescription: "Draw 1 card."
 KgR31:
   Name: Borrowed Scene
   Description: Choose 1 of 3 random cards from Kagerou's Rare Skills or the 4 cross-mod Rare Skills and add it to hand. It temporarily costs 0 and gains |Exile| and |Ethereal|.
@@ -1394,3 +1309,150 @@ KgU59:
   Name: I'm Not Tired!
   Description: For the rest of this combat, automatically |Exile| all copies of |Take a Breather|.
   UpgradedDescription: For the rest of this combat, automatically |Exile| all copies of |Take a Breather|.
+KgDispatchChoice:
+  Name: "Shadow Wolf"
+  Description: "Might {Might}"
+KgH01:
+  Name: "Lone Wolf"
+  Description: "Keep only the strongest wolf. Limit 1. Add 10 to its current and base Might. Double further Might gains and the Might bonus from Firepower.\nEnter Full Moon actively."
+  UpgradedDescription: "Keep only the strongest wolf. Limit 1. Add 10 to its current and base Might. Double further Might gains and the Might bonus from Firepower.\nEnter Full Moon actively."
+KgH02:
+  Name: "Pack Leader"
+  Description: "Strongest wolf gains 2 Might. Send the strongest first."
+  UpgradedDescription: "Strongest wolf gains 2 Might. Send the strongest first."
+KgH03:
+  Name: "Faithful Hound"
+  Description: "The first wolf to return each turn keeps its Might.\n|Moonflip|."
+  UpgradedDescription: "The first wolf to return each turn keeps its Might.\n|Moonflip|."
+KgH04:
+  Name: "Reinforcements"
+  Description: "Recall 1 extra wolf at turn start.\nRecall 1 wolf."
+  UpgradedDescription: "Recall 1 extra wolf at turn start.\nRecall 1 wolf."
+KgH05:
+  Name: "Rolling Howls"
+  Description: "Whenever a wolf is sent, all wolves still here gain 1 Might."
+  UpgradedDescription: "Whenever a wolf is sent, all wolves still here gain 1 Might."
+KgH06:
+  Name: "No Favorites"
+  Description: "At turn end, the weakest wolf gains 3 Might."
+  UpgradedDescription: "At turn end, the weakest wolf gains 3 Might."
+KgH07:
+  Name: "Moonlit Steps"
+  Description: "Recall a wolf on the first successful Graze each turn.\n|Moonflip|."
+  UpgradedDescription: "Recall a wolf on the first successful Graze each turn.\n|Moonflip|."
+KgH08:
+  Name: "An Opening"
+  Description: "On a successful Graze, the weakest wolf gains 2 Might."
+  UpgradedDescription: "On a successful Graze, the weakest wolf gains 2 Might."
+KgH09:
+  Name: "Vanishing Pack"
+  Description: "Gain 1 Graze the first time each turn you send your last wolf.\nSend 1 wolf to the enemy with the least life."
+  UpgradedDescription: "Gain 1 Graze the first time each turn you send your last wolf.\nSend 1 wolf to the enemy with the least life."
+KgH10:
+  Name: "Favorite"
+  Description: "At turn end, the strongest wolf gains 2 Might."
+  UpgradedDescription: "At turn end, the strongest wolf gains 2 Might."
+KgH11:
+  Name: "Surrounded"
+  Description: "Bites deal 2 extra damage per other wolf present.\nSend 1 wolf to the enemy with the least life."
+  UpgradedDescription: "Bites deal 2 extra damage per other wolf present.\nSend 1 wolf to the enemy with the least life."
+KgH12:
+  Name: "In Step"
+  Description: "With 2 or more wolves all at equal Might, sent wolves bite once more.\n|Moonflip|."
+  UpgradedDescription: "With 2 or more wolves all at equal Might, sent wolves bite once more.\n|Moonflip|."
+KgH13:
+  Name: "Keep Up"
+  Description: "Returning wolves gain 2 Might.\nRecall 1 wolf."
+  UpgradedDescription: "Returning wolves gain 2 Might.\nRecall 1 wolf."
+KgH14:
+  Name: "Fang Inscription"
+  Description: "Permanently inscribe |Fang| on the current phase."
+  UpgradedDescription: "Permanently inscribe |Fang| on the current phase."
+KgH15:
+  Name: "Home Inscription"
+  Description: "Permanently inscribe |Home| on the current phase."
+  UpgradedDescription: "Permanently inscribe |Home| on the current phase."
+KgH16:
+  Name: "Light Inscription"
+  Description: "Permanently inscribe |Light| on the current phase."
+  UpgradedDescription: "Permanently inscribe |Light| on the current phase."
+KgH17:
+  Name: "Hold It!"
+  Description: "Deal {Damage} damage.\nIf a wolf is sent, inflict 2 Temporary Firepower Down."
+  UpgradedDescription: "Deal {Damage} damage.\nIf a wolf is sent, inflict 2 Temporary Firepower Down."
+KgH18:
+  Name: "Cover Me!"
+  Description: "Withdraw 1 wolf in attack stance to gain {Block} Block."
+  UpgradedDescription: "Withdraw 1 wolf in attack stance to gain {Block} Block."
+KgH19:
+  Name: "Into the Shadows"
+  Description: "Withdraw 1 wolf in attack stance to gain 1 Graze."
+  UpgradedDescription: "Withdraw 1 wolf in attack stance to gain 1 Graze."
+KgH20:
+  Name: "Encircle"
+  Description: "Deal {Damage} damage.\nSend all wolves in attack stance against the target."
+  UpgradedDescription: "Deal {Damage} damage.\nSend all wolves in attack stance against the target."
+KgH21:
+  Name: "My Orders"
+  Description: "When a card played from hand sends or withdraws 1 wolf, choose which one."
+  UpgradedDescription: "When a card played from hand sends or withdraws 1 wolf, choose which one."
+KgH22:
+  Name: "Growing Pack"
+  Description: "Set the base wolf limit to 4 and call 1.\nNo effect with Lone Wolf."
+  UpgradedDescription: "Set the base wolf limit to 4 and call 1.\nNo effect with Lone Wolf."
+KgH23:
+  Name: "Killing Blow"
+  Description: "The first wolf sent with at least 10 Might each turn bites once more.\nEnter Full Moon actively."
+  UpgradedDescription: "The first wolf sent with at least 10 Might each turn bites once more.\nEnter Full Moon actively."
+KgH24:
+  Name: "First in Line"
+  Description: "At the wolf limit with all wolves present, each excess call sends 1 wolf at the enemy with the least life."
+  UpgradedDescription: "At the wolf limit with all wolves present, each excess call sends 1 wolf at the enemy with the least life."
+KgH25:
+  Name: "In Your Shadow"
+  Description: "Once per turn, when an Attack that sends no wolves hits, the next wolf makes a follow-up attack for damage equal to its Might and stays."
+  UpgradedDescription: "Once per turn, when an Attack that sends no wolves hits, the next wolf makes a follow-up attack for damage equal to its Might and stays."
+KgH26:
+  Name: "Stand Guard"
+  Description: "The next wolf gains 2 Might and enters |Counter| stance.\nIf all present wolves are in |Counter| stance, ready 1 for attack instead."
+  UpgradedDescription: "The next wolf gains 2 Might and enters |Counter| stance.\nIf all present wolves are in |Counter| stance, ready 1 for attack instead."
+KgH27:
+  Name: "Night Watch"
+  Description: "Put up to 2 attacking wolves into |Counter| stance."
+  UpgradedDescription: "Put up to 2 attacking wolves into |Counter| stance."
+KgH28:
+  Name: "Fang for Fang"
+  Description: "|Counter| deals 3 more damage."
+  UpgradedDescription: "|Counter| deals 3 more damage."
+KgH29:
+  Name: "Changing Watch"
+  Description: "Recall 1 wolf after the first |Counter| each turn."
+  UpgradedDescription: "Recall 1 wolf after the first |Counter| each turn."
+KgH30:
+  Name: "Listening Guard"
+  Description: "After the first Defense card played each turn, the next wolf enters |Counter| stance."
+  UpgradedDescription: "After the first Defense card played each turn, the next wolf enters |Counter| stance."
+KgH31:
+  Name: "Twin Moonlight"
+  Description: "The first time each turn you actively enter a phase with 2 marks, gain 1 |Graze| and draw 1 card."
+  UpgradedDescription: "The first time each turn you actively enter a phase with 2 marks, gain 1 |Graze| and draw 1 card."
+KgH32:
+  Name: "Answer the Call"
+  Description: "After the first card with |Call| played each turn, call 1 wolf."
+  UpgradedDescription: "After the first card with |Call| played each turn, call 1 wolf."
+KgH33:
+  Name: "Afterimage"
+  Description: "The first wolf sent each turn leaves a |Counter| double with the same Might. It takes no slot and fades at the start of your next turn."
+  UpgradedDescription: "The first wolf sent each turn leaves a |Counter| double with the same Might. It takes no slot and fades at the start of your next turn."
+KgH34:
+  Name: "Moonlit Muster"
+  Description: "Raise the wolf limit by 1 this turn, up to 5. Call 1 wolf."
+  UpgradedDescription: "Raise the wolf limit by 1 this turn, up to 5. Call 1 wolf."
+KgH35:
+  Name: "Rending Bites"
+  Description: "Send 1 wolf to bite the target 2 times."
+  UpgradedDescription: "Send 1 wolf to bite the target 3 times."
+KgH36:
+  Name: "Claw Command"
+  Description: "Permanently give |Dispatch| to an Attack in the deck."
+  UpgradedDescription: "Permanently give |Dispatch| to an Attack in the deck.\nGain <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">."

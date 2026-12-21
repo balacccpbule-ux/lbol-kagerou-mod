@@ -39,7 +39,7 @@ namespace KagerouPrototype
             {
                 var file = Path.Combine(Path.GetDirectoryName(typeof(Plugin).Assembly.Location), "Assets", name + ".png");
                 if(!File.Exists(file))file=Path.ChangeExtension(file,".jpg");
-                bool moonHud = name.StartsWith("approved-0434-",System.StringComparison.Ordinal);
+                bool moonHud = name.StartsWith("moon-star-",System.StringComparison.Ordinal) || name.StartsWith("approved-0434-",System.StringComparison.Ordinal) || name.StartsWith("pack-",System.StringComparison.Ordinal);
                 texture = new Texture2D(2, 2, TextureFormat.RGBA32, moonHud);
                 if (!ImageConversion.LoadImage(texture, File.ReadAllBytes(file))) throw new IOException("Invalid image: " + file);
                 if(moonHud){texture.wrapMode=TextureWrapMode.Clamp;texture.filterMode=FilterMode.Trilinear;texture.Apply(true,false);}

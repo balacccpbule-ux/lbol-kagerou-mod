@@ -94,14 +94,12 @@ namespace KagerouPrototype
             if(orders.Count==0)yield return new RemoveStatusEffectAction(this);
         }
     }
-    public abstract class KgInsectOptionDef : CardTemplate
+    public abstract class KgInsectOptionDef : KgCardTemplate
     {
-        public override IdContainer GetId()=>KgDefinitionId.Of(GetType());
-        public override LocalizationOption LoadLocalization()=>Loc.Cards.AddEntity(this);
-        public override CardImages LoadCardImages()=>null;
+        protected override string Art=>FullCardArt.For(KgDefinitionId.Of(GetType()).Substring(2),"grassroots-U56");
         public override CardConfig MakeConfig(){
             var c=DefaultConfig();ConfigAccess.Set(c,"Id",GetId().ToString());
-            ConfigAccess.Set(c,"ImageId","KgU56");ConfigAccess.Set(c,"Type",CardType.Skill);
+            ConfigAccess.Set(c,"Illustrator",KgArtCredits.Generated);ConfigAccess.Set(c,"Type",CardType.Skill);
             ConfigAccess.Set(c,"IsPooled",false);ConfigAccess.Set(c,"FindInBattle",false);
             ConfigAccess.Set(c,"HideMesuem",true);ConfigAccess.Set(c,"IsUpgradable",false);
             return c;

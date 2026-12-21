@@ -54,7 +54,13 @@ namespace KagerouPrototype
     {
         public override IdContainer GetId() => KgDefinitionId.Of(GetType());
         public override LocalizationOption LoadLocalization() => Loc.Status.AddEntity(this);
-        public override Sprite LoadSprite() => ArtAssets.Icon(ReleaseArt.IconFor((string)GetId(), StatusArt));
+        public override Sprite LoadSprite()
+        {
+            string id = (string)GetId();
+            if (id.Length == 8 && id.StartsWith("KgPhase", System.StringComparison.Ordinal) && id[7] >= '0' && id[7] <= '7')
+                return ArtAssets.Icon("moon-star-" + id[7]);
+            return ArtAssets.Icon(ReleaseArt.IconFor(id, StatusArt));
+        }
         protected virtual string StatusArt => "status-wolf";
         public override StatusEffectConfig MakeConfig()
         {

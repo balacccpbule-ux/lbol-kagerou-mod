@@ -7,8 +7,6 @@ KgScarletHowl:
 
     |Accurate|.'
 KgSilentMoon:
-  Title: Moon Sign
-  Content: Bamboo Shadow Vigil
-  Description: 'Manually enter |Full Moon|.
-
-    Gain 2 |Graze|.'
+  Title: "Moon Sign"
+  Content: "Moonlit Hunt"
+  Description: "Call 1 wolf.\nRecall all absent wolves.\nEnter Full Moon actively.\nSend all wolves in attack stance. The first bites all enemies. The rest each bite the enemy with the least life.\nEach bite deals 7 extra damage this time."

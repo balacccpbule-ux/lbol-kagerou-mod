@@ -2,17 +2,69 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
+using System.Runtime.CompilerServices;
 using System.Text.RegularExpressions;
 using HarmonyLib;
 using LBoL.ConfigData;
 using LBoL.Core;
 using LBoL.Core.StatusEffects;
+using LBoL.Presentation.UI;
+using LBoL.Presentation.UI.Panels;
+using LBoL.Presentation.UI.Widgets;
+using Card = LBoL.Core.Cards.Card;
 
 namespace KagerouPrototype {
+ internal static class KgPackShotText {
+  // Keep the original Shoot identity and its gun, cost and Basic keyword.
+  // StartGamePanel builds a separate deck on hover before GameRun exists.
+  // Only the temporary card objects carry this hint. A real owner takes priority.
+  static readonly ConditionalWeakTable<Card,object> previewShots=new ConditionalWeakTable<Card,object>();
+  static readonly FieldInfo starter=AccessTools.Field(typeof(StartGamePanel),"deckHolder");
+  static readonly FieldInfo player=AccessTools.Field(typeof(StartGamePanel),"_player");
+  internal static Func<Card,bool?> RemoteShot;
+  internal static bool Active(Card card){
+   if(card?.Id!="Shoot")return false;
+   if(RemoteShot?.Invoke(card) is bool remote)return remote;
+   var unit=card.Battle?.Player??card.GameRun?.Player;
+   if(unit!=null)return unit is KgImaizumiKagerou owner&&owner.GameRun!=null&&owner.MoonMode;
+   return previewShots.TryGetValue(card,out _);
+  }
+  [HarmonyPatch(typeof(DeckHolder),"AddCardWidget",typeof(Card),typeof(bool))]
+  static class StarterShot {
+   static void Prefix(DeckHolder __instance,Card __0,LBoL.Base.AssociationList<Card,CardWidget> ___cards){
+    if(__0?.Id!="Shoot"||__0.GameRun!=null)return;
+    var panel=UiManager.GetPanel<StartGamePanel>();
+    if(panel==null||!ReferenceEquals(starter?.GetValue(panel),__instance)||!(player?.GetValue(panel) is KgImaizumiKagerou))return;
+    // The hovered kit need not be the selected one. The B deck starts with Tandem Hunt.
+    if(___cards.Keys.Any(c=>c is KgI03))previewShots.GetOrCreateValue(__0);
+   }
+  }
+  [HarmonyPatch(typeof(Card),"Clone",typeof(bool))]
+  static class CopyShotPreview {
+   static void Postfix(Card __instance,Card __result){
+    if(__instance.Id=="Shoot"&&__result!=null&&__result.GameRun==null&&Active(__instance))
+     previewShots.GetOrCreateValue(__result);
+   }
+  }
+  [HarmonyPatch(typeof(LBoL.Core.Cards.Card),"GetBaseDescription")]
+  static class ShotDescription{
+   static void Postfix(LBoL.Core.Cards.Card __instance,ref string __result){
+    if(!Active(__instance))return;
+    __result+="\n"+LBoL.Core.StringDecorator.Decorate("|"+Wolf055Text.Pick("派遣","派遣","Dispatch","派遣","출격")+"|");
+   }
+  }
+ }
  [HarmonyPatch(typeof(LBoL.Core.Cards.Card),"EnumerateDisplayWords")]
  internal static class KgConditionalTimeTooltipPatch {
   static void Postfix(LBoL.Core.Cards.Card __instance,bool __0,ref IEnumerable<IDisplayWord> __result){
-   if(__instance.GetType().Assembly!=typeof(Plugin).Assembly||__result==null)return;
+   if(__result==null)return;
+   if(KgPackShotText.Active(__instance)){
+    var shotWords=__result.ToList();
+    if(!shotWords.Any(w=>w is KgDispatchRule))shotWords.Add(Library.CreateStatusEffect<KgDispatchRule>());
+    if(!shotWords.Any(w=>w is KgHuntingPack))shotWords.Add(Library.CreateStatusEffect<KgHuntingPack>());
+    __result=shotWords;return;
+   }
+   if(__instance.GetType().Assembly!=typeof(Plugin).Assembly)return;
    string ownText=KgTextStyle.Plain(__instance.Description);
    var words=__result.Where(word=>!(word is StatusEffect state&&state.Id=="TimeIsLimited"))
     // Keep the native counter and skill costs, omit the extra Unity glossary on our cards.

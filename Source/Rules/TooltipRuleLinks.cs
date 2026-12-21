@@ -5,15 +5,12 @@ namespace KagerouPrototype {
  internal static class KgRuleLinks {
   internal static string[] Parents(string id){
    switch(id){
-    case "KgMoonShiftRule":case "KgRotationRule":case "KgMoonflipRule":return new[]{"KgMoonPhaseRule"};
+    case "KgMoonShiftRule":case "KgMoonflipRule":return new[]{"KgMoonPhaseRule"};
     case "KgAbilityR11":return new[]{"KgMoonShiftRule","KgMoonPhaseRule"};
     case "KgAbilityR24":return new[]{"KgMoonShiftRule","KgMoonPhaseRule"};
     case "KgAbilityU43":return new[]{"KgMoonShiftRule","KgMoonPhaseRule"};
     case "KgAbilityU45":return new[]{"KgMoonShiftRule","KgMoonPhaseRule"};
-    case "KgGlimmerRule":return new[]{"Spirit"};
-    case "KgPassingLight":return new[]{"KgGlimmerRule"};
     case "KgAbilityR14":return new[]{"KgRelativeMoonRule"};
-    case "KgAbilityR15":return new[]{"KgRotationRule","KgMoonPhaseRule"};
     case "KgPhase4":return new[]{"KgWolf"};
     case "KgAbilityR26":return new[]{"KgPhase4","KgMoonPhaseRule"};
     case "KgRelativeMoonRule":return new[]{"KgMoonPhaseRule","KgWolf"};
@@ -27,8 +24,8 @@ namespace KagerouPrototype {
     default:return Array.Empty<string>();
    }
   }
-  internal static bool Core(string id)=>id=="KgWolf"||id=="KgWild"||id=="KgCounter"||id=="KgMoonPhaseRule"
-    ||id=="KgMoonShiftRule"||id=="KgMoonflipRule"||id=="KgRotationRule"||id=="KgAbilityR15"||id=="KgInvigorated"||id=="KgSummonRule"
+  internal static bool Core(string id)=>id=="KgMarkFang"||id=="KgMarkHome"||id=="KgMarkLight"||id=="KgWolfGuardRule"||id=="KgHuntingPack"||id=="KgWolf"||id=="KgWild"||id=="KgCounter"||id=="KgMoonPhaseRule"
+    ||id=="KgMoonShiftRule"||id=="KgMoonflipRule"||id=="KgInvigorated"||id=="KgSummonRule"
     ||id=="KgLifesteal"||id=="KgReserveRule"
     ||id.StartsWith("KgPhase",StringComparison.Ordinal);
   internal static List<string> WithParents(IEnumerable<string> links){

@@ -27,7 +27,12 @@ namespace KagerouPrototype
     {
         public override IdContainer GetId() => nameof(KgWriggleNight);
         public override LocalizationOption LoadLocalization() => Loc.Adventures.AddEntity(this);
-        public override AdventureConfig MakeConfig() => DefaultConfig();
+        public override AdventureConfig MakeConfig()
+        {
+            var config = DefaultConfig();
+            ConfigAccess.Set(config, "HostId", nameof(KgWriggleWitness));
+            return config;
+        }
 
         public override AdventureImages LoadAdventureImages()
         {

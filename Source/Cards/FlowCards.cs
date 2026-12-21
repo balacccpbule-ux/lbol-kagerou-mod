@@ -23,9 +23,7 @@ namespace KagerouPrototype {
      break;
     case "C27":
      yield return new GainManaAction(new ManaGroup{Blue=2});
-     yield return new DrawManyCardAction(1);
-     if(Battle.Player is KgImaizumiKagerou moon)
-      foreach(var action in moon.ExtendMoon(IsUpgraded?3:1,this))yield return action;
+     yield return new DrawManyCardAction(IsUpgraded?2:1);
      break;
     case "C28":
     case "U35":
@@ -62,23 +60,21 @@ namespace KagerouPrototype {
 
  public abstract class KgMoonVowCard : DisposableCard {
   private KgImaizumiKagerou Owner=>Battle?.Player as KgImaizumiKagerou;
-  public override bool CanUse=>Owner!=null&&Enumerable.Range(0,8).Any(Owner.LunarProgress.CanUpgrade);
-  public override string CantUseMessage=>KgLocale.Text("所有月相均已达到永久等级上限","All phases are at their permanent level cap");
-
+  public override bool CanUse=>Owner?.Pack!=null&&Enumerable.Range(0,8).Any(i=>!Owner.LunarProgress.HasMark(i,3));
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){
    var owner=Owner;
-   if(owner==null||IsPlayTwiceToken)yield break;
-   var choices=Enumerable.Range(0,8).Where(owner.LunarProgress.CanUpgrade).Select(phase=>{
+   if(owner?.Pack==null||IsPlayTwiceToken)yield break;
+   var choices=Enumerable.Range(0,8).Where(phase=>!owner.LunarProgress.HasMark(phase,3)).Select(phase=>{
     var card=(KgChoiceCard)Library.CreateCard("KgChoice"+phase);
-    card.ConfigurePreview(owner.Rules,owner.ManualMoonBonus);
+    card.ConfigurePreview(owner,false);
     card.ConfigureGrowth(true,0);
     return (Card)card;
    }).ToArray();
    if(choices.Length==0)yield break;
    var choice=new SelectCardInteraction(1,1,choices){Source=this};
    yield return new InteractionAction(choice);
-   foreach(KgChoiceCard selected in choice.SelectedCards)
-    foreach(var action in owner.Grow(selected.Choice,1))yield return action;
+   foreach(KgChoiceCard selected in choice.SelectedCards)owner.LunarProgress.Etch(selected.Choice,3);
+   foreach(var a in owner.SyncStates())yield return a;
   }
 
   public override IEnumerable<BattleAction> AfterUseAction()=>Finish(false);

@@ -31,7 +31,7 @@ namespace KagerouPrototype
                 var file = new ConfigFile(Path.Combine(directory, Plugin.Guid + ".motion.cfg"), false)
                     { SaveOnConfigSet = false };
                 preference = file.Bind("Presentation", "AutoCardMotion", CardMotionMode.Fast,
-                    "Kagerou auto-play and automatic exile animations only. Manual actions and game speed stay unchanged.");
+                    "Kagerou automatic play, automatic exile and turn-start reshuffles at 2x. Manual actions and game speed stay unchanged.");
                 if ((uint)preference.Value <= (uint)CardMotionMode.Turbo) Mode = preference.Value;
             }
             catch (Exception e) { Debug.LogWarning("Kagerou card motion load failed: " + e.Message); }
@@ -104,8 +104,8 @@ namespace KagerouPrototype
             if (!row) return;
             var key = Pick("影狼自动出牌与放逐速度", "影狼自動出牌與放逐速度", "Kagerou auto-play & exile speed",
                 "影狼の自動使用・自動廃棄速度", "카게로 자동 사용·소멸 속도");
-            var note = Pick("手动操作保持原速", "手動操作維持原速", "Manual actions stay at normal speed",
-                "手動操作は通常速度のまま", "수동 조작 속도는 그대로 유지");
+            var note = Pick("手动原速 · 含2倍速下的回合初洗牌", "手動原速 · 含2倍速下的回合初洗牌", "Manual play unchanged · Includes 2× deal shuffles",
+                "手動は通常速度 · 2倍速の配札時も対象", "수동은 원래 속도 · 2배속 턴 시작 셔플 포함");
             row.Find("KeyTmp").GetComponent<TMP_Text>().text =
                 key + "\n<size=78%><color=#FFDC98>" + note + "</color></size>";
             var dropdown = row.GetComponentInChildren<TMP_Dropdown>(true);

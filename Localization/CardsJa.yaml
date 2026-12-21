@@ -7,17 +7,13 @@ KgI02:
   Description: '|ブロック|{Block}を得る。'
   UpgradedDescription: '|ブロック|{Block}を得る。'
 KgI03:
-  Name: 爪撃
-  Description: '{Damage}ダメージを{TextValue1}回与える。
-
-    このターンに自分で|転月|していれば、各攻撃のダメージを{ClawMoonBonus}増やす。'
-  UpgradedDescription: '{Damage}ダメージを{TextValue1}回与える。
-
-    このターンに自分で|転月|していれば、各攻撃のダメージを{ClawMoonBonus}増やす。'
+  Name: "連携狩り"
+  Description: "{Damage}ダメージを与える。"
+  UpgradedDescription: "{Damage}ダメージを与える。"
 KgI04:
-  Name: 交錯
-  Description: '|光影転換|。'
-  UpgradedDescription: '|光影転換|。'
+  Name: "群れを呼ぶ"
+  Description: "狼影を1体呼ぶ。\n|光影転換|。"
+  UpgradedDescription: "狼影を1体呼ぶ。\n|光影転換|。"
 KgI05:
   Name: 爪研ぎ
   Description: '|臨時火力|2を得る。
@@ -27,13 +23,9 @@ KgI05:
 
     攻撃カードを1枚引く。'
 KgI06:
-  Name: 月を仰ぐ
-  Description: '|転月|{TextValue1}。
-
-    |ブロック|{Block}を得る。'
-  UpgradedDescription: '|転月|{TextValue1}。
-
-    |バリア|{Shield}を得る。'
+  Name: "月下の番"
+  Description: "|転月|1。\n{Block}|ブロック|を得る。"
+  UpgradedDescription: "|転月|1。\n{Block}|ブロック|を得る。"
 KgI07:
   Name: 血の試み
   Description: 'ライフを1失う。
@@ -51,9 +43,9 @@ KgC01:
 
     どちらの攻撃でもライフを減らせなければ、対象に|弱体|を1ターン与える。'
 KgC02:
-  Name: 薙ぎ払い
-  Description: 敵全体に{Damage}ダメージを与える。
-  UpgradedDescription: 敵全体に{Damage}ダメージを与える。
+  Name: "薙ぎ払い"
+  Description: "敵全体に{Damage}ダメージを与える。"
+  UpgradedDescription: "敵全体に{Damage}ダメージを与える。|霊力|の補正を受ける。"
 KgC03:
   Name: 狼牙「血に餓えたウルフファング」
   Description: '{Damage}ダメージを{BloodFangStrikes}回与える。
@@ -111,17 +103,9 @@ KgC08:
   Description: '|ブロック|{Block}と|グレイズ|{TextValue1}を得る。'
   UpgradedDescription: '|ブロック|{Block}と|グレイズ|{TextValue1}を得る。'
 KgC09:
-  Name: 月に沿う守り
-  Description: '現在の月相に留まり|グレイズ|{TextValue1}を得てカードを1枚引くか、|転月|1するかを選ぶ。
-
-    |ブロック|{Block}を得る。
-
-    |月巡|2。'
-  UpgradedDescription: '現在の月相に留まり|グレイズ|{TextValue1}を得てカードを1枚引くか、|転月|1するかを選ぶ。
-
-    |ブロック|{Block}を得る。
-
-    |月巡|3。'
+  Name: "月に沿う守り"
+  Description: "現在の月相に留まり|グレイズ|{TextValue1}を得てカードを1枚引くか、|転月|1するかを選ぶ。\n|ブロック|{Block}を得る。"
+  UpgradedDescription: "現在の月相に留まり|グレイズ|{TextValue1}を得てカードを1枚引くか、|転月|1するかを選ぶ。\n|ブロック|{Block}を得る。"
 KgC10:
   Name: 棘竹の守り
   Description: 'ライフを{ThornLifeCost}失う。
@@ -155,17 +139,9 @@ KgC12:
 
     廃棄したなら、|グレイズ|{TextValue3}を得てカードを1枚引く。'
 KgC13:
-  Name: 風を聴く
-  Description: '|占術|3。
-
-    カードを1枚引く。
-
-    |月巡|1。'
-  UpgradedDescription: '|占術|5。
-
-    カードを1枚引く。
-
-    |月巡|2。'
+  Name: "風を聴く"
+  Description: "|占術|3。\nカードを1枚引く。"
+  UpgradedDescription: "|占術|5。\nカードを1枚引く。"
 KgC14:
   Name: 月光浴
   Description: '|転月|{TextValue1}。
@@ -183,17 +159,9 @@ KgC15:
 
     カードを{TextValue2}枚引く。'
 KgC16:
-  Name: 見て、月だよ！
-  Description: '|月巡|3。
-
-    |転月|1。
-
-    カードを1枚引く。'
-  UpgradedDescription: '|月巡|5。
-
-    |転月|2。
-
-    カードを2枚引く。'
+  Name: "見て、月だよ！"
+  Description: "|転月|1。\nカードを1枚引く。"
+  UpgradedDescription: "|転月|2。\nカードを2枚引く。"
 KgC17:
   Name: 狼の歩み
   Description: '|狼化|するたび、追加で|火力|1を得る。'
@@ -251,17 +219,9 @@ KgU04:
 
     |グレイズ|{TextValue1}を得る。'
 KgU05:
-  Name: 狼符「スターリングパウンス」
-  Description: '|月巡|3。
-
-    |転月|{TextValue1}か|転月|{TextValue2}を選ぶ。
-
-    {Damage}ダメージを{TextValue3}回与える。'
-  UpgradedDescription: '|月巡|5。
-
-    |転月|{TextValue1}、|転月|{TextValue2}、|転月|{TextValue3}のいずれかを選ぶ。
-
-    {Damage}ダメージを{TextValue4}回与える。'
+  Name: "狼符「スターリングパウンス」"
+  Description: "|転月|{TextValue1}か|転月|{TextValue2}を選ぶ。\n{Damage}ダメージを{TextValue3}回与える。"
+  UpgradedDescription: "|転月|{TextValue1}、|転月|{TextValue2}、|転月|{TextValue3}のいずれかを選ぶ。\n{Damage}ダメージを{TextValue4}回与える。"
 KgU06:
   Name: サンデヴェイジョン
   Description: '|グレイズ|{GrazeGain}を得る。
@@ -301,13 +261,9 @@ KgU08:
 
     |反射|{ReflectionAmount}を得る。'
 KgU09:
-  Name: 夜回り
-  Description: '|ブロック|{Block}と|奮起|2を得る。
-
-    |月巡|3。'
-  UpgradedDescription: '|ブロック|{Block}と|奮起|3を得る。
-
-    |月巡|5。'
+  Name: "夜回り"
+  Description: "|ブロック|{Block}と|奮起|2を得る。"
+  UpgradedDescription: "|ブロック|{Block}と|奮起|3を得る。"
 KgU10:
   Name: 守りの蛍火
   Description: '|ブロック|{Block}と|バリア|{Shield}を得る。
@@ -365,9 +321,9 @@ KgU15:
 
     |転月|{TextValue2}。'
 KgU16:
-  Name: 月を仰ぐ
-  Description: '|月巡|{TextValue1}。'
-  UpgradedDescription: '|月巡|{TextValue1}。'
+  Name: "月を仰ぐ"
+  Description: "カードを1枚引く。"
+  UpgradedDescription: "カードを1枚引く。"
 KgU17:
   Name: 温存
   Description: 'カードを{TextValue1}枚引く。
@@ -509,17 +465,9 @@ KgR05:
   Description: '|グレイズ|{TextValue1}と|バリア|{Shield}を得る。'
   UpgradedDescription: '|グレイズ|{TextValue1}と|バリア|{Shield}を得る。'
 KgR06:
-  Name: 月下の庇護
-  Description: '|ブロック|{Block}と|バリア|{Shield}を得る。
-
-    |月巡|{TextValue2}。
-
-    |転月|{TextValue3}。'
-  UpgradedDescription: '|ブロック|{Block}と|バリア|{Shield}を得る。
-
-    |月巡|{TextValue2}。
-
-    |転月|{TextValue3}。'
+  Name: "月下の庇護"
+  Description: "|ブロック|{Block}と|バリア|{Shield}を得る。\n|転月|{TextValue3}。"
+  UpgradedDescription: "|ブロック|{Block}と|バリア|{Shield}を得る。\n|転月|{TextValue3}。"
 KgR07:
   Name: 咆哮「満月の遠吠え」
   Description: '|満月|に入る。
@@ -533,21 +481,13 @@ KgR07:
 
     能動的な|転月|{TextValue1}回として数える。'
 KgR08:
-  Name: 月を刻む
-  Description: '現在または|対向する月相|を選び、恒久レベルを{TextValue1}上げる。
-
-    最大{TextValue2}。
-
-    上限なら、代わりに|月巡|{TextValue3}。'
-  UpgradedDescription: '現在または|対向する月相|を選び、恒久レベルを{TextValue1}上げる。
-
-    最大{TextValue2}。
-
-    上限なら、代わりに|月巡|{TextValue3}。'
+  Name: "月を刻む"
+  Description: "現在の月相に|牙|、|帰|、|明|のいずれかを永続的に刻む。"
+  UpgradedDescription: "現在の月相に|牙|、|帰|、|明|のいずれかを永続的に刻む。"
 KgR09:
-  Name: 月影の極意
-  Description: この戦闘中、すべての月相の基礎レベルを1上げる。
-  UpgradedDescription: この戦闘中、すべての月相の基礎レベルを2上げる。
+  Name: "月影の極意"
+  Description: "能動的に月相に入る度、最弱の狼影の威+1。\n|光影転換|。"
+  UpgradedDescription: "能動的に月相に入る度、最弱の狼影の威+1。\n|光影転換|。"
 KgR10:
   Name: 竹間の調息
   Description: '最大{TextValue1}点を|蓄息|する。
@@ -589,9 +529,9 @@ KgR14:
 
     各組につき毎ターン1回。'
 KgR15:
-  Name: 沈まぬ月
-  Description: '|無限月巡|。'
-  UpgradedDescription: '|無限月巡|。'
+  Name: "沈まぬ月"
+  Description: "カードを1枚引く。"
+  UpgradedDescription: "カードを1枚引く。"
 KgR16:
   Name: 竹深く月は隠れ
   Description: 毎ラウンド、敵の攻撃を最初の2回|グレイズ|したとき、1点の緑マナと|奮起|2を得る。
@@ -725,17 +665,9 @@ KgR22:
 
     カードを{TextValue2}枚|廃棄|するたび、カードを1枚引く。'
 KgU31:
-  Name: 月相を巡る連猟
-  Description: '{Damage}ダメージを与える。
-
-    このターンと前のターンに入った月相の種類ごとに、ダメージが{MoonDamageFactor}増える。
-
-    |新月|か|満月|なら、|グレイズ|1を得る。'
-  UpgradedDescription: '{Damage}ダメージを与える。
-
-    このターンと前のターンに入った月相の種類ごとに、ダメージが{MoonDamageFactor}増える。
-
-    |新月|か|満月|なら、|グレイズ|1を得る。'
+  Name: "月相を巡る連猟"
+  Description: "{Damage}ダメージを与える。\nこのターンと前のターンに入った月相の種類ごとに、ダメージが{MoonDamageFactor}増える。\n新月か満月なら、攻撃態勢の狼影を全て送り、順にライフが最も低い敵を狙う。"
+  UpgradedDescription: "{Damage}ダメージを与える。\nこのターンと前のターンに入った月相の種類ごとに、ダメージが{MoonDamageFactor}増える。\n新月か満月なら、攻撃態勢の狼影を全て送り、順にライフが最も低い敵を狙う。"
 KgR23:
   Name: 自然への帰還
   Description: '山札と捨て札からランダムに{TextValue1}枚|廃棄|する。
@@ -821,13 +753,9 @@ KgC22:
 
     ダメージに|霊力|の2倍の補正を加える。'
 KgC23:
-  Name: 光を借りる爪
-  Description: '{Damage}ダメージを与える。
-
-    このターンに|上弦の月|か|満月|を通過していれば|臨時霊力|{TextValue1}を得る。'
-  UpgradedDescription: '{Damage}ダメージを与える。
-
-    このターンに|上弦の月|か|満月|を通過していれば|臨時霊力|{TextValue1}を得る。'
+  Name: "光を借りる爪"
+  Description: "{Damage}ダメージを与える。|霊力|の補正を受ける。\nこのターンに|上弦の月|か|満月|を通過していれば|臨時霊力|{TextValue1}を得る。"
+  UpgradedDescription: "{Damage}ダメージを与える。|霊力|の補正を受ける。\nこのターンに|上弦の月|か|満月|を通過していれば|臨時霊力|{TextValue1}を得る。"
 KgC24:
   Name: 息を収める歩み
   Description: '|使用可能な臨時霊力|を全て消費する。
@@ -849,13 +777,9 @@ KgC25:
 
     |転月|{TextValue1}。'
 KgU32:
-  Name: 月影と共に
-  Description: '|転月|{TextValue1}。
-
-    到着した月相の報酬で|グレイズ|を得たなら、|臨時霊力|{TextValue2}を得る。'
-  UpgradedDescription: '|転月|{TextValue1}。
-
-    到着した月相の報酬で|グレイズ|を得たなら、|臨時霊力|{TextValue2}を得る。'
+  Name: "月影と共に"
+  Description: "|転月|1。\n場の狼影の威+{TextValue2}。"
+  UpgradedDescription: "|転月|1。\n場の狼影の威+{TextValue2}。"
 KgU33:
   Name: 折月撃
   Description: 'すべての|臨時霊力|を消費し、1点につきダメージが{TextValue1}増加する。
@@ -1027,17 +951,9 @@ KgC26:
 
     |グレイズ|1を得る。'
 KgC27:
-  Name: 竹梢に昇る月
-  Description: '2点の青マナを得る。
-
-    カードを1枚引く。
-
-    |月巡|1。'
-  UpgradedDescription: '2点の青マナを得る。
-
-    カードを1枚引く。
-
-    |月巡|3。'
+  Name: "竹梢に昇る月"
+  Description: "2点の青マナを得る。\nカードを1枚引く。"
+  UpgradedDescription: "2点の青マナを得る。\nカードを2枚引く。"
 KgC28:
   Name: 灰から拾う
   Description: '|廃棄|場からカードを1枚選んで手札に加える。
@@ -1051,13 +967,9 @@ KgC28:
 
     使用後、この戦闘から除外する。'
 KgU34:
-  Name: 一夜の月銘
-  Description: '恒久レベルが上限未満の月相を1つ選び、恒久レベルを1上げる。
-
-    最大3。'
-  UpgradedDescription: '恒久レベルが上限未満の月相を1つ選び、恒久レベルを1上げる。
-
-    最大3。'
+  Name: "一夜の月銘"
+  Description: "好きな月相に|明|を永続的に刻む。"
+  UpgradedDescription: "好きな月相に|明|を永続的に刻む。"
 KgU35:
   Name: 一夜越しの返札
   Description: '|廃棄|場から最大2枚選んで山札の一番上に置く。
@@ -1181,21 +1093,13 @@ KgC29:
 
     このターンに|転月|を2回以上行っていたら、|加護|1を得る。'
 KgU44:
-  Name: 月光の帰り枝
-  Description: '{Damage}ダメージを与える。
-
-    このターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。
-
-    このターンに2回以上|転月|していれば、解決後、このカードは|霊光|を得る。'
-  UpgradedDescription: '{Damage}ダメージを与える。
-
-    このターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。
-
-    このターンに2回以上|転月|していれば、解決後、このカードは|霊光|を得る。'
+  Name: "月光の帰り枝"
+  Description: "{Damage}ダメージを与える。\nこのターンに2回以上|転月|していれば、ダメージは|霊力|の補正を受ける。\nこのターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。"
+  UpgradedDescription: "{Damage}ダメージを与える。\nこのターンに2回以上|転月|していれば、ダメージは|霊力|の補正を受ける。\nこのターンの|転月|回数の{BarrierPerShift}倍の|バリア|を得る。|霊力|の補正を受ける。"
 KgC30:
-  Name: 月下の疾走
-  Description: '|転月|1を2回行う。'
-  UpgradedDescription: '|転月|1を2回行う。'
+  Name: "月下の疾走"
+  Description: "|転月|1を2回行う。\n全ての狼影を呼び戻す。"
+  UpgradedDescription: "|転月|1を2回行う。\n全ての狼影を呼び戻す。"
 KgU45:
   Name: 月を追う余勢
   Description: 自分の各ターン、最初の1回の攻撃カード使用後に|転月|1。
@@ -1366,14 +1270,13 @@ KgInsectSkill:
   Name: スキル
   Description: 次の自分のターン開始時に予約を実行する。
 KgU57:
-  Name: 流光相授
-  Description: 他の効果で|霊光|が付与されるたび、手札の攻撃・防御カードを1枚選び|霊光|を与える。
-  UpgradedDescription: |-
-    手札の攻撃・防御カードを1枚選び|霊光|を与える。
-    他の効果で|霊光|が付与されるたび、手札の攻撃・防御カードを1枚選び|霊光|を与える。
+  Name: "残光"
+  Description: "カードを1枚引く。"
+  UpgradedDescription: "カードを1枚引く。"
 KgU58:
-  Name: 冴えわたる月光
-  Description: 手札の攻撃・防御カードを1枚選び|霊光|を与える。
+  Name: "冴えわたる月光"
+  Description: "カードを1枚引く。"
+  UpgradedDescription: "カードを1枚引く。"
 KgR31:
   Name: 借景成真
   Description: 影狼のレアスキルまたは4種のコラボレアスキルからランダムな3枚のうち1枚を選んで手札に加え、一時的にコスト0にして|廃棄|と|エセリアル|を与える。
@@ -1405,3 +1308,150 @@ KgU59:
   Name: 疲れてないよ！
   Description: この戦闘中、すべての|ひと休み|を自動で|廃棄|する。
   UpgradedDescription: この戦闘中、すべての|ひと休み|を自動で|廃棄|する。
+KgDispatchChoice:
+  Name: "狼影"
+  Description: "威 {Might}"
+KgH01:
+  Name: "一匹狼"
+  Description: "最も強い狼影だけを残し、上限を1体にする。現在と基本の威+10。以降、威の増加量と火力による威の補正が2倍になる。\n能動的に満月に入る。"
+  UpgradedDescription: "最も強い狼影だけを残し、上限を1体にする。現在と基本の威+10。以降、威の増加量と火力による威の補正が2倍になる。\n能動的に満月に入る。"
+KgH02:
+  Name: "群れの長"
+  Description: "最も強い狼影の威+2。以後、最強の狼影を優先する。"
+  UpgradedDescription: "最も強い狼影の威+2。以後、最強の狼影を優先する。"
+KgH03:
+  Name: "忠犬"
+  Description: "毎ターン最初に戻る狼影は威を維持する。\n|光影転換|。"
+  UpgradedDescription: "毎ターン最初に戻る狼影は威を維持する。\n|光影転換|。"
+KgH04:
+  Name: "次から次へ"
+  Description: "ターン開始時、狼影を追加で1体呼び戻す。\n狼影を1体帰還させる。"
+  UpgradedDescription: "ターン開始時、狼影を追加で1体呼び戻す。\n狼影を1体帰還させる。"
+KgH05:
+  Name: "響く遠吠え"
+  Description: "狼影を送り出す度、残った狼影の威+1。"
+  UpgradedDescription: "狼影を送り出す度、残った狼影の威+1。"
+KgH06:
+  Name: "分け隔てなく"
+  Description: "ターン終了時、最も弱い狼影の威+3。"
+  UpgradedDescription: "ターン終了時、最も弱い狼影の威+3。"
+KgH07:
+  Name: "月下の舞"
+  Description: "毎ターン最初のグレイズ成功時、狼影を1体呼び戻す。\n|光影転換|。"
+  UpgradedDescription: "毎ターン最初のグレイズ成功時、狼影を1体呼び戻す。\n|光影転換|。"
+KgH08:
+  Name: "隙を突く"
+  Description: "グレイズ成功時、最も弱い狼影の威+2。"
+  UpgradedDescription: "グレイズ成功時、最も弱い狼影の威+2。"
+KgH09:
+  Name: "煙のように"
+  Description: "毎ターン初めて最後の狼影を送り出すとグレイズ1を得る。\nライフが最も少ない敵に狼影を1体派遣する。"
+  UpgradedDescription: "毎ターン初めて最後の狼影を送り出すとグレイズ1を得る。\nライフが最も少ない敵に狼影を1体派遣する。"
+KgH10:
+  Name: "ひいき"
+  Description: "ターン終了時、最も強い狼影の威+2。"
+  UpgradedDescription: "ターン終了時、最も強い狼影の威+2。"
+KgH11:
+  Name: "包囲網"
+  Description: "他の狼影1体につき、噛みつきのダメージ+2。\nライフが最も少ない敵に狼影を1体派遣する。"
+  UpgradedDescription: "他の狼影1体につき、噛みつきのダメージ+2。\nライフが最も少ない敵に狼影を1体派遣する。"
+KgH12:
+  Name: "足並み"
+  Description: "場に2体以上の狼影がいて全員の威が同じなら、追加で1回噛む。\n|光影転換|。"
+  UpgradedDescription: "場に2体以上の狼影がいて全員の威が同じなら、追加で1回噛む。\n|光影転換|。"
+KgH13:
+  Name: "遅れないで"
+  Description: "狼影が戻る度、その威+2。\n狼影を1体帰還させる。"
+  UpgradedDescription: "狼影が戻る度、その威+2。\n狼影を1体帰還させる。"
+KgH14:
+  Name: "月刻・牙"
+  Description: "現在の月相に|牙|を永続的に刻む。"
+  UpgradedDescription: "現在の月相に|牙|を永続的に刻む。"
+KgH15:
+  Name: "月刻・帰"
+  Description: "現在の月相に|帰|を永続的に刻む。"
+  UpgradedDescription: "現在の月相に|帰|を永続的に刻む。"
+KgH16:
+  Name: "月刻・明"
+  Description: "現在の月相に|明|を永続的に刻む。"
+  UpgradedDescription: "現在の月相に|明|を永続的に刻む。"
+KgH17:
+  Name: "噛みつけ！"
+  Description: "{Damage}ダメージを与える。\n派遣に成功した時、対象の臨時火力を2下げる。"
+  UpgradedDescription: "{Damage}ダメージを与える。\n派遣に成功した時、対象の臨時火力を2下げる。"
+KgH18:
+  Name: "援護して！"
+  Description: "攻撃態勢の狼影を1体退かせ、ブロック{Block}を得る。"
+  UpgradedDescription: "攻撃態勢の狼影を1体退かせ、ブロック{Block}を得る。"
+KgH19:
+  Name: "影に隠れて"
+  Description: "攻撃態勢の狼影を1体退かせ、グレイズ1を得る。"
+  UpgradedDescription: "攻撃態勢の狼影を1体退かせ、グレイズ1を得る。"
+KgH20:
+  Name: "囲い込み"
+  Description: "{Damage}ダメージ。\n対象に攻撃態勢の狼影を全て送る。"
+  UpgradedDescription: "{Damage}ダメージ。\n対象に攻撃態勢の狼影を全て送る。"
+KgH21:
+  Name: "私に任せて"
+  Description: "手札からカードを使って狼影を1体派遣または撤退させる時、その1体を選べる。"
+  UpgradedDescription: "手札からカードを使って狼影を1体派遣または撤退させる時、その1体を選べる。"
+KgH22:
+  Name: "群れの拡大"
+  Description: "狼影の基本上限を4にし、1体呼ぶ。\n一匹狼なら無効。"
+  UpgradedDescription: "狼影の基本上限を4にし、1体呼ぶ。\n一匹狼なら無効。"
+KgH23:
+  Name: "必殺の一撃"
+  Description: "毎ターン初めて威10以上の狼影を送ると追加で1回噛む。\n能動的に満月に入る。"
+  UpgradedDescription: "毎ターン初めて威10以上の狼影を送ると追加で1回噛む。\n能動的に満月に入る。"
+KgH24:
+  Name: "我先に"
+  Description: "狼影が上限に達し全員いる時、余分に1体召喚するたび、ライフが最も少ない敵に狼影を1体送り出す。"
+  UpgradedDescription: "狼影が上限に達し全員いる時、余分に1体召喚するたび、ライフが最も少ない敵に狼影を1体送り出す。"
+KgH25:
+  Name: "影のように"
+  Description: "毎ターン1回、狼影を派遣しない攻撃カードが命中すると、次の狼影が威に等しいダメージで追撃し、場に残る。"
+  UpgradedDescription: "毎ターン1回、狼影を派遣しない攻撃カードが命中すると、次の狼影が威に等しいダメージで追撃し、場に残る。"
+KgH26:
+  Name: "警戒"
+  Description: "次の狼影は威を2得て|防御反撃|態勢になる。\n全員が|防御反撃|中なら、代わりに1体を攻撃態勢に戻す。"
+  UpgradedDescription: "次の狼影は威を2得て|防御反撃|態勢になる。\n全員が|防御反撃|中なら、代わりに1体を攻撃態勢に戻す。"
+KgH27:
+  Name: "二人の夜番"
+  Description: "攻撃態勢の狼影を最大2体まで|防御反撃|態勢にする。"
+  UpgradedDescription: "攻撃態勢の狼影を最大2体まで|防御反撃|態勢にする。"
+KgH28:
+  Name: "牙には牙を"
+  Description: "|防御反撃|のダメージが3増える。"
+  UpgradedDescription: "|防御反撃|のダメージが3増える。"
+KgH29:
+  Name: "交代の番"
+  Description: "毎ターン最初の|防御反撃|後、狼影を1体呼び戻す。"
+  UpgradedDescription: "毎ターン最初の|防御反撃|後、狼影を1体呼び戻す。"
+KgH30:
+  Name: "風を読む"
+  Description: "毎ターン最初の防御カード使用後、次の狼影が|防御反撃|態勢になる。"
+  UpgradedDescription: "毎ターン最初の防御カード使用後、次の狼影が|防御反撃|態勢になる。"
+KgH31:
+  Name: "双月の輝き"
+  Description: "毎ターン初めて刻印が2種類ある月相に能動的に入る時、|グレイズ|1を得て、カードを1枚引く。"
+  UpgradedDescription: "毎ターン初めて刻印が2種類ある月相に能動的に入る時、|グレイズ|1を得て、カードを1枚引く。"
+KgH32:
+  Name: "呼び声に応えて"
+  Description: "毎ターン最初の|呼応|付きカード使用後、狼影を1体召喚する。"
+  UpgradedDescription: "毎ターン最初の|呼応|付きカード使用後、狼影を1体召喚する。"
+KgH33:
+  Name: "残影"
+  Description: "毎ターン初めて派遣した狼影が同じ威の|防御反撃|の分身を残す。枠を使わず、次のターン開始時に消える。"
+  UpgradedDescription: "毎ターン初めて派遣した狼影が同じ威の|防御反撃|の分身を残す。枠を使わず、次のターン開始時に消える。"
+KgH34:
+  Name: "月下の集結"
+  Description: "このターン、狼影の上限+1（最大5体）。狼影を1体呼ぶ。"
+  UpgradedDescription: "このターン、狼影の上限+1（最大5体）。狼影を1体呼ぶ。"
+KgH35:
+  Name: "連続噛みつき"
+  Description: "狼影を1体派遣し、対象に2回噛みつかせる。"
+  UpgradedDescription: "狼影を1体派遣し、対象に3回噛みつかせる。"
+KgH36:
+  Name: "爪を合図に"
+  Description: "デッキの攻撃カード1枚に永続的に|派遣|を与える。"
+  UpgradedDescription: "デッキの攻撃カード1枚に永続的に|派遣|を与える。\n<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">を得る。"

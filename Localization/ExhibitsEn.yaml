@@ -9,19 +9,9 @@ KgWolfBlood:
     Turn start: 1 Temporary Firepower. Defeat an enemy: 1 Graze.'
   FlavorText: Gentleness born of wisdom; fangs reserved for incidents.
 KgMoonMantle:
-  Name: Moonlit Mantle
-  Description: 'Adds {BaseMana} to the mana base. Some of |Kagerou|''s exclusive cards are added to the card pool.
-
-    Advance through |Moon Phases| in combat and gain the destination reward. |Full Moon| triggers |Wolf Form|.
-
-    Phases start at level 1, plus permanent upgrades; cap 8. Start at a random phase and advance 1 at the start of your turn.
-
-    Each traversed phase has a 50% chance to gain 1 level for this combat, up to 3 gains per phase.
-
-    Manual entry adds 1 temporary level, separate from Lunar Cycle. Your first transformation grants 2 Spirit.
-
-    After entering |Full Moon|, a random Attack or Defense in your hand without |Glimmer| gains |Glimmer|.'
-  FlavorText: The moon waxes and wanes; the bamboo shadows know.
+  Name: "Mantle of the Hunt"
+  Description: "Adds {BaseMana} to the mana base.\nStart with 2 wolves. Recall 1 each turn.\nActive shifts only. New calls wolves, First Quarter raises Might, Full grants 1 rainbow mana and transforms you, Last Quarter grants Graze.\nOther phases combine weaker effects from both sides.\nGain 2 Spirit on the first transformation each battle.\nAfter your first transformation each combat, you may give 1 card in hand |Call| for that combat."
+  FlavorText: "The moon waxes and wanes; the bamboo shadows know."
 KgWolfFumo:
   Name: Wolf Fumo
   Description: After another effect heals you, heal {Value1} life.
@@ -60,3 +50,6 @@ KgKogasaCharm:
   Name: Spook Souvenir Charm
   Description: At the start of each of your turns, randomly |upgrade| {Value1} cards in your hand.
   FlavorText: Even a werewolf jumped at that surprise—great success!
+KgMoonMirror:
+  Name: "Twin Moon Mirror"
+  Description: "Each moon phase gains 1 extra inscription slot.\nTwin Moonlight can now appear."
