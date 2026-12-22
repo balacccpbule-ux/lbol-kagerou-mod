@@ -58,7 +58,7 @@ namespace KagerouPrototype {
   }
  }
 
- public abstract class KgMoonVowCard : DisposableCard {
+ public abstract class KgMoonVowCard : KgDisposableMarkCard {
   private KgImaizumiKagerou Owner=>Battle?.Player as KgImaizumiKagerou;
   public override bool CanUse=>Owner?.Pack!=null&&Enumerable.Range(0,8).Any(i=>!Owner.LunarProgress.HasMark(i,3));
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){
@@ -76,7 +76,10 @@ namespace KagerouPrototype {
    foreach(KgChoiceCard selected in choice.SelectedCards)owner.LunarProgress.Etch(selected.Choice,3);
    foreach(var a in owner.SyncStates())yield return a;
   }
+ }
 
+ // DisposableCard bypasses Card's native Echo step. Clone before consuming only the original.
+ public abstract class KgDisposableMarkCard : DisposableCard {
   public override IEnumerable<BattleAction> AfterUseAction()=>Finish(false);
   public override IEnumerable<BattleAction> AfterFollowPlayAction()=>Finish(true);
   private IEnumerable<BattleAction> Finish(bool follow){

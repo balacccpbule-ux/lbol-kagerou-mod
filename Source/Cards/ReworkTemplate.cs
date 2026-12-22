@@ -88,7 +88,9 @@ namespace KagerouPrototype {
    if(Slot=="C05"||Slot=="C20"||Slot=="U16")kw|=Keyword.Replenish;
    if(Slot=="C26"||Slot=="C27"){kw=(kw&~Keyword.Exile)|Keyword.Initial|Keyword.Disposable|Keyword.Echo;ConfigAccess.Set(c,"FindInBattle",false);}
    if(Slot=="H36"||KgEtchCard.IsMark(Slot)){kw=(kw&~Keyword.Exile)|Keyword.Disposable;ConfigAccess.Set(c,"FindInBattle",false);}
-   ConfigAccess.Set(c,"Keywords",kw);ConfigAccess.Set(c,"UpgradedKeywords",Slot=="U34"?kw|Keyword.Echo:kw);
+   ConfigAccess.Set(c,"Keywords",kw);
+   bool echoOnUpgrade=Slot is "H14" or "H15" or "H16" or "U34";
+   ConfigAccess.Set(c,"UpgradedKeywords",echoOnUpgrade ? kw|Keyword.Echo : kw);
    if(Slot=="C17")ConfigAccess.Set(c,"UpgradedKeywords",kw|Keyword.Initial);
    if(Slot=="C26")ConfigAccess.Set(c,"UpgradedKeywords",kw|Keyword.Replenish);
    if(Slot=="C06")ConfigAccess.Set(c,"UpgradedKeywords",kw|Keyword.Accuracy);

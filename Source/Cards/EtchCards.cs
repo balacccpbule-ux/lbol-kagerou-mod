@@ -7,7 +7,6 @@ using LBoL.Core.Battle;
 using LBoL.Core.Battle.BattleActions;
 using LBoL.Core.Battle.Interactions;
 using LBoL.Core.Cards;
-using LBoL.EntityLib.Cards;
 using LBoLEntitySideloader.Attributes;
 using static KagerouPrototype.Wolf055Text;
 
@@ -19,7 +18,7 @@ namespace KagerouPrototype {
  public sealed class KgMarkLightDef:KgStatusTemplate {protected override string StatusArt=>"moon044-phase4";}
  [EntityLogic(typeof(KgMarkLightDef))] public sealed class KgMarkLight:KgVisibleState {}
 
- public abstract class KgEtchCard:DisposableCard {
+ public abstract class KgEtchCard:KgDisposableMarkCard {
   internal static bool IsMark(string s)=>s=="H14"||s=="H15"||s=="H16"||s=="R08"||s=="U34";
   internal static Func<Card,int,string> RemoteWarning;
   int Mark=>Id=="KgH14"?1:Id=="KgH15"?2:Id=="KgH16"?3:0;

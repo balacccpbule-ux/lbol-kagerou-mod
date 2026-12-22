@@ -2575,8 +2575,8 @@
       "pool": "月相",
       "role": "塑月与群猎",
       "text": "为当前月相永久刻入牙。一次性。",
-      "upgraded_text": "为当前月相永久刻入牙。一次性。",
-      "upgrade_changes": "费用改为0",
+      "upgraded_text": "为当前月相永久刻入牙。一次性。回响。",
+      "upgrade_changes": "费用改为0，获得回响。",
       "initial_only": false,
       "basic": false,
       "logic_base": "KgEtchCard"
@@ -2591,8 +2591,8 @@
       "pool": "月相",
       "role": "塑月与群猎",
       "text": "为当前月相永久刻入归。一次性。",
-      "upgraded_text": "为当前月相永久刻入归。一次性。",
-      "upgrade_changes": "费用改为0",
+      "upgraded_text": "为当前月相永久刻入归。一次性。回响。",
+      "upgrade_changes": "费用改为0，获得回响。",
       "initial_only": false,
       "basic": false,
       "logic_base": "KgEtchCard"
@@ -2607,8 +2607,8 @@
       "pool": "月相",
       "role": "塑月与群猎",
       "text": "为当前月相永久刻入明。一次性。",
-      "upgraded_text": "为当前月相永久刻入明。一次性。",
-      "upgrade_changes": "费用改为U",
+      "upgraded_text": "为当前月相永久刻入明。一次性。回响。",
+      "upgrade_changes": "费用改为U，获得回响。",
       "initial_only": false,
       "basic": false,
       "logic_base": "KgEtchCard"
