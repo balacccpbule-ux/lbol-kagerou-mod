@@ -5,6 +5,7 @@ using System.Reflection;
 using HarmonyLib;
 using LBoL.Base;
 using LBoL.Core;
+using LBoL.Core.Units;
 using LBoL.Core.Helpers;
 using LBoL.Core.StatusEffects;
 using LBoL.Presentation.UI.Widgets;
@@ -17,8 +18,12 @@ namespace KagerouPrototype {
   public sealed class Row {public int Phase,Level;public string Text;}
   static string N(int value)=>UiUtils.WrapByColor(value.ToString(),GlobalConfig.NormalColor);
   static string Pick(string a,string b,string c,string d,string e)=>Wolf055Text.Pick(a,b,c,d,e);
-  public static Row[] Rows(KgImaizumiKagerou owner){
-   var result=new Row[8];var rules=owner.Rules;
+  public static Row[] Rows(PlayerUnit unit){
+   var result=new Row[8];var rules=KgMoonMantle.For(unit);
+   if(!(unit is KgImaizumiKagerou owner)){
+    for(int i=0;i<8;i++)result[i]=new Row{Phase=i,Text=GuestPhase.Tile(i)};
+    return result;
+   }
    for(int phase=0;phase<8;phase++){
     var forecast=rules.ForecastTarget(phase,owner.ManualMoonBonus);int level=forecast.Levels.Level;
     int temporary=MoonBenefits.LunarStat(level),permanent=MoonBenefits.PermanentStatAmount(level);var rewards=new List<string>();
@@ -44,13 +49,13 @@ namespace KagerouPrototype {
    }
    return result;
   }
-  internal static bool IsPhase(StatusEffect e)=>e?.Owner is KgImaizumiKagerou p&&p.Rules!=null&&e.Id.Length==8&&e.Id.StartsWith("KgPhase",StringComparison.Ordinal)&&e.Id[7]>='0'&&e.Id[7]<='7';
+  internal static bool IsPhase(StatusEffect e)=>e?.Owner is PlayerUnit p&&KgMoonMantle.For(p)!=null&&e.Id.Length==8&&e.Id.StartsWith("KgPhase",StringComparison.Ordinal)&&e.Id[7]>='0'&&e.Id[7]<='7';
   [HarmonyPatch(typeof(EntityTooltipWidget),nameof(EntityTooltipWidget.SetStatusEffect))]
   static class AddWheel {
    static void Postfix(EntityTooltipWidget __instance,StatusEffect effect){
     if(!IsPhase(effect))return;
     var panel=__instance.GetComponent<MoonWheelPanel062>()??__instance.gameObject.AddComponent<MoonWheelPanel062>();
-    panel.Show(__instance,(KgImaizumiKagerou)effect.Owner);
+    panel.Show(__instance,(PlayerUnit)effect.Owner);
    }
   }
   [HarmonyPatch]
@@ -63,7 +68,7 @@ namespace KagerouPrototype {
  public sealed class MoonWheelPanel062:MonoBehaviour {
   public const float Width=1500,Height=1340;
   const float Gap=32;
-  EntityTooltipWidget widget;RectTransform nativeRoot,panel;KgImaizumiKagerou owner;
+  EntityTooltipWidget widget;RectTransform nativeRoot,panel;PlayerUnit owner;
   readonly TextMeshProUGUI[] labels=new TextMeshProUGUI[8];TextMeshProUGUI caption;
   readonly MoonPlate[] markers=new MoonPlate[8];MoonWheelLines062 lines;float nextRefresh;bool displaying;
   static readonly Vector2[] locations={new Vector2(0,492),new Vector2(430,420),new Vector2(526,0),new Vector2(430,-420),new Vector2(0,-492),new Vector2(-430,-420),new Vector2(-526,0),new Vector2(-430,420)};
@@ -90,7 +95,7 @@ namespace KagerouPrototype {
    var center=Rect("Legend",panel,new Vector2(392,274),Vector2.zero);Plate(center,MoonPlate.Hub);
    caption=Text(Rect("LegendText",center,new Vector2(362,248),Vector2.zero),reference,42);
   }
-  public void Show(EntityTooltipWidget target,KgImaizumiKagerou player){
+  public void Show(EntityTooltipWidget target,PlayerUnit player){
    widget=target;owner=player;nativeRoot=(RectTransform)AccessTools.Field(typeof(EntityTooltipWidget),"root").GetValue(widget);
    if(panel==null)Create((TextMeshProUGUI)AccessTools.Field(typeof(EntityTooltipWidget),"mainDescription").GetValue(widget));
    panel.gameObject.SetActive(true);displaying=true;
@@ -107,11 +112,11 @@ namespace KagerouPrototype {
   void OnDisable()=>Clear();
   void LateUpdate(){if(displaying&&Time.unscaledTime>=nextRefresh)Refresh();}
   void Refresh(){
-   nextRefresh=Time.unscaledTime+.1f;if(owner?.Rules==null)return;
+   nextRefresh=Time.unscaledTime+.1f;var rules=KgMoonMantle.For(owner);if(rules==null)return;
    var rows=MoonWheelLive062.Rows(owner);
-   var rules=owner.Rules;
-   var route=owner.Ability("R24")>0?rules.ForecastChainedShift(1,owner.ManualMoonBonus,owner.MoonChaseDistance)
-    :new[]{rules.ForecastShift(1,owner.ManualMoonBonus)};
+   var wolf=owner as KgImaizumiKagerou;
+   var route=wolf?.Ability("R24")>0?rules.ForecastChainedShift(1,wolf.ManualMoonBonus,wolf.MoonChaseDistance)
+    :new[]{rules.ForecastShift(1,wolf?.ManualMoonBonus??0)};
    int first=route[0].Known&&route[0].Valid?route[0].Phase:-1;
    int chase=route.Length>1&&route[1].Known&&route[1].Valid?route[1].Phase:-1;
    for(int i=0;i<8;i++){
@@ -122,7 +127,7 @@ namespace KagerouPrototype {
    string path="<color=#80FFED>"+next+"</color>"+(chase<0?"":"\n<color=#EDB5FF>→ "+KgVisibleState.PhaseNames[chase]+"</color>");
    string title=Wolf055Text.Pick("转月1","轉月1","Moonshift 1","転月1","월상 전환 1");
    string key=Wolf055Text.Pick("基础奖励 · 连线为对相","基礎獎勵 · 連線為對相","Base rewards · FP = Firepower\nLines = opposites","基本報酬・線の両端は対","기본 보상 · 선은 반대 월상");
-   if(owner.MoonMode){
+   if(rules.MoonMode){
     caption.text="<line-height=48><size=43>"+title+"\n"+path+"</size>\n<size=38><color=#FFD194>"+PackMoonText.PathOnly+"</color></size></line-height>";
     return;
    }

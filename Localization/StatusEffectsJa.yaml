@@ -4,7 +4,7 @@ KgWild:
 
     必要値に達すると野性を全て消費して狼化する。
 
-    必要値は{InitialWildThreshold}から始まり、実際に狼化するたび1増える。
+    必要値は{InitialWildThreshold}から始まり、実際に狼化するたび{WildThresholdStep}増える。
 
     {WildLimit}
 
@@ -15,7 +15,7 @@ KgWild:
 
     必要値に達すると野性を全て消費して狼化する。
 
-    必要値は{InitialWildThreshold}から始まり、実際に狼化するたび1増える。
+    必要値は{InitialWildThreshold}から始まり、実際に狼化するたび{WildThresholdStep}増える。
 
     {WildLimit}
 
@@ -530,8 +530,8 @@ KgAbilityH09:
   Description: "毎ターン初めて最後の狼影を送り出すとグレイズ1を得る。"
 KgAbilityH10:
   Name: "ひいき"
-  Brief: "ターン終了時、最も強い狼影の威+2。"
-  Description: "ターン終了時、最も強い狼影の威+2。"
+  Brief: "ターン終了時、最も強い狼影の威+{MightBonus}。"
+  Description: "ターン終了時、最も強い狼影の威+{MightBonus}。"
 KgAbilityH11:
   Name: "包囲網"
   Brief: "他の狼影1体につき、噛みつきのダメージ+2。"
@@ -545,7 +545,7 @@ KgAbilityH13:
   Brief: "狼影が戻る度、その威+2。"
   Description: "狼影が戻る度、その威+2。"
 KgAbilityH21:
-  Name: "私に任せて"
+  Name: "精密操作の達人"
   Brief: "手札からカードを使って狼影を1体派遣または撤退させる時、その1体を選べる。"
   Description: "手札からカードを使って狼影を1体派遣または撤退させる時、その1体を選べる。"
 KgAbilityH22:
@@ -604,3 +604,19 @@ KgDispatchRule:
   Name: "派遣"
   Brief: "このカードで敵1体を攻撃するたび、その敵に攻撃態勢の狼影を1体派遣する。"
   Description: "このカードで敵1体を攻撃するたび、その敵に攻撃態勢の狼影を1体派遣する。"
+KgAbilityH37:
+  Name: "月の暗面"
+  Brief: "毎ターン初めて能動的に転月した後、反対側の月相の基本効果も発動する。"
+  Description: "毎ターン初めて能動的に転月した後、反対側の月相の基本効果も発動する。"
+KgAbilityH38:
+  Name: "攻守転換"
+  Brief: "|防御反撃|のたびに、この戦闘中すべての狼影の威+2。"
+  Description: "|防御反撃|のたびに、この戦闘中すべての狼影の威+2。"
+KgAbilityH39:
+  Name: "群れの逆襲"
+  Brief: "|防御反撃|後、攻撃態勢の狼影がそれぞれ攻撃者に1回追撃する。"
+  Description: "|防御反撃|後、攻撃態勢の狼影がそれぞれ攻撃者に1回追撃する。"
+KgAbilityH40:
+  Name: "機をうかがう"
+  Brief: "ターン終了時、攻撃態勢の狼影1体につき、次のターン最初に派遣する狼影の噛みつき回数が1回増える。"
+  Description: "ターン終了時、攻撃態勢の狼影1体につき、次のターン最初に派遣する狼影の噛みつき回数が1回増える。"

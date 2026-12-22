@@ -62,26 +62,34 @@ namespace KagerouPrototype {
     source.outputAudioMixerGroup=group;source.Play();
    }catch {CancelImmediately();throw;}
   }
-  internal void Stop(KgImaizumiKagerou previous){if(owner!=previous)return;stopping=true;owner=null;}
+  internal void Stop(KgImaizumiKagerou previous){if(owner==null||owner!=previous)return;stopping=true;owner=null;}
   void Update(){
-   if(owner!=null&&(owner.Battle==null||owner.Battle.BattleShouldEnd||owner.NirvanaTurns==0||!owner.IsAlive||GameMaster.Instance?.CurrentGameRun?.Player!=owner))Stop(owner);
-   if(source==null||AudioListener.pause)return;
+   if(owner==null&&!stopping)return;
+   if(source==null){CancelImmediately();return;}
+   if(AudioListener.pause)return;
    try {
-    // The clip is eight seconds, and later wolves raise its playback speed.
-    // Fade the clip itself near its end. Keep native music muted between clips
-    // for the entire active skill, independently of this playback envelope.
-    float target=0f;
-    if(!stopping&&source.isPlaying&&source.clip!=null)
-     target=Mathf.Clamp01((source.clip.length-source.time)/(Mathf.Max(0.01f,Mathf.Abs(source.pitch))*FadeSeconds));
-    blend=Mathf.MoveTowards(blend,target,Time.unscaledDeltaTime/FadeSeconds);
+    if(!stopping&&(!source.isPlaying||source.clip==null||owner.Battle==null||owner.Battle.BattleShouldEnd||
+       owner.NirvanaTurns==0||!owner.IsAlive||GameMaster.Instance?.CurrentGameRun?.Player!=owner))Stop(owner);
+    float step=Time.unscaledDeltaTime/FadeSeconds;
+    if(stopping){
+     // Continue from the current mix if combat ends during the crossfade.
+     blend=Mathf.MoveTowards(blend,0f,step);
+     restoreBlend=Mathf.MoveTowards(restoreBlend,1f,step);
+    }else{
+     // The native loop keeps running. Crossfade over the last real second at any pitch.
+     float remaining=(source.clip.length-source.time)/Mathf.Max(0.01f,Mathf.Abs(source.pitch));
+     float tail=Mathf.Clamp01(remaining/FadeSeconds);
+     blend=Mathf.Min(Mathf.MoveTowards(blend,1f,step),tail);
+     restoreBlend=1f-tail;
+    }
+    if(restoreBlend>=1f){CancelImmediately();return;}
     source.volume=blend;
-    if(stopping)restoreBlend=Mathf.MoveTowards(restoreBlend,1f,Time.unscaledDeltaTime/FadeSeconds);
-    NativeBgmDucking.SetGain(stopping?restoreBlend:0f);
-    if(stopping&&restoreBlend>=1f)CancelImmediately();
+    NativeBgmDucking.SetGain(restoreBlend);
    }catch(Exception e){CancelImmediately();Debug.LogWarning("Kagerou Triangle music fade: "+e.Message);}
   }
   void CancelImmediately(){
-   if(source!=null)source.Stop();owner=null;stopping=false;blend=0;restoreBlend=0;
+   if(source!=null){source.Stop();source.volume=0f;}
+   owner=null;stopping=false;blend=0;restoreBlend=0;
    NativeBgmDucking.Release();
   }
   void OnDisable(){CancelImmediately();}

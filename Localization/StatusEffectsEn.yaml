@@ -4,7 +4,7 @@ KgWild:
 
     At the threshold, consume all Wildness and transform.
 
-    The threshold starts at {InitialWildThreshold} and rises by 1 after each actual transformation.
+    The threshold starts at {InitialWildThreshold} and rises by {WildThresholdStep} after each actual transformation.
 
     {WildLimit}
 
@@ -15,7 +15,7 @@ KgWild:
 
     At the threshold, consume all Wildness and transform.
 
-    The threshold starts at {InitialWildThreshold} and rises by 1 after each actual transformation.
+    The threshold starts at {InitialWildThreshold} and rises by {WildThresholdStep} after each actual transformation.
 
     {WildLimit}
 
@@ -518,8 +518,8 @@ KgAbilityH09:
   Description: "Gain 1 Graze the first time each turn you send your last wolf."
 KgAbilityH10:
   Name: "Favorite"
-  Brief: "At turn end, the strongest wolf gains 2 Might."
-  Description: "At turn end, the strongest wolf gains 2 Might."
+  Brief: "At turn end, the strongest wolf gains {MightBonus} Might."
+  Description: "At turn end, the strongest wolf gains {MightBonus} Might."
 KgAbilityH11:
   Name: "Surrounded"
   Brief: "Bites deal 2 extra damage per other wolf present."
@@ -533,7 +533,7 @@ KgAbilityH13:
   Brief: "Returning wolves gain 2 Might."
   Description: "Returning wolves gain 2 Might."
 KgAbilityH21:
-  Name: "My Orders"
+  Name: "Micro Master"
   Brief: "When a card played from hand sends or withdraws 1 wolf, choose which one."
   Description: "When a card played from hand sends or withdraws 1 wolf, choose which one."
 KgAbilityH22:
@@ -592,3 +592,19 @@ KgDispatchRule:
   Name: "Dispatch"
   Brief: "Each time this card attacks an enemy, send 1 wolf in attack stance at that enemy."
   Description: "Each time this card attacks an enemy, send 1 wolf in attack stance at that enemy."
+KgAbilityH37:
+  Name: "Dark Side of the Moon"
+  Brief: "After your first active Moonshift each turn, also trigger the opposite phase's base effect."
+  Description: "After your first active Moonshift each turn, also trigger the opposite phase's base effect."
+KgAbilityH38:
+  Name: "Turn the Tables"
+  Brief: "After each |Counter|, all wolves gain 2 Might for this combat."
+  Description: "After each |Counter|, all wolves gain 2 Might for this combat."
+KgAbilityH39:
+  Name: "Pack Retaliation"
+  Brief: "After a |Counter|, each wolf in attack stance follows up once against the attacker."
+  Description: "After a |Counter|, each wolf in attack stance follows up once against the attacker."
+KgAbilityH40:
+  Name: "Bide Your Time"
+  Brief: "At the end of your turn, the first wolf you send next turn gains 1 extra bite per wolf in attack stance."
+  Description: "At the end of your turn, the first wolf you send next turn gains 1 extra bite per wolf in attack stance."

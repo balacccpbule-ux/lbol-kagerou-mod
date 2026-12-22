@@ -120,7 +120,7 @@ namespace KagerouPrototype {
     }
    } finally {CurrentAutoFurPlay=null;playingFur=false;}
   }
-  static ManaGroup OneFurMana(ManaGroup available){
+  internal static ManaGroup OneFurMana(ManaGroup available){
    // Preserve philosophy mana until ordinary colors have all been spent.
    foreach(var color in new[]{ManaColor.Colorless,ManaColor.White,ManaColor.Black,ManaColor.Green,ManaColor.Red,ManaColor.Blue,ManaColor.Philosophy})
     if(available[color]>0){var result=new ManaGroup();result[color]=1;return result;}

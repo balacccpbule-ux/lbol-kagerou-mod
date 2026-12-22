@@ -4,7 +4,7 @@ KgWild:
 
     임계치에 도달하면 모든 야성을 소모하고 늑대화합니다.
 
-    임계치는 {InitialWildThreshold}에서 시작하며 실제 늑대화마다 1 증가합니다.
+    임계치는 {InitialWildThreshold}에서 시작하며 실제 늑대화마다 {WildThresholdStep} 증가합니다.
 
     {WildLimit}
 
@@ -15,7 +15,7 @@ KgWild:
 
     임계치에 도달하면 모든 야성을 소모하고 늑대화합니다.
 
-    임계치는 {InitialWildThreshold}에서 시작하며 실제 늑대화마다 1 증가합니다.
+    임계치는 {InitialWildThreshold}에서 시작하며 실제 늑대화마다 {WildThresholdStep} 증가합니다.
 
     {WildLimit}
 
@@ -518,8 +518,8 @@ KgAbilityH09:
   Description: "매 턴 처음 마지막 늑대를 출격시키면 그레이즈를 1 얻는다."
 KgAbilityH10:
   Name: "편애"
-  Brief: "턴 종료 시 가장 강한 늑대의 위력 +2."
-  Description: "턴 종료 시 가장 강한 늑대의 위력 +2."
+  Brief: "턴 종료 시 가장 강한 늑대의 위력 +{MightBonus}."
+  Description: "턴 종료 시 가장 강한 늑대의 위력 +{MightBonus}."
 KgAbilityH11:
   Name: "포위망"
   Brief: "다른 늑대가 1마리 있을 때마다 물기 피해 +2."
@@ -533,7 +533,7 @@ KgAbilityH13:
   Brief: "복귀하는 늑대의 위력 +2."
   Description: "복귀하는 늑대의 위력 +2."
 KgAbilityH21:
-  Name: "내 지휘에 따라"
+  Name: "컨트롤의 달인"
   Brief: "손에서 낸 카드로 늑대 1마리를 출격시키거나 물릴 때 직접 고른다."
   Description: "손에서 낸 카드로 늑대 1마리를 출격시키거나 물릴 때 직접 고른다."
 KgAbilityH22:
@@ -592,3 +592,19 @@ KgDispatchRule:
   Name: "출격"
   Brief: "이 카드가 적을 공격할 때마다 해당 적에게 공격 태세인 늑대 1마리를 출격시킨다."
   Description: "이 카드가 적을 공격할 때마다 해당 적에게 공격 태세인 늑대 1마리를 출격시킨다."
+KgAbilityH37:
+  Name: "달의 어두운 면"
+  Brief: "매 턴 처음 직접 월상을 전환한 후, 반대쪽 월상의 기본 효과도 발동한다."
+  Description: "매 턴 처음 직접 월상을 전환한 후, 반대쪽 월상의 기본 효과도 발동한다."
+KgAbilityH38:
+  Name: "공수 전환"
+  Brief: "|방어 반격| 후마다 이번 전투 동안 모든 늑대의 위력이 2 증가한다."
+  Description: "|방어 반격| 후마다 이번 전투 동안 모든 늑대의 위력이 2 증가한다."
+KgAbilityH39:
+  Name: "무리의 역습"
+  Brief: "|방어 반격| 후 공격 태세인 늑대가 각각 공격자를 1회 추격한다."
+  Description: "|방어 반격| 후 공격 태세인 늑대가 각각 공격자를 1회 추격한다."
+KgAbilityH40:
+  Name: "때를 노리다"
+  Brief: "턴 종료 시 공격 태세인 늑대 1마리당 다음 턴 처음 출격하는 늑대가 1번 더 문다."
+  Description: "턴 종료 시 공격 태세인 늑대 1마리당 다음 턴 처음 출격하는 늑대가 1번 더 문다."

@@ -4,7 +4,7 @@ KgWild:
 
     達到閾值時清空野性並狼化。
 
-    閾值初始為{InitialWildThreshold}，每次實際狼化後增加1。
+    閾值初始為{InitialWildThreshold}，每次實際狼化後增加{WildThresholdStep}。
 
     {WildLimit}
 
@@ -15,7 +15,7 @@ KgWild:
 
     達到閾值時清空野性並狼化。
 
-    閾值初始為{InitialWildThreshold}，每次實際狼化後增加1。
+    閾值初始為{InitialWildThreshold}，每次實際狼化後增加{WildThresholdStep}。
 
     {WildLimit}
 
@@ -534,8 +534,8 @@ KgAbilityH09:
   Description: "每回合首次派遣最後1只狼影時，獲得1層閃避。"
 KgAbilityH10:
   Name: "偏愛"
-  Brief: "回合結束時，威最高的狼影獲得2點威。"
-  Description: "回合結束時，威最高的狼影獲得2點威。"
+  Brief: "回合結束時，威最高的狼影獲得{MightBonus}點威。"
+  Description: "回合結束時，威最高的狼影獲得{MightBonus}點威。"
 KgAbilityH11:
   Name: "羣狼環伺"
   Brief: "派遣時，每有1只其他在場狼影，本次撲咬傷害+2。"
@@ -549,7 +549,7 @@ KgAbilityH13:
   Brief: "狼影歸隊時，獲得2點威。"
   Description: "狼影歸隊時，獲得2點威。"
 KgAbilityH21:
-  Name: "聽我指揮"
+  Name: "微操大師"
   Brief: "用手牌派遣或撤回1只狼影時，可自行選擇。"
   Description: "用手牌派遣或撤回1只狼影時，可自行選擇。"
 KgAbilityH22:
@@ -608,3 +608,19 @@ KgDispatchRule:
   Name: "派遣"
   Brief: "此牌每攻擊一名敵人，向其派遣1隻攻擊姿態的狼影。"
   Description: "此牌每攻擊一名敵人，向其派遣1隻攻擊姿態的狼影。"
+KgAbilityH37:
+  Name: "月之暗面"
+  Brief: "每回合首次主動轉月後，再觸發對面月相的基礎效果。"
+  Description: "每回合首次主動轉月後，再觸發對面月相的基礎效果。"
+KgAbilityH38:
+  Name: "攻守易形"
+  Brief: "每次|防反|後，本場戰鬥所有狼影的威+2。"
+  Description: "每次|防反|後，本場戰鬥所有狼影的威+2。"
+KgAbilityH39:
+  Name: "羣起反撲"
+  Brief: "|防反|後，所有攻擊姿態的狼影各追擊攻擊者1次。"
+  Description: "|防反|後，所有攻擊姿態的狼影各追擊攻擊者1次。"
+KgAbilityH40:
+  Name: "伺機而動"
+  Brief: "回合結束時，每有1只攻擊姿態的狼影，下回合首次派遣的狼影就額外撲咬1次。"
+  Description: "回合結束時，每有1只攻擊姿態的狼影，下回合首次派遣的狼影就額外撲咬1次。"

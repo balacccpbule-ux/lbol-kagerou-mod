@@ -12,7 +12,7 @@ namespace KagerouPrototype
     public sealed class Plugin : BaseUnityPlugin
     {
         public const string Guid = "afires.lbol.kagerou.prototype";
-        public const string Version = "1.0.1";
+        public const string Version = "1.0.2";
         public const string CharacterId = nameof(KgImaizumiKagerou);
         public static readonly IResourceSource Files = new DirectorySource(System.IO.Path.GetDirectoryName(typeof(Plugin).Assembly.Location));
         public static readonly IResourceSource TextFiles = new DirectorySource(System.IO.Path.Combine(System.IO.Path.GetDirectoryName(typeof(Plugin).Assembly.Location), "Localization"));

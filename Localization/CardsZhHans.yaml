@@ -1382,7 +1382,7 @@ KgH20:
   Description: "造成{Damage}点伤害。\n对目标派遣所有攻击姿态的狼影。"
   UpgradedDescription: "造成{Damage}点伤害。\n对目标派遣所有攻击姿态的狼影。"
 KgH21:
-  Name: "听我指挥"
+  Name: "微操大师"
   Description: "用手牌派遣或撤回1只狼影时，可自行选择。"
   UpgradedDescription: "用手牌派遣或撤回1只狼影时，可自行选择。"
 KgH22:
@@ -1445,3 +1445,19 @@ KgH36:
   Name: "以爪为令"
   Description: "永久赋予牌组中的1张攻击牌|派遣|。"
   UpgradedDescription: "永久赋予牌组中的1张攻击牌|派遣|。\n获得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">。"
+KgH37:
+  Name: "月之暗面"
+  Description: "每回合首次主动转月后，再触发对面月相的基础效果。"
+  UpgradedDescription: "每回合首次主动转月后，再触发对面月相的基础效果。"
+KgH38:
+  Name: "攻守易形"
+  Description: "预备狼影进入|防反|姿态。\n每次|防反|后，本场战斗所有狼影的威+2。"
+  UpgradedDescription: "预备狼影进入|防反|姿态。\n每次|防反|后，本场战斗所有狼影的威+2。"
+KgH39:
+  Name: "群起反扑"
+  Description: "|防反|后，所有攻击姿态的狼影各追击攻击者1次。"
+  UpgradedDescription: "|防反|后，所有攻击姿态的狼影各追击攻击者1次。"
+KgH40:
+  Name: "伺机而动"
+  Description: "回合结束时，每有1只攻击姿态的狼影，下回合首次派遣的狼影就额外扑咬1次。"
+  UpgradedDescription: "回合结束时，每有1只攻击姿态的狼影，下回合首次派遣的狼影就额外扑咬1次。"

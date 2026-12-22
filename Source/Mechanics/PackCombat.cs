@@ -59,12 +59,7 @@ namespace KagerouPrototype {
             pack.Disarm(hit.Wolf);
             Record("wolf_guard",hit.Wolf.ToString(),hit.Might);
             try{
-                if(IsAlive&&!battle.BattleShouldEnd&&e.Source.IsAlive){
-                    pack.Strike(hit.Wolf,e.Source,MoonPack.StrikeKind.Counter);
-                    yield return new DamageAction(this,e.Source,WolfHit(e.Source,pack.CounterDamage(hit.Might)));
-                }else if(IsAlive&&!battle.BattleShouldEnd){
-                    pack.Brace(hit.Wolf);
-                }
+                foreach(var action in pack.CounterVolley(this,e.Source,hit.Wolf,hit.Might))yield return action;
             }finally{
                 pack.Depart(hit.Wolf);
                 if(Pack==pack){

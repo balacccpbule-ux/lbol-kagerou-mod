@@ -1392,7 +1392,7 @@ KgH20:
   Description: "{Damage}ダメージ。\n対象に攻撃態勢の狼影を全て送る。"
   UpgradedDescription: "{Damage}ダメージ。\n対象に攻撃態勢の狼影を全て送る。"
 KgH21:
-  Name: "私に任せて"
+  Name: "精密操作の達人"
   Description: "手札からカードを使って狼影を1体派遣または撤退させる時、その1体を選べる。"
   UpgradedDescription: "手札からカードを使って狼影を1体派遣または撤退させる時、その1体を選べる。"
 KgH22:
@@ -1455,3 +1455,19 @@ KgH36:
   Name: "爪を合図に"
   Description: "デッキの攻撃カード1枚に永続的に|派遣|を与える。"
   UpgradedDescription: "デッキの攻撃カード1枚に永続的に|派遣|を与える。\n<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">を得る。"
+KgH37:
+  Name: "月の暗面"
+  Description: "毎ターン初めて能動的に転月した後、反対側の月相の基本効果も発動する。"
+  UpgradedDescription: "毎ターン初めて能動的に転月した後、反対側の月相の基本効果も発動する。"
+KgH38:
+  Name: "攻守転換"
+  Description: "次の狼影が|防御反撃|態勢に入る。\n|防御反撃|のたびに、この戦闘中すべての狼影の威+2。"
+  UpgradedDescription: "次の狼影が|防御反撃|態勢に入る。\n|防御反撃|のたびに、この戦闘中すべての狼影の威+2。"
+KgH39:
+  Name: "群れの逆襲"
+  Description: "|防御反撃|後、攻撃態勢の狼影がそれぞれ攻撃者に1回追撃する。"
+  UpgradedDescription: "|防御反撃|後、攻撃態勢の狼影がそれぞれ攻撃者に1回追撃する。"
+KgH40:
+  Name: "機をうかがう"
+  Description: "ターン終了時、攻撃態勢の狼影1体につき、次のターン最初に派遣する狼影の噛みつき回数が1回増える。"
+  UpgradedDescription: "ターン終了時、攻撃態勢の狼影1体につき、次のターン最初に派遣する狼影の噛みつき回数が1回増える。"

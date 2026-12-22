@@ -20,6 +20,33 @@ namespace KagerouPrototype {
     internal int Interceptor=>Guarding(Echo)?Echo:Guard;
     internal bool CanExpand=>!Knows(1)&&Capacity<Limit;
     bool sent;
+    internal const int OtherSide=37,CounterTraining=38,Retaliation=39,Ambush=40;
+    int reserveBites;
+    internal int AmbushBites{get;private set;}
+    // The defending wolf is already disarmed. Pursuit never consumes an order,
+    // the normal follow-up, or a wolf. Both player and champion use this sequence.
+    internal IEnumerable<BattleAction> CounterVolley(Unit owner,Unit attacker,int slot,int might){
+        var battle=owner.Battle;
+        bool Live()=>owner.IsAlive&&!battle.BattleShouldEnd;
+        if(!Live())yield break;
+        if(attacker.IsAlive){
+            Strike(slot,attacker,StrikeKind.Counter);
+            yield return new DamageAction(owner,attacker,KgImaizumiKagerou.WolfHit(attacker,CounterDamage(might)));
+        }else Brace(slot);
+        if(!Live())yield break;
+        if(Knows(CounterTraining))Train(2);
+        if(!Knows(Retaliation)||!attacker.IsAlive)yield break;
+        // Freeze the red lineup before any nested damage effects or recalls.
+        int participants=0;
+        for(int i=0;i<Count;i++)if(CanSend(i))participants|=1<<i;
+        for(int i=0;i<Count;i++){
+            if(!Live()||!attacker.IsAlive)yield break;
+            if((participants&(1<<i))==0||!CanSend(i))continue;
+            Strike(i,attacker,StrikeKind.Assist);
+            yield return new DamageAction(owner,attacker,KgImaizumiKagerou.WolfHit(attacker,Effective(i)));
+        }
+    }
+
     internal bool Expand(){
         if(!CanExpand)return false;
         Capacity++;return true;
@@ -94,7 +121,7 @@ namespace KagerouPrototype {
     internal MoonPack(Func<int,int> random,Func<int> firepower=null){roll=random;this.firepower=firepower;Pick();}
     internal MoonPack PlannerCopy(Func<int> bonus){
         var p=new MoonPack(n=>0,bonus){Count=Count,Capacity=Capacity,volunteer=volunteer,moonBonus=moonBonus,
-            loyal=loyal,dodged=dodged,escaped=escaped,burst=burst,assisted=assisted,sent=sent,EchoSource=EchoSource};
+            loyal=loyal,dodged=dodged,escaped=escaped,burst=burst,assisted=assisted,sent=sent,reserveBites=reserveBites,AmbushBites=AmbushBites,EchoSource=EchoSource};
         p.talents.UnionWith(talents);p.triggered.UnionWith(triggered);
         Array.Copy(here,p.here,ActorLimit);Array.Copy(powers,p.powers,ActorLimit);
         Array.Copy(guarding,p.guarding,ActorLimit);Array.Copy(countering,p.countering,ActorLimit);
@@ -111,6 +138,7 @@ namespace KagerouPrototype {
         }
         foreach(int id in new[]{1,11,12,23,28})if((flags&(1<<id))!=0)p.talents.Add(id);
         p.burst=(flags&1)!=0;
+        p.AmbushBites=(flags>>3)&7;
         return p;
     }
     int? remoteBonus;
@@ -143,6 +171,7 @@ namespace KagerouPrototype {
     internal void BoostAll(int n){for(int i=0;i<Count;i++)Boost(i,n);}
     internal void Learn(int id){
         if(!talents.Add(id))return;
+        if(id==CounterTraining)PrepareGuard();
         if(id==1){
             int high=Best(true);
             if(high<0)high=0;
@@ -157,12 +186,15 @@ namespace KagerouPrototype {
     }
     internal void Begin(bool recall){
         ExpireEcho();sent=false;
+        AmbushBites=reserveBites;reserveBites=0;
         triggered.Clear();loyal=dodged=escaped=burst=false;
         assisted=false;
         if(recall){Recall();if(Knows(4))Recall();}
     }
-    internal void End(){
-        if(Knows(10))Boost(Best(true),2);
+    internal void End(int favorites=0){
+        reserveBites=Knows(Ambush)?Available:0;
+        AmbushBites=0;
+        if(favorites>0)Boost(Best(true),2*favorites);
         if(Knows(6))BoostLow(3);
         int keep=Knows(1)?1:Knows(22)?4:3;
         if(Capacity>keep){
@@ -207,7 +239,7 @@ namespace KagerouPrototype {
         int damage=might+(Knows(11)?2*(n-1):0);
         bool pair=Knows(12)&&n>=2&&powers[Best(true)]==powers[Best(false)];
         lethal=Knows(23)&&!burst&&might>=10;
-        hits=1+(pair?1:0)+(lethal?1:0);
+        hits=1+(pair?1:0)+(lethal?1:0)+AmbushBites;
         return damage;
     }
     internal int Send(int i,out int hits,out bool graze){
@@ -215,7 +247,7 @@ namespace KagerouPrototype {
         int damage=Preview(i,out hits,out bool lethal);
         if(lethal)burst=true;
         if(!sent&&Knows(33))ShowEcho(i,powers[i]);
-        sent=true;
+        sent=true;AmbushBites=0;
         Depart(i);
         if(Knows(5))BoostAll(1);
         graze=Knows(9)&&!escaped&&Ready==0;
@@ -258,12 +290,14 @@ namespace KagerouPrototype {
     internal void UpdatePack(){
         if(Pack!=null)GetStatusEffect<KgHuntingPack>()?.NotifyChanged();
     }
-    internal void Etch(int kind){
-        if(Pack==null||Rules?.HasMoon!=true)return;
-        if(!LunarProgress.Etch(Rules.Phase,kind))return;
+    internal PerformAction Etch(int kind)=>EtchAt(Rules?.Phase??-1,kind);
+    internal PerformAction EtchAt(int phase,int kind){
+        if(Pack==null||Rules?.HasMoon!=true||!LunarProgress.Etch(phase,kind))return null;
         GetStatusEffect(PhaseStatusTypes[Rules.Phase])?.NotifyChanged();
         foreach(var card in Battle.HandZone.OfType<KgEtchCard>())card.NotifyChanged();
-        Record("moon_etch",Rules.Phase.ToString(),kind);
+        Record("moon_etch",phase.ToString(),kind);
+        // Reuse TrueMoon’s native one-shot and its sound. Never wait for the particle lifetime.
+        return PerformAction.Effect(this,"MoonB",sfxId:"MoonB");
     }
     internal IEnumerable<BattleAction> Dispatch(Unit target,int chosen=-1,int biteBonus=0,bool sweep=false,int extraBites=0){
         if(Pack==null||target==null||!target.IsAlive||Battle.BattleShouldEnd)yield break;
@@ -293,6 +327,13 @@ namespace KagerouPrototype {
         }
     }
     IEnumerable<BattleAction> PackMoon(int phase,int wolfLevel,Action earned){
+        // Reserve once before any nested draws. Only the real destination applies marks.
+        bool mirror=Pack.Claim(MoonPack.OtherSide);
+        foreach(var act in ResolvePackPhase(phase,wolfLevel,earned,false))yield return act;
+        if(mirror&&IsAlive&&!Battle.BattleShouldEnd&&Pack!=null)
+            foreach(var act in ResolvePackPhase((phase+4)%8,wolfLevel,null,true))yield return act;
+    }
+    IEnumerable<BattleAction> ResolvePackPhase(int phase,int wolfLevel,Action earned,bool reflected){
         var moon=new HuntMoon(phase);
         foreach(var a in CallWolves(moon.Calls))yield return a;
         if(!IsAlive||Battle.BattleShouldEnd)yield break;
@@ -311,6 +352,7 @@ namespace KagerouPrototype {
             foreach(var a in WolfActions("full_moon",wolfLevel))yield return a;
         }
         if(!IsAlive||Battle.BattleShouldEnd)yield break;
+        if(reflected){UpdatePack();yield break;}
         // Snapshot before resolving either effect. A draw can run another card.
         int older=LunarProgress.OlderMarks[phase],recent=LunarProgress.Marks[phase];
         int stacks=GetStatusEffect<KgAbilityH31>()?.Level??0;

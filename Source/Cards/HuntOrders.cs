@@ -43,7 +43,7 @@ namespace KagerouPrototype {
        if(id==26)return pack.Available>0||pack.Guard>=0;
 
        if(id==22&&pack.Knows(1))return false;
-       return id==31||!pack.Knows(id);
+       return id==10||id==31||!pack.Knows(id);
       }
     }
     string OrderReason=>Command>=14&&Command<=16?

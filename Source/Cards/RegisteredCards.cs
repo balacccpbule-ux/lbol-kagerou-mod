@@ -2,7 +2,7 @@
 //   本文件由 Tools/generate_registration.py 依据 设计/approved-cards.json 生成，请勿手工修改。
 //   重新生成：python Tools/generate_card_catalog.py
 //   数据来源日期：2026-12-20
-//   条目数：143（143 个 Def + 143 个 Logic）
+//   条目数：147（147 个 Def + 147 个 Logic）
 //   基类 KgReworkTemplate / KgReworkCard / KgFriendCard 由主代理实现，本文件不定义它们。
 // </auto-generated>
 using LBoLEntitySideloader.Attributes;
@@ -434,6 +434,18 @@ namespace KagerouPrototype
 
     public sealed class KgH35Def : KgReworkTemplate { protected override string Slot => "H35"; }
     [EntityLogic(typeof(KgH35Def))] public sealed class KgH35 : KgReworkCard { }
+
+    public sealed class KgH37Def : KgReworkTemplate { protected override string Slot => "H37"; }
+    [EntityLogic(typeof(KgH37Def))] public sealed class KgH37 : KgReworkCard { }
+
+    public sealed class KgH38Def : KgReworkTemplate { protected override string Slot => "H38"; }
+    [EntityLogic(typeof(KgH38Def))] public sealed class KgH38 : KgReworkCard { }
+
+    public sealed class KgH39Def : KgReworkTemplate { protected override string Slot => "H39"; }
+    [EntityLogic(typeof(KgH39Def))] public sealed class KgH39 : KgReworkCard { }
+
+    public sealed class KgH40Def : KgReworkTemplate { protected override string Slot => "H40"; }
+    [EntityLogic(typeof(KgH40Def))] public sealed class KgH40 : KgReworkCard { }
 
     public sealed class KgH36Def : KgReworkTemplate { protected override string Slot => "H36"; }
     [EntityLogic(typeof(KgH36Def))] public sealed class KgH36 : KgDispatchImprintCard { }

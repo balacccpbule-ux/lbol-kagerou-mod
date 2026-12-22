@@ -37,6 +37,6 @@ namespace KagerouPrototype {
  }
  public abstract partial class KgVisibleState {
   int OwnMoonPhase=>Id!=null&&Id.Length==8&&Id.StartsWith("KgPhase")&&Id[7]>='0'&&Id[7]<='7'?Id[7]-'0':-1;
-  public string CurrentPhaseLevels=>Owner!=null&&OwnMoonPhase>=0?LBoL.Core.StringDecorator.Decorate(MoonGuide060.LevelTable(OwnMoonPhase,HasLevel?Level:1,(Owner as KgImaizumiKagerou)?.Rules?.AllowsLunarExtraTurn??!KgBalanceContext.IsMultiplayer,(Owner as KgImaizumiKagerou)?.MoonMode==true)):"";
+  public string CurrentPhaseLevels=>!Borrowed&&Owner!=null&&OwnMoonPhase>=0?LBoL.Core.StringDecorator.Decorate(MoonGuide060.LevelTable(OwnMoonPhase,HasLevel?Level:1,(Owner as KgImaizumiKagerou)?.Rules?.AllowsLunarExtraTurn??!KgBalanceContext.IsMultiplayer,(Owner as KgImaizumiKagerou)?.MoonMode==true)):"";
  }
 }

@@ -8,7 +8,7 @@ namespace KagerouPrototype.Enemies {
  internal sealed class ChampionHunt {
   internal MoonPack Pack;
   internal RunProgress Marks;
-  internal int Phase,Fire,DoubleMark;
+  internal int Phase,Fire,DoubleMark,Favorites;
   internal bool EnteredFull;
   internal sealed class Result {
    internal int Draw, Graze, Mana, Weaken;
@@ -40,7 +40,7 @@ namespace KagerouPrototype.Enemies {
    if(k==26)return Pack.Available>0||Pack.Guard>=0;
    if(k>=14&&k<=16)return !Marks.HasMark(Phase,k-13);
    if(k==22&&Pack.Knows(1))return false;
-   if(k==0||k==17||k==20||k==31)return true;
+   if(k==0||k==17||k==20||k==10||k==31)return true;
    return !Pack.Knows(k);
   }
   // Reuse native commands, never the old blanket "ability = firepower + barrier".
@@ -82,11 +82,17 @@ namespace KagerouPrototype.Enemies {
    }
    void Enter(int phase){
     Phase=phase;
+    bool mirror=Pack.Claim(MoonPack.OtherSide);
+    ResolvePhase(phase,false);
+    if(mirror)ResolvePhase((phase+4)%8,true);
+   }
+   void ResolvePhase(int phase,bool reflected){
     var moon=new HuntMoon(phase);
     for(int n=0;n<moon.Calls;n++)Call();
     if(moon.Might>0)Pack.Train(moon.Might);
     Fire+=moon.Fire;r.Graze+=moon.Graze;
     if(moon.Full){EnteredFull=true;r.Mana++;}
+    if(reflected)return;
     if(Marks.OlderMarks[phase]>0&&DoubleMark>0&&Pack.Claim(31)){r.Graze+=DoubleMark;r.Draw+=DoubleMark;}
     foreach(int mark in new[]{Marks.OlderMarks[phase],Marks.Marks[phase]}){
      if(mark==1)Pack.BoostLow(2);
@@ -105,7 +111,7 @@ namespace KagerouPrototype.Enemies {
    }else if(k==27){
     Pack.PrepareGuard();Pack.PrepareGuard();
    }else if(k>0&&k!=17&&k!=20){
-    Pack.Learn(k);if(k==31)DoubleMark++;
+    Pack.Learn(k);if(k==10)Favorites++;if(k==31)DoubleMark++;
    }
    if(c.CardId=="KgI04")Call();
    if(c.CardId=="KgR08"){

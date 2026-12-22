@@ -263,9 +263,8 @@ namespace KagerouPrototype.Enemies
                 pack.Disarm(guard.Wolf);
                 try
                 {
-                    if (IsAlive && !battle.BattleShouldEnd && e.Source.IsAlive)
-                        yield return new DamageAction(this, e.Source,
-                            global::KagerouPrototype.KgImaizumiKagerou.WolfHit(e.Source, pack.CounterDamage(guard.Might)));
+                    foreach (var action in pack.CounterVolley(this, e.Source, guard.Wolf, guard.Might))
+                        yield return action;
                 }
                 finally
                 {
@@ -590,7 +589,7 @@ namespace KagerouPrototype.Enemies
                     }
                 }
 
-                Engine.Hunt?.Pack.End();
+                Engine.Hunt?.Pack.End(Engine.Hunt.Favorites);
                 // === Post-Attack Epilogue (ALL AttackActions have already resolved) ===
                 if (IsAlive && !Battle.BattleShouldEnd && !Battle.Player.IsDead)
                 {

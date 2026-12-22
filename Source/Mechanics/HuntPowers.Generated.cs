@@ -38,6 +38,10 @@ namespace KagerouPrototype {
     "H33"=>"H33",
     "H34"=>"H34",
     "H35"=>"H35",
+    "H37"=>"H37",
+    "H38"=>"H38",
+    "H39"=>"H39",
+    "H40"=>"H40",
     "H36"=>"H36",
     _=>slot
    };
@@ -79,8 +83,8 @@ namespace KagerouPrototype {
  [EntityLogic(typeof(KgAbilityH08Def))] public sealed class KgAbilityH08:KgVisibleState {}
  public sealed class KgAbilityH09Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("H09","pack-icon");}
  [EntityLogic(typeof(KgAbilityH09Def))] public sealed class KgAbilityH09:KgVisibleState {}
- public sealed class KgAbilityH10Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("H10","pack-icon");}
- [EntityLogic(typeof(KgAbilityH10Def))] public sealed class KgAbilityH10:KgVisibleState {}
+ public sealed class KgAbilityH10Def:KgStatusTemplate {protected override string StatusArt=>"icon-H10-favorite";}
+ [EntityLogic(typeof(KgAbilityH10Def))] public sealed class KgAbilityH10:KgVisibleState {public int MightBonus=>2*Level;}
  public sealed class KgAbilityH11Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("H11","pack-icon");}
  [EntityLogic(typeof(KgAbilityH11Def))] public sealed class KgAbilityH11:KgVisibleState {}
  public sealed class KgAbilityH12Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("H12","pack-icon");}
@@ -109,6 +113,14 @@ namespace KagerouPrototype {
  [EntityLogic(typeof(KgAbilityH32Def))] public sealed class KgAbilityH32:KgVisibleState {}
  public sealed class KgAbilityH33Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("H33","pack-icon");}
  [EntityLogic(typeof(KgAbilityH33Def))] public sealed class KgAbilityH33:KgVisibleState {}
+ public sealed class KgAbilityH37Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("H37","pack-icon");}
+ [EntityLogic(typeof(KgAbilityH37Def))] public sealed class KgAbilityH37:KgVisibleState {}
+ public sealed class KgAbilityH38Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("H38","pack-icon");}
+ [EntityLogic(typeof(KgAbilityH38Def))] public sealed class KgAbilityH38:KgVisibleState {}
+ public sealed class KgAbilityH39Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("H39","pack-icon");}
+ [EntityLogic(typeof(KgAbilityH39Def))] public sealed class KgAbilityH39:KgVisibleState {}
+ public sealed class KgAbilityH40Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("H40","pack-icon");}
+ [EntityLogic(typeof(KgAbilityH40Def))] public sealed class KgAbilityH40:KgVisibleState {}
  public sealed class KgAbilityR09Def:HuntPowerDef {protected override string StatusArt=>FullCardArt.For("R09","pack-icon");}
  [EntityLogic(typeof(KgAbilityR09Def))] public sealed class KgAbilityR09:KgVisibleState {}
 }

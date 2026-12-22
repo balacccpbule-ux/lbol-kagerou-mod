@@ -17,7 +17,7 @@ namespace KagerouMpCompat {
    w.Write((byte)(p?.Count??0));
    if(p!=null){
     w.Write((byte)p.Capacity);w.Write((sbyte)p.Next);w.Write(p.FireBonus);
-    int flags=p.BurstSpent?1:0;
+    int flags=(p.BurstSpent?1:0)|(p.AmbushBites<<3);
     foreach(int id in new[]{1,11,12,23,28})if(p.Knows(id))flags|=1<<id;
     w.Write(flags);
     bool echo=p.Present(MoonPack.Echo);
@@ -41,7 +41,7 @@ namespace KagerouMpCompat {
    if(count>0){
     int cap=r.ReadByte(),next=r.ReadSByte(),fire=r.ReadInt32(),flags=r.ReadInt32();
     if(count>cap||!(cap==1||cap==3||cap==4||cap==5)||next< -1||next>=count||fire<0||fire>100000)return false;
-    if((flags&~(1|2|(1<<11)|(1<<12)|(1<<23)|(1<<28)))!=0||((flags&2)!=0)!=(cap==1))return false;
+    if(((flags>>3)&7)>MoonPack.Limit||(flags&~(1|2|(7<<3)|(1<<11)|(1<<12)|(1<<23)|(1<<28)))!=0||((flags&2)!=0)!=(cap==1))return false;
     int echo=r.ReadByte(),source=-1,might=0;
     if(echo!=0){
      if(echo!=2&&echo!=3)return false;

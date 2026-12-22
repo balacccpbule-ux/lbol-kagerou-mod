@@ -60,7 +60,8 @@ public abstract partial class KgVisibleState : StatusEffect {
  }}
  public string RestDetail=>Owner is KgImaizumiKagerou p&&p.RestAttacks!=null?Format($"本轮已使用攻击牌：{(p.RestAttacks.Attacked?Text("是","yes"):Text("否","no"))}\n本轮剩余追加{p.RestAttacks.Remaining}次；已准备下轮{p.RestAttacks.Prepared}次",$"Attacked this round: {(p.RestAttacks.Attacked?Text("是","yes"):Text("否","no"))}\nExtra plays left: {p.RestAttacks.Remaining}; prepared for next turn: {p.RestAttacks.Prepared}"):"";
  public int RetainedCount=>Owner is KgImaizumiKagerou p&&p.Retentions!=null?p.Retentions.Count:0;
- public string NaturalMoonForecast=>PreviewForecast??MoonForecastText(false);
+ public string NaturalMoonForecast=>Borrowed&&KgMoonMantle.For(Owner) is BattleRules guest?
+   PackMoonText.PathOnly+" · "+PhaseNames[(guest.Phase+1)%8]:PreviewForecast??MoonForecastText(false);
  public string ManualMoonForecast=>PreviewForecast??MoonForecastText(true);
  public string MoonflipForecast {get {
   var p=Owner as KgImaizumiKagerou??CurrentBattlePlayer;
@@ -161,9 +162,12 @@ public abstract partial class KgVisibleState : StatusEffect {
    default:return Format($"获得{stat}层闪避",$"gain {stat} Graze");
   }
  }
- public string PhaseRewardText {get {int phase=Id.StartsWith("KgPhase")?int.Parse(Id.Substring(7)):0;var p=Owner as KgImaizumiKagerou??CurrentBattlePlayer;if(p?.MoonMode==true)return PackMoonText.Info(phase,p.Rules);int level=PreviewMoonLevel??(p?.Rules?.Grade(phase)+1)??1;return PhaseReward(phase,level-1,p?.WolfBarrierOverride>0,p?.MoonMode==true)+(p?.MoonMode==true?"":HighRewardText(level,p?.Rules?.AllowsLunarExtraTurn??!KgBalanceContext.IsMultiplayer));}}
- public string TargetPhaseBrief {get {int phase=Id.StartsWith("KgPhase")?int.Parse(Id.Substring(7)):0;var p=Owner as KgImaizumiKagerou??CurrentBattlePlayer;if(p?.MoonMode==true)return PackMoonText.Info(phase,p.Rules);int level=PreviewMoonLevel??(p?.Rules?.Grade(phase)+1)??1;return LBoL.Core.StringDecorator.Decorate(Format($"|{PhaseNames[phase]}|（{level}级）\n{PhaseRewardText}",$"|{PhaseNames[phase]}| (level {level})\n{PhaseRewardText}"))+(PreviewForecast==null?"":"\n"+PreviewMoonDetail+"\n"+PreviewForecast);}}
- public string Detail=>WolfTooltipOwner?.Rules is BattleRules r?Wolf055Text.WildCounter(r.Wild,r.WildThreshold):"";
+ public string PhaseRewardText {get {if(Borrowed&&OwnMoonPhase>=0)return new GuestPhase(OwnMoonPhase).Text();int phase=Id.StartsWith("KgPhase")?int.Parse(Id.Substring(7)):0;var p=Owner as KgImaizumiKagerou??CurrentBattlePlayer;if(p?.MoonMode==true)return PackMoonText.Info(phase,p.Rules);int level=PreviewMoonLevel??(p?.Rules?.Grade(phase)+1)??1;return PhaseReward(phase,level-1,p?.WolfBarrierOverride>0,p?.MoonMode==true)+(p?.MoonMode==true?"":HighRewardText(level,p?.Rules?.AllowsLunarExtraTurn??!KgBalanceContext.IsMultiplayer));}}
+ public string TargetPhaseBrief {get {if(Borrowed&&OwnMoonPhase>=0)return PhaseRewardText;int phase=Id.StartsWith("KgPhase")?int.Parse(Id.Substring(7)):0;var p=Owner as KgImaizumiKagerou??CurrentBattlePlayer;if(p?.MoonMode==true)return PackMoonText.Info(phase,p.Rules);int level=PreviewMoonLevel??(p?.Rules?.Grade(phase)+1)??1;return LBoL.Core.StringDecorator.Decorate(Format($"|{PhaseNames[phase]}|（{level}级）\n{PhaseRewardText}",$"|{PhaseNames[phase]}| (level {level})\n{PhaseRewardText}"))+(PreviewForecast==null?"":"\n"+PreviewMoonDetail+"\n"+PreviewForecast);}}
+ private BattleRules ActiveRules=>Owner is LBoL.Core.Units.PlayerUnit p&&!(p is KgImaizumiKagerou)
+    ?p.GetExhibit<KgWolfBlood>()?.Forms:WolfTooltipOwner?.Rules;
+ private bool Borrowed=>KgGuestExhibit.IsGuest(Owner as LBoL.Core.Units.PlayerUnit??GameRun?.Player??LBoL.Presentation.GameMaster.Instance?.CurrentGameRun?.Player);
+ public string Detail=>ActiveRules is BattleRules r?Wolf055Text.WildCounter(r.Wild,r.WildThreshold):"";
 
  public string MoonDetail {get {
   if((Owner as KgImaizumiKagerou??CurrentBattlePlayer)?.MoonMode==true)return "";
@@ -184,11 +188,12 @@ public abstract partial class KgVisibleState : StatusEffect {
  }
 
  public string WildLimit=>Wolf055Text.WildCap(WolfTooltipOwner?.Rules?.WildTransformationBlocked==true,PreviewTriangle||WolfTooltipOwner?.Rules?.TriangleFang==true);
- public int InitialWildThreshold=>BattleRules.InitialWild(WolfTooltipOwner?.Rules?.Cooperative??KgBalanceContext.IsMultiplayer);
- public int WildNeeded=>Owner is KgImaizumiKagerou p&&p.Rules!=null?p.Rules.WildThreshold:InitialWildThreshold;
+ public int WildThresholdStep=>Borrowed?2:1;
+ public int InitialWildThreshold=>Borrowed?10:BattleRules.InitialWild(WolfTooltipOwner?.Rules?.Cooperative??KgBalanceContext.IsMultiplayer);
+ public int WildNeeded=>ActiveRules?.WildThreshold??InitialWildThreshold;
  public int SpiritLoss=>Owner is KgImaizumiKagerou p?p.Rules?.FatigueSpirit??0:0;
  public int FlowerTurns=>Owner is KgImaizumiKagerou p?p.FlowerTurns:0;
- public string WolfDetail=>Owner is KgImaizumiKagerou p && p.Rules!=null ? Wolf055Text.Counter(p.Rules.TurnWolfCount,p.Rules.MaxTurnWolfCount,System.Math.Max(0,p.Rules.WolfExpires-p.Rules.Round)) : "";
+ public string WolfDetail=>ActiveRules is BattleRules rule ? Wolf055Text.Counter(rule.TurnWolfCount,rule.MaxTurnWolfCount,System.Math.Max(0,rule.WolfExpires-rule.Round)) : "";
 }
 
 public sealed class KgPreparedRuleDef:KgStatusTemplate {protected override string StatusArt=>"moon-0";}

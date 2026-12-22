@@ -1393,7 +1393,7 @@ KgH20:
   Description: "Deal {Damage} damage.\nSend all wolves in attack stance against the target."
   UpgradedDescription: "Deal {Damage} damage.\nSend all wolves in attack stance against the target."
 KgH21:
-  Name: "My Orders"
+  Name: "Micro Master"
   Description: "When a card played from hand sends or withdraws 1 wolf, choose which one."
   UpgradedDescription: "When a card played from hand sends or withdraws 1 wolf, choose which one."
 KgH22:
@@ -1456,3 +1456,19 @@ KgH36:
   Name: "Claw Command"
   Description: "Permanently give |Dispatch| to an Attack in the deck."
   UpgradedDescription: "Permanently give |Dispatch| to an Attack in the deck.\nGain <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">."
+KgH37:
+  Name: "Dark Side of the Moon"
+  Description: "After your first active Moonshift each turn, also trigger the opposite phase's base effect."
+  UpgradedDescription: "After your first active Moonshift each turn, also trigger the opposite phase's base effect."
+KgH38:
+  Name: "Turn the Tables"
+  Description: "The next wolf enters |Counter| stance.\nAfter each |Counter|, all wolves gain 2 Might for this combat."
+  UpgradedDescription: "The next wolf enters |Counter| stance.\nAfter each |Counter|, all wolves gain 2 Might for this combat."
+KgH39:
+  Name: "Pack Retaliation"
+  Description: "After a |Counter|, each wolf in attack stance follows up once against the attacker."
+  UpgradedDescription: "After a |Counter|, each wolf in attack stance follows up once against the attacker."
+KgH40:
+  Name: "Bide Your Time"
+  Description: "At the end of your turn, the first wolf you send next turn gains 1 extra bite per wolf in attack stance."
+  UpgradedDescription: "At the end of your turn, the first wolf you send next turn gains 1 extra bite per wolf in attack stance."

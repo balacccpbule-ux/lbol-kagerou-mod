@@ -1377,7 +1377,7 @@ KgH20:
   Description: "피해를 {Damage} 준다.\n대상에게 공격 태세인 늑대를 모두 출격시킨다."
   UpgradedDescription: "피해를 {Damage} 준다.\n대상에게 공격 태세인 늑대를 모두 출격시킨다."
 KgH21:
-  Name: "내 지휘에 따라"
+  Name: "컨트롤의 달인"
   Description: "손에서 낸 카드로 늑대 1마리를 출격시키거나 물릴 때 직접 고른다."
   UpgradedDescription: "손에서 낸 카드로 늑대 1마리를 출격시키거나 물릴 때 직접 고른다."
 KgH22:
@@ -1440,3 +1440,19 @@ KgH36:
   Name: "발톱의 명령"
   Description: "덱의 공격 카드 1장에 |출격|을 영구 부여한다."
   UpgradedDescription: "덱의 공격 카드 1장에 |출격|을 영구 부여한다.\n<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">를 얻습니다."
+KgH37:
+  Name: "달의 어두운 면"
+  Description: "매 턴 처음 직접 월상을 전환한 후, 반대쪽 월상의 기본 효과도 발동한다."
+  UpgradedDescription: "매 턴 처음 직접 월상을 전환한 후, 반대쪽 월상의 기본 효과도 발동한다."
+KgH38:
+  Name: "공수 전환"
+  Description: "다음 늑대가 |방어 반격| 태세를 취한다.\n|방어 반격| 후마다 이번 전투 동안 모든 늑대의 위력이 2 증가한다."
+  UpgradedDescription: "다음 늑대가 |방어 반격| 태세를 취한다.\n|방어 반격| 후마다 이번 전투 동안 모든 늑대의 위력이 2 증가한다."
+KgH39:
+  Name: "무리의 역습"
+  Description: "|방어 반격| 후 공격 태세인 늑대가 각각 공격자를 1회 추격한다."
+  UpgradedDescription: "|방어 반격| 후 공격 태세인 늑대가 각각 공격자를 1회 추격한다."
+KgH40:
+  Name: "때를 노리다"
+  Description: "턴 종료 시 공격 태세인 늑대 1마리당 다음 턴 처음 출격하는 늑대가 1번 더 문다."
+  UpgradedDescription: "턴 종료 시 공격 태세인 늑대 1마리당 다음 턴 처음 출격하는 늑대가 1번 더 문다."

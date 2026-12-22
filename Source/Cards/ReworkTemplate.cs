@@ -122,7 +122,7 @@ namespace KagerouPrototype {
 
    if(Slot.StartsWith("H")||Slot=="R08"||Slot=="R09"||Slot=="U34"){
     if(!KgEtchCard.IsMark(Slot))effects.Add("KgHuntingPack");
-    if(Slot=="H26"||Slot=="H27"||Slot=="H28"||Slot=="H29"||Slot=="H30"||Slot=="H33")effects.Add("KgWolfGuardRule");
+    if(Slot=="H26"||Slot=="H27"||Slot=="H28"||Slot=="H29"||Slot=="H30"||Slot=="H33"||Slot=="H38"||Slot=="H39")effects.Add("KgWolfGuardRule");
     if(Slot=="H31"){effects.Add("KgInscription");effects.Add("Graze");}
     if(Slot=="H32")effects.Add("KgSummonRule");
     if(Slot=="H17")effects.Add("TempFirepowerNegative");

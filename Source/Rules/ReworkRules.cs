@@ -103,8 +103,12 @@ namespace KagerouPrototype
   public bool AllowsLunarExtraTurn=>!MoonMode&&!Cooperative;
   public static int InitialWild(bool cooperative)=>cooperative?7:5;
   private int wildRequirement;
+  public int WildStep{get;private set;}=1;
+  internal static BattleRules BorrowedBlood(){
+   return new BattleRules(false,new RunProgress(),0,false,null,false){wildRequirement=10,WildStep=2};
+  }
   public int WildThreshold=>wildRequirement;
-  public void ResetWildThreshold(){wildRequirement=InitialWild(Cooperative);Wild=Math.Min(Wild,wildRequirement-1);}
+  public void ResetWildThreshold(){wildRequirement=WildStep==2?10:InitialWild(Cooperative);Wild=Math.Min(Wild,wildRequirement-1);}
   public int FatigueSpirit=>0; // Kept for compatibility with existing inspection callers.
   public int ManualCount{get;private set;} public int Phase{get;private set;} public int NextWolfLevel{get;private set;}=1;
   public int Round{get;private set;} public bool EnemyPhase{get;private set;} public int WildTriggersThisTurn{get;private set;} public bool WildUsed=>WildTriggersThisTurn>0;
@@ -187,7 +191,7 @@ namespace KagerouPrototype
   public void EndTurn(){EnemyPhase=true;ActiveFatigue=0;}
   public void SetEnemyPhase(bool enemy){EnemyPhase=enemy;}
   public bool GainWild(int n){if(MoonMode||n<=0)return false;int before=Wild,threshold=WildThreshold;bool blocked=WildTransformationBlocked||(WildTriggersThisTurn>=2&&!TriangleFang);long gain=(long)n+Math.Max(0,WildGainBonus);if(TriangleFang)gain*=2;Wild=(int)Math.Min(blocked?threshold-1:threshold,(long)Wild+gain);if(Wild>before)WildGainSerial++;if(Wild<threshold)return false;Wild=0;if(WildTriggersThisTurn<int.MaxValue)WildTriggersThisTurn++;return true;}
-  public WolfReward Transform(int? moonLevel=null,bool rolledBarrier=false){if(WolfCount<int.MaxValue)WolfCount++;int count=NextWolfLevel;if(NextWolfLevel<int.MaxValue)NextWolfLevel++;LastWolfLevel=count;MaxWolfLevel=Math.Max(MaxWolfLevel,count);if(wildRequirement<int.MaxValue)wildRequirement++;int duration=BeastWithin?2:1;WolfExpires=Math.Max(WolfExpires,Round+duration+(EnemyPhase?1:0));var reward=new WolfReward{Level=count,TransformationIndex=WolfCount,RolledBarrier=rolledBarrier};wolfHistory.Add(reward);return reward;}
+  public WolfReward Transform(int? moonLevel=null,bool rolledBarrier=false){if(WolfCount<int.MaxValue)WolfCount++;int count=NextWolfLevel;if(NextWolfLevel<int.MaxValue)NextWolfLevel++;LastWolfLevel=count;MaxWolfLevel=Math.Max(MaxWolfLevel,count);wildRequirement=(int)Math.Min(int.MaxValue,(long)wildRequirement+WildStep);int duration=BeastWithin?2:1;WolfExpires=Math.Max(WolfExpires,Round+duration+(EnemyPhase?1:0));var reward=new WolfReward{Level=count,TransformationIndex=WolfCount,RolledBarrier=rolledBarrier};wolfHistory.Add(reward);return reward;}
   public MoonReward EnterPhase(int phase,bool manual,int upgrade,int passedPhases=-1){
    int destination=((phase%8)+8)%8;
    int departures=passedPhases>=0?passedPhases:HasMoon&&destination!=Phase?1:0;

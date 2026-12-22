@@ -1,17 +1,13 @@
 KgWolfBlood:
-  Name: Wolf Bloodline
-  Description: 'Adds {BaseMana} to the mana base. Some of |Kagerou|''s exclusive cards are added to the card pool.
-
-    Use Wildness to transform.
-
-    Gain Temporary Firepower at the start of your turn, and Graze after defeating an enemy.
-
-    Turn start: 1 Temporary Firepower. Defeat an enemy: 1 Graze.'
-  FlavorText: Gentleness born of wisdom; fangs reserved for incidents.
+  Name: "Wolf Bloodline"
+  Description: "Adds {BaseMana} to the mana base. Some of |Kagerou|'s exclusive cards are added to the card pool.\nUse Wildness to transform.\nGain Temporary Firepower at the start of your turn, and Graze after defeating an enemy.\nTurn start: 1 Temporary Firepower. Defeat an enemy: 1 Graze."
+  FlavorText: "Gentleness born of wisdom; fangs reserved for incidents."
+  GuestDescription: "Adds {BaseMana} to the mana base and some of |Kagerou Imaizumi|’s cards to the card pool.\nAt the start of your turn, gain 1 Temporary Firepower. Gain 1 Graze when an enemy dies.\nTransform at 10 Wildness. Each transformation raises the threshold by 2."
 KgMoonMantle:
   Name: "Mantle of the Hunt"
   Description: "Adds {BaseMana} to the mana base.\nStart with 2 wolves. Recall 1 each turn.\nActive shifts only. New calls wolves, First Quarter raises Might, Full grants 1 rainbow mana and transforms you, Last Quarter grants Graze.\nOther phases combine weaker effects from both sides.\nGain 2 Spirit on the first transformation each battle.\nAfter your first transformation each combat, you may give 1 card in hand |Call| for that combat."
   FlavorText: "The moon waxes and wanes; the bamboo shadows know."
+  GuestDescription: "Adds {BaseMana} to the mana base and some of |Kagerou Imaizumi|’s cards to the card pool.\nAfter playing a Basic Defense card, advance 1 phase and gain its rewards.\nNatural shifts grant no rewards."
 KgWolfFumo:
   Name: Wolf Fumo
   Description: After another effect heals you, heal {Value1} life.

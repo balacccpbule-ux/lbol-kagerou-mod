@@ -58,7 +58,8 @@ namespace KagerouPrototype {
      kind=chosen.Mark;
     }
    }
-   p.Etch(kind);
+   var moon=p.Etch(kind);
+   if(moon!=null)yield return moon;
   }
  }
 }

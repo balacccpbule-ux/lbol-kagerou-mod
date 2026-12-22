@@ -10,7 +10,7 @@ using LBoL.Core.Battle;
 using LBoL.Core.Battle.BattleActions;
 namespace KagerouPrototype {
  public sealed partial class KgImaizumiKagerou {
-  static readonly Type[] PhaseStatusTypes={typeof(KgPhase0),typeof(KgPhase1),typeof(KgPhase2),typeof(KgPhase3),
+  internal static readonly Type[] PhaseStatusTypes={typeof(KgPhase0),typeof(KgPhase1),typeof(KgPhase2),typeof(KgPhase3),
    typeof(KgPhase4),typeof(KgPhase5),typeof(KgPhase6),typeof(KgPhase7)};
   public RunProgress LunarProgress=new RunProgress(); public BattleRules Rules{get;private set;}
   public bool MoonMode=>GameRun.PlayerType==PlayerType.TypeB;
@@ -108,7 +108,7 @@ namespace KagerouPrototype {
    if(HasExhibit<KgWolfBlood>())yield return new ApplyStatusEffectAction<TempFirepower>(this,1);
    foreach(var a in SyncStates())yield return a;
   }
-  private IEnumerable<BattleAction> EndTurn(UnitEventArgs e){Pack?.End();UpdatePack();EndSolitude();Rules.EndTurn();foreach(var a in EndNirvanaTurn())yield return a;if(!IsAlive||Battle.BattleShouldEnd)yield break;foreach(var a in SyncStates())yield return a;}
+  private IEnumerable<BattleAction> EndTurn(UnitEventArgs e){Pack?.End(GetStatusEffect<KgAbilityH10>()?.Level??0);UpdatePack();EndSolitude();Rules.EndTurn();foreach(var a in EndNirvanaTurn())yield return a;if(!IsAlive||Battle.BattleShouldEnd)yield break;foreach(var a in SyncStates())yield return a;}
   private IEnumerable<BattleAction> ClearRightStatuses(UnitEventArgs e){
    if(!IsAlive||Battle.BattleShouldEnd)yield break;
    // TurnStarted follows the native opening draw and in-hand turn-start effects.

@@ -27,7 +27,11 @@ namespace KagerouPrototype {
    seijaPreparationPlayed=true;
    var pool=SeijaPreparationPool();
    var candidates=pool.SampleMany(System.Math.Min(5,pool.Length),GameRun.BattleRng).ToArray();
-   foreach(var card in candidates)card.Upgrade();
+   foreach(var card in candidates){
+    card.Upgrade();
+    // The chosen instance goes straight to hand without CardDrawn. Preview its actual cost.
+    if(card is KgR30)card.SetTurnCost(ManaGroup.Empty);
+   }
    Record("seija_preparation_candidates",string.Join(",",candidates.Select(c=>c.Id+"+")));
    yield return KagerouVnDialogue.Section(this,false);
    if(candidates.Length>0){

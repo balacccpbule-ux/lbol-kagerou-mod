@@ -12,9 +12,9 @@ using LBoL.EntityLib.Exhibits;
 using LBoLEntitySideloader.Attributes;
 namespace KagerouPrototype {
  public sealed class KgWolfBloodDef:KgExhibitTemplate {protected override string Art=>"status-wild";public override ExhibitConfig MakeConfig(){var c=Config();ConfigAccess.Set(c,"BaseManaColor",ManaColor.Green);ConfigAccess.Set(c,"RelativeEffects",new List<string>{"KgWild","KgWolf","KgFurRule"});return c;}}
- [EntityLogic(typeof(KgWolfBloodDef))] public sealed class KgWolfBlood:ShiningExhibit{}
+ [EntityLogic(typeof(KgWolfBloodDef))] public sealed partial class KgWolfBlood:KgGuestExhibit{}
  public sealed class KgMoonMantleDef:KgExhibitTemplate {protected override string Art=>"status-moon-duration";public override ExhibitConfig MakeConfig(){var c=Config();ConfigAccess.Set(c,"BaseManaColor",ManaColor.Black);ConfigAccess.Set(c,"RelativeEffects",new List<string>{"KgHuntingPack","KgMoonShiftRule","KgPhase4","KgWolf","KgSummonRule"});return c;}}
- [EntityLogic(typeof(KgMoonMantleDef))] public sealed class KgMoonMantle:ShiningExhibit{}
+ [EntityLogic(typeof(KgMoonMantleDef))] public sealed partial class KgMoonMantle:KgGuestExhibit{}
  public sealed class KgScarletHowlDef:KgUltTemplate {public override UnityEngine.Sprite LoadSprite()=>ArtAssets.Icon(ReleaseArt.IconFor("KgScarletHowl","status-wolf"));public override UltimateSkillConfig MakeConfig(){var c=DefaultConfig();ConfigAccess.Set(c,"PowerCost",70);ConfigAccess.Set(c,"PowerPerLevel",70);ConfigAccess.Set(c,"MaxPowerLevel",3);ConfigAccess.Set(c,"Damage",6);ConfigAccess.Set(c,"Keywords",Keyword.Accuracy);return c;}}
  [EntityLogic(typeof(KgScarletHowlDef))] public sealed class KgScarletHowl:UltimateSkill {
   public KgScarletHowl(){TargetType=TargetType.SingleEnemy;GunName=GunNameID.SweepStrike;}

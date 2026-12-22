@@ -3,7 +3,7 @@
 [Touhou: Lost Branch of Legend (东方光耀夜)](https://store.steampowered.com/app/1140150/) 可玩角色模组——添加来自《东方辉针城》的竹林狼女 **今泉影狼（Imaizumi Kagerou）**。
 
 - **Steam 创意工坊 / Steam Workshop**: [https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255](https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255)
-- **当前版本 / Current Version**: `1.0.1`
+- **当前版本 / Current Version**: `1.0.2`
 - **适配环境 / Target Game**: LBoL `1.8.1` + Entity Sideloader `1.3.0`（可选兼容 `LBOLMP` 联机）
 - **支持语言 / Languages**: 简体中文 (`zh-Hans`) · 繁體中文 (`zh-Hant`) · English (`en`) · 日本語 (`ja`) · 한국어 (`ko`)
 
@@ -22,6 +22,8 @@ Under **Settings → Gameplay → Kagerou auto-play & exile speed**, choose Norm
   - **B 机 · 月下群猎**　两红两蓝一黑。派遣红色狼影进攻，蓝色狼影留场防反。自然转月只移动月相，主动进入满月可狼化并获得彩色法力。每相可刻入一种月刻，《重月镜》可再增加一槽。
   - **Type A** builds Wildness for burst turns. **Type B** commands shadow wolves and inscribes the eight lunar phases. Send red wolves to attack and keep blue wolves ready to counter.
   - **升级到 1.0.0**　旧 B 机月相等级移除，不转换为月刻。建议先备份存档。联机双方使用相同版本。工坊版与独立试玩版使用相同 GUID，只启用其一。
+  - **1.0.2 月下反扑**　B 机新增四张能力牌与独立卡绘。其他角色获得影狼的初始展品后也能使用野性或月相。
+  - [1.0.2 更新说明](docs/1.0.2.zh-CN.md)
   - **1.0.1 月刻回响**　月刻·牙、月刻·归、月刻·明升级后获得回响。切换月相后，可用复制品将月刻刻入另一个月相。
   - [1.0.1 更新说明](docs/1.0.1.zh-CN.md) · [1.0.0 中文说明](docs/1.0.0.zh-CN.md) · [1.0.0 English release notes](docs/1.0.0.en.md)
 - **草根妖怪同伴与专属事件 / Grassroots Companions & Encounters**
@@ -69,7 +71,7 @@ dotnet build Integration/MP/KagerouMpCompat.csproj -c Release `
   -p:WorkshopDir="C:\Program Files (x86)\Steam\steamapps\workshop\content\1140150"
 ```
 
-仓库内的 Assets 已使用与 1.0.1 实测包相同的精简资源，可以直接构建。卡绘源文件和审图用的图片不随仓库分发。
+仓库内的 Assets 已使用与 1.0.2 实测包相同的精简资源，可以直接构建。卡绘源文件和审图用的图片不随仓库分发。
 
 ### 卡表与五语预检 / Preflight Checks
 

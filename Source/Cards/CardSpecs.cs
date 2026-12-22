@@ -2,7 +2,7 @@
 //   本文件由 Tools/generate_specs.py 依据 设计/approved-cards.json 生成，请勿手工修改。
 //   重新生成：python Tools/generate_card_catalog.py
 //   数据来源日期：2026-12-20
-//   条目数：179
+//   条目数：183
 // </auto-generated>
 using System;
 using System.Collections.Generic;
@@ -75,7 +75,7 @@ namespace KagerouPrototype
             new CardSpec { Id = "R05", Name = "竹海藏踪", Kind = "Defense", Rarity = "Rare", Cost = "HUGx2", UpgradeCost = "HUGx2", Pool = "通用", Text = "获得2层闪避和15点护盾。放逐。", Upgrade = "获得3层闪避和25点护盾。放逐。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "R06", Name = "月下庇护", Kind = "Defense", Rarity = "Rare", Cost = "1RU", UpgradeCost = "1RU", Pool = "红蓝联动", Text = "获得6点格挡和12点护盾。转月1。放逐。", Upgrade = "格挡6→8，护盾12→17。", InitialOnly = false, Archived = true, Basic = false },
             new CardSpec { Id = "R07", Name = "咆哮「满月的远吠」", Kind = "Skill", Rarity = "Uncommon", Cost = "1RU", UpgradeCost = "RU", Pool = "红蓝联动", Text = "进入满月；若已经是满月，再触发一次满月。计为1次主动转月。放逐。", Upgrade = "进入满月；若已经是满月，再触发一次满月。计为1次主动转月。放逐。", InitialOnly = false, Archived = false, Basic = false },
-            new CardSpec { Id = "R08", Name = "刻月", Kind = "Skill", Rarity = "Rare", Cost = "U", UpgradeCost = "0", Pool = "月相", Text = "为当前月相永久刻入牙、归或明。一次性。", Upgrade = "费用改为0", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "R08", Name = "刻月", Kind = "Skill", Rarity = "Rare", Cost = "1B", UpgradeCost = "B", Pool = "月相", Text = "为当前月相永久刻入牙、归或明。一次性。", Upgrade = "费用改为B", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "R09", Name = "月影极意", Kind = "Ability", Rarity = "Rare", Cost = "1U", UpgradeCost = "U", Pool = "月相", Text = "每次主动入相，威最低的狼影获得1点威。\n光影变换。", Upgrade = "费用改为U", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "R10", Name = "竹隙调息", Kind = "Defense", Rarity = "Common", Cost = "G", UpgradeCost = "G", Pool = "月相", Text = "你可以留息至多2点。获得5点格挡。", Upgrade = "你可以留息至多3点。获得8点格挡。", InitialOnly = false, Archived = true, Basic = false },
             new CardSpec { Id = "R11", Name = "随月调息", Kind = "Ability", Rarity = "Uncommon", Cost = "1U", UpgradeCost = "1U", Pool = "红蓝联动", Text = "每个自己的回合，主动进入前2种不同月相时，各获得1点暂得灵力。", Upgrade = "每个自己的回合，主动进入前3种不同月相时，各获得1点暂得灵力。", InitialOnly = false, Archived = false, Basic = false },
@@ -116,7 +116,7 @@ namespace KagerouPrototype
             new CardSpec { Id = "C26", Name = "垫步", Kind = "Skill", Rarity = "Uncommon", Cost = "R", UpgradeCost = "R", Pool = "通用", Text = "获得1层闪避。获得2点红色法力。固有。一次性。回响。", Upgrade = "获得1层闪避。增加填充。一次性。回响。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "C27", Name = "月上竹梢", Kind = "Skill", Rarity = "Uncommon", Cost = "U", UpgradeCost = "U", Pool = "通用", Text = "获得2点蓝色法力。抽1张牌。固有。一次性。回响。", Upgrade = "抽牌由1张提升至2张。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "C28", Name = "灰中拾遗", Kind = "Skill", Rarity = "Common", Cost = "1", UpgradeCost = "0", Pool = "通用", Text = "从放逐区选择1张牌加入手中。没有可选牌时抽1张牌。使用后移出本场战斗。", Upgrade = "从放逐区选择1张牌加入手中。没有可选牌时抽1张牌。使用后移出本场战斗。", InitialOnly = false, Archived = false, Basic = false },
-            new CardSpec { Id = "U34", Name = "一夜月铭", Kind = "Skill", Rarity = "Uncommon", Cost = "U", UpgradeCost = "U", Pool = "月相", Text = "选择一个月相，永久刻入明。一次性。", Upgrade = "选择一个月相，永久刻入明。一次性。回响。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "U34", Name = "一夜月铭", Kind = "Skill", Rarity = "Uncommon", Cost = "RU", UpgradeCost = "RU", Pool = "月相", Text = "选择一个月相，永久刻入明。一次性。", Upgrade = "选择一个月相，永久刻入明。一次性。回响。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "U35", Name = "隔夜回札", Kind = "Skill", Rarity = "Uncommon", Cost = "1U", UpgradeCost = "U", Pool = "通用", Text = "从放逐区选择至多2张牌置于抽牌堆顶。抽1张牌。使用后移出本场战斗。", Upgrade = "从放逐区选择至多2张牌置于抽牌堆顶。抽1张牌。使用后移出本场战斗。", InitialOnly = false, Archived = true, Basic = false },
             new CardSpec { Id = "T06", Name = "魔炮", Kind = "Attack", Rarity = "Rare", Cost = "5", UpgradeCost = "5", Pool = "衍生", Text = "对所有敌人造成5点伤害，火力加成变为5倍。精准。保留。放逐。", Upgrade = "火力加成提高至10倍。单次攻击，弹幕使用原版MasterSpark。", InitialOnly = true, Archived = false, Basic = false },
             new CardSpec { Id = "U36", Name = "加油冲冲冲", Kind = "Skill", Rarity = "Uncommon", Cost = "G", UpgradeCost = "G", Pool = "通用", Text = "选择手牌或弃牌堆中的一张已召唤同伴牌。若在弃牌堆中，将其移回手中。\n可将另一张已召唤的手牌同伴的至多 2 点支援度转移给它。", Upgrade = "选择手牌或弃牌堆中的一张已召唤同伴牌。若在弃牌堆中，将其移回手中。\n可将另一张已召唤的手牌同伴的至多 3 点支援度转移给它。", InitialOnly = false, Archived = false, Basic = false },
@@ -171,14 +171,14 @@ namespace KagerouPrototype
             new CardSpec { Id = "H11", Name = "群狼环伺", Kind = "Ability", Rarity = "Rare", Cost = "RR", UpgradeCost = "R", Pool = "月相", Text = "派遣时，每有1只其他在场狼影，本次扑咬伤害+2。\n向生命最低的敌人派遣1只狼影。", Upgrade = "费用改为R", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H12", Name = "整齐划一", Kind = "Ability", Rarity = "Rare", Cost = "2U", UpgradeCost = "1U", Pool = "月相", Text = "派遣时，若在场至少2只狼影且威全部相同，额外扑咬1次。\n光影变换。", Upgrade = "费用改为1U", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H13", Name = "不许掉队", Kind = "Ability", Rarity = "Uncommon", Cost = "1B", UpgradeCost = "B", Pool = "月相", Text = "狼影归队时，获得2点威。\n召回1只狼影。", Upgrade = "费用改为B", InitialOnly = false, Archived = false, Basic = false },
-            new CardSpec { Id = "H14", Name = "月刻·牙", Kind = "Skill", Rarity = "Common", Cost = "U", UpgradeCost = "0", Pool = "月相", Text = "为当前月相永久刻入牙。一次性。", Upgrade = "费用改为0，获得回响。", InitialOnly = false, Archived = false, Basic = false },
-            new CardSpec { Id = "H15", Name = "月刻·归", Kind = "Skill", Rarity = "Common", Cost = "U", UpgradeCost = "0", Pool = "月相", Text = "为当前月相永久刻入归。一次性。", Upgrade = "费用改为0，获得回响。", InitialOnly = false, Archived = false, Basic = false },
-            new CardSpec { Id = "H16", Name = "月刻·明", Kind = "Skill", Rarity = "Uncommon", Cost = "1U", UpgradeCost = "U", Pool = "月相", Text = "为当前月相永久刻入明。一次性。", Upgrade = "费用改为U，获得回响。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "H14", Name = "月刻·牙", Kind = "Skill", Rarity = "Common", Cost = "1R", UpgradeCost = "R", Pool = "月相", Text = "为当前月相永久刻入牙。一次性。", Upgrade = "费用改为R，获得回响。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "H15", Name = "月刻·归", Kind = "Skill", Rarity = "Common", Cost = "1U", UpgradeCost = "U", Pool = "月相", Text = "为当前月相永久刻入归。一次性。", Upgrade = "费用改为U，获得回响。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "H16", Name = "月刻·明", Kind = "Skill", Rarity = "Uncommon", Cost = "2U", UpgradeCost = "1U", Pool = "月相", Text = "为当前月相永久刻入明。一次性。", Upgrade = "费用改为1U，获得回响。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H17", Name = "咬住它！", Kind = "Attack", Rarity = "Common", Cost = "1R", UpgradeCost = "R", Pool = "月相", Text = "造成{Damage}点伤害。派遣成功时，对目标施加2点暂失火力。派遣。", Upgrade = "费用改为R", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H18", Name = "掩护我！", Kind = "Skill", Rarity = "Common", Cost = "U", UpgradeCost = "0", Pool = "月相", Text = "令1只攻击姿态的狼影离场，获得{Block}点格挡。", Upgrade = "费用改为0", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H19", Name = "藏进影子里", Kind = "Skill", Rarity = "Common", Cost = "B", UpgradeCost = "0", Pool = "月相", Text = "令1只攻击姿态的狼影离场，获得1层闪避。", Upgrade = "费用改为0", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H20", Name = "围猎", Kind = "Attack", Rarity = "Uncommon", Cost = "1R", UpgradeCost = "R", Pool = "月相", Text = "造成{Damage}点伤害。\n对目标派遣所有攻击姿态的狼影。", Upgrade = "费用改为R", InitialOnly = false, Archived = false, Basic = false },
-            new CardSpec { Id = "H21", Name = "听我指挥", Kind = "Ability", Rarity = "Uncommon", Cost = "1U", UpgradeCost = "U", Pool = "月相", Text = "用手牌派遣或撤回1只狼影时，可自行选择。", Upgrade = "费用改为U", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "H21", Name = "微操大师", Kind = "Ability", Rarity = "Uncommon", Cost = "1U", UpgradeCost = "U", Pool = "月相", Text = "用手牌派遣或撤回1只狼影时，可自行选择。", Upgrade = "费用改为U", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H22", Name = "狼群壮大", Kind = "Ability", Rarity = "Rare", Cost = "2B", UpgradeCost = "1B", Pool = "月相", Text = "狼影基础上限变为4，召唤1只狼影。\n孤狼时无效。", Upgrade = "费用改为1B", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H23", Name = "一击毙命", Kind = "Ability", Rarity = "Rare", Cost = "RR", UpgradeCost = "R", Pool = "月相", Text = "每回合首次派遣威至少为10的狼影时，额外扑咬1次。\n主动进入满月。", Upgrade = "费用改为R", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H24", Name = "争先恐后", Kind = "Ability", Rarity = "Uncommon", Cost = "1R", UpgradeCost = "R", Pool = "月相", Text = "狼影已达上限且全部在场时，每多召唤1只狼影，对生命最低的敌人派遣1只狼影。", Upgrade = "费用改为R", InitialOnly = false, Archived = false, Basic = false },
@@ -193,6 +193,10 @@ namespace KagerouPrototype
             new CardSpec { Id = "H33", Name = "残影", Kind = "Ability", Rarity = "Rare", Cost = "1UB", UpgradeCost = "UB", Pool = "月相", Text = "每回合首次派遣狼影时，留下1个威相同的防反分身。分身不占槽位，下回合开始时消失。", Upgrade = "费用改为UB", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H34", Name = "月下集结", Kind = "Skill", Rarity = "Uncommon", Cost = "B", UpgradeCost = "0", Pool = "月相", Text = "本回合狼影上限+1，最多5只。召唤1只狼影。", Upgrade = "费用改为0", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H35", Name = "连咬", Kind = "Skill", Rarity = "Uncommon", Cost = "1R", UpgradeCost = "1R", Pool = "月相", Text = "派遣1只狼影，对目标连续扑咬2次。", Upgrade = "连续扑咬2次→3次。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "H37", Name = "月之暗面", Kind = "Ability", Rarity = "Rare", Cost = "1UB", UpgradeCost = "UB", Pool = "月相", Text = "每回合首次主动转月后，再触发对面月相的基础效果。", Upgrade = "费用改为UB", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "H38", Name = "攻守易形", Kind = "Ability", Rarity = "Uncommon", Cost = "1U", UpgradeCost = "U", Pool = "月相", Text = "预备狼影进入防反姿态。\n每次防反后，本场战斗所有狼影的威+2。", Upgrade = "费用改为U", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "H39", Name = "群起反扑", Kind = "Ability", Rarity = "Rare", Cost = "1RB", UpgradeCost = "RB", Pool = "月相", Text = "防反后，所有攻击姿态的狼影各追击攻击者1次。", Upgrade = "费用改为RB", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "H40", Name = "伺机而动", Kind = "Ability", Rarity = "Uncommon", Cost = "1B", UpgradeCost = "B", Pool = "月相", Text = "回合结束时，每有1只攻击姿态的狼影，下回合首次派遣的狼影就额外扑咬1次。", Upgrade = "费用改为B", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H36", Name = "以爪为令", Kind = "Skill", Rarity = "Rare", Cost = "1RU", UpgradeCost = "0", Pool = "月相", Text = "永久赋予牌组中的1张攻击牌派遣。一次性。", Upgrade = "费用改为0，获得2点彩色法力。", InitialOnly = false, Archived = false, Basic = false },
         };
 

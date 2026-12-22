@@ -73,7 +73,10 @@ namespace KagerouPrototype {
    if(choices.Length==0)yield break;
    var choice=new SelectCardInteraction(1,1,choices){Source=this};
    yield return new InteractionAction(choice);
-   foreach(KgChoiceCard selected in choice.SelectedCards)owner.LunarProgress.Etch(selected.Choice,3);
+   foreach(KgChoiceCard selected in choice.SelectedCards){
+    var moon=owner.EtchAt(selected.Choice,3);
+    if(moon!=null)yield return moon;
+   }
    foreach(var a in owner.SyncStates())yield return a;
   }
  }
