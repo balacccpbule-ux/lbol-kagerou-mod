@@ -142,7 +142,7 @@ namespace KagerouPrototype {
   IEnumerable<BattleAction> Transform(){
    var w=Forms.Transform();
    Forms.ClaimWolfResources();
-   var rests=Enumerable.Range(0,w.Level).Select(_=>Library.CreateCard("KgT09")).ToArray();
+   var rests=Enumerable.Range(0,2).Select(_=>Library.CreateCard("KgT09")).ToArray();
    var add=new AddCardsToHandAction(rests);yield return add;
    if(!add.IsCanceled&&add.Args.Cards.Length<rests.Length){
     var overflow=rests.Except<Card>(add.Args.Cards).Where(c=>c.Zone==CardZone.None).ToArray();
@@ -180,7 +180,7 @@ namespace KagerouPrototype {
    if(!Live)yield break;
    if(!Owner.HasStatusEffect<KgWild>())yield return new ApplyStatusEffectAction<KgWild>(Owner,1);
    var wild=Owner.GetStatusEffect<KgWild>();
-   if(wild!=null){wild.Level=Forms.Wild;wild.NotifyChanged();}
+   if(wild!=null){wild.Level=Forms.Wild;wild.Count=Forms.WildThreshold;wild.NotifyChanged();}
    var form=Owner.GetStatusEffect<KgWolf>();
    if(Forms.IsWolf){
     if(form==null)yield return new ApplyStatusEffectAction<KgWolf>(Owner,count:Forms.TurnWolfCount);

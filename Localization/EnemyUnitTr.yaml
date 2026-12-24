@@ -1,0 +1,30 @@
+KgKagerouMirror:
+  Name: Kagerou Imaizumi (Ayna)
+  Move:
+  - Mehtap Pençeleri
+  - Bambu Muhafızı
+  - Dolunay Dönüşümü
+  - Atılma
+  Title: Yansıyan Kurt Kadın
+KgImaizumiKagerou:
+  Name: Kagerou Imaizumi
+  Title: Dolunay Altındaki Bambu Ormanı Sakini
+  Move:
+  - Pençe Darbesi
+  - Bambu Muhafızı
+  - Dolunay Uluması
+  - Atılma
+KgMalletChampion:
+  Name: Kagerou Imaizumi (Tokmak Çılgınlığı)
+  Title: Dolunayın Serbest Yankısı
+  Move:
+  - Pençe Hücumu
+  - Kurt Muhafızı
+  - Dolunay Uluması
+  - Tokmak Dalgası
+KgGrassrootsWitness:
+  Name: Sekibanki ve Wakasagihime
+  Title: Taban Youkai Ağı
+KgWriggleWitness:
+  Name: Wriggle Nightbug
+  Title: Karanlıkta Kıvrılan Işık

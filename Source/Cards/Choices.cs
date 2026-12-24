@@ -49,8 +49,8 @@ namespace KagerouPrototype {
   public string GrowthOption {get {
    if(!growthLevel.HasValue)return KgLocale.Text("永久升1级，最高3级。","Permanently raise by 1 level, up to 3.");
    int n=growthLevel.Value;
-   if(growthAllowed==false)return Wolf055Text.Pick($"永久等级 {n}/3（已满）。",$"永久等級 {n}/3（已滿）。",$"Permanent level {n}/3 (max).",$"恒久レベル {n}/3（上限）。",$"영구 레벨 {n}/3 (최대).");
-   return Wolf055Text.Pick($"永久等级：{n} → {n+1}（上限3）。",$"永久等級：{n} → {n+1}（上限3）。",$"Permanent level: {n} → {n+1} (max 3).",$"恒久レベル：{n} → {n+1}（上限3）。",$"영구 레벨: {n} → {n+1} (최대 3).");
+   if(growthAllowed==false)return Wolf055Text.PickFormat($"永久等级 {n}/3（已满）。",$"永久等級 {n}/3（已滿）。",$"Permanent level {n}/3 (max).",$"恒久レベル {n}/3（上限）。",$"영구 레벨 {n}/3 (최대).");
+   return Wolf055Text.PickFormat($"永久等级：{n} → {n+1}（上限3）。",$"永久等級：{n} → {n+1}（上限3）。",$"Permanent level: {n} → {n+1} (max 3).",$"恒久レベル：{n} → {n+1}（上限3）。",$"영구 레벨: {n} → {n+1} (최대 3).");
   }}
   public void ConfigureSpiritPreview(int spirit,int damage){previewSpirit=spirit;previewSpendDamage=damage;}
   public string SpiritOption=>Choice>=33?KgLocale.Format($"消耗 {Choice-33} 点暂得灵力。\n当前灵力：{previewSpirit} → {previewSpirit-(Choice-33)}。\n基础伤害：{previewSpendDamage}。",$"Spend {Choice-33} Temporary Spirit.\nSpirit: {previewSpirit} → {previewSpirit-(Choice-33)}.\nBase damage: {previewSpendDamage}."):
@@ -83,8 +83,8 @@ namespace KagerouPrototype {
   public override string Name=>Choice>=8&&Choice<=10&&TargetPhase.HasValue?KgVisibleState.PhaseNames[TargetPhase.Value]:base.Name;
   public string MoonRoute {get {
    int distance=Choice-7;
-   string header=Wolf055Text.Pick($"转月{distance}",$"轉月{distance}",$"Moonshift {distance}",$"転月{distance}",$"월상 전환 {distance}");
-   if(previewChasePower>0)header+=" → "+Wolf055Text.Pick($"追月{previewChaseSteps}",$"追月{previewChaseSteps}",$"Chase {previewChaseSteps}",$"追月{previewChaseSteps}",$"추월 {previewChaseSteps}");
+   string header=Wolf055Text.PickFormat($"转月{distance}",$"轉月{distance}",$"Moonshift {distance}",$"転月{distance}",$"월상 전환 {distance}");
+   if(previewChasePower>0)header+=" → "+Wolf055Text.PickFormat($"追月{previewChaseSteps}",$"追月{previewChaseSteps}",$"Chase {previewChaseSteps}",$"追月{previewChaseSteps}",$"추월 {previewChaseSteps}");
    string result=previewForecast?.Replace("\n\n","\n")??Wolf055Text.Pick("首相随机，奖励待定","首相隨機，獎勵待定","Random first phase, rewards unknown","初期月相はランダム。報酬は未定","첫 월상은 무작위, 보상 미정");
    string refund=Choice==8&&previewRefund?"\n"+Wolf055Text.Pick("返还1点蓝色法力","返還1點藍色法力","Refund 1 blue mana","青マナ1点を返す","청색 마나 1 반환"):"";
    return header+"\n"+result+refund;

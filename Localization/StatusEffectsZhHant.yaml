@@ -30,7 +30,7 @@ KgWolf:
 
     {WolfFurAmount}
 
-    將|{RestCardName}|加入手牌，張數等於本回合的狼化次數。
+    將2張|{RestCardName}|加入手牌。
 
     獲得<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">，抽1張牌。
 
@@ -43,7 +43,7 @@ KgWolf:
 
     {WolfFurAmount}
 
-    將|{RestCardName}|加入手牌，張數等於本回合的狼化次數。
+    將2張|{RestCardName}|加入手牌。
 
     獲得<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">，抽1張牌。'
 KgFatigue:
@@ -60,8 +60,8 @@ KgCounter:
   Brief: 直到下個自己的回合開始，若敵人的一段攻擊未使你失去生命，對其造成反擊層數等量的傷害，受|靈力|加成。
 KgInvigorated:
   Name: 振奮
-  Description: 每放逐1張狼毛，消耗1層振奮，獲得<sprite="ManaSprite" name="C">。
-  Brief: 每放逐1張狼毛，消耗1層振奮，獲得<sprite="ManaSprite" name="C">。
+  Description: 每放逐1張狼毛，消耗1層振奮，獲得<sprite="ManaSprite" name="C">。不提高傷害。
+  Brief: 每放逐1張狼毛，消耗1層振奮，獲得<sprite="ManaSprite" name="C">。不提高傷害。
 KgPhase0:
   Name: 新月
   Description: '{PhaseRewardText}
@@ -134,16 +134,16 @@ KgAbilityC18:
   Name: 我的夥伴
   Description: '{CompanionGrowthDetail}
 
-    回合結束時，每|保留|一種同伴牌，獲得 {Level} 點|護盾|，受當前|靈力|加成；升級後同時受|火力|加成。
+    回合結束時，在手牌中每|保留|一種同伴牌，獲得 {Level} 點|格擋|，受當前|靈力|加成；升級後同時受|火力|加成。
 
     每回合至多計算三種，同名同伴只計一次。
 
-    多份能力的基礎|護盾|相加。
+    多份能力的基礎|格擋|相加。
 
     當前已計 {RetainedCount} / 3 種。'
   Brief: '每個自己的回合開始時，每份能力等概率獲得2點靈力或2點火力。
 
-    回合結束時，最多3種保留的同伴各提供護盾，受靈力加成；升級還受火力加成。多份能力的基礎護盾相加，同名同伴只計一次。'
+    回合結束時，在手牌中最多3種保留的同伴各提供格擋，受靈力加成；升級還受火力加成。多份能力的基礎格擋相加，同名同伴只計一次。'
 KgAbilityU22:
   Name: 對嗎？
   Description: '每回合，每次|狼化|時，獲得{Level}點|靈力|。
@@ -380,8 +380,8 @@ KgSenYoDefenseHold:
   Brief: 再次打出防禦牌，不另支付法力。次數可跨回合保留。
 KgSummonRule:
   Name: 召喚
-  Description: 狼化時，將此牌從抽牌堆或棄牌堆移入手中。
-  Brief: 狼化時，將此牌從抽牌堆或棄牌堆移入手中。
+  Description: 狼化時，將此牌從抽牌堆或棄牌堆移入手中。本身不召喚狼影。
+  Brief: 狼化時，將此牌從抽牌堆或棄牌堆移入手中。本身不召喚狼影。
 KgAbilityU41:
   Name: 理性的狼女
   Description: '|狼化|持續2個自己的回合。

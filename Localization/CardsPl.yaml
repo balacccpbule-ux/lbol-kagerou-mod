@@ -1,0 +1,1584 @@
+KgI01:
+  Name: Skok
+  Description: Zadaj {Damage} obrażeń.
+  UpgradedDescription: Zadaj {Damage} obrażeń.
+KgI02:
+  Name: Kryjówka
+  Description: Zyskaj {Block} |Blok|.
+  UpgradedDescription: Zyskaj {Block} |Blok|.
+KgI03:
+  Name: Wspólne łowy
+  Description: Zadaj {Damage} obrażeń.
+  UpgradedDescription: Zadaj {Damage} obrażeń.
+KgI04:
+  Name: Zew watahy
+  Description: 'Wezwij 1 wilka.
+
+    |Zwrot księżyca|.'
+  UpgradedDescription: 'Wezwij 1 wilka.
+
+    |Zwrot księżyca|.'
+KgI05:
+  Name: Ostrzenie pazurów
+  Description: 'Zyskaj 2 |Tymczasowa Moc|.
+
+    Dobierz 1 kartę.'
+  UpgradedDescription: 'Zyskaj 3 |Tymczasowa Moc|.
+
+    Dobierz 1 kartę Ataku.'
+KgI06:
+  Name: Księżycowa warta
+  Description: '|Zmiana fazy| 1.
+
+    Zyskaj {Block} |Blok|.'
+  UpgradedDescription: '|Zmiana fazy| 1.
+
+    Zyskaj {Block} |Blok|.'
+KgI07:
+  Name: Smak krwi
+  Description: 'Strać 1 życia.
+
+    Dobierz 2 karty.'
+  UpgradedDescription: 'Strać 1 życia 2 razy.
+
+    Dobierz 3 karty.'
+KgC01:
+  Name: Skrzyżowane pazury
+  Description: 'Zadaj {Damage} obrażeń {TextValue1} razy.
+
+    Jeśli żaden cios nie zada obrażeń życiu, nałóż 1 |Wrażliwy| na cel.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń {TextValue1} razy.
+
+    Jeśli żaden cios nie zada obrażeń życiu, nałóż 1 |Wrażliwy| na cel.'
+KgC02:
+  Name: Zamach
+  Description: Zadaj {Damage} obrażeń wszystkim wrogom.
+  UpgradedDescription: Zadaj {Damage} obrażeń wszystkim wrogom. |Uduchowienie| zwiększa te obrażenia.
+KgC03:
+  Name: Wilczy kieł „Krwiopijczy wilczy kieł”
+  Description: 'Zadaj {Damage} obrażeń {BloodFangStrikes} razy.
+
+    Każda |Wilcza forma| aktywowana w tej walce dodaje 1 cios.
+
+    Gdy cios odbierze wrogowi życie, przywróć {RecoveryPerHit} życia.
+
+    Jeśli przywróci to co najmniej {TextValue1} życia, dobierz {TextValue2} Ataki. Mają |Tymczasowy koszt| {FreeMana} i zyskują |Wygnaj|.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń {BloodFangStrikes} razy.
+
+    Każda |Wilcza forma| aktywowana w tej walce dodaje 1 cios.
+
+    Gdy cios odbierze wrogowi życie, przywróć {RecoveryPerHit} życia.
+
+    Jeśli przywróci to co najmniej {TextValue1} życia, dobierz {TextValue2} Ataki. Mają |Tymczasowy koszt| {FreeMana} i zyskują |Wygnaj|.'
+KgC04:
+  Name: Syriusz „Szybki skok”
+  Description: 'Zadaj {Damage} obrażeń {Hits} razy.
+
+    Jeśli któryś cios odbierze celowi życie, zyskaj {TextValue1} |Unik|. W przeciwnym razie zyskaj {Shield} |Bariera|.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń {Hits} razy.
+
+    Jeśli któryś cios odbierze celowi życie, zyskaj {TextValue1} |Unik|. W przeciwnym razie zyskaj {Shield} |Bariera|.'
+KgC05:
+  Name: Ryk „Dziwny ryk”
+  Description: 'Nałóż {TextValue1} tury |Bezsilność| i {RoarPowerReduction} |Tymczasowa Utrata Mocy| na wszystkich wrogów.
+
+    Spadek równa się liczbie twoich przemian w tej turze.'
+  UpgradedDescription: 'Nałóż {TextValue1} tury |Bezsilność| i {RoarPowerReduction} |Tymczasowa Utrata Mocy| na wszystkich wrogów.
+
+    Spadek równa się liczbie twoich przemian w tej turze.'
+  NonbattleDescription: 'Nałóż {TextValue1} tury |Bezsilność| na wszystkich wrogów.
+
+    Nałóż |Tymczasowa Utrata Mocy| na wszystkich wrogów równą liczbie przemian w tej turze.'
+  UpgradedNonbattleDescription: 'Nałóż {TextValue1} tury |Bezsilność| na wszystkich wrogów.
+
+    Nałóż |Tymczasowa Utrata Mocy| na wszystkich wrogów równą liczbie przemian w tej turze.'
+KgC06:
+  Name: Przemiana „Gwiezdny kieł”
+  Description: 'Zadaj {Damage} obrażeń {Hits} razy.
+
+    Strać całą |Moc| i |Tymczasowa Moc|.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń {Hits} razy.
+
+    |Moc| działa dwukrotnie mocniej na każdy cios.
+
+    Strać całą |Moc| i |Tymczasowa Moc|.'
+KgC07:
+  Name: Przyczajona garda
+  Description: Zyskaj {Block} |Blok|.
+  UpgradedDescription: Zyskaj {Block} |Blok|.
+KgC08:
+  Name: Zasłona z liści
+  Description: Zyskaj {Block} |Blok| i {TextValue1} |Unik|.
+  UpgradedDescription: Zyskaj {Block} |Blok| i {TextValue1} |Unik|.
+KgC09:
+  Name: Księżycowa garda
+  Description: 'Wybierz: zostań, zyskaj {TextValue1} |Unik| i dobierz 1 kartę; albo |Zmiana fazy| 1.
+
+    Zyskaj {Block} |Blok|.'
+  UpgradedDescription: 'Wybierz: zostań, zyskaj {TextValue1} |Unik| i dobierz 1 kartę; albo |Zmiana fazy| 1.
+
+    Zyskaj {Block} |Blok|.'
+KgC10:
+  Name: Cierniste schronienie
+  Description: 'Strać {ThornLifeCost} życia.
+
+    Zyskaj {Block} |Blok|.
+
+    Zyskaj {ThornFirepower} |Tymczasowa Moc|.'
+  UpgradedDescription: 'Strać {ThornLifeCost} życia.
+
+    Zyskaj {Block} |Blok|.
+
+    Zyskaj {ThornFirepower} |Tymczasowa Moc|.'
+KgC11:
+  Name: Plan z wyprzedzeniem
+  Description: 'Zyskaj {Block} |Blok|.
+
+    W |Wilcza forma| zamiast tego zyskaj {Shield} |Bariera|.'
+  UpgradedDescription: 'Zyskaj {Block} |Blok|.
+
+    W |Wilcza forma| zamiast tego zyskaj {Shield} |Bariera|.'
+KgC12:
+  Name: Na co się gapisz?
+  Description: 'Zyskaj {TextValue1} |Tymczasowa Moc|.
+
+    |Wygnaj| do {TextValue2} |Wilcze futro| ze stosu dobierania, odrzucania i ręki.
+
+    Jeśli coś wygnano, zyskaj {TextValue3} |Unik| i dobierz 1 kartę.'
+  UpgradedDescription: 'Zyskaj {TextValue1} |Tymczasowa Moc|.
+
+    |Wygnaj| do {TextValue2} |Wilcze futro| ze stosu dobierania, odrzucania i ręki.
+
+    Jeśli coś wygnano, zyskaj {TextValue3} |Unik| i dobierz 1 kartę.'
+KgC13:
+  Name: Nasłuchiwanie wiatru
+  Description: '|Przewidź| 3.
+
+    Dobierz 1 kartę.'
+  UpgradedDescription: '|Przewidź| 5.
+
+    Dobierz 1 kartę.'
+KgC14:
+  Name: Kąpiel w blasku księżyca
+  Description: '|Zmiana fazy| {TextValue1}.
+
+    Dobierz {TextValue2} kartę.'
+  UpgradedDescription: '|Zmiana fazy| {TextValue1}.
+
+    Dobierz {TextValue2} karty.'
+KgC15:
+  Name: Krok w bok
+  Description: 'Zyskaj {TextValue1} |Unik|.
+
+    Dobierz {TextValue2} kartę.'
+  UpgradedDescription: 'Zyskaj {TextValue1} |Unik|.
+
+    Dobierz {TextValue2} karty.'
+KgC16:
+  Name: Spójrz, księżyc!
+  Description: '|Zmiana fazy| 1.
+
+    Dobierz 1 kartę.'
+  UpgradedDescription: '|Zmiana fazy| 2.
+
+    Dobierz 2 karty.'
+KgC17:
+  Name: Droga wilka
+  Description: Ilekroć wchodzisz w |Wilcza forma|, zyskaj dodatkowo 1 |Moc|.
+  UpgradedDescription: Ilekroć wchodzisz w |Wilcza forma|, zyskaj dodatkowo 1 |Moc|.
+KgC18:
+  Name: Moje towarzyszki
+  Description: 'Zyskaj {Block} |Blok|.
+
+    Zagraj wszystkie nieprzyzwane karty Sojusznika ze stosu dobierania, odrzucania i ręki.
+
+    Już przyzwani Sojusznicy w tych strefach zyskują {CompanionSupportGain} Jedności i trafiają do ręki.
+
+    Na początku tury losowo zyskaj {TextValue1} |Uduchowienie| lub {TextValue1} |Moc|.
+
+    Na końcu tury zyskaj {TextValue2} |Blok| za każdego różnego Sojusznika z |Przetrzymaj| w ręce, maksymalnie {TextValue3} rodzaje. |Uduchowienie| działa na każdego.'
+  UpgradedDescription: 'Zyskaj {Block} |Blok|.
+
+    Zagraj wszystkie nieprzyzwane karty Sojusznika ze stosu dobierania, odrzucania i ręki.
+
+    Już przyzwani Sojusznicy w tych strefach zyskują {CompanionSupportGain} Jedności i trafiają do ręki.
+
+    Na początku tury losowo zyskaj {TextValue1} |Uduchowienie| lub {TextValue1} |Moc|.
+
+    Na końcu tury zyskaj {TextValue2} |Blok| za każdego różnego Sojusznika z |Przetrzymaj| w ręce, maksymalnie {TextValue3} rodzaje. |Uduchowienie| i |Moc| działają na każdego.'
+KgU01:
+  Name: Rozdzierające pancerz pazury
+  Description: 'Usuń cały |Blok| i |Bariera| z celu.
+
+    Zadaj {Damage} obrażeń {Hits} razy.'
+  UpgradedDescription: 'Usuń cały |Blok| i |Bariera| z celu.
+
+    Zadaj {Damage} obrażeń {Hits} razy.'
+KgU02:
+  Name: Otwarcie rany
+  Description: 'Zadaj {Damage} obrażeń 2 razy.
+
+    Jeśli {SelfName} zada obrażenia życiu, nałóż 1 |Wrażliwy| i |Bezsilność|.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń 2 razy.
+
+    Jeśli {SelfName} zada obrażenia życiu, nałóż 2 |Wrażliwy| i |Bezsilność|.'
+KgU03:
+  Name: Latający pościg
+  Description: Dodaj {TextValue1} |Latająca głowa| do ręki.
+  UpgradedDescription: Dodaj {TextValue1} |Latająca głowa| do ręki.
+KgU04:
+  Name: Ostrze wiatru
+  Description: 'Zadaj {Damage} obrażeń każdemu wrogowi.
+
+    Zyskaj {TextValue1} |Unik|.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń każdemu wrogowi.
+
+    Zyskaj {TextValue1} |Unik|.'
+KgU05:
+  Name: Znak wilka „Skok gwiezdnego pierścienia”
+  Description: 'Wybierz |Zmiana fazy| {TextValue1} lub {TextValue2}.
+
+    Zadaj {Damage} obrażeń {TextValue3} razy.'
+  UpgradedDescription: 'Wybierz |Zmiana fazy| {TextValue1}, {TextValue2} lub {TextValue3}.
+
+    Zadaj {Damage} obrażeń {TextValue4} razy.'
+KgU06:
+  Name: Sandunik
+  Description: 'Zyskaj {GrazeGain} |Unik|.
+
+    Zadaj {GrazeStrikePreview} obrażeń.
+
+    Każdy |Unik| dodaje {DamagePerGraze} obrażeń.'
+  UpgradedDescription: 'Zyskaj {GrazeGain} |Unik|.
+
+    Zadaj {GrazeStrikePreview} obrażeń.
+
+    Każdy |Unik| dodaje {DamagePerGraze} obrażeń.'
+  NonbattleDescription: 'Zyskaj {GrazeGain} |Unik|.
+
+    Zadaj {ConfigDamage} podstawowych obrażeń plus {DamagePerGraze} za każdy posiadany wtedy |Unik|.'
+  UpgradedNonbattleDescription: 'Zyskaj {GrazeGain} |Unik|.
+
+    Zadaj {ConfigDamage} podstawowych obrażeń plus {DamagePerGraze} za każdy posiadany wtedy |Unik|.'
+KgU07:
+  Name: Kieł bestii
+  Description: 'Strać {TextValue1} życia.
+
+    Zadaj {Damage} obrażeń.
+
+    Zyskaj {TextValue2} |Moc|.'
+  UpgradedDescription: 'Strać {TextValue1} życia.
+
+    Zadaj {Damage} obrażeń.
+
+    Zyskaj {TextValue2} |Moc|.'
+KgU08:
+  Name: Czekając na moment
+  Description: 'Zadaj {Damage} obrażeń.
+
+    Zyskaj {ReflectionAmount} |Odbicie|.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń.
+
+    Zyskaj {ReflectionAmount} |Odbicie|.'
+KgU09:
+  Name: Nocny patrol
+  Description: Zyskaj {Block} |Blok| i 2 |Pokrzepienie|.
+  UpgradedDescription: Zyskaj {Block} |Blok| i 3 |Pokrzepienie|.
+KgU10:
+  Name: Świetliki strażnicze
+  Description: 'Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+
+    Jeśli w ręce jest przyzwany Sojusznik, zyskaj {OpeningCounterAmount} |Kontra otwarcia|.'
+  UpgradedDescription: 'Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+
+    Jeśli w ręce jest przyzwany Sojusznik, zyskaj {OpeningCounterAmount} |Kontra otwarcia|.'
+KgU11:
+  Name: Instynktowna garda
+  Description: 'Zyskaj {Block} |Blok|.
+
+    W |Wilcza forma| zyskaj {Shield} |Bariera|.'
+  UpgradedDescription: 'Zyskaj {Block} |Blok|.
+
+    W |Wilcza forma| zyskaj {Shield} |Bariera|.'
+KgU12:
+  Name: Czekając na wschód księżyca
+  Description: '|Zmiana fazy| {TextValue1}.
+
+    |Zmagazynuj Uduchowienie| do {TextValue2}.
+
+    Zyskaj {Block} |Blok|.'
+  UpgradedDescription: '|Zmiana fazy| {TextValue1}.
+
+    |Zmagazynuj Uduchowienie| do {TextValue2}.
+
+    Zyskaj {Block} |Blok|.'
+KgU13:
+  Name: Opór wśród gałęzi
+  Description: 'Zyskaj {Block} |Blok|.
+
+    Zyskaj {TextValue1} |Kontra otwarcia|.'
+  UpgradedDescription: 'Zyskaj {Block} |Blok|.
+
+    Zyskaj {TextValue1} |Kontra otwarcia|.'
+KgU14:
+  Name: Krwioprzywołujące wycie
+  Description: 'Strać {TextValue1} życia {TextValue2} oddzielne razy.
+
+    Zyskaj {TextValue3} |Tymczasowa Moc|.
+
+    Dobierz {TextValue4} kartę.'
+  UpgradedDescription: 'Strać {TextValue1} życia {TextValue2} oddzielne razy.
+
+    Zyskaj {TextValue3} |Tymczasowa Moc|.
+
+    Dobierz {TextValue4} karty.'
+KgU15:
+  Name: Blask księżyca w rękawach
+  Description: 'Zyskaj {TextValue1} |Tymczasowe Uduchowienie|.
+
+    |Zmiana fazy| {TextValue2}.'
+  UpgradedDescription: 'Zyskaj {TextValue1} |Tymczasowe Uduchowienie|.
+
+    |Zmiana fazy| {TextValue2}.'
+KgU16:
+  Name: Patrzenie na księżyc
+  Description: Dobierz 1 kartę.
+  UpgradedDescription: Dobierz 1 kartę.
+KgU17:
+  Name: Na później
+  Description: 'Dobierz {TextValue1} kartę.
+
+    Możesz dać |Przetrzymaj| innej karcie bez kosztu X w ręce.
+
+    Jej pierwsze zwykłe zagranie w następnej turze kosztuje o {OneAnyMana} mniej.'
+  UpgradedDescription: 'Dobierz {TextValue1} kartę.
+
+    Możesz dać |Przetrzymaj| innej karcie bez kosztu X w ręce.
+
+    Jej pierwsze zwykłe zagranie w następnej turze kosztuje o {OneAnyMana} mniej.'
+KgU18:
+  Name: Wybierz swój księżyc
+  Description: 'Wybierz |Zmiana fazy| 1 lub 2.
+
+    Wybór |Zmiana fazy| 1 zwraca [mana:1U].
+
+    Zyskaj Tymczasowe Uduchowienie równe wybranemu dystansowi.'
+  UpgradedDescription: 'Wybierz |Zmiana fazy| 1, 2 lub 3.
+
+    Wybór |Zmiana fazy| 1 zwraca [mana:1U].
+
+    Zyskaj Tymczasowe Uduchowienie równe wybranemu dystansowi.'
+KgU19:
+  Name: Strząsanie liści
+  Description: 'Zyskaj 2 |Pokrzepienie|.
+
+    Dobierz 1 kartę.'
+  UpgradedDescription: 'Zyskaj 3 |Pokrzepienie|.
+
+    Dobierz 1 kartę.'
+KgU20:
+  Name: Spokojny oddech
+  Description: Dobierz 3 karty, a następnie |Wygnaj| 2 karty z ręki.
+  UpgradedDescription: Dobierz 4 karty, a następnie |Wygnaj| do 2 kart z ręki.
+KgU21:
+  Name: Księżycowe wytchnienie
+  Description: 'Zyskaj [mana:2R] i [mana:2U].
+
+    |Naddobór| 1.'
+  UpgradedDescription: 'Zyskaj [mana:3R] i [mana:3U].
+
+    |Naddobór| 2.'
+KgU22:
+  Name: Prawda?
+  Description: 'Co turę, gdy wchodzisz w |Wilcza forma|, zyskaj 1 |Uduchowienie|.
+
+    Po dobraniu na początku tury |Wygnaj| do 1 karty Statusu z ręki.'
+  UpgradedDescription: 'Co turę, gdy wchodzisz w |Wilcza forma|, zyskaj 2 |Uduchowienie|.
+
+    Po dobraniu na początku tury |Wygnaj| do 2 kart Statusu z ręki.'
+KgU23:
+  Name: Oddech mijającego cienia
+  Description: Za pierwsze {TextValue1} wrogich ataków, których unikniesz przez |Unik| w każdej rundzie, zyskaj {TextValue2} |Tymczasowe Uduchowienie| na początku następnej tury.
+  UpgradedDescription: Za pierwsze {TextValue1} wrogich ataków, których unikniesz przez |Unik| w każdej rundzie, zyskaj {TextValue2} |Tymczasowe Uduchowienie| na początku następnej tury.
+KgU24:
+  Name: Dziennik księżycowy
+  Description: 'Pierwszy raz w każdej turze, gdy otrzymasz nagrodę za ręczną |Zmiana fazy|, dobierz 1 kartę.
+
+    |Zmiana fazy| 1.'
+  UpgradedDescription: 'Pierwszy raz w każdej turze, gdy otrzymasz nagrodę za ręczną |Zmiana fazy|, dobierz 1 kartę.
+
+    |Zmiana fazy| 1.'
+KgU25:
+  Name: Krew wre
+  Description: Pierwszy raz, gdy tracisz życie, zyskaj 1 |Dzikość|. Resetuje się na początku każdej tury.
+  UpgradedDescription: Pierwszy raz, gdy tracisz życie, zyskaj 2 |Dzikość|. Resetuje się na początku każdej tury.
+KgU26:
+  Name: Odpoczynek w lesie
+  Description: Ilekroć kończy się |Wilcza forma|, zyskaj 5 |Bariera| i 1 |Unik|.
+  UpgradedDescription: Ilekroć kończy się |Wilcza forma|, zyskaj 8 |Bariera| i 1 |Unik|.
+KgU27:
+  Name: Sekibanki
+  Description: '{FriendS}Zadaj {Damage} obrażeń {TextValue1} razy.
+
+    {FriendP}Na końcu tury: zadaj {PassiveDamage} obrażeń losowemu wrogowi.'
+  ExtraDescription1: '{FriendA}Zadaj {ActiveDamage} obrażeń wrogowi z najmniejszym życiem.'
+  ExtraDescription3: '{FriendU}Zadaj {UltimateDamage} obrażeń {TextValue1} razy wrogowi z najmniejszym życiem. Dobierz {TextValue2} kartę.'
+  UpgradedDescription: '{FriendS}Zadaj {Damage} obrażeń {TextValue1} razy.
+
+    {FriendP}Na końcu tury: zadaj {PassiveDamage} obrażeń losowemu wrogowi.'
+  UpgradedExtraDescription1: '{FriendA}Zadaj {ActiveDamage} obrażeń wrogowi z najmniejszym życiem.'
+  UpgradedExtraDescription3: '{FriendU}Zadaj {UltimateDamage} obrażeń {TextValue1} razy wrogowi z najmniejszym życiem. Dobierz {TextValue2} karty.'
+  ExtraDescription2: '{FriendA2}Zadaj {SecondActiveDamage} obrażeń każdemu wrogowi. Nałóż |Wrażliwy| na 1 turę.'
+  UpgradedExtraDescription2: '{FriendA2}Zadaj {SecondActiveDamage} obrażeń każdemu wrogowi. Nałóż |Wrażliwy| na 1 turę.'
+KgU28:
+  Name: Wakasagihime
+  Description: '{FriendS}Zyskaj {SummonShield} |Bariera|.
+
+    {FriendP}Na końcu tury: zyskaj {PassiveShield} |Bariera|.'
+  ExtraDescription1: '{FriendA}Zyskaj {ActiveBlock} |Blok| i {TextValue4} |Unik|.'
+  ExtraDescription3: '{FriendU}Zyskaj {UltimateShield} |Bariera|. Zyskaj {TextValue6} |Pokrzepienie|.'
+  UpgradedDescription: '{FriendS}Zyskaj {SummonShield} |Bariera|.
+
+    {FriendP}Na końcu tury: zyskaj {PassiveShield} |Bariera|.'
+  UpgradedExtraDescription1: '{FriendA}Zyskaj {ActiveBlock} |Blok| i {TextValue4} |Unik|.'
+  UpgradedExtraDescription3: '{FriendU}Zyskaj {UltimateShield} |Bariera|. Zyskaj {TextValue6} |Pokrzepienie|.'
+  ExtraDescription2: '{FriendA2}Zyskaj {SecondActiveSpirit} |Tymczasowe Uduchowienie|. |Zwrot księżyca|.'
+  UpgradedExtraDescription2: '{FriendA2}Zyskaj {SecondActiveSpirit} |Tymczasowe Uduchowienie|. |Zwrot księżyca|.'
+KgR01:
+  Name: Znak kła „Księżycowe kły psie”
+  Description: 'Zadaj {Damage} obrażeń dwukrotnie.
+
+    W Wilczej formie każdy cios zyskuje 6 obrażeń za każdą przemianę w najaktywniejszej turze tej walki.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń dwukrotnie.
+
+    W Wilczej formie każdy cios zyskuje 8 obrażeń za każdą przemianę w najaktywniejszej turze tej walki.'
+KgR02:
+  Name: Salwa pestek arbuza!
+  Description: Zadaj {Damage} obrażeń {TextValue1} razy, każdy cios w losowego wroga.
+  UpgradedDescription: Zadaj {Damage} obrażeń {TextValue1} razy, każdy cios w losowego wroga.
+KgR03:
+  Name: Przełamać okrążenie
+  Description: 'Usuń do 20 |Blok| i do 20 |Bariera| z celu.
+
+    Zadaj obrażenia równe usuniętej sumie.
+
+    Zyskaj 1 |Unik|.'
+  UpgradedDescription: 'Usuń do 30 |Blok| i do 30 |Bariera| z celu.
+
+    Zadaj obrażenia równe usuniętej sumie.
+
+    Zyskaj 2 |Unik|.'
+KgR04:
+  Name: Zachód księżyca, świt
+  Description: 'Wydaj całe |Dostępne Tymczasowe Uduchowienie|, aby zwiększyć obrażenia o {TextValue1} za punkt.
+
+    Zadaj {Damage} obrażeń każdemu wrogowi.
+
+    |Celny|. |Wygnaj|.'
+  UpgradedDescription: 'Wydaj całe |Dostępne Tymczasowe Uduchowienie|, aby zwiększyć obrażenia o {TextValue1} za punkt.
+
+    Zadaj {Damage} obrażeń każdemu wrogowi.
+
+    |Celny|. |Wygnaj|.'
+KgR05:
+  Name: Zgubiona w bambusie
+  Description: Zyskaj {TextValue1} |Unik| i {Shield} |Bariera|.
+  UpgradedDescription: Zyskaj {TextValue1} |Unik| i {Shield} |Bariera|.
+KgR06:
+  Name: Księżycowe sanktuarium
+  Description: 'Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+
+    |Zmiana fazy| {TextValue3}.'
+  UpgradedDescription: 'Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+
+    |Zmiana fazy| {TextValue3}.'
+KgR07:
+  Name: Ryk „Wycie pełni księżyca”
+  Description: 'Wejdź w |Pełnia|.
+
+    Jeśli już jesteś w |Pełnia|, wywołaj ją ponownie.
+
+    Liczy się jako {TextValue1} ręczna |Zmiana fazy|.'
+  UpgradedDescription: 'Wejdź w |Pełnia|.
+
+    Jeśli już jesteś w |Pełnia|, wywołaj ją ponownie.
+
+    Liczy się jako {TextValue1} ręczna |Zmiana fazy|.'
+KgR08:
+  Name: Wyryć księżyc
+  Description: Trwale wyryj |Kieł|, |Dom| lub |Światło| na bieżącej fazie.
+  UpgradedDescription: Trwale wyryj |Kieł|, |Dom| lub |Światło| na bieżącej fazie.
+KgR09:
+  Name: Mistrzostwo cienia księżyca
+  Description: 'Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
+
+    |Zwrot księżyca|.'
+  UpgradedDescription: 'Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
+
+    |Zwrot księżyca|.'
+KgR10:
+  Name: Oddech między bambusami
+  Description: '|Zmagazynuj Uduchowienie| do {TextValue1}.
+
+    Zyskaj {Block} |Blok|.'
+  UpgradedDescription: '|Zmagazynuj Uduchowienie| do {TextValue1}.
+
+    Zyskaj {Block} |Blok|.'
+KgR11:
+  Name: Oddychając z księżycem
+  Description: W każdej turze zyskaj {TextValue2} |Tymczasowe Uduchowienie| przy ręcznym wejściu do każdej z pierwszych {TextValue1} różnych faz księżyca.
+  UpgradedDescription: W każdej turze zyskaj {TextValue2} |Tymczasowe Uduchowienie| przy ręcznym wejściu do każdej z pierwszych {TextValue1} różnych faz księżyca.
+KgR12:
+  Name: Uniesiona przez wiatr
+  Description: 'Wejdź w |Wilcza forma|.
+
+    Zyskaj |Tymczasowa Moc| równą sumie podstawowych premii ze wszystkich przemian w tej walce, włącznie z tą.
+
+    Zyskaj tyle samo |Blok|, bez wpływu |Uduchowienie|.'
+  UpgradedDescription: 'Wejdź w |Wilcza forma|.
+
+    Zyskaj |Tymczasowa Moc| równą sumie podstawowych premii ze wszystkich przemian w tej walce, włącznie z tą.
+
+    Zyskaj tyle samo |Blok|, bez wpływu |Uduchowienie|.'
+KgR13:
+  Name: Wrząca krew bestii
+  Description: Ilekroć wchodzisz w |Wilcza forma|, zyskaj {TextValue1} dodatkowej |Tymczasowa Moc| i <sprite="ManaSprite" name="R">, potem dobierz {TextValue3} kartę.
+  UpgradedDescription: Ilekroć wchodzisz w |Wilcza forma|, zyskaj {TextValue1} dodatkowej |Tymczasowa Moc| i <sprite="ManaSprite" name="P">, potem dobierz {TextValue3} kartę.
+KgR14:
+  Name: Głębokie piętno księżyca
+  Description: 'W każdej turze ukończ parę |Przeciwne fazy|, aby powtórzyć podstawową nagrodę drugiej fazy.
+
+    Raz na parę na turę.'
+  UpgradedDescription: 'W każdej turze ukończ parę |Przeciwne fazy|, aby powtórzyć podstawową nagrodę drugiej fazy.
+
+    Raz na parę na turę.'
+KgR15:
+  Name: Księżyc nigdy nie zachodzi
+  Description: Dobierz 1 kartę.
+  UpgradedDescription: Dobierz 1 kartę.
+KgR16:
+  Name: Księżyc za bambusem
+  Description: Przez pierwsze 2 razy w rundzie, gdy unikniesz wrogiego ataku przez |Unik|, zyskaj [mana:1G] i 2 |Pokrzepienie|.
+  UpgradedDescription: Przez pierwsze 3 razy w rundzie, gdy unikniesz wrogiego ataku przez |Unik|, zyskaj [mana:1G] i 2 |Pokrzepienie|.
+KgR17:
+  Name: Odwaga w powściągliwości
+  Description: 'Zyskaj {TextValue1} |Bariera|.
+
+    Na końcu tury, jeśli nie użyto kart Ataku w tej turze, zagraj pierwsze {TextValue2} karty Ataku w następnej turze raz dodatkowo.'
+  UpgradedDescription: 'Zyskaj {TextValue1} |Bariera|.
+
+    Na końcu tury, jeśli nie użyto kart Ataku w tej turze, zagraj pierwsze {TextValue2} karty Ataku w następnej turze raz dodatkowo.'
+KgT01:
+  Name: Latająca głowa
+  Description: Zadaj {Damage} obrażeń.
+  UpgradedDescription: Zadaj {Damage} obrażeń.
+KgC19:
+  Name: Pielęgnacja
+  Description: '|Wygnaj| do {TextValue1} |Wilcze futro| ze stosu dobierania, odrzucania i ręki.'
+  UpgradedDescription: '|Wygnaj| do {TextValue1} |Wilcze futro| ze stosu dobierania, odrzucania i ręki.'
+KgC20:
+  Name: Strzepnąć ubranie
+  Description: 'Zyskaj {Block} |Blok|.
+
+    |Wygnaj| do {TextValue1} |Wilcze futro| ze stosu dobierania, odrzucania i ręki.'
+  UpgradedDescription: 'Zyskaj {Block} |Blok|.
+
+    |Wygnaj| do {TextValue1} |Wilcze futro| ze stosu dobierania, odrzucania i ręki.'
+KgU29:
+  Name: Wygładzić futro
+  Description: Za każde {TextValue1} wygnane |Wilcze futro| zyskaj {TextValue2} |Blok|.
+  UpgradedDescription: Za każde {TextValue1} wygnane |Wilcze futro| zyskaj {TextValue2} |Blok|.
+KgU30:
+  Name: Plan z wyprzedzeniem
+  Description: 'Połóż 1 kartę bez kosztu X ze stosu odrzucania na wierzchu stosu dobierania.
+
+    Jej następne zwykłe zagranie kosztuje {PreparedMana}.'
+  UpgradedDescription: 'Połóż 1 kartę bez kosztu X ze stosu odrzucania na wierzchu stosu dobierania.
+
+    Jej następne zwykłe zagranie kosztuje {PreparedMana}.'
+KgR18:
+  Name: Yuuka Kazami
+  Description: '{FriendS}Trwale usuń całe |Wilcze futro| z tej walki (wraz z wygnaniem) oraz z talii.
+
+    |Wygnaj| wszystkie karty Statusu i Nieszczęścia z ręki, dobierania i odrzucania.
+
+    Jeśli usunięto co najmniej {FurRewardThreshold} |Wilcze futro| z walki, zyskaj {FurRewardMana} i dodaj |{FlowerMemoryName}| do ręki. Zyskuje |Eteryczna| i tymczasowo kosztuje {FreeMana}.
+
+    Po przyzwaniu przenieś tę kartę do stosu odrzucania.
+
+    {FriendP}Na końcu tury: zyskaj {OneGreenMana} i dobierz {PassiveDraw} kart(y). |Wygnaj| {PassiveExileCount} kart(y) Statusu z ręki.'
+  ExtraDescription1: '{FriendA}Dodaj |Magiczne działo| do ręki.
+
+    Tymczasowo kosztuje {FreeMana}.'
+  ExtraDescription3: '{FriendU}Przymusowo zniszcz losowego wroga.'
+  UpgradedDescription: '{FriendS}Trwale usuń całe |Wilcze futro| z tej walki (wraz z wygnaniem) oraz z talii.
+
+    |Wygnaj| wszystkie karty Statusu i Nieszczęścia z ręki, dobierania i odrzucania.
+
+    Jeśli usunięto co najmniej {FurRewardThreshold} |Wilcze futro| z walki, zyskaj {FurRewardMana} i dodaj |{FlowerMemoryName}| do ręki. Zyskuje |Eteryczna| i tymczasowo kosztuje {FreeMana}.
+
+    Po przyzwaniu przenieś tę kartę do stosu odrzucania.
+
+    {FriendP}Na końcu tury: zyskaj {OneGreenMana} i dobierz {PassiveDraw} kart(y). |Wygnaj| {PassiveExileCount} kart(y) Statusu z ręki.'
+  UpgradedExtraDescription1: '{FriendA}Dodaj |Magiczne działo+| do ręki.
+
+    Tymczasowo kosztuje {FreeMana}.'
+  UpgradedExtraDescription3: '{FriendU}Przymusowo zniszcz losowego wroga.'
+KgR19:
+  Name: Wydziergać sweter z „futra”
+  Description: '|Wygnaj| całe |Wilcze futro| ze stosu dobierania, odrzucania i ręki.
+
+    Dodaj |Futrzany płaszcz| do ręki.
+
+    Rzadkość zależy od liczby wygnanych kart: {TextValue1} Zwykła, {TextValue2} Niezwykła, {TextValue3} Rzadka.
+
+    Niegrywalna bez |Wilcze futro|.
+
+    {FurAvailability}'
+  UpgradedDescription: '|Wygnaj| całe |Wilcze futro| ze stosu dobierania, odrzucania i ręki.
+
+    Dodaj ulepszony |Futrzany płaszcz| do ręki.
+
+    Rzadkość zależy od liczby wygnanych kart: {TextValue1} Zwykła, {TextValue2} Niezwykła, {TextValue3} Rzadka.
+
+    Niegrywalna bez |Wilcze futro|.
+
+    {FurAvailability}'
+KgR20:
+  Name: Rozniecić żar
+  Description: 'Wybierz do 1 karty na wygnaniu innej niż {SelfName}. Zagraj ją w losowe cele.
+
+    Jeśli brak kart, dobierz {TextValue1} kartę.'
+  UpgradedDescription: 'Wybierz do 1 karty na wygnaniu innej niż {SelfName}. Zagraj ją w losowe cele.
+
+    Jeśli brak kart, dobierz {TextValue1} kartę.'
+KgR21:
+  Name: Liście na podpałkę
+  Description: Przez pierwsze {TextValue1} razy w turze, gdy wygnasz kartę, zyskaj [mana:{TextValue2}R].
+  UpgradedDescription: Przez pierwsze {TextValue1} razy w turze, gdy wygnasz kartę, zyskaj [mana:{TextValue2}R].
+KgT02:
+  Name: Futrzany płaszcz
+  Description: Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+  UpgradedDescription: Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+KgT03:
+  Name: Futrzany płaszcz
+  Description: Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+  UpgradedDescription: Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+KgT04:
+  Name: Futrzany płaszcz
+  Description: Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+  UpgradedDescription: Zyskaj {Block} |Blok| i {Shield} |Bariera|.
+KgT05:
+  Name: Wilcze futro
+  Description: 'Zyskaj {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Zagrywa się automatycznie po trafieniu do ręki.'
+  UpgradedDescription: 'Zyskaj {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Zagrywa się automatycznie po trafieniu do ręki.'
+KgR22:
+  Name: Naukowa pielęgnacja
+  Description: 'Na początku każdej tury zyskaj {TextValue1} |Pokrzepienie|.
+
+    Wywołaj ten efekt natychmiast raz.
+
+    Za każde {TextValue2} wygnane karty dobierz 1 kartę.'
+  UpgradedDescription: 'Na początku każdej tury zyskaj {TextValue1} |Pokrzepienie|.
+
+    Wywołaj ten efekt natychmiast raz.
+
+    Za każde {TextValue2} wygnane karty dobierz 1 kartę.'
+KgU31:
+  Name: Łowy przez fazy
+  Description: 'Zadaj {Damage} obrażeń.
+
+    Zwiększ obrażenia o {MoonDamageFactor} za każdą różną fazę odwiedzoną w tej i poprzedniej turze.
+
+    W Nów lub Pełnię wyślij wszystkie wilki w postawie ataku na wroga z najmniejszym życiem.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń.
+
+    Zwiększ obrażenia o {MoonDamageFactor} za każdą różną fazę odwiedzoną w tej i poprzedniej turze.
+
+    W Nów lub Pełnię wyślij wszystkie wilki w postawie ataku na wroga z najmniejszym życiem.'
+KgR23:
+  Name: Powrót do natury
+  Description: '|Wygnaj| {TextValue1} losowych kart łącznie ze stosów dobierania i odrzucania.
+
+    Następnie zadaj {Damage} obrażeń {TextValue2} razy.
+
+    Zadaj {TextValue4} dodatkowych obrażeń za każde {TextValue3} kartę na |Wygnaj|.
+
+    Ta karta |nie może być wygnana|.'
+  UpgradedDescription: '|Wygnaj| {TextValue1} losowych kart łącznie ze stosów dobierania i odrzucania.
+
+    Następnie zadaj {Damage} obrażeń {TextValue2} razy.
+
+    Zadaj {TextValue4} dodatkowych obrażeń za każde {TextValue3} kartę na |Wygnaj|.
+
+    Ta karta |nie może być wygnana|.'
+KgC21:
+  Name: Szczotka dla wilka
+  Description: 'Zadaj {Damage} obrażeń.
+
+    Gdy {SelfName} pokona wroga, trwale zwiększ obrażenia {SelfName} o {TextValue1}.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń.
+
+    Gdy {SelfName} pokona wroga, trwale zwiększ obrażenia {SelfName} o {TextValue1}.'
+KgR24:
+  Name: Goniąc księżyc w cieniach
+  Description: 'Ilekroć wchodzisz w fazę księżyca, zyskaj {TextValue1} |Tymczasowa Moc|.
+
+    Po ręcznej |Zmiana fazy|, |Zmiana fazy| {TextValue2} więcej.
+
+    |Zmiana fazy| 1.'
+  UpgradedDescription: 'Ilekroć wchodzisz w fazę księżyca, zyskaj {TextValue1} |Tymczasowa Moc|.
+
+    Po ręcznej |Zmiana fazy|, |Zmiana fazy| {TextValue2} więcej.
+
+    |Zmiana fazy| 1.'
+KgR25:
+  Name: Trójkątny kieł
+  Description: 'Wejdź w |Wilcza forma| teraz i na początku każdej swojej tury.
+
+    Podwaja zysk |Dzikość|; przemiany nie mają limitu.
+
+    Natychmiast |Wygnaj| nowo zdobyte |Wilcze futro| i zyskaj 1 |Tymczasowa Moc| za kartę.
+
+    Zyskaj <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> i dobierz 2 karty.
+
+    Po rozstrzygnięciu resetuje próg |Dzikość| do {InitialWildThreshold}.
+
+    Na końcu drugiej tury (licząc tę) zadaj sobie |Celny| obrażenia równe {ExpiryDamagePercent}% maksymalnego życia.'
+  UpgradedDescription: 'Wejdź w |Wilcza forma| teraz i na początku każdej swojej tury.
+
+    Podwaja zysk |Dzikość|; przemiany nie mają limitu.
+
+    Natychmiast |Wygnaj| nowo zdobyte |Wilcze futro| i zyskaj 1 |Tymczasowa Moc| za kartę.
+
+    Zyskaj <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> i dobierz 2 karty.
+
+    Po rozstrzygnięciu resetuje próg |Dzikość| do {InitialWildThreshold}.
+
+    Na końcu trzeciej tury (licząc tę) zadaj sobie |Celny| obrażenia równe {ExpiryDamagePercent}% maksymalnego życia.'
+KgR26:
+  Name: Bezgraniczny cień księżyca
+  Description: 'Na początku każdej swojej tury wejdź w |Pełnia|.
+
+    Wszystkie |Wilcze futro| kosztują 0 w tej walce.
+
+    Ilekroć zagrasz |Wilcze futro|, zyskaj 1 |Uduchowienie|.'
+  UpgradedDescription: 'Na początku każdej swojej tury wejdź w |Pełnia|.
+
+    Wszystkie |Wilcze futro| kosztują 0 w tej walce.
+
+    Ilekroć zagrasz |Wilcze futro|, zyskaj 1 |Uduchowienie|.'
+KgR27:
+  Name: Idealne opanowanie
+  Description: Gdy wchodzisz w |Wilcza forma|, zamiast tego dodaj |Złap oddech (Bariera)| do ręki.
+  UpgradedDescription: Gdy wchodzisz w |Wilcza forma|, zamiast tego dodaj |Złap oddech (Bariera)| do ręki.
+KgC22:
+  Name: Pazur jasnego księżyca
+  Description: 'Zadaj {Damage} obrażeń każdemu wrogowi.
+
+    Obrażenia otrzymują też podwójną premię z |Uduchowienie|.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń każdemu wrogowi.
+
+    Obrażenia otrzymują też podwójną premię z |Uduchowienie|.'
+KgC23:
+  Name: Pazur pożyczonego światła
+  Description: 'Zadaj {Damage} obrażeń. |Uduchowienie| zwiększa te obrażenia.
+
+    Jeśli w tej turze przeszłaś przez |Pierwsza kwadra| lub |Pełnia|, zyskaj {TextValue1} |Tymczasowe Uduchowienie|.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń. |Uduchowienie| zwiększa te obrażenia.
+
+    Jeśli w tej turze przeszłaś przez |Pierwsza kwadra| lub |Pełnia|, zyskaj {TextValue1} |Tymczasowe Uduchowienie|.'
+KgC24:
+  Name: Krok skupionego oddechu
+  Description: 'Wydaj całe |Dostępne Tymczasowe Uduchowienie|.
+
+    Zyskaj {TextValue1} |Unik|, plus {TextValue1} za każde wydane {TextValue2}.'
+  UpgradedDescription: 'Wydaj całe |Dostępne Tymczasowe Uduchowienie|.
+
+    Zyskaj {TextValue1} |Unik|, plus {TextValue1} za każde wydane {TextValue2}.'
+KgC25:
+  Name: Krok w światło księżyca
+  Description: 'Zadaj {Damage} obrażeń.
+
+    |Zmiana fazy| {TextValue1}.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń.
+
+    |Zmiana fazy| {TextValue1}.'
+KgU32:
+  Name: Księżyc i cień razem
+  Description: '|Zmiana fazy| 1.
+
+    Obecne wilki zyskują {TextValue2} Siły.'
+  UpgradedDescription: '|Zmiana fazy| 1.
+
+    Obecne wilki zyskują {TextValue2} Siły.'
+KgU33:
+  Name: Cios łamiący księżyc
+  Description: 'Wydaj całe |Tymczasowe Uduchowienie|, aby zwiększyć obrażenia o {TextValue1} za punkt.
+
+    Zadaj {Damage} obrażeń.'
+  UpgradedDescription: 'Wydaj całe |Tymczasowe Uduchowienie|, aby zwiększyć obrażenia o {TextValue1} za punkt.
+
+    Zadaj {Damage} obrażeń.'
+KgR28:
+  Name: Dwa oblicza księżyca
+  Description: Zamień |Dostępna Tymczasowa Moc| i |Dostępne Tymczasowe Uduchowienie|.
+  UpgradedDescription: Zamień |Dostępna Tymczasowa Moc| i |Dostępne Tymczasowe Uduchowienie|.
+KgChoice0:
+  Name: Nów
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: Sierp przybywający
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: Pierwsza kwadra
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: Księżyc przybywający
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: Pełnia
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: Księżyc ubywający
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: Ostatnia kwadra
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: Sierp ubywający
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: Przesuń o jedną fazę
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: Przesuń o dwie fazy
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: Przesuń o trzy fazy
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: Nie płać nic
+  Description: Nie płacisz pieniędzy.
+KgChoice12:
+  Name: Zapłać 30 pieniędzy
+  Description: Zapłać {TextValue1} pieniędzy.
+KgChoice13:
+  Name: Przestań płacić
+  Description: Koniec płacenia.
+KgChoice14:
+  Name: Zapłać 1 bezbarwną manę
+  Description: Zapłać [mana:{TextValue1}C].
+KgChoice15:
+  Name: Zapłać 1 białą manę
+  Description: Zapłać [mana:{TextValue1}W].
+KgChoice16:
+  Name: Zapłać 1 niebieską manę
+  Description: Zapłać [mana:{TextValue1}U].
+KgChoice17:
+  Name: Zapłać 1 czarną manę
+  Description: Zapłać [mana:{TextValue1}B].
+KgChoice18:
+  Name: Zapłać 1 czerwoną manę
+  Description: Zapłać [mana:{TextValue1}R].
+KgChoice19:
+  Name: Zapłać 1 zieloną manę
+  Description: Zapłać [mana:{TextValue1}G].
+KgChoice20:
+  Name: Zapłać 1 manę filozoficzną
+  Description: Zapłać [mana:{TextValue1}P].
+KgChoice21:
+  Name: Potwierdź
+  Description: Potwierdź.
+KgChoice22:
+  Name: Nuta zapachu
+  Description: 'Zyskaj {TextValue1} |Moc| i [mana:{TextValue2}G].
+
+    Dobierz {TextValue2} karty.
+
+    Trwa {TextValue3} tury, licząc tę.
+
+    Jeśli nie wygrasz po upływie czasu, strać pożyczoną |Moc| i {TextValue4} życia, a na tę turę otrzymaj {TextValue5} |Tymczasowa Utrata Mocy| i {TextValue5} |Tymczasowa Utrata Uduchowienia|.
+
+    Ta utrata życia może być śmiertelna.'
+KgChoice23:
+  Name: Kwiaty w pełnym rozkwicie
+  Description: 'Zyskaj {TextValue1} |Moc| i [mana:{TextValue2}G].
+
+    Dobierz {TextValue2} karty.
+
+    Trwa {TextValue3} tury, licząc tę.
+
+    Jeśli nie wygrasz po upływie czasu, strać pożyczoną |Moc| i {TextValue4} życia, a na tę turę otrzymaj {TextValue5} |Tymczasowa Utrata Mocy| i {TextValue5} |Tymczasowa Utrata Uduchowienia|.
+
+    Ta utrata życia może być śmiertelna.'
+KgChoice24:
+  Name: Nuta zapachu
+  Description: 'Zyskaj {TextValue1} |Moc| i [mana:{TextValue2}G].
+
+    Dobierz {TextValue2} karty.
+
+    Trwa {TextValue3} tury, licząc tę.
+
+    Jeśli nie wygrasz po upływie czasu, strać pożyczoną |Moc| i {TextValue4} życia, a na tę turę otrzymaj {TextValue5} |Tymczasowa Utrata Mocy| i {TextValue5} |Tymczasowa Utrata Uduchowienia|.
+
+    Ta utrata życia może być śmiertelna.'
+KgChoice25:
+  Name: Kwiaty w pełnym rozkwicie
+  Description: 'Zyskaj {TextValue1} |Moc| i [mana:{TextValue2}G].
+
+    Dobierz {TextValue2} karty.
+
+    Trwa {TextValue3} tury, licząc tę.
+
+    Jeśli nie wygrasz po upływie czasu, strać pożyczoną |Moc| i {TextValue4} życia, a na tę turę otrzymaj {TextValue5} |Tymczasowa Utrata Mocy| i {TextValue5} |Tymczasowa Utrata Uduchowienia|.
+
+    Ta utrata życia może być śmiertelna.'
+KgChoice26:
+  Name: Zmagazynuj 0
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: Zmagazynuj 1
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: Zmagazynuj 2
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: Zmagazynuj 3
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: Zmagazynuj 4
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: Zmagazynuj 5
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: Zostań
+  Description: 'Pozostaje w bieżącej fazie księżyca.
+
+    Zyskaj {StayGraze} |Unik|. Dobierz 1 kartę.'
+KgChoice33:
+  Name: Wydaj 0
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: Wydaj 1
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: Wydaj 2
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: Wydaj 3
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: Wydaj 4
+  Description: '{SpiritOption}'
+KgC26:
+  Name: Szurający krok
+  Description: 'Zyskaj <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Zyskaj 1 |Unik|.'
+  UpgradedDescription: 'Zyskaj <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Zyskaj 1 |Unik|.'
+KgC27:
+  Name: Wschód księżyca nad bambusem
+  Description: 'Zyskaj [mana:2U].
+
+    Dobierz 1 kartę.'
+  UpgradedDescription: 'Zyskaj [mana:2U].
+
+    Dobierz 2 karty.'
+KgC28:
+  Name: Z popiołów
+  Description: 'Zwróć 1 kartę z |Wygnaj| do ręki.
+
+    Jeśli brak, dobierz 1 kartę.
+
+    Usuń tę kartę z walki po użyciu.'
+  UpgradedDescription: 'Zwróć 1 kartę z |Wygnaj| do ręki.
+
+    Jeśli brak, dobierz 1 kartę.
+
+    Usuń tę kartę z walki po użyciu.'
+KgU34:
+  Name: Księżycowa inskrypcja
+  Description: Trwale wyryj |Światło| na wybranej fazie.
+  UpgradedDescription: Trwale wyryj |Światło| na wybranej fazie.
+KgU35:
+  Name: Nocna odpowiedź
+  Description: 'Połóż do 2 kart z |Wygnaj| na wierzchu stosu dobierania.
+
+    Dobierz 1 kartę.
+
+    Usuń tę kartę z walki po użyciu.'
+  UpgradedDescription: 'Połóż do 2 kart z |Wygnaj| na wierzchu stosu dobierania.
+
+    Dobierz 1 kartę.
+
+    Usuń tę kartę z walki po użyciu.'
+KgT06:
+  Name: Magiczne działo
+  Description: 'Zadaj {Damage} obrażeń każdemu wrogowi.
+
+    |Moc| działa na tę kartę {PowerMultiplier} razy.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń każdemu wrogowi.
+
+    |Moc| działa na tę kartę {PowerMultiplier} razy.'
+KgFumoSummerFlower:
+  Name: Kwiaty środka lata
+  Description: 'Po trafieniu do ręki zagrywa się automatycznie w losowego wroga.
+
+    Zadaj {Damage} obrażeń.
+
+    Zwiększ obrażenia wszystkich Kwiatów środka lata o {Value1} w tej walce.
+
+    Zyskaj [mana:1G].
+
+    Wszystkie Kwiaty środka lata dzielą limit [mana:3G] na turę.'
+  UpgradedDescription: 'Po trafieniu do ręki zagrywa się automatycznie w losowego wroga.
+
+    Zadaj {Damage} obrażeń.
+
+    Zwiększ obrażenia wszystkich Kwiatów środka lata o {Value1} w tej walce.
+
+    Zyskaj [mana:1G].
+
+    Wszystkie Kwiaty środka lata dzielą limit [mana:3G] na turę.'
+KgU36:
+  Name: Naprzód, naprzód!
+  Description: 'Wybierz przyzwanego Sojusznika w ręce lub odrzuceniu. Przywróć go do ręki, jeśli jest w odrzuceniu.
+
+    Możesz przenieść do {TransferCap} |Jedność| z innego przyzwanego Sojusznika w ręce.'
+  UpgradedDescription: 'Wybierz przyzwanego Sojusznika w ręce lub odrzuceniu. Przywróć go do ręki, jeśli jest w odrzuceniu.
+
+    Możesz przenieść do {TransferCap} |Jedność| z innego przyzwanego Sojusznika w ręce.'
+KgU37:
+  Name: Hej, koleżanko!
+  Description: Wybierz kartę Sojusznika ze stosu dobierania i weź ją do ręki.
+  UpgradedDescription: 'Wybierz kartę Sojusznika ze stosu dobierania i weź ją do ręki.
+
+    Zyskuje |Przetrzymaj|.'
+KgU38:
+  Name: Sen-YO!
+  Description: '|Wybierz|: następna karta Ataku zagrana w tej turze zostanie zagrana dwukrotnie;
+
+    lub następna karta Obrony zagrana w tej turze zostanie zagrana dwukrotnie.'
+  UpgradedDescription: '|Wybierz|: następna karta Ataku zostanie zagrana dwukrotnie;
+
+    lub następna karta Obrony zostanie zagrana dwukrotnie.'
+  ExtraDescription1: Następna karta Ataku zagrana w tej turze zostanie zagrana dwukrotnie.
+  ExtraDescription2: Następna karta Obrony zagrana w tej turze zostanie zagrana dwukrotnie.
+  UpgradedExtraDescription1: Następna karta Ataku zostanie zagrana dwukrotnie.
+  UpgradedExtraDescription2: Następna karta Obrony zostanie zagrana dwukrotnie.
+KgR29:
+  Name: Wyryty instynkt
+  Description: Wybierz inną kartę w talii. Trwale zyskuje |Wezwanie|.
+  UpgradedDescription: 'Wybierz inną kartę w talii. Trwale zyskuje |Wezwanie|.
+
+    Zyskaj <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgU39:
+  Name: Znajomy zew
+  Description: Inna karta w ręce zyskuje |Wezwanie| w tej walce.
+  UpgradedDescription: Inna karta w ręce zyskuje |Wezwanie| w tej walce.
+KgU40:
+  Name: Odpowiedzieć na zew
+  Description: 'Zyskaj {Block} Bloku.
+
+    Inna karta w ręce zyskuje |Wezwanie| w tej walce.'
+  UpgradedDescription: 'Zyskaj {Block} Bloku.
+
+    Inna karta w ręce zyskuje |Wezwanie| w tej walce.'
+KgU41:
+  Name: Rozsądna wilkołaczyca
+  Description: '|Wilcza forma| trwa 2 twoje tury i nie tworzy |Wilcze futro|.
+
+    Podczas przemiany |Dzikość| nie może osiągnąć progu. Aktywna rzadka zdolność Wilczej formy znosi to ograniczenie.'
+  UpgradedDescription: '|Wilcza forma| trwa 2 twoje tury i nie tworzy |Wilcze futro|.
+
+    Podczas przemiany |Dzikość| nie może osiągnąć progu. Aktywna rzadka zdolność Wilczej formy znosi to ograniczenie.'
+KgR30:
+  Name: Powracająca dzikość
+  Description: 'Dobrana poza fazą dobierania kosztuje tymczasowo {FreeMana}.
+
+    Ilekroć wchodzisz w |Wilcza forma|, zyskaj dodatkowo {ReturnMana}.'
+  UpgradedDescription: 'Dobrana poza fazą dobierania kosztuje tymczasowo {FreeMana}.
+
+    Ilekroć wchodzisz w |Wilcza forma|, zyskaj dodatkowo {ReturnMana}.
+
+    Wejdź teraz w |Wilcza forma|.'
+KgU42:
+  Name: Bestia w środku
+  Description: Ilekroć zyskujesz |Dzikość|, zyskaj dodatkowo {TextValue1} |Dzikość|.
+  UpgradedDescription: Ilekroć zyskujesz |Dzikość|, zyskaj dodatkowo {TextValue1} |Dzikość|.
+KgU43:
+  Name: Wykorzystać lukę
+  Description: 'Co 5 |Zmiana fazy| weź losowy Atak ze stosu dobierania do ręki.
+
+    |Zmiana fazy| 1 dwukrotnie.'
+  UpgradedDescription: 'Co 3 |Zmiana fazy| weź losowy Atak ze stosu dobierania do ręki.
+
+    |Zmiana fazy| 1 dwukrotnie.'
+KgC29:
+  Name: Ochrona zielonej gałęzi
+  Description: 'Zyskaj {Block} Bloku.
+
+    Jeśli w tej turze wykonano |Zmiana fazy| co najmniej dwa razy, zyskaj 1 |Amulet|.'
+  UpgradedDescription: 'Zyskaj {Block} Bloku.
+
+    Jeśli w tej turze wykonano |Zmiana fazy| co najmniej dwa razy, zyskaj 1 |Amulet|.'
+KgU44:
+  Name: Powrót w blasku księżyca
+  Description: 'Zadaj {Damage} obrażeń.
+
+    Jeśli w tej turze użyto |Zmiana fazy| co najmniej dwa razy, |Uduchowienie| zwiększa te obrażenia.
+
+    Zyskaj |Bariera| równą {BarrierPerShift} razy liczba |Zmiana fazy| w tej turze, zwiększoną o |Uduchowienie|.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń.
+
+    Jeśli w tej turze użyto |Zmiana fazy| co najmniej dwa razy, |Uduchowienie| zwiększa te obrażenia.
+
+    Zyskaj |Bariera| równą {BarrierPerShift} razy liczba |Zmiana fazy| w tej turze, zwiększoną o |Uduchowienie|.'
+KgC30:
+  Name: Księżycowy sprint
+  Description: '|Zmiana fazy| 1 dwukrotnie.
+
+    Odwołaj wszystkie nieobecne wilki.'
+  UpgradedDescription: '|Zmiana fazy| 1 dwukrotnie.
+
+    Odwołaj wszystkie nieobecne wilki.'
+KgU45:
+  Name: Księżycowy impet
+  Description: 'Po pierwszym Ataku zagranym w twojej turze: |Zmiana fazy| 1.'
+  UpgradedDescription: 'Po każdym z pierwszych 2 Ataków zagranych w twojej turze: |Zmiana fazy| 1.'
+KgU46:
+  Name: Powstrzymać się
+  Description: 'Gdy |Dzikość| następnym razem osiągnie próg w tej turze, zamiast przemiany dodaj |Nie wytrzymam!| do ręki.
+
+    Zyskaj {Value1} |Dzikość|.'
+  UpgradedDescription: 'Gdy |Dzikość| następnym razem osiągnie próg w tej turze, zamiast przemiany dodaj |Nie wytrzymam!| do ręki.
+
+    Zyskaj {Value1} |Dzikość|.'
+KgT07:
+  Name: Nie wytrzymam!
+  Description: Natychmiast wejdź w |Wilcza forma|.
+  UpgradedDescription: Natychmiast wejdź w |Wilcza forma|.
+KgU47:
+  Name: Igła z wilczej sierści
+  Description: 'Zadaj {Damage} obrażeń.
+
+    Zwiększ obrażenia wszystkich kart {SelfName} o {Value1} w tej walce.
+
+    Wtasuj |Kopia| karty {SelfName} do stosu dobierania.
+
+    Po zagraniu |Wilcze futro| zagraj jedną {SelfName} ze stosu odrzucania w losowego wroga.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń.
+
+    Zwiększ obrażenia wszystkich kart {SelfName} o {Value1} w tej walce.
+
+    Wtasuj |Kopia| karty {SelfName} do stosu dobierania.
+
+    Po zagraniu |Wilcze futro| zagraj jedną {SelfName} w losowego wroga. Najpierw zagraj ulepszoną kopię z ręki albo jedną z odrzucania.'
+KgT08:
+  Name: Wezwać posiłki
+  Description: Dodaj ulepszoną |Sekibanki| i ulepszoną |Wakasagihime| do ręki. Tymczasowo kosztują {Mana}.
+  UpgradedDescription: Dodaj ulepszoną |Sekibanki| i ulepszoną |Wakasagihime| do ręki. Tymczasowo kosztują {Mana}.
+KgU48:
+  Name: Dziennik wyprawy
+  Description: 'Na początku tury, jeśli jest w ręce, zyskaj {Value1} życia.
+
+    Zyskaj {JournalMaxHp} maks. życia, równe {Value2}% życia faktycznie odzyskanego w tym biegu.
+
+    Leczenie przechodzi między walkami i obejmuje odpoczynek przy Szczelinach oraz inne leczenie poza walką.'
+  UpgradedDescription: 'Na początku tury, jeśli jest w ręce, zyskaj {Value1} życia.
+
+    Zyskaj {JournalMaxHp} maks. życia, równe {Value2}% życia faktycznie odzyskanego w tym biegu.
+
+    Leczenie przechodzi między walkami i obejmuje odpoczynek przy Szczelinach oraz inne leczenie poza walką.'
+  NonbattleDescription: 'Na początku tury, jeśli jest w ręce, zyskaj {Value1} życia.
+
+    Zyskaj maks. życie równe {Value2}% życia faktycznie odzyskanego w tym biegu.
+
+    Leczenie przechodzi między walkami i obejmuje odpoczynek przy Szczelinach oraz inne leczenie poza walką.'
+  UpgradedNonbattleDescription: 'Na początku tury, jeśli jest w ręce, zyskaj {Value1} życia.
+
+    Zyskaj maks. życie równe {Value2}% życia faktycznie odzyskanego w tym biegu.
+
+    Leczenie przechodzi między walkami i obejmuje odpoczynek przy Szczelinach oraz inne leczenie poza walką.'
+KgU49:
+  Name: Po tobie
+  Description: 'Po każdej przemianie w |Wilcza forma| następny ręcznie zagrany Atak jest |Celny|.
+
+    Po rozstrzygnięciu nałóż {Value1} |Wrażliwy| na każdego zaatakowanego wroga.'
+  UpgradedDescription: 'Po każdej przemianie w |Wilcza forma| następny ręcznie zagrany Atak jest |Celny|.
+
+    Po rozstrzygnięciu nałóż {Value1} |Wrażliwy| na każdego zaatakowanego wroga.'
+KgU50:
+  Name: Spojrzenie wstecz na księżyc
+  Description: Zadaj {Damage} obrażeń.
+  UpgradedDescription: Zadaj {Damage} obrażeń.
+  NonbattleDescription: 'Wejdź w następną lub poprzednią |Faza księżyca|. Bez aktywnej fazy wejdź w losową.
+
+    Zadaj {Damage} obrażeń.'
+  UpgradedNonbattleDescription: 'Wejdź w następną lub poprzednią |Faza księżyca|. Bez aktywnej fazy wejdź w losową.
+
+    Zadaj {Damage} obrażeń.'
+  ExtraDescription1: Brak aktywnej fazy. Wejdź w losową fazę.
+  ExtraDescription2: Naprzód do |{ForwardMoon}| lub wstecz do |{BackwardMoon}|.
+KgT09:
+  Name: Złap oddech
+  Description: 'Zyskaj {Block} |Blok|.
+
+    Zyskaj {Value1} |Tymczasowa Utrata Mocy| i {Value2} |Tymczasowe Uduchowienie|.'
+  UpgradedDescription: 'Zyskaj {Block} |Blok|.
+
+    Zyskaj {Value1} |Tymczasowa Utrata Mocy| i {Value2} |Tymczasowe Uduchowienie|.'
+KgU51:
+  Name: Wytrzymać
+  Description: Do końca tej walki wszystkie kopie |Złap oddech| są |ulepszone|.
+  UpgradedDescription: Do końca tej walki wszystkie kopie |Złap oddech| są |ulepszone|.
+KgT10:
+  Name: Złap oddech (Bariera)
+  Description: 'Zyskaj {Shield} |Bariera|.
+
+    Zyskaj {Value1} |Tymczasowa Utrata Mocy| i {Value2} |Tymczasowe Uduchowienie|.'
+  UpgradedDescription: 'Zyskaj {Shield} |Bariera|.
+
+    Zyskaj {Value1} |Tymczasowa Utrata Mocy| i {Value2} |Tymczasowe Uduchowienie|.'
+KgBossFur:
+  Name: Wilcze futro
+  Description: Zyskaj {Value1} <sprite="Point" name="Power">.
+KgU52:
+  Name: Mystia Lorelei
+  Description: '{FriendS}Zyskaj 6 <sprite="Point" name="Power">.
+
+    {FriendP}Nałóż {PassiveDown} |Tymczasowa Utrata Mocy| na losowego wroga z zamiarem ataku.'
+  UpgradedDescription: '{FriendS}Zyskaj 6 <sprite="Point" name="Power">.
+
+    {FriendP}Nałóż {PassiveDown} |Tymczasowa Utrata Mocy| na losowego wroga z zamiarem ataku.'
+  ExtraDescription1: '{FriendA}Zyskaj {ActivePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription1: '{FriendA}Zyskaj {ActivePower} <sprite="Point" name="Power">.'
+  ExtraDescription3: '{FriendU}Wylecz 4 życia i zyskaj {UltimatePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription3: '{FriendU}Wylecz 4 życia i zyskaj {UltimatePower} <sprite="Point" name="Power">.'
+KgU53:
+  Name: Kogasa Tatara
+  Description: '{FriendS}Nałóż 1 turę |Bezsilność| na cel.
+
+    {FriendP}|Ulepszenie| losowej karty w ręce.'
+  UpgradedDescription: '{FriendS}Nałóż 1 turę |Bezsilność| na cel.
+
+    {FriendP}Na początku tury: |Ulepszenie| losowej karty w ręce.'
+  ExtraDescription1: '{FriendA}Wybierz kartę w ręce do |Ulepszenie|. Jeśli została ulepszona, nałóż {ActiveVulnerable} tur(y) |Wrażliwy| na losowego wroga.'
+  UpgradedExtraDescription1: '{FriendA}Wybierz kartę w ręce do |Ulepszenie|. Jeśli została ulepszona, nałóż {ActiveVulnerable} tur(y) |Wrażliwy| na losowego wroga.'
+  ExtraDescription3: '{FriendU}|Ulepszenie| wszystkich pozostałych kart w ręce. Nałóż 1 turę |Bezsilność| na każdego wroga.'
+  UpgradedExtraDescription3: '{FriendU}|Ulepszenie| wszystkich pozostałych kart w ręce. Nałóż 1 turę |Bezsilność| na każdego wroga.'
+KgU54:
+  Name: Rumia
+  Description: '{FriendS}Strać 2 życia i zyskaj 1 |Unik|.
+
+    {FriendP}Jeśli w tej turze straciłaś życie, zadaj {PassiveDamage} obrażeń wrogowi z najmniejszym życiem.'
+  UpgradedDescription: '{FriendS}Strać 2 życia i zyskaj 1 |Unik|.
+
+    {FriendP}Jeśli w tej turze straciłaś życie, zadaj {PassiveDamage} obrażeń wrogowi z najmniejszym życiem.'
+  ExtraDescription1: '{FriendA}Strać 2 życia i zadaj {ActiveDamage} obrażeń celowi.'
+  UpgradedExtraDescription1: '{FriendA}Strać 2 życia i zadaj {ActiveDamage} obrażeń celowi.'
+  ExtraDescription2: '{FriendA2}Zadaj {SecondActiveDamage} obrażeń każdemu wrogowi. Obrażenia rosną o 1 za każde życie stracone w tej turze.'
+  UpgradedExtraDescription2: '{FriendA2}Zadaj {SecondActiveDamage} obrażeń każdemu wrogowi. Obrażenia rosną o 2 za każde życie stracone w tej i poprzedniej turze.'
+  ExtraDescription3: '{FriendU}Wszystkie twoje ataki mają |Kradzież życia| w tej turze.'
+  UpgradedExtraDescription3: '{FriendU}Wszystkie twoje ataki mają |Kradzież życia| w tej turze.'
+KgU55:
+  Name: Medicine Melancholy
+  Description: '{FriendS}Nałóż 3 |Trucizna| na cel.
+
+    {FriendP}Nałóż 2 |Trucizna| na wszystkie jednostki w walce.'
+  UpgradedDescription: '{FriendS}Nałóż 3 |Trucizna| na cel.
+
+    {FriendP}Nałóż 2 |Trucizna| na wszystkie jednostki w walce oraz 1 dodatkową |Trucizna| na każdego wroga.'
+  ExtraDescription1: '{FriendA}Nałóż 5 |Trucizna| na siebie. Na początku następnej tury zyskaj |Moc| równą obecnej |Trucizna|.'
+  UpgradedExtraDescription1: '{FriendA}Nałóż 5 |Trucizna| na siebie i wylecz 5 życia. Na początku następnej tury zyskaj |Moc| równą obecnej |Trucizna|.'
+  ExtraDescription3: '{FriendU}Przenieś całą swoją |Trucizna| po równo na każdego wroga, natychmiast raz aktywuj |Trucizna| każdego wroga i wylecz życie równe 100% zadanych obrażeń.'
+  UpgradedExtraDescription3: '{FriendU}Przenieś całą swoją |Trucizna| po równo na każdego wroga, natychmiast raz aktywuj |Trucizna| każdego wroga i wylecz życie równe 200% zadanych obrażeń.'
+KgU56:
+  Name: Wriggle Nightbug
+  Description: '{FriendS}|Przewidź| 2.
+
+    {FriendP}Jeśli w tej turze dostarczono kartę z |Rezerwacja|, |Przewidź| 2.'
+  UpgradedDescription: '{FriendS}|Przewidź| 2.
+
+    {FriendP}Jeśli w tej turze dostarczono kartę z |Rezerwacja|, |Przewidź| 2.'
+  ExtraDescription1: '{FriendA}Zrób |Rezerwacja| karty Ataku, Obrony lub Umiejętności. Na początku następnej tury dodaj losową kartę tego typu ze stosu dobierania do ręki; dobierz 1, jeśli brak.'
+  UpgradedExtraDescription1: '{FriendA}Zrób |Rezerwacja| karty Ataku, Obrony lub Umiejętności. Na początku następnej tury dodaj losową kartę tego typu ze stosu dobierania do ręki; dobierz 1, jeśli brak.'
+  ExtraDescription3: '{FriendU}Wybierz do 2 kart ze stosu dobierania i dodaj do ręki. |Przewidź| 3 na początku następnej tury.'
+  UpgradedExtraDescription3: '{FriendU}Wybierz do 2 kart ze stosu dobierania i dodaj do ręki. |Przewidź| 3 na początku następnej tury.'
+KgInsectAttack:
+  Name: Atak
+  Description: Zamówienia są dostarczane na początku następnej tury.
+KgInsectDefense:
+  Name: Obrona
+  Description: Zamówienia są dostarczane na początku następnej tury.
+KgInsectSkill:
+  Name: Umiejętność
+  Description: Zamówienia są dostarczane na początku następnej tury.
+KgU57:
+  Name: Gasnący księżyc
+  Description: Dobierz 1 kartę.
+  UpgradedDescription: Dobierz 1 kartę.
+KgU58:
+  Name: Jaśniejący blask księżyca
+  Description: Dobierz 1 kartę.
+  UpgradedDescription: Dobierz 1 kartę.
+KgR31:
+  Name: Pożyczona scena
+  Description: Wybierz 1 z 3 losowych kart spośród Rzadkich Umiejętności Kagerou lub 4 Rzadkich Umiejętności z innych modów i dodaj do ręki. Tymczasowo kosztuje 0 i zyskuje |Wygnaj| oraz |Eteryczna|.
+  UpgradedDescription: Wybierz 1 z 5 losowych kart spośród Rzadkich Umiejętności Kagerou lub 4 Rzadkich Umiejętności z innych modów i dodaj do ręki. Tymczasowo kosztuje 0 i zyskuje |Wygnaj| oraz |Eteryczna|.
+KgL01:
+  Name: 'Kapłanka wiatru: Na wietrze'
+  Description: Zyskaj 1 |Unik| i <sprite="ManaSprite" name="G">. Dobierz 1 kartę.
+  UpgradedDescription: Zyskaj 2 |Unik| i <sprite="ManaSprite" name="G">. Dobierz 1 kartę.
+KgL02:
+  Name: 'Amanojaku: Odwrócony księżyc'
+  Description: '|Zwrot księżyca|. Nałóż 1 |Wrażliwy| na wszystkich wrogów.'
+  UpgradedDescription: '|Zwrot księżyca|. Nałóż 2 |Wrażliwy| na wszystkich wrogów.'
+KgL03:
+  Name: Księżycowy handel
+  Description: Zapłać 50 złota. Wybierz 1 z 3 losowych Rzadkich kart do ręki; jej koszt wynosi 0 i zyskuje |Zanik|.
+  UpgradedDescription: Zapłać 25 złota. Wybierz 1 z 5 losowych Rzadkich kart do ręki; jej koszt wynosi 0 i zyskuje |Zanik|.
+KgL04:
+  Name: 'Niebianka: Kamień węgielny uspokajający przypływ'
+  Description: Zyskaj {Shield} |Bariera|. Nałóż 2 |Tymczasowa Utrata Mocy| na wszystkich wrogów.
+KgT11:
+  Name: Grillowana ryba
+  Description: ''
+  FlavorText: Chyba naprawdę byś tego nie zjadła... prawda?
+KgT12:
+  Name: Yakitori
+  Description: ''
+  FlavorText: Chyba naprawdę byś tego nie zjadła... prawda?
+KgU59:
+  Name: Nie jestem zmęczona!
+  Description: Do końca tej walki automatycznie |Wygnaj| wszystkie kopie |Złap oddech|.
+  UpgradedDescription: Do końca tej walki automatycznie |Wygnaj| wszystkie kopie |Złap oddech|.
+KgDispatchChoice:
+  Name: Wilk cienia
+  Description: Siła {Might}
+KgH01:
+  Name: Samotny wilk
+  Description: 'Zachowaj tylko najsilniejszego wilka. Limit 1. Dodaj 10 do jego obecnej i bazowej Siły. Podwaja dalsze zyski Siły i premię Siły z Mocy.
+
+    Wejdź aktywnie w Pełnię.'
+  UpgradedDescription: 'Zachowaj tylko najsilniejszego wilka. Limit 1. Dodaj 10 do jego obecnej i bazowej Siły. Podwaja dalsze zyski Siły i premię Siły z Mocy.
+
+    Wejdź aktywnie w Pełnię.'
+KgH02:
+  Name: Przewodnik stada
+  Description: Najsilniejszy wilk zyskuje 2 Siły. Wyślij najsilniejszego pierwszego.
+  UpgradedDescription: Najsilniejszy wilk zyskuje 2 Siły. Wyślij najsilniejszego pierwszego.
+KgH03:
+  Name: Wierny pies
+  Description: 'Pierwszy wilk wracający co turę zachowuje Siłę.
+
+    |Zwrot księżyca|.'
+  UpgradedDescription: 'Pierwszy wilk wracający co turę zachowuje Siłę.
+
+    |Zwrot księżyca|.'
+KgH04:
+  Name: Posiłki
+  Description: 'Odwołaj 1 dodatkowego wilka na początku tury.
+
+    Odwołaj 1 wilka.'
+  UpgradedDescription: 'Odwołaj 1 dodatkowego wilka na początku tury.
+
+    Odwołaj 1 wilka.'
+KgH05:
+  Name: Fala wycia
+  Description: Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 1 Siły.
+  UpgradedDescription: Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 1 Siły.
+KgH06:
+  Name: Bez ulubieńców
+  Description: Na końcu tury najsłabszy wilk zyskuje 3 Siły.
+  UpgradedDescription: Na końcu tury najsłabszy wilk zyskuje 3 Siły.
+KgH07:
+  Name: Księżycowe kroki
+  Description: 'Odwołaj wilka przy pierwszym udanym Uniku w turze.
+
+    |Zwrot księżyca|.'
+  UpgradedDescription: 'Odwołaj wilka przy pierwszym udanym Uniku w turze.
+
+    |Zwrot księżyca|.'
+KgH08:
+  Name: Luka
+  Description: Przy udanym Uniku najsłabszy wilk zyskuje 2 Siły.
+  UpgradedDescription: Przy udanym Uniku najsłabszy wilk zyskuje 2 Siły.
+KgH09:
+  Name: Znikająca wataha
+  Description: 'Zyskaj 1 Unik za pierwszym razem w turze, gdy wysyłasz ostatniego wilka.
+
+    Wyślij 1 wilka na wroga z najmniejszym życiem.'
+  UpgradedDescription: 'Zyskaj 1 Unik za pierwszym razem w turze, gdy wysyłasz ostatniego wilka.
+
+    Wyślij 1 wilka na wroga z najmniejszym życiem.'
+KgH10:
+  Name: Ulubieniec
+  Description: Na końcu tury najsilniejszy wilk zyskuje 2 Siły.
+  UpgradedDescription: Na końcu tury najsilniejszy wilk zyskuje 2 Siły.
+KgH11:
+  Name: Okrążony
+  Description: 'Ugryzienia zadają 2 dodatkowe obrażenia za każdego innego obecnego wilka.
+
+    Wyślij 1 wilka na wroga z najmniejszym życiem.'
+  UpgradedDescription: 'Ugryzienia zadają 2 dodatkowe obrażenia za każdego innego obecnego wilka.
+
+    Wyślij 1 wilka na wroga z najmniejszym życiem.'
+KgH12:
+  Name: Równym krokiem
+  Description: 'Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.
+
+    |Zwrot księżyca|.'
+  UpgradedDescription: 'Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.
+
+    |Zwrot księżyca|.'
+KgH13:
+  Name: Dotrzymać kroku
+  Description: 'Wracające wilki zyskują 2 Siły.
+
+    Odwołaj 1 wilka.'
+  UpgradedDescription: 'Wracające wilki zyskują 2 Siły.
+
+    Odwołaj 1 wilka.'
+KgH14:
+  Name: Inskrypcja kła
+  Description: Trwale wyryj |Kieł| na bieżącej fazie.
+  UpgradedDescription: Trwale wyryj |Kieł| na bieżącej fazie.
+KgH15:
+  Name: Inskrypcja domu
+  Description: Trwale wyryj |Dom| na bieżącej fazie.
+  UpgradedDescription: Trwale wyryj |Dom| na bieżącej fazie.
+KgH16:
+  Name: Inskrypcja światła
+  Description: Trwale wyryj |Światło| na bieżącej fazie.
+  UpgradedDescription: Trwale wyryj |Światło| na bieżącej fazie.
+KgH17:
+  Name: Stój!
+  Description: 'Zadaj {Damage} obrażeń.
+
+    Jeśli wysłano wilka, nałóż 2 Tymczasowa Utrata Mocy.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń.
+
+    Jeśli wysłano wilka, nałóż 2 Tymczasowa Utrata Mocy.'
+KgH18:
+  Name: Osłaniaj mnie!
+  Description: Wycofaj 1 wilka w postawie ataku, aby zyskać {Block} Bloku.
+  UpgradedDescription: Wycofaj 1 wilka w postawie ataku, aby zyskać {Block} Bloku.
+KgH19:
+  Name: W cienie
+  Description: Wycofaj 1 wilka w postawie ataku, aby zyskać 1 Unik.
+  UpgradedDescription: Wycofaj 1 wilka w postawie ataku, aby zyskać 1 Unik.
+KgH20:
+  Name: Okrążenie
+  Description: 'Zadaj {Damage} obrażeń.
+
+    Wyślij wszystkie wilki w postawie ataku na cel.'
+  UpgradedDescription: 'Zadaj {Damage} obrażeń.
+
+    Wyślij wszystkie wilki w postawie ataku na cel.'
+KgH21:
+  Name: Mistrz mikro
+  Description: Gdy karta zagrana z ręki wysyła lub wycofuje 1 wilka, wybierz którego.
+  UpgradedDescription: Gdy karta zagrana z ręki wysyła lub wycofuje 1 wilka, wybierz którego.
+KgH22:
+  Name: Rosnąca wataha
+  Description: 'Ustawia bazowy limit wilków na 4 i wzywa 1.
+
+    Brak efektu z Samotnym wilkiem.'
+  UpgradedDescription: 'Ustawia bazowy limit wilków na 4 i wzywa 1.
+
+    Brak efektu z Samotnym wilkiem.'
+KgH23:
+  Name: Zabójczy cios
+  Description: 'Pierwszy wilk wysłany z co najmniej 10 Siły w turze gryzie raz dodatkowo.
+
+    Wejdź aktywnie w Pełnię.'
+  UpgradedDescription: 'Pierwszy wilk wysłany z co najmniej 10 Siły w turze gryzie raz dodatkowo.
+
+    Wejdź aktywnie w Pełnię.'
+KgH24:
+  Name: Pierwszy w kolejce
+  Description: Przy pełnym limicie z wszystkimi wilkami każde nadmiarowe wezwanie wysyła 1 wilka na wroga z najmniejszym życiem.
+  UpgradedDescription: Przy pełnym limicie z wszystkimi wilkami każde nadmiarowe wezwanie wysyła 1 wilka na wroga z najmniejszym życiem.
+KgH25:
+  Name: W twoim cieniu
+  Description: Raz na turę, gdy Atak niewysyłający wilków trafi, następny wilk wykonuje dodatkowy atak równy swojej Sile i zostaje.
+  UpgradedDescription: Raz na turę, gdy Atak niewysyłający wilków trafi, następny wilk wykonuje dodatkowy atak równy swojej Sile i zostaje.
+KgH26:
+  Name: Stań na warcie
+  Description: 'Następny wilk zyskuje 2 Siły i przyjmuje postawę |Kontra|.
+
+    Jeśli wszystkie obecne wilki są w postawie |Kontra|, zamiast tego przygotuj 1 do ataku.'
+  UpgradedDescription: 'Następny wilk zyskuje 2 Siły i przyjmuje postawę |Kontra|.
+
+    Jeśli wszystkie obecne wilki są w postawie |Kontra|, zamiast tego przygotuj 1 do ataku.'
+KgH27:
+  Name: Nocna warta
+  Description: Przestaw do 2 atakujących wilków w postawę |Kontra|.
+  UpgradedDescription: Przestaw do 2 atakujących wilków w postawę |Kontra|.
+KgH28:
+  Name: Kieł za kieł
+  Description: '|Kontra| zadaje 3 więcej obrażeń.'
+  UpgradedDescription: '|Kontra| zadaje 3 więcej obrażeń.'
+KgH29:
+  Name: Zmiana warty
+  Description: Odwołaj 1 wilka po pierwszej |Kontra| w każdej turze.
+  UpgradedDescription: Odwołaj 1 wilka po pierwszej |Kontra| w każdej turze.
+KgH30:
+  Name: Czujna straż
+  Description: Po pierwszej karcie Obrony zagranej w każdej turze następny wilk przyjmuje postawę |Kontra|.
+  UpgradedDescription: Po pierwszej karcie Obrony zagranej w każdej turze następny wilk przyjmuje postawę |Kontra|.
+KgH31:
+  Name: Podwójny blask księżyca
+  Description: Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj 1 |Unik| i dobierz 1 kartę.
+  UpgradedDescription: Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj 1 |Unik| i dobierz 1 kartę.
+KgH32:
+  Name: Odpowiedzieć na zew
+  Description: Po pierwszej karcie z |Wezwanie| zagranej w turze wezwij 1 wilka.
+  UpgradedDescription: Po pierwszej karcie z |Wezwanie| zagranej w turze wezwij 1 wilka.
+KgH33:
+  Name: Powidok
+  Description: Pierwszy wysłany wilk w turze zostawia sobowtóra |Kontra| o tej samej Sile. Nie zajmuje miejsca i znika na początku następnej tury.
+  UpgradedDescription: Pierwszy wysłany wilk w turze zostawia sobowtóra |Kontra| o tej samej Sile. Nie zajmuje miejsca i znika na początku następnej tury.
+KgH34:
+  Name: Księżycowa zbiórka
+  Description: Podnieś limit wilków o 1 w tej turze, maksymalnie do 5. Wezwij 1 wilka.
+  UpgradedDescription: Podnieś limit wilków o 1 w tej turze, maksymalnie do 5. Wezwij 1 wilka.
+KgH35:
+  Name: Rozdzierające ugryzienia
+  Description: Wyślij 1 wilka, aby ugryzł cel 2 razy.
+  UpgradedDescription: Wyślij 1 wilka, aby ugryzł cel 3 razy.
+KgH36:
+  Name: Rozkaz pazura
+  Description: Trwale nadaj |Wysyłka| Atakowi w talii.
+  UpgradedDescription: 'Trwale nadaj |Wysyłka| Atakowi w talii.
+
+    Zyskaj <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgH37:
+  Name: Ciemna strona księżyca
+  Description: Po pierwszej aktywnej Zmianie fazy w turze wywołaj też bazowy efekt przeciwnej fazy.
+  UpgradedDescription: Po pierwszej aktywnej Zmianie fazy w turze wywołaj też bazowy efekt przeciwnej fazy.
+KgH38:
+  Name: Odwrócić losy
+  Description: 'Następny wilk przyjmuje postawę |Kontra|.
+
+    Po każdej |Kontra| wszystkie wilki zyskują 2 Siły w tej walce.'
+  UpgradedDescription: 'Następny wilk przyjmuje postawę |Kontra|.
+
+    Po każdej |Kontra| wszystkie wilki zyskują 2 Siły w tej walce.'
+KgH39:
+  Name: Odwet watahy
+  Description: Po |Kontra| każdy wilk w postawie ataku wykonuje dodatkowy cios w napastnika.
+  UpgradedDescription: Po |Kontra| każdy wilk w postawie ataku wykonuje dodatkowy cios w napastnika.
+KgH40:
+  Name: Czekając na moment
+  Description: Na końcu tury pierwszy wysłany w następnej turze wilk zyskuje 1 dodatkowe ugryzienie za każdego wilka w postawie ataku.
+  UpgradedDescription: Na końcu tury pierwszy wysłany w następnej turze wilk zyskuje 1 dodatkowe ugryzienie za każdego wilka w postawie ataku.

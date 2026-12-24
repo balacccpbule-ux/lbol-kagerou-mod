@@ -49,7 +49,7 @@ namespace KagerouPrototype {
       if(p==null||Battle.BattleShouldEnd)break;
       if(p.Rules.PassedMoonThisTurn(2)||p.Rules.PassedMoonThisTurn(4))yield return Buff<TempSpirit>(N(2,3));
       break;
-     case "C25":foreach(var a in Shoot(selector,1))yield return a;if(p!=null)foreach(var a in p.MoveMoon())yield return a;break;
+     case "C25":foreach(var a in Shoot(selector,1))yield return a;if(!Battle.BattleShouldEnd&&p!=null)foreach(var a in p.MoveMoon())yield return a;break;
      case "C24":
       if(p!=null)foreach(var a in p.SpendSpirit(p.AvailableSpirit,n=>spent=n))yield return a;
       yield return Buff<Graze>(1+spent/N(3,2));break;

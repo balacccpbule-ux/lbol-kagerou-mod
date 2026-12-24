@@ -1,0 +1,1584 @@
+KgI01:
+  Name: Vồ Tới
+  Description: Gây {Damage} sát thương.
+  UpgradedDescription: Gây {Damage} sát thương.
+KgI02:
+  Name: Ẩn Nấp
+  Description: Nhận {Block} |Khiên|.
+  UpgradedDescription: Nhận {Block} |Khiên|.
+KgI03:
+  Name: Song Hành Săn Mồi
+  Description: Gây {Damage} sát thương.
+  UpgradedDescription: Gây {Damage} sát thương.
+KgI04:
+  Name: Tiếng Gọi Bầy
+  Description: 'Gọi 1 sói.
+
+    |Đảo Trăng|.'
+  UpgradedDescription: 'Gọi 1 sói.
+
+    |Đảo Trăng|.'
+KgI05:
+  Name: Mài Vuốt
+  Description: 'Nhận 2 |Hỏa Lực Tạm Thời|.
+
+    Rút 1 lá.'
+  UpgradedDescription: 'Nhận 3 |Hỏa Lực Tạm Thời|.
+
+    Rút 1 lá Tấn Công.'
+KgI06:
+  Name: Canh Trăng
+  Description: '|Chuyển Pha| 1.
+
+    Nhận {Block} |Khiên|.'
+  UpgradedDescription: '|Chuyển Pha| 1.
+
+    Nhận {Block} |Khiên|.'
+KgI07:
+  Name: Mùi Máu
+  Description: 'Mất 1 sinh lực.
+
+    Rút 2 lá.'
+  UpgradedDescription: 'Mất 1 sinh lực 2 lần.
+
+    Rút 3 lá.'
+KgC01:
+  Name: Vuốt Giao Nhau
+  Description: 'Gây {Damage} sát thương {TextValue1} lần.
+
+    Nếu không đòn nào gây sát thương sinh lực, gây 1 |Dễ Tổn Hại| lên mục tiêu.'
+  UpgradedDescription: 'Gây {Damage} sát thương {TextValue1} lần.
+
+    Nếu không đòn nào gây sát thương sinh lực, gây 1 |Dễ Tổn Hại| lên mục tiêu.'
+KgC02:
+  Name: Quét Ngang
+  Description: Gây {Damage} sát thương lên tất cả kẻ địch.
+  UpgradedDescription: Gây {Damage} sát thương lên tất cả kẻ địch. |Linh Lực| tăng sát thương này.
+KgC03:
+  Name: Nanh Sói "Nanh Sói Khát Máu"
+  Description: 'Gây {Damage} sát thương {BloodFangStrikes} lần.
+
+    Mỗi lần kích hoạt |Dạng Sói| trong trận này cộng 1 đòn.
+
+    Mỗi khi một đòn khiến kẻ địch mất sinh lực, hồi {RecoveryPerHit} sinh lực.
+
+    Nếu lần đánh này hồi ít nhất {TextValue1} sinh lực, rút {TextValue2} lá Tấn Công. Chúng có |Chi phí tạm thời| {FreeMana} và nhận |Trục Xuất|.'
+  UpgradedDescription: 'Gây {Damage} sát thương {BloodFangStrikes} lần.
+
+    Mỗi lần kích hoạt |Dạng Sói| trong trận này cộng 1 đòn.
+
+    Mỗi khi một đòn khiến kẻ địch mất sinh lực, hồi {RecoveryPerHit} sinh lực.
+
+    Nếu lần đánh này hồi ít nhất {TextValue1} sinh lực, rút {TextValue2} lá Tấn Công. Chúng có |Chi phí tạm thời| {FreeMana} và nhận |Trục Xuất|.'
+KgC04:
+  Name: Thiên Lang "Vồ Siêu Tốc"
+  Description: 'Gây {Damage} sát thương {Hits} lần.
+
+    Nếu đòn nào khiến mục tiêu mất sinh lực, nhận {TextValue1} |Né Tránh|. Nếu không, nhận {Shield} |Rào Chắn|.'
+  UpgradedDescription: 'Gây {Damage} sát thương {Hits} lần.
+
+    Nếu đòn nào khiến mục tiêu mất sinh lực, nhận {TextValue1} |Né Tránh|. Nếu không, nhận {Shield} |Rào Chắn|.'
+KgC05:
+  Name: Gầm "Tiếng Gầm Kỳ Dị"
+  Description: 'Gây {TextValue1} lượt |Suy Nhược| và {RoarPowerReduction} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch.
+
+    Mức giảm bằng số lần biến hình của bạn trong lượt này.'
+  UpgradedDescription: 'Gây {TextValue1} lượt |Suy Nhược| và {RoarPowerReduction} |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch.
+
+    Mức giảm bằng số lần biến hình của bạn trong lượt này.'
+  NonbattleDescription: 'Gây {TextValue1} lượt |Suy Nhược| lên tất cả kẻ địch.
+
+    Gây |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch bằng số lần biến hình của bạn trong lượt này.'
+  UpgradedNonbattleDescription: 'Gây {TextValue1} lượt |Suy Nhược| lên tất cả kẻ địch.
+
+    Gây |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch bằng số lần biến hình của bạn trong lượt này.'
+KgC06:
+  Name: Biến Hình "Nanh Sao"
+  Description: 'Gây {Damage} sát thương {Hits} lần.
+
+    Mất toàn bộ |Hỏa Lực| và |Hỏa Lực Tạm Thời|.'
+  UpgradedDescription: 'Gây {Damage} sát thương {Hits} lần.
+
+    |Hỏa Lực| hiệu quả gấp đôi ở mỗi đòn.
+
+    Mất toàn bộ |Hỏa Lực| và |Hỏa Lực Tạm Thời|.'
+KgC07:
+  Name: Thế Thủ Cúi Mình
+  Description: Nhận {Block} |Khiên|.
+  UpgradedDescription: Nhận {Block} |Khiên|.
+KgC08:
+  Name: Màn Lá
+  Description: Nhận {Block} |Khiên| và {TextValue1} |Né Tránh|.
+  UpgradedDescription: Nhận {Block} |Khiên| và {TextValue1} |Né Tránh|.
+KgC09:
+  Name: Nguyệt Vệ
+  Description: 'Chọn: ở lại, nhận {TextValue1} |Né Tránh| và rút 1 lá; hoặc |Chuyển Pha| 1.
+
+    Nhận {Block} |Khiên|.'
+  UpgradedDescription: 'Chọn: ở lại, nhận {TextValue1} |Né Tránh| và rút 1 lá; hoặc |Chuyển Pha| 1.
+
+    Nhận {Block} |Khiên|.'
+KgC10:
+  Name: Nơi Trú Gai Góc
+  Description: 'Mất {ThornLifeCost} sinh lực.
+
+    Nhận {Block} |Khiên|.
+
+    Nhận {ThornFirepower} |Hỏa Lực Tạm Thời|.'
+  UpgradedDescription: 'Mất {ThornLifeCost} sinh lực.
+
+    Nhận {Block} |Khiên|.
+
+    Nhận {ThornFirepower} |Hỏa Lực Tạm Thời|.'
+KgC11:
+  Name: Tính Trước
+  Description: 'Nhận {Block} |Khiên|.
+
+    Khi ở |Dạng Sói|, nhận {Shield} |Rào Chắn| thay thế.'
+  UpgradedDescription: 'Nhận {Block} |Khiên|.
+
+    Khi ở |Dạng Sói|, nhận {Shield} |Rào Chắn| thay thế.'
+KgC12:
+  Name: Nhìn Gì Thế?
+  Description: 'Nhận {TextValue1} |Hỏa Lực Tạm Thời|.
+
+    |Trục Xuất| tối đa {TextValue2} |Lông Sói| từ chồng rút, chồng bỏ và trên tay.
+
+    Nếu có lá bị |Trục Xuất|, nhận {TextValue3} |Né Tránh| và rút 1 lá.'
+  UpgradedDescription: 'Nhận {TextValue1} |Hỏa Lực Tạm Thời|.
+
+    |Trục Xuất| tối đa {TextValue2} |Lông Sói| từ chồng rút, chồng bỏ và trên tay.
+
+    Nếu có lá bị |Trục Xuất|, nhận {TextValue3} |Né Tránh| và rút 1 lá.'
+KgC13:
+  Name: Lắng Nghe Gió
+  Description: '|Tiên Đoán| 3.
+
+    Rút 1 lá.'
+  UpgradedDescription: '|Tiên Đoán| 5.
+
+    Rút 1 lá.'
+KgC14:
+  Name: Tắm Trăng
+  Description: '|Chuyển Pha| {TextValue1}.
+
+    Rút {TextValue2} lá.'
+  UpgradedDescription: '|Chuyển Pha| {TextValue1}.
+
+    Rút {TextValue2} lá.'
+KgC15:
+  Name: Bước Né
+  Description: 'Nhận {TextValue1} |Né Tránh|.
+
+    Rút {TextValue2} lá.'
+  UpgradedDescription: 'Nhận {TextValue1} |Né Tránh|.
+
+    Rút {TextValue2} lá.'
+KgC16:
+  Name: Nhìn Trăng Kìa!
+  Description: '|Chuyển Pha| 1.
+
+    Rút 1 lá.'
+  UpgradedDescription: '|Chuyển Pha| 2.
+
+    Rút 2 lá.'
+KgC17:
+  Name: Đạo Của Sói
+  Description: Mỗi khi vào |Dạng Sói|, nhận thêm 1 |Hỏa Lực|.
+  UpgradedDescription: Mỗi khi vào |Dạng Sói|, nhận thêm 1 |Hỏa Lực|.
+KgC18:
+  Name: Đồng Đội Của Tôi
+  Description: 'Nhận {Block} |Khiên|.
+
+    Đánh mọi lá Đồng Đội chưa triệu hồi trong chồng rút, chồng bỏ và trên tay.
+
+    Đồng Đội đã triệu hồi trong các vùng đó nhận {CompanionSupportGain} Gắn Kết và về tay.
+
+    Đầu lượt bạn, nhận ngẫu nhiên {TextValue1} |Linh Lực| hoặc {TextValue1} |Hỏa Lực|.
+
+    Cuối lượt bạn, nhận {TextValue2} |Khiên| cho mỗi loại Đồng Đội khác nhau được |Bảo Lưu| trên tay, tối đa {TextValue3} loại. |Linh Lực| áp dụng cho từng loại.'
+  UpgradedDescription: 'Nhận {Block} |Khiên|.
+
+    Đánh mọi lá Đồng Đội chưa triệu hồi trong chồng rút, chồng bỏ và trên tay.
+
+    Đồng Đội đã triệu hồi trong các vùng đó nhận {CompanionSupportGain} Gắn Kết và về tay.
+
+    Đầu lượt bạn, nhận ngẫu nhiên {TextValue1} |Linh Lực| hoặc {TextValue1} |Hỏa Lực|.
+
+    Cuối lượt bạn, nhận {TextValue2} |Khiên| cho mỗi loại Đồng Đội khác nhau được |Bảo Lưu| trên tay, tối đa {TextValue3} loại. |Linh Lực| và |Hỏa Lực| áp dụng cho từng loại.'
+KgU01:
+  Name: Vuốt Xé Giáp
+  Description: 'Gỡ toàn bộ |Khiên| và |Rào Chắn| của mục tiêu.
+
+    Gây {Damage} sát thương {Hits} lần.'
+  UpgradedDescription: 'Gỡ toàn bộ |Khiên| và |Rào Chắn| của mục tiêu.
+
+    Gây {Damage} sát thương {Hits} lần.'
+KgU02:
+  Name: Xé Rách Vết Thương
+  Description: 'Gây {Damage} sát thương 2 lần.
+
+    Nếu {SelfName} gây sát thương sinh lực, gây 1 |Dễ Tổn Hại| và |Suy Nhược|.'
+  UpgradedDescription: 'Gây {Damage} sát thương 2 lần.
+
+    Nếu {SelfName} gây sát thương sinh lực, gây 2 |Dễ Tổn Hại| và |Suy Nhược|.'
+KgU03:
+  Name: Truy Kích Bay Lượn
+  Description: Thêm {TextValue1} |Đầu Bay| vào tay.
+  UpgradedDescription: Thêm {TextValue1} |Đầu Bay| vào tay.
+KgU04:
+  Name: Phong Nhận
+  Description: 'Gây {Damage} sát thương lên từng kẻ địch.
+
+    Nhận {TextValue1} |Né Tránh|.'
+  UpgradedDescription: 'Gây {Damage} sát thương lên từng kẻ địch.
+
+    Nhận {TextValue1} |Né Tránh|.'
+KgU05:
+  Name: Lang Phù "Vồ Vòng Sao"
+  Description: 'Chọn |Chuyển Pha| {TextValue1} hoặc {TextValue2}.
+
+    Gây {Damage} sát thương {TextValue3} lần.'
+  UpgradedDescription: 'Chọn |Chuyển Pha| {TextValue1}, {TextValue2} hoặc {TextValue3}.
+
+    Gây {Damage} sát thương {TextValue4} lần.'
+KgU06:
+  Name: Sandevasion
+  Description: 'Nhận {GrazeGain} |Né Tránh|.
+
+    Gây {GrazeStrikePreview} sát thương.
+
+    Mỗi |Né Tránh| cộng thêm {DamagePerGraze} sát thương.'
+  UpgradedDescription: 'Nhận {GrazeGain} |Né Tránh|.
+
+    Gây {GrazeStrikePreview} sát thương.
+
+    Mỗi |Né Tránh| cộng thêm {DamagePerGraze} sát thương.'
+  NonbattleDescription: 'Nhận {GrazeGain} |Né Tránh|.
+
+    Gây {ConfigDamage} sát thương cơ bản cộng {DamagePerGraze} cho mỗi |Né Tránh| bạn có lúc đó.'
+  UpgradedNonbattleDescription: 'Nhận {GrazeGain} |Né Tránh|.
+
+    Gây {ConfigDamage} sát thương cơ bản cộng {DamagePerGraze} cho mỗi |Né Tránh| bạn có lúc đó.'
+KgU07:
+  Name: Nanh Thú
+  Description: 'Mất {TextValue1} sinh lực.
+
+    Gây {Damage} sát thương.
+
+    Nhận {TextValue2} |Hỏa Lực|.'
+  UpgradedDescription: 'Mất {TextValue1} sinh lực.
+
+    Gây {Damage} sát thương.
+
+    Nhận {TextValue2} |Hỏa Lực|.'
+KgU08:
+  Name: Chờ Thời Cơ
+  Description: 'Gây {Damage} sát thương.
+
+    Nhận {ReflectionAmount} |Phản Kích|.'
+  UpgradedDescription: 'Gây {Damage} sát thương.
+
+    Nhận {ReflectionAmount} |Phản Kích|.'
+KgU09:
+  Name: Tuần Đêm
+  Description: Nhận {Block} |Khiên| và 2 |Hưng Phấn|.
+  UpgradedDescription: Nhận {Block} |Khiên| và 3 |Hưng Phấn|.
+KgU10:
+  Name: Đom Đóm Hộ Vệ
+  Description: 'Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+
+    Nếu có Đồng Đội đã triệu hồi trên tay, nhận {OpeningCounterAmount} |Phản Khai Cuộc|.'
+  UpgradedDescription: 'Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+
+    Nếu có Đồng Đội đã triệu hồi trên tay, nhận {OpeningCounterAmount} |Phản Khai Cuộc|.'
+KgU11:
+  Name: Thế Thủ Bản Năng
+  Description: 'Nhận {Block} |Khiên|.
+
+    Khi ở |Dạng Sói|, nhận {Shield} |Rào Chắn|.'
+  UpgradedDescription: 'Nhận {Block} |Khiên|.
+
+    Khi ở |Dạng Sói|, nhận {Shield} |Rào Chắn|.'
+KgU12:
+  Name: Chờ Trăng Lên
+  Description: '|Chuyển Pha| {TextValue1}.
+
+    |Trữ Linh Lực| tối đa {TextValue2}.
+
+    Nhận {Block} |Khiên|.'
+  UpgradedDescription: '|Chuyển Pha| {TextValue1}.
+
+    |Trữ Linh Lực| tối đa {TextValue2}.
+
+    Nhận {Block} |Khiên|.'
+KgU13:
+  Name: Dựa Cành Chống Đỡ
+  Description: 'Nhận {Block} |Khiên|.
+
+    Nhận {TextValue1} |Phản Khai Cuộc|.'
+  UpgradedDescription: 'Nhận {Block} |Khiên|.
+
+    Nhận {TextValue1} |Phản Khai Cuộc|.'
+KgU14:
+  Name: Tiếng Hú Gọi Máu
+  Description: 'Mất {TextValue1} sinh lực {TextValue2} lần riêng biệt.
+
+    Nhận {TextValue3} |Hỏa Lực Tạm Thời|.
+
+    Rút {TextValue4} lá.'
+  UpgradedDescription: 'Mất {TextValue1} sinh lực {TextValue2} lần riêng biệt.
+
+    Nhận {TextValue3} |Hỏa Lực Tạm Thời|.
+
+    Rút {TextValue4} lá.'
+KgU15:
+  Name: Ánh Trăng Trong Tay Áo
+  Description: 'Nhận {TextValue1} |Linh Lực Tạm Thời|.
+
+    |Chuyển Pha| {TextValue2}.'
+  UpgradedDescription: 'Nhận {TextValue1} |Linh Lực Tạm Thời|.
+
+    |Chuyển Pha| {TextValue2}.'
+KgU16:
+  Name: Ngắm Trăng
+  Description: Rút 1 lá.
+  UpgradedDescription: Rút 1 lá.
+KgU17:
+  Name: Để Dành Sau
+  Description: 'Rút {TextValue1} lá.
+
+    Bạn có thể |Bảo Lưu| một lá không có chi phí X khác trên tay.
+
+    Lần đánh thường đầu tiên của nó ở lượt sau giảm {OneAnyMana}.'
+  UpgradedDescription: 'Rút {TextValue1} lá.
+
+    Bạn có thể |Bảo Lưu| một lá không có chi phí X khác trên tay.
+
+    Lần đánh thường đầu tiên của nó ở lượt sau giảm {OneAnyMana}.'
+KgU18:
+  Name: Chọn Vầng Trăng Của Bạn
+  Description: 'Chọn |Chuyển Pha| 1 hoặc 2.
+
+    Chọn |Chuyển Pha| 1 hoàn lại [mana:1U].
+
+    Nhận Linh Lực Tạm Thời bằng khoảng cách đã chọn.'
+  UpgradedDescription: 'Chọn |Chuyển Pha| 1, 2 hoặc 3.
+
+    Chọn |Chuyển Pha| 1 hoàn lại [mana:1U].
+
+    Nhận Linh Lực Tạm Thời bằng khoảng cách đã chọn.'
+KgU19:
+  Name: Rũ Lá
+  Description: 'Nhận 2 |Hưng Phấn|.
+
+    Rút 1 lá.'
+  UpgradedDescription: 'Nhận 3 |Hưng Phấn|.
+
+    Rút 1 lá.'
+KgU20:
+  Name: Điều Hòa Hơi Thở
+  Description: Rút 3 lá, sau đó |Trục Xuất| 2 lá trên tay.
+  UpgradedDescription: Rút 4 lá, sau đó |Trục Xuất| tối đa 2 lá trên tay.
+KgU21:
+  Name: Nghỉ Chân Dưới Trăng
+  Description: 'Nhận [mana:2R] và [mana:2U].
+
+    |Thâm Hụt| 1.'
+  UpgradedDescription: 'Nhận [mana:3R] và [mana:3U].
+
+    |Thâm Hụt| 2.'
+KgU22:
+  Name: Phải Không?
+  Description: 'Mỗi lượt, khi vào |Dạng Sói|, nhận 1 |Linh Lực|.
+
+    Sau khi rút đầu lượt, |Trục Xuất| tối đa 1 lá Trạng Thái trên tay.'
+  UpgradedDescription: 'Mỗi lượt, khi vào |Dạng Sói|, nhận 2 |Linh Lực|.
+
+    Sau khi rút đầu lượt, |Trục Xuất| tối đa 2 lá Trạng Thái trên tay.'
+KgU23:
+  Name: Hơi Thở Bóng Lướt
+  Description: Với {TextValue1} đòn tấn công đầu tiên của kẻ địch mà bạn |Né Tránh| mỗi vòng, nhận {TextValue2} |Linh Lực Tạm Thời| vào đầu lượt sau.
+  UpgradedDescription: Với {TextValue1} đòn tấn công đầu tiên của kẻ địch mà bạn |Né Tránh| mỗi vòng, nhận {TextValue2} |Linh Lực Tạm Thời| vào đầu lượt sau.
+KgU24:
+  Name: Nhật Ký Nguyệt Ảnh
+  Description: 'Lần đầu mỗi lượt nhận thưởng |Chuyển Pha| thủ công, rút 1 lá.
+
+    |Chuyển Pha| 1.'
+  UpgradedDescription: 'Lần đầu mỗi lượt nhận thưởng |Chuyển Pha| thủ công, rút 1 lá.
+
+    |Chuyển Pha| 1.'
+KgU25:
+  Name: Máu Hoang Sục Sôi
+  Description: Lần đầu mất sinh lực, nhận 1 |Dã Tính|. Đặt lại vào đầu mỗi lượt của bạn.
+  UpgradedDescription: Lần đầu mất sinh lực, nhận 2 |Dã Tính|. Đặt lại vào đầu mỗi lượt của bạn.
+KgU26:
+  Name: Nghỉ Trong Rừng
+  Description: Mỗi khi kết thúc |Dạng Sói|, nhận 5 |Rào Chắn| và 1 |Né Tránh|.
+  UpgradedDescription: Mỗi khi kết thúc |Dạng Sói|, nhận 8 |Rào Chắn| và 1 |Né Tránh|.
+KgU27:
+  Name: Sekibanki
+  Description: '{FriendS}Gây {Damage} sát thương {TextValue1} lần.
+
+    {FriendP}Cuối lượt bạn: Gây {PassiveDamage} sát thương lên 1 kẻ địch ngẫu nhiên.'
+  ExtraDescription1: '{FriendA}Gây {ActiveDamage} sát thương lên kẻ địch ít sinh lực nhất.'
+  ExtraDescription3: '{FriendU}Gây {UltimateDamage} sát thương {TextValue1} lần lên kẻ địch ít sinh lực nhất. Rút {TextValue2} lá.'
+  UpgradedDescription: '{FriendS}Gây {Damage} sát thương {TextValue1} lần.
+
+    {FriendP}Cuối lượt bạn: Gây {PassiveDamage} sát thương lên 1 kẻ địch ngẫu nhiên.'
+  UpgradedExtraDescription1: '{FriendA}Gây {ActiveDamage} sát thương lên kẻ địch ít sinh lực nhất.'
+  UpgradedExtraDescription3: '{FriendU}Gây {UltimateDamage} sát thương {TextValue1} lần lên kẻ địch ít sinh lực nhất. Rút {TextValue2} lá.'
+  ExtraDescription2: '{FriendA2}Gây {SecondActiveDamage} sát thương lên từng kẻ địch. Gây |Dễ Tổn Hại| trong 1 lượt.'
+  UpgradedExtraDescription2: '{FriendA2}Gây {SecondActiveDamage} sát thương lên từng kẻ địch. Gây |Dễ Tổn Hại| trong 1 lượt.'
+KgU28:
+  Name: Wakasagihime
+  Description: '{FriendS}Nhận {SummonShield} |Rào Chắn|.
+
+    {FriendP}Cuối lượt bạn: Nhận {PassiveShield} |Rào Chắn|.'
+  ExtraDescription1: '{FriendA}Nhận {ActiveBlock} |Khiên| và {TextValue4} |Né Tránh|.'
+  ExtraDescription3: '{FriendU}Nhận {UltimateShield} |Rào Chắn|. Nhận {TextValue6} |Hưng Phấn|.'
+  UpgradedDescription: '{FriendS}Nhận {SummonShield} |Rào Chắn|.
+
+    {FriendP}Cuối lượt bạn: Nhận {PassiveShield} |Rào Chắn|.'
+  UpgradedExtraDescription1: '{FriendA}Nhận {ActiveBlock} |Khiên| và {TextValue4} |Né Tránh|.'
+  UpgradedExtraDescription3: '{FriendU}Nhận {UltimateShield} |Rào Chắn|. Nhận {TextValue6} |Hưng Phấn|.'
+  ExtraDescription2: '{FriendA2}Nhận {SecondActiveSpirit} |Linh Lực Tạm Thời|. |Đảo Trăng|.'
+  UpgradedExtraDescription2: '{FriendA2}Nhận {SecondActiveSpirit} |Linh Lực Tạm Thời|. |Đảo Trăng|.'
+KgR01:
+  Name: Nanh Phù "Khuyển Nha Ánh Trăng"
+  Description: 'Gây {Damage} sát thương hai lần.
+
+    Khi ở Dạng Sói, mỗi đòn cộng 6 sát thương cho mỗi lần biến hình trong lượt nhiều nhất trận này.'
+  UpgradedDescription: 'Gây {Damage} sát thương hai lần.
+
+    Khi ở Dạng Sói, mỗi đòn cộng 8 sát thương cho mỗi lần biến hình trong lượt nhiều nhất trận này.'
+KgR02:
+  Name: Mưa Hạt Dưa Hấu!
+  Description: Gây {Damage} sát thương {TextValue1} lần, mỗi đòn nhắm một kẻ địch ngẫu nhiên.
+  UpgradedDescription: Gây {Damage} sát thương {TextValue1} lần, mỗi đòn nhắm một kẻ địch ngẫu nhiên.
+KgR03:
+  Name: Phá Vòng Vây
+  Description: 'Gỡ tối đa 20 |Khiên| và 20 |Rào Chắn| của mục tiêu.
+
+    Gây sát thương bằng tổng đã gỡ.
+
+    Nhận 1 |Né Tránh|.'
+  UpgradedDescription: 'Gỡ tối đa 30 |Khiên| và 30 |Rào Chắn| của mục tiêu.
+
+    Gây sát thương bằng tổng đã gỡ.
+
+    Nhận 2 |Né Tránh|.'
+KgR04:
+  Name: Trăng Lặn, Rạng Đông
+  Description: 'Tiêu hết |Linh Lực Tạm Thời khả dụng| để tăng sát thương thêm {TextValue1} mỗi điểm.
+
+    Gây {Damage} sát thương lên từng kẻ địch.
+
+    |Chính Xác|. |Trục Xuất|.'
+  UpgradedDescription: 'Tiêu hết |Linh Lực Tạm Thời khả dụng| để tăng sát thương thêm {TextValue1} mỗi điểm.
+
+    Gây {Damage} sát thương lên từng kẻ địch.
+
+    |Chính Xác|. |Trục Xuất|.'
+KgR05:
+  Name: Lạc Trong Rừng Trúc
+  Description: Nhận {TextValue1} |Né Tránh| và {Shield} |Rào Chắn|.
+  UpgradedDescription: Nhận {TextValue1} |Né Tránh| và {Shield} |Rào Chắn|.
+KgR06:
+  Name: Thánh Địa Ánh Trăng
+  Description: 'Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+
+    |Chuyển Pha| {TextValue3}.'
+  UpgradedDescription: 'Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+
+    |Chuyển Pha| {TextValue3}.'
+KgR07:
+  Name: Gầm "Tiếng Hú Trăng Tròn"
+  Description: 'Vào |Trăng Tròn|.
+
+    Nếu đã ở |Trăng Tròn|, kích hoạt lại.
+
+    Tính là {TextValue1} |Chuyển Pha| thủ công.'
+  UpgradedDescription: 'Vào |Trăng Tròn|.
+
+    Nếu đã ở |Trăng Tròn|, kích hoạt lại.
+
+    Tính là {TextValue1} |Chuyển Pha| thủ công.'
+KgR08:
+  Name: Khắc Lên Mặt Trăng
+  Description: Khắc vĩnh viễn |Nanh|, |Nhà| hoặc |Ánh Sáng| lên pha hiện tại.
+  UpgradedDescription: Khắc vĩnh viễn |Nanh|, |Nhà| hoặc |Ánh Sáng| lên pha hiện tại.
+KgR09:
+  Name: Tinh Thông Bóng Trăng
+  Description: 'Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
+
+    |Đảo Trăng|.'
+  UpgradedDescription: 'Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
+
+    |Đảo Trăng|.'
+KgR10:
+  Name: Một Hơi Thở Giữa Trúc
+  Description: '|Trữ Linh Lực| tối đa {TextValue1}.
+
+    Nhận {Block} |Khiên|.'
+  UpgradedDescription: '|Trữ Linh Lực| tối đa {TextValue1}.
+
+    Nhận {Block} |Khiên|.'
+KgR11:
+  Name: Hít Thở Cùng Trăng
+  Description: Mỗi lượt, nhận {TextValue2} |Linh Lực Tạm Thời| khi chủ động chuyển vào từng pha trong {TextValue1} pha trăng khác nhau đầu tiên.
+  UpgradedDescription: Mỗi lượt, nhận {TextValue2} |Linh Lực Tạm Thời| khi chủ động chuyển vào từng pha trong {TextValue1} pha trăng khác nhau đầu tiên.
+KgR12:
+  Name: Theo Gió Bay Đi
+  Description: 'Vào |Dạng Sói|.
+
+    Nhận |Hỏa Lực Tạm Thời| bằng tổng mức cộng cơ bản từ mọi lần biến hình trận này (gồm lần này).
+
+    Nhận từng đó |Khiên|, không chịu ảnh hưởng của |Linh Lực|.'
+  UpgradedDescription: 'Vào |Dạng Sói|.
+
+    Nhận |Hỏa Lực Tạm Thời| bằng tổng mức cộng cơ bản từ mọi lần biến hình trận này (gồm lần này).
+
+    Nhận từng đó |Khiên|, không chịu ảnh hưởng của |Linh Lực|.'
+KgR13:
+  Name: Huyết Thú Sôi Trào
+  Description: Mỗi khi vào |Dạng Sói|, nhận thêm {TextValue1} |Hỏa Lực Tạm Thời| và <sprite="ManaSprite" name="R">, rồi rút {TextValue3} lá.
+  UpgradedDescription: Mỗi khi vào |Dạng Sói|, nhận thêm {TextValue1} |Hỏa Lực Tạm Thời| và <sprite="ManaSprite" name="P">, rồi rút {TextValue3} lá.
+KgR14:
+  Name: Dấu Ấn Trăng Sâu
+  Description: 'Mỗi lượt, hoàn thành một cặp |Pha Đối Lập| để lặp lại phần thưởng cơ bản của pha sau.
+
+    Mỗi cặp một lần mỗi lượt.'
+  UpgradedDescription: 'Mỗi lượt, hoàn thành một cặp |Pha Đối Lập| để lặp lại phần thưởng cơ bản của pha sau.
+
+    Mỗi cặp một lần mỗi lượt.'
+KgR15:
+  Name: Trăng Không Bao Giờ Lặn
+  Description: Rút 1 lá.
+  UpgradedDescription: Rút 1 lá.
+KgR16:
+  Name: Trăng Ngoài Rừng Trúc
+  Description: 2 lần đầu mỗi vòng khi bạn |Né Tránh| đòn đánh của kẻ địch, nhận [mana:1G] và 2 |Hưng Phấn|.
+  UpgradedDescription: 3 lần đầu mỗi vòng khi bạn |Né Tránh| đòn đánh của kẻ địch, nhận [mana:1G] và 2 |Hưng Phấn|.
+KgR17:
+  Name: Dũng Khí Trong Kiềm Chế
+  Description: 'Nhận {TextValue1} |Rào Chắn|.
+
+    Cuối lượt bạn, nếu không dùng lá Tấn Công nào lượt này, đánh thêm 1 lần cho {TextValue2} lá Tấn Công đầu tiên ở lượt sau.'
+  UpgradedDescription: 'Nhận {TextValue1} |Rào Chắn|.
+
+    Cuối lượt bạn, nếu không dùng lá Tấn Công nào lượt này, đánh thêm 1 lần cho {TextValue2} lá Tấn Công đầu tiên ở lượt sau.'
+KgT01:
+  Name: Đầu Bay
+  Description: Gây {Damage} sát thương.
+  UpgradedDescription: Gây {Damage} sát thương.
+KgC19:
+  Name: Chải Chuốt
+  Description: '|Trục Xuất| tối đa {TextValue1} |Lông Sói| từ chồng rút, chồng bỏ và trên tay.'
+  UpgradedDescription: '|Trục Xuất| tối đa {TextValue1} |Lông Sói| từ chồng rút, chồng bỏ và trên tay.'
+KgC20:
+  Name: Giũ Áo
+  Description: 'Nhận {Block} |Khiên|.
+
+    |Trục Xuất| tối đa {TextValue1} |Lông Sói| từ chồng rút, chồng bỏ và trên tay.'
+  UpgradedDescription: 'Nhận {Block} |Khiên|.
+
+    |Trục Xuất| tối đa {TextValue1} |Lông Sói| từ chồng rút, chồng bỏ và trên tay.'
+KgU29:
+  Name: Vuốt Mượt Lông
+  Description: Mỗi {TextValue1} |Lông Sói| bị |Trục Xuất|, nhận {TextValue2} |Khiên|.
+  UpgradedDescription: Mỗi {TextValue1} |Lông Sói| bị |Trục Xuất|, nhận {TextValue2} |Khiên|.
+KgU30:
+  Name: Tính Trước
+  Description: 'Đặt 1 lá không có chi phí X từ chồng bỏ lên đỉnh chồng rút.
+
+    Lần đánh thường kế tiếp của nó tốn {PreparedMana}.'
+  UpgradedDescription: 'Đặt 1 lá không có chi phí X từ chồng bỏ lên đỉnh chồng rút.
+
+    Lần đánh thường kế tiếp của nó tốn {PreparedMana}.'
+KgR18:
+  Name: Yuuka Kazami
+  Description: '{FriendS}Gỡ vĩnh viễn mọi |Lông Sói| khỏi trận này (gồm trục xuất) và khỏi bộ bài.
+
+    |Trục Xuất| mọi lá Trạng Thái và Bất Hạnh khỏi tay, chồng rút và chồng bỏ.
+
+    Nếu gỡ ít nhất {FurRewardThreshold} |Lông Sói| khỏi trận, nhận {FurRewardMana} và thêm |{FlowerMemoryName}| vào tay. Nó nhận |Hư Vô| và tạm tốn {FreeMana}.
+
+    Sau khi triệu hồi, đưa lá này vào chồng bỏ.
+
+    {FriendP}Cuối lượt bạn: Nhận {OneGreenMana} và rút {PassiveDraw} lá. |Trục Xuất| {PassiveExileCount} lá Trạng Thái trên tay.'
+  ExtraDescription1: '{FriendA}Thêm |Pháo Ma Pháp| vào tay.
+
+    Nó tạm tốn {FreeMana}.'
+  ExtraDescription3: '{FriendU}Cưỡng chế tiêu diệt 1 kẻ địch ngẫu nhiên.'
+  UpgradedDescription: '{FriendS}Gỡ vĩnh viễn mọi |Lông Sói| khỏi trận này (gồm trục xuất) và khỏi bộ bài.
+
+    |Trục Xuất| mọi lá Trạng Thái và Bất Hạnh khỏi tay, chồng rút và chồng bỏ.
+
+    Nếu gỡ ít nhất {FurRewardThreshold} |Lông Sói| khỏi trận, nhận {FurRewardMana} và thêm |{FlowerMemoryName}| vào tay. Nó nhận |Hư Vô| và tạm tốn {FreeMana}.
+
+    Sau khi triệu hồi, đưa lá này vào chồng bỏ.
+
+    {FriendP}Cuối lượt bạn: Nhận {OneGreenMana} và rút {PassiveDraw} lá. |Trục Xuất| {PassiveExileCount} lá Trạng Thái trên tay.'
+  UpgradedExtraDescription1: '{FriendA}Thêm |Pháo Ma Pháp+| vào tay.
+
+    Nó tạm tốn {FreeMana}.'
+  UpgradedExtraDescription3: '{FriendU}Cưỡng chế tiêu diệt 1 kẻ địch ngẫu nhiên.'
+KgR19:
+  Name: Đan Áo Len "Lông"
+  Description: '|Trục Xuất| mọi |Lông Sói| từ chồng rút, chồng bỏ và trên tay.
+
+    Thêm 1 |Áo Khoác Lông| vào tay.
+
+    Độ hiếm tùy số lá bị |Trục Xuất|: {TextValue1} Thường, {TextValue2} Ít Gặp, {TextValue3} Hiếm.
+
+    Không thể đánh khi không có |Lông Sói|.
+
+    {FurAvailability}'
+  UpgradedDescription: '|Trục Xuất| mọi |Lông Sói| từ chồng rút, chồng bỏ và trên tay.
+
+    Thêm 1 |Áo Khoác Lông| đã nâng cấp vào tay.
+
+    Độ hiếm tùy số lá bị |Trục Xuất|: {TextValue1} Thường, {TextValue2} Ít Gặp, {TextValue3} Hiếm.
+
+    Không thể đánh khi không có |Lông Sói|.
+
+    {FurAvailability}'
+KgR20:
+  Name: Khơi Lại Than Hồng
+  Description: 'Chọn tối đa 1 lá trong trục xuất khác {SelfName}. Đánh nó với mục tiêu ngẫu nhiên.
+
+    Nếu không có lá hợp lệ, rút {TextValue1} lá.'
+  UpgradedDescription: 'Chọn tối đa 1 lá trong trục xuất khác {SelfName}. Đánh nó với mục tiêu ngẫu nhiên.
+
+    Nếu không có lá hợp lệ, rút {TextValue1} lá.'
+KgR21:
+  Name: Lá Làm Củi
+  Description: '{TextValue1} lần đầu mỗi lượt bạn |Trục Xuất| một lá, nhận [mana:{TextValue2}R].'
+  UpgradedDescription: '{TextValue1} lần đầu mỗi lượt bạn |Trục Xuất| một lá, nhận [mana:{TextValue2}R].'
+KgT02:
+  Name: Áo Khoác Lông
+  Description: Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+  UpgradedDescription: Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+KgT03:
+  Name: Áo Khoác Lông
+  Description: Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+  UpgradedDescription: Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+KgT04:
+  Name: Áo Khoác Lông
+  Description: Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+  UpgradedDescription: Nhận {Block} |Khiên| và {Shield} |Rào Chắn|.
+KgT05:
+  Name: Lông Sói
+  Description: 'Nhận {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Tự động đánh khi vào tay.'
+  UpgradedDescription: 'Nhận {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Tự động đánh khi vào tay.'
+KgR22:
+  Name: Chải Lông Khoa Học
+  Description: 'Đầu mỗi lượt, nhận {TextValue1} |Hưng Phấn|.
+
+    Kích hoạt hiệu ứng này ngay một lần.
+
+    Mỗi {TextValue2} lá bị |Trục Xuất|, rút 1 lá.'
+  UpgradedDescription: 'Đầu mỗi lượt, nhận {TextValue1} |Hưng Phấn|.
+
+    Kích hoạt hiệu ứng này ngay một lần.
+
+    Mỗi {TextValue2} lá bị |Trục Xuất|, rút 1 lá.'
+KgU31:
+  Name: Săn Xuyên Các Pha
+  Description: 'Gây {Damage} sát thương.
+
+    Tăng sát thương thêm {MoonDamageFactor} cho mỗi pha khác nhau đã vào ở lượt này và lượt trước.
+
+    Tại Trăng Non hoặc Trăng Tròn, phái mọi sói ở thế tấn công vào kẻ địch ít sinh lực nhất.'
+  UpgradedDescription: 'Gây {Damage} sát thương.
+
+    Tăng sát thương thêm {MoonDamageFactor} cho mỗi pha khác nhau đã vào ở lượt này và lượt trước.
+
+    Tại Trăng Non hoặc Trăng Tròn, phái mọi sói ở thế tấn công vào kẻ địch ít sinh lực nhất.'
+KgR23:
+  Name: Trở Về Tự Nhiên
+  Description: '|Trục Xuất| {TextValue1} lá ngẫu nhiên từ gộp chồng rút và chồng bỏ.
+
+    Sau đó gây {Damage} sát thương {TextValue2} lần.
+
+    Gây thêm {TextValue4} sát thương cho mỗi {TextValue3} lá trong |Trục Xuất|.
+
+    Lá này |không thể bị trục xuất|.'
+  UpgradedDescription: '|Trục Xuất| {TextValue1} lá ngẫu nhiên từ gộp chồng rút và chồng bỏ.
+
+    Sau đó gây {Damage} sát thương {TextValue2} lần.
+
+    Gây thêm {TextValue4} sát thương cho mỗi {TextValue3} lá trong |Trục Xuất|.
+
+    Lá này |không thể bị trục xuất|.'
+KgC21:
+  Name: Lược Chải Sói
+  Description: 'Gây {Damage} sát thương.
+
+    Sau khi {SelfName} hạ gục kẻ địch, tăng vĩnh viễn sát thương của {SelfName} thêm {TextValue1}.'
+  UpgradedDescription: 'Gây {Damage} sát thương.
+
+    Sau khi {SelfName} hạ gục kẻ địch, tăng vĩnh viễn sát thương của {SelfName} thêm {TextValue1}.'
+KgR24:
+  Name: Đuổi Trăng Qua Bóng
+  Description: 'Mỗi khi vào một pha trăng, nhận {TextValue1} |Hỏa Lực Tạm Thời|.
+
+    Sau khi |Chuyển Pha| thủ công, |Chuyển Pha| thêm {TextValue2}.
+
+    |Chuyển Pha| 1.'
+  UpgradedDescription: 'Mỗi khi vào một pha trăng, nhận {TextValue1} |Hỏa Lực Tạm Thời|.
+
+    Sau khi |Chuyển Pha| thủ công, |Chuyển Pha| thêm {TextValue2}.
+
+    |Chuyển Pha| 1.'
+KgR25:
+  Name: Nanh Tam Giác
+  Description: 'Vào |Dạng Sói| ngay và vào đầu mỗi lượt của bạn.
+
+    Nhân đôi lượng |Dã Tính| nhận được; biến hình không còn giới hạn kích hoạt.
+
+    Ngay lập tức |Trục Xuất| |Lông Sói| mới nhận và nhận 1 |Hỏa Lực Tạm Thời| mỗi lá.
+
+    Nhận <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> và rút 2 lá.
+
+    Sau khi xử lý, đặt lại ngưỡng |Dã Tính| về {InitialWildThreshold}.
+
+    Cuối lượt thứ hai (tính cả lượt này), tự gây sát thương |Chính Xác| bằng {ExpiryDamagePercent}% sinh lực tối đa.'
+  UpgradedDescription: 'Vào |Dạng Sói| ngay và vào đầu mỗi lượt của bạn.
+
+    Nhân đôi lượng |Dã Tính| nhận được; biến hình không còn giới hạn kích hoạt.
+
+    Ngay lập tức |Trục Xuất| |Lông Sói| mới nhận và nhận 1 |Hỏa Lực Tạm Thời| mỗi lá.
+
+    Nhận <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> và rút 2 lá.
+
+    Sau khi xử lý, đặt lại ngưỡng |Dã Tính| về {InitialWildThreshold}.
+
+    Cuối lượt thứ ba (tính cả lượt này), tự gây sát thương |Chính Xác| bằng {ExpiryDamagePercent}% sinh lực tối đa.'
+KgR26:
+  Name: Bóng Trăng Vô Tận
+  Description: 'Đầu mỗi lượt của bạn, vào |Trăng Tròn|.
+
+    Mọi |Lông Sói| tốn 0 trong trận này.
+
+    Mỗi khi đánh |Lông Sói|, nhận 1 |Linh Lực|.'
+  UpgradedDescription: 'Đầu mỗi lượt của bạn, vào |Trăng Tròn|.
+
+    Mọi |Lông Sói| tốn 0 trong trận này.
+
+    Mỗi khi đánh |Lông Sói|, nhận 1 |Linh Lực|.'
+KgR27:
+  Name: Điềm Tĩnh Tuyệt Đối
+  Description: Khi vào |Dạng Sói|, thêm |Thở Phào (Rào Chắn)| vào tay thay thế.
+  UpgradedDescription: Khi vào |Dạng Sói|, thêm |Thở Phào (Rào Chắn)| vào tay thay thế.
+KgC22:
+  Name: Vuốt Trăng Trong
+  Description: 'Gây {Damage} sát thương lên từng kẻ địch.
+
+    Sát thương cũng nhận gấp đôi cộng thêm từ |Linh Lực|.'
+  UpgradedDescription: 'Gây {Damage} sát thương lên từng kẻ địch.
+
+    Sát thương cũng nhận gấp đôi cộng thêm từ |Linh Lực|.'
+KgC23:
+  Name: Vuốt Mượn Ánh Sáng
+  Description: 'Gây {Damage} sát thương. |Linh Lực| tăng sát thương này.
+
+    Nếu bạn đã qua |Trăng Thượng Huyền| hoặc |Trăng Tròn| lượt này, nhận {TextValue1} |Linh Lực Tạm Thời|.'
+  UpgradedDescription: 'Gây {Damage} sát thương. |Linh Lực| tăng sát thương này.
+
+    Nếu bạn đã qua |Trăng Thượng Huyền| hoặc |Trăng Tròn| lượt này, nhận {TextValue1} |Linh Lực Tạm Thời|.'
+KgC24:
+  Name: Bước Tụ Hơi
+  Description: 'Tiêu hết |Linh Lực Tạm Thời khả dụng|.
+
+    Nhận {TextValue1} |Né Tránh|, cộng {TextValue1} mỗi {TextValue2} đã tiêu.'
+  UpgradedDescription: 'Tiêu hết |Linh Lực Tạm Thời khả dụng|.
+
+    Nhận {TextValue1} |Né Tránh|, cộng {TextValue1} mỗi {TextValue2} đã tiêu.'
+KgC25:
+  Name: Bước Né Ánh Trăng
+  Description: 'Gây {Damage} sát thương.
+
+    |Chuyển Pha| {TextValue1}.'
+  UpgradedDescription: 'Gây {Damage} sát thương.
+
+    |Chuyển Pha| {TextValue1}.'
+KgU32:
+  Name: Trăng Bóng Đồng Hành
+  Description: '|Chuyển Pha| 1.
+
+    Sói đang có mặt nhận {TextValue2} Uy Lực.'
+  UpgradedDescription: '|Chuyển Pha| 1.
+
+    Sói đang có mặt nhận {TextValue2} Uy Lực.'
+KgU33:
+  Name: Đòn Phá Nguyệt
+  Description: 'Tiêu hết |Linh Lực Tạm Thời| để tăng sát thương thêm {TextValue1} mỗi điểm.
+
+    Gây {Damage} sát thương.'
+  UpgradedDescription: 'Tiêu hết |Linh Lực Tạm Thời| để tăng sát thương thêm {TextValue1} mỗi điểm.
+
+    Gây {Damage} sát thương.'
+KgR28:
+  Name: Hai Mặt Của Trăng
+  Description: Hoán đổi |Hỏa Lực Tạm Thời khả dụng| và |Linh Lực Tạm Thời khả dụng|.
+  UpgradedDescription: Hoán đổi |Hỏa Lực Tạm Thời khả dụng| và |Linh Lực Tạm Thời khả dụng|.
+KgChoice0:
+  Name: Trăng Non
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: Trăng Lưỡi Liềm Đầu Tháng
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: Trăng Thượng Huyền
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: Trăng Khuyết Đầu Tháng
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: Trăng Tròn
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: Trăng Khuyết Cuối Tháng
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: Trăng Hạ Huyền
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: Trăng Lưỡi Liềm Cuối Tháng
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: Tiến Một Pha
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: Tiến Hai Pha
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: Tiến Ba Pha
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: Không Trả Gì
+  Description: Không trả tiền.
+KgChoice12:
+  Name: Trả 30 Tiền
+  Description: Trả {TextValue1} tiền.
+KgChoice13:
+  Name: Ngừng Trả
+  Description: Ngừng trả.
+KgChoice14:
+  Name: Trả 1 Mana Vô Sắc
+  Description: Trả [mana:{TextValue1}C].
+KgChoice15:
+  Name: Trả 1 Mana Trắng
+  Description: Trả [mana:{TextValue1}W].
+KgChoice16:
+  Name: Trả 1 Mana Lam
+  Description: Trả [mana:{TextValue1}U].
+KgChoice17:
+  Name: Trả 1 Mana Đen
+  Description: Trả [mana:{TextValue1}B].
+KgChoice18:
+  Name: Trả 1 Mana Đỏ
+  Description: Trả [mana:{TextValue1}R].
+KgChoice19:
+  Name: Trả 1 Mana Lục
+  Description: Trả [mana:{TextValue1}G].
+KgChoice20:
+  Name: Trả 1 Mana Triết Gia
+  Description: Trả [mana:{TextValue1}P].
+KgChoice21:
+  Name: Xác Nhận
+  Description: Xác nhận.
+KgChoice22:
+  Name: Thoang Thoảng Hương Hoa
+  Description: 'Nhận {TextValue1} |Hỏa Lực| và [mana:{TextValue2}G].
+
+    Rút {TextValue2} lá.
+
+    Kéo dài {TextValue3} lượt (tính cả lượt này).
+
+    Nếu chưa thắng khi hết giờ, mất |Hỏa Lực| đã mượn và {TextValue4} sinh lực, rồi nhận {TextValue5} |Tạm Giảm Hỏa Lực| và {TextValue5} |Giảm Linh Lực Tạm Thời| trong lượt.
+
+    Lượng sinh lực mất này có thể gây tử vong.'
+KgChoice23:
+  Name: Hoa Nở Rộ
+  Description: 'Nhận {TextValue1} |Hỏa Lực| và [mana:{TextValue2}G].
+
+    Rút {TextValue2} lá.
+
+    Kéo dài {TextValue3} lượt (tính cả lượt này).
+
+    Nếu chưa thắng khi hết giờ, mất |Hỏa Lực| đã mượn và {TextValue4} sinh lực, rồi nhận {TextValue5} |Tạm Giảm Hỏa Lực| và {TextValue5} |Giảm Linh Lực Tạm Thời| trong lượt.
+
+    Lượng sinh lực mất này có thể gây tử vong.'
+KgChoice24:
+  Name: Thoang Thoảng Hương Hoa
+  Description: 'Nhận {TextValue1} |Hỏa Lực| và [mana:{TextValue2}G].
+
+    Rút {TextValue2} lá.
+
+    Kéo dài {TextValue3} lượt (tính cả lượt này).
+
+    Nếu chưa thắng khi hết giờ, mất |Hỏa Lực| đã mượn và {TextValue4} sinh lực, rồi nhận {TextValue5} |Tạm Giảm Hỏa Lực| và {TextValue5} |Giảm Linh Lực Tạm Thời| trong lượt.
+
+    Lượng sinh lực mất này có thể gây tử vong.'
+KgChoice25:
+  Name: Hoa Nở Rộ
+  Description: 'Nhận {TextValue1} |Hỏa Lực| và [mana:{TextValue2}G].
+
+    Rút {TextValue2} lá.
+
+    Kéo dài {TextValue3} lượt (tính cả lượt này).
+
+    Nếu chưa thắng khi hết giờ, mất |Hỏa Lực| đã mượn và {TextValue4} sinh lực, rồi nhận {TextValue5} |Tạm Giảm Hỏa Lực| và {TextValue5} |Giảm Linh Lực Tạm Thời| trong lượt.
+
+    Lượng sinh lực mất này có thể gây tử vong.'
+KgChoice26:
+  Name: Trữ 0
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: Trữ 1
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: Trữ 2
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: Trữ 3
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: Trữ 4
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: Trữ 5
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: Ở Lại
+  Description: 'Ở lại pha trăng hiện tại.
+
+    Nhận {StayGraze} |Né Tránh|. Rút 1 lá.'
+KgChoice33:
+  Name: Tiêu 0
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: Tiêu 1
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: Tiêu 2
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: Tiêu 3
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: Tiêu 4
+  Description: '{SpiritOption}'
+KgC26:
+  Name: Bước Lết
+  Description: 'Nhận <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Nhận 1 |Né Tránh|.'
+  UpgradedDescription: 'Nhận <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Nhận 1 |Né Tránh|.'
+KgC27:
+  Name: Trăng Lên Đầu Trúc
+  Description: 'Nhận [mana:2U].
+
+    Rút 1 lá.'
+  UpgradedDescription: 'Nhận [mana:2U].
+
+    Rút 2 lá.'
+KgC28:
+  Name: Từ Tro Tàn
+  Description: 'Trả 1 lá từ |Trục Xuất| về tay.
+
+    Nếu không có, rút 1 lá.
+
+    Gỡ lá này khỏi trận sau khi dùng.'
+  UpgradedDescription: 'Trả 1 lá từ |Trục Xuất| về tay.
+
+    Nếu không có, rút 1 lá.
+
+    Gỡ lá này khỏi trận sau khi dùng.'
+KgU34:
+  Name: Khắc Chữ Ánh Trăng
+  Description: Khắc vĩnh viễn |Ánh Sáng| lên pha bạn chọn.
+  UpgradedDescription: Khắc vĩnh viễn |Ánh Sáng| lên pha bạn chọn.
+KgU35:
+  Name: Hồi Âm Qua Đêm
+  Description: 'Đặt tối đa 2 lá từ |Trục Xuất| lên đỉnh chồng rút.
+
+    Rút 1 lá.
+
+    Gỡ lá này khỏi trận sau khi dùng.'
+  UpgradedDescription: 'Đặt tối đa 2 lá từ |Trục Xuất| lên đỉnh chồng rút.
+
+    Rút 1 lá.
+
+    Gỡ lá này khỏi trận sau khi dùng.'
+KgT06:
+  Name: Pháo Ma Pháp
+  Description: 'Gây {Damage} sát thương lên từng kẻ địch.
+
+    |Hỏa Lực| tác động lên lá này {PowerMultiplier} lần.'
+  UpgradedDescription: 'Gây {Damage} sát thương lên từng kẻ địch.
+
+    |Hỏa Lực| tác động lên lá này {PowerMultiplier} lần.'
+KgFumoSummerFlower:
+  Name: Hoa Giữa Hạ
+  Description: 'Khi vào tay, tự động đánh vào một kẻ địch ngẫu nhiên.
+
+    Gây {Damage} sát thương.
+
+    Tăng sát thương mọi lá Hoa Giữa Hạ thêm {Value1} trong trận này.
+
+    Nhận [mana:1G].
+
+    Mọi lá Hoa Giữa Hạ dùng chung giới hạn [mana:3G] mỗi lượt của bạn.'
+  UpgradedDescription: 'Khi vào tay, tự động đánh vào một kẻ địch ngẫu nhiên.
+
+    Gây {Damage} sát thương.
+
+    Tăng sát thương mọi lá Hoa Giữa Hạ thêm {Value1} trong trận này.
+
+    Nhận [mana:1G].
+
+    Mọi lá Hoa Giữa Hạ dùng chung giới hạn [mana:3G] mỗi lượt của bạn.'
+KgU36:
+  Name: Đi Nào, Đi Nào!
+  Description: 'Chọn một Đồng Đội đã triệu hồi trên tay hoặc chồng bỏ. Đưa về tay nếu ở chồng bỏ.
+
+    Bạn có thể chuyển tối đa {TransferCap} |Gắn Kết| từ một Đồng Đội đã triệu hồi khác trên tay sang.'
+  UpgradedDescription: 'Chọn một Đồng Đội đã triệu hồi trên tay hoặc chồng bỏ. Đưa về tay nếu ở chồng bỏ.
+
+    Bạn có thể chuyển tối đa {TransferCap} |Gắn Kết| từ một Đồng Đội đã triệu hồi khác trên tay sang.'
+KgU37:
+  Name: Này, Bạn Thân!
+  Description: Chọn 1 lá Đồng Đội trong chồng rút và thêm vào tay.
+  UpgradedDescription: 'Chọn 1 lá Đồng Đội trong chồng rút và thêm vào tay.
+
+    Nó nhận |Bảo Lưu|.'
+KgU38:
+  Name: Sen-YO!
+  Description: '|Chọn|: lá Tấn Công kế tiếp trong lượt này được đánh hai lần;
+
+    hoặc lá Phòng Thủ kế tiếp trong lượt này được đánh hai lần.'
+  UpgradedDescription: '|Chọn|: lá Tấn Công kế tiếp được đánh hai lần;
+
+    hoặc lá Phòng Thủ kế tiếp được đánh hai lần.'
+  ExtraDescription1: Lá Tấn Công kế tiếp đánh trong lượt này sẽ được đánh hai lần.
+  ExtraDescription2: Lá Phòng Thủ kế tiếp đánh trong lượt này sẽ được đánh hai lần.
+  UpgradedExtraDescription1: Lá Tấn Công kế tiếp sẽ được đánh hai lần.
+  UpgradedExtraDescription2: Lá Phòng Thủ kế tiếp sẽ được đánh hai lần.
+KgR29:
+  Name: Bản Năng Khắc Sâu
+  Description: Chọn một lá khác trong bộ bài. Nó nhận vĩnh viễn |Hô Ứng|.
+  UpgradedDescription: 'Chọn một lá khác trong bộ bài. Nó nhận vĩnh viễn |Hô Ứng|.
+
+    Nhận <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgU39:
+  Name: Tiếng Gọi Quen Thuộc
+  Description: Một lá khác trên tay nhận |Hô Ứng| trong trận này.
+  UpgradedDescription: Một lá khác trên tay nhận |Hô Ứng| trong trận này.
+KgU40:
+  Name: Đáp Lại Tiếng Gọi
+  Description: 'Nhận {Block} Khiên.
+
+    Một lá khác trên tay nhận |Hô Ứng| trong trận này.'
+  UpgradedDescription: 'Nhận {Block} Khiên.
+
+    Một lá khác trên tay nhận |Hô Ứng| trong trận này.'
+KgU41:
+  Name: Người Sói Lý Trí
+  Description: '|Dạng Sói| kéo dài 2 lượt của bạn và không tạo |Lông Sói|.
+
+    Khi đang biến hình, |Dã Tính| không thể chạm ngưỡng. Một năng lực Dạng Sói Hiếm đang hoạt động sẽ bỏ qua giới hạn này.'
+  UpgradedDescription: '|Dạng Sói| kéo dài 2 lượt của bạn và không tạo |Lông Sói|.
+
+    Khi đang biến hình, |Dã Tính| không thể chạm ngưỡng. Một năng lực Dạng Sói Hiếm đang hoạt động sẽ bỏ qua giới hạn này.'
+KgR30:
+  Name: Dã Tính Trở Lại
+  Description: 'Khi rút ngoài bước rút bài, lá này tạm tốn {FreeMana}.
+
+    Mỗi khi vào |Dạng Sói|, nhận thêm {ReturnMana}.'
+  UpgradedDescription: 'Khi rút ngoài bước rút bài, lá này tạm tốn {FreeMana}.
+
+    Mỗi khi vào |Dạng Sói|, nhận thêm {ReturnMana}.
+
+    Vào |Dạng Sói| ngay.'
+KgU42:
+  Name: Quái Thú Bên Trong
+  Description: Mỗi khi nhận |Dã Tính|, nhận thêm {TextValue1} |Dã Tính|.
+  UpgradedDescription: Mỗi khi nhận |Dã Tính|, nhận thêm {TextValue1} |Dã Tính|.
+KgU43:
+  Name: Nắm Lấy Sơ Hở
+  Description: 'Cứ mỗi 5 lần |Chuyển Pha|, đưa 1 lá Tấn Công ngẫu nhiên từ chồng rút lên tay.
+
+    |Chuyển Pha| 1 hai lần.'
+  UpgradedDescription: 'Cứ mỗi 3 lần |Chuyển Pha|, đưa 1 lá Tấn Công ngẫu nhiên từ chồng rút lên tay.
+
+    |Chuyển Pha| 1 hai lần.'
+KgC29:
+  Name: Hộ Vệ Cành Xanh
+  Description: 'Nhận {Block} Khiên.
+
+    Nếu đã |Chuyển Pha| ít nhất hai lần lượt này, nhận 1 |Bùa Hộ Mệnh|.'
+  UpgradedDescription: 'Nhận {Block} Khiên.
+
+    Nếu đã |Chuyển Pha| ít nhất hai lần lượt này, nhận 1 |Bùa Hộ Mệnh|.'
+KgU44:
+  Name: Quy Lai Ánh Trăng
+  Description: 'Gây {Damage} sát thương.
+
+    Nếu đã dùng |Chuyển Pha| ít nhất hai lần lượt này, |Linh Lực| tăng sát thương này.
+
+    Nhận |Rào Chắn| bằng {BarrierPerShift} nhân số lần |Chuyển Pha| lượt này, tăng thêm bởi |Linh Lực|.'
+  UpgradedDescription: 'Gây {Damage} sát thương.
+
+    Nếu đã dùng |Chuyển Pha| ít nhất hai lần lượt này, |Linh Lực| tăng sát thương này.
+
+    Nhận |Rào Chắn| bằng {BarrierPerShift} nhân số lần |Chuyển Pha| lượt này, tăng thêm bởi |Linh Lực|.'
+KgC30:
+  Name: Chạy Nước Rút Dưới Trăng
+  Description: '|Chuyển Pha| 1 hai lần.
+
+    Triệu hồi lại mọi sói vắng mặt.'
+  UpgradedDescription: '|Chuyển Pha| 1 hai lần.
+
+    Triệu hồi lại mọi sói vắng mặt.'
+KgU45:
+  Name: Đà Hướng Nguyệt
+  Description: Sau đòn Tấn Công đầu tiên đánh trong lượt của bạn, |Chuyển Pha| 1.
+  UpgradedDescription: Sau mỗi đòn trong 2 lá Tấn Công đầu tiên đánh trong lượt của bạn, |Chuyển Pha| 1.
+KgU46:
+  Name: Nhịn Lại
+  Description: 'Lần tới khi |Dã Tính| chạm ngưỡng lượt này, thêm |Không Nhịn Nổi Nữa!| vào tay thay vì biến hình.
+
+    Nhận {Value1} |Dã Tính|.'
+  UpgradedDescription: 'Lần tới khi |Dã Tính| chạm ngưỡng lượt này, thêm |Không Nhịn Nổi Nữa!| vào tay thay vì biến hình.
+
+    Nhận {Value1} |Dã Tính|.'
+KgT07:
+  Name: Không Nhịn Nổi Nữa!
+  Description: Vào |Dạng Sói| ngay lập tức.
+  UpgradedDescription: Vào |Dạng Sói| ngay lập tức.
+KgU47:
+  Name: Kim Lông Sói
+  Description: 'Gây {Damage} sát thương.
+
+    Tăng sát thương mọi lá {SelfName} thêm {Value1} trong trận này.
+
+    Trộn 1 |Bản Sao| của {SelfName} vào chồng rút.
+
+    Sau khi đánh |Lông Sói|, đánh một lá {SelfName} từ chồng bỏ vào kẻ địch ngẫu nhiên.'
+  UpgradedDescription: 'Gây {Damage} sát thương.
+
+    Tăng sát thương mọi lá {SelfName} thêm {Value1} trong trận này.
+
+    Trộn 1 |Bản Sao| của {SelfName} vào chồng rút.
+
+    Sau khi đánh |Lông Sói|, đánh một lá {SelfName} vào kẻ địch ngẫu nhiên. Ưu tiên bản nâng cấp trên tay hoặc 1 lá từ chồng bỏ.'
+KgT08:
+  Name: Gọi Viện Binh
+  Description: Thêm 1 |Sekibanki| nâng cấp và 1 |Wakasagihime| nâng cấp vào tay. Chúng tạm tốn {Mana}.
+  UpgradedDescription: Thêm 1 |Sekibanki| nâng cấp và 1 |Wakasagihime| nâng cấp vào tay. Chúng tạm tốn {Mana}.
+KgU48:
+  Name: Nhật Ký Viễn Chinh
+  Description: 'Đầu lượt, nếu đang trên tay, nhận {Value1} sinh lực.
+
+    Nhận {JournalMaxHp} sinh lực tối đa, bằng {Value2}% sinh lực thực sự hồi được trong lượt chơi này.
+
+    Hồi máu cộng dồn giữa các trận và gồm nghỉ tại Khe Hở cùng hồi máu ngoài trận.'
+  UpgradedDescription: 'Đầu lượt, nếu đang trên tay, nhận {Value1} sinh lực.
+
+    Nhận {JournalMaxHp} sinh lực tối đa, bằng {Value2}% sinh lực thực sự hồi được trong lượt chơi này.
+
+    Hồi máu cộng dồn giữa các trận và gồm nghỉ tại Khe Hở cùng hồi máu ngoài trận.'
+  NonbattleDescription: 'Đầu lượt, nếu đang trên tay, nhận {Value1} sinh lực.
+
+    Nhận sinh lực tối đa bằng {Value2}% sinh lực thực sự hồi được trong lượt chơi này.
+
+    Hồi máu cộng dồn giữa các trận và gồm nghỉ tại Khe Hở cùng hồi máu ngoài trận.'
+  UpgradedNonbattleDescription: 'Đầu lượt, nếu đang trên tay, nhận {Value1} sinh lực.
+
+    Nhận sinh lực tối đa bằng {Value2}% sinh lực thực sự hồi được trong lượt chơi này.
+
+    Hồi máu cộng dồn giữa các trận và gồm nghỉ tại Khe Hở cùng hồi máu ngoài trận.'
+KgU49:
+  Name: Ngươi Tiêu Rồi
+  Description: 'Sau mỗi lần biến hình thành |Dạng Sói|, lá Tấn Công kế tiếp bạn đánh thủ công sẽ |Chính Xác|.
+
+    Sau khi xử lý, gây {Value1} |Dễ Tổn Hại| lên mỗi kẻ địch bị đánh.'
+  UpgradedDescription: 'Sau mỗi lần biến hình thành |Dạng Sói|, lá Tấn Công kế tiếp bạn đánh thủ công sẽ |Chính Xác|.
+
+    Sau khi xử lý, gây {Value1} |Dễ Tổn Hại| lên mỗi kẻ địch bị đánh.'
+KgU50:
+  Name: Ngoái Nhìn Trăng
+  Description: Gây {Damage} sát thương.
+  UpgradedDescription: Gây {Damage} sát thương.
+  NonbattleDescription: 'Vào |Pha Trăng| kế tiếp hoặc trước đó. Nếu chưa có pha, vào 1 pha ngẫu nhiên.
+
+    Gây {Damage} sát thương.'
+  UpgradedNonbattleDescription: 'Vào |Pha Trăng| kế tiếp hoặc trước đó. Nếu chưa có pha, vào 1 pha ngẫu nhiên.
+
+    Gây {Damage} sát thương.'
+  ExtraDescription1: Chưa có pha hoạt động. Vào một pha ngẫu nhiên.
+  ExtraDescription2: Tiến tới |{ForwardMoon}| hoặc lùi về |{BackwardMoon}|.
+KgT09:
+  Name: Thở Phào
+  Description: 'Nhận {Block} |Khiên|.
+
+    Nhận {Value1} |Tạm Giảm Hỏa Lực| và {Value2} |Linh Lực Tạm Thời|.'
+  UpgradedDescription: 'Nhận {Block} |Khiên|.
+
+    Nhận {Value1} |Tạm Giảm Hỏa Lực| và {Value2} |Linh Lực Tạm Thời|.'
+KgU51:
+  Name: Cố Gắng
+  Description: Trong phần còn lại của trận, mọi bản sao của |Thở Phào| đều được |nâng cấp|.
+  UpgradedDescription: Trong phần còn lại của trận, mọi bản sao của |Thở Phào| đều được |nâng cấp|.
+KgT10:
+  Name: Thở Phào (Rào Chắn)
+  Description: 'Nhận {Shield} |Rào Chắn|.
+
+    Nhận {Value1} |Tạm Giảm Hỏa Lực| và {Value2} |Linh Lực Tạm Thời|.'
+  UpgradedDescription: 'Nhận {Shield} |Rào Chắn|.
+
+    Nhận {Value1} |Tạm Giảm Hỏa Lực| và {Value2} |Linh Lực Tạm Thời|.'
+KgBossFur:
+  Name: Lông Sói
+  Description: Nhận {Value1} <sprite="Point" name="Power">.
+KgU52:
+  Name: Mystia Lorelei
+  Description: '{FriendS}Nhận 6 <sprite="Point" name="Power">.
+
+    {FriendP}Gây {PassiveDown} |Tạm Giảm Hỏa Lực| lên 1 kẻ địch ngẫu nhiên có ý định tấn công.'
+  UpgradedDescription: '{FriendS}Nhận 6 <sprite="Point" name="Power">.
+
+    {FriendP}Gây {PassiveDown} |Tạm Giảm Hỏa Lực| lên 1 kẻ địch ngẫu nhiên có ý định tấn công.'
+  ExtraDescription1: '{FriendA}Nhận {ActivePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription1: '{FriendA}Nhận {ActivePower} <sprite="Point" name="Power">.'
+  ExtraDescription3: '{FriendU}Hồi 4 sinh lực và nhận {UltimatePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription3: '{FriendU}Hồi 4 sinh lực và nhận {UltimatePower} <sprite="Point" name="Power">.'
+KgU53:
+  Name: Kogasa Tatara
+  Description: '{FriendS}Gây 1 lượt |Suy Nhược| lên mục tiêu.
+
+    {FriendP}|Nâng Cấp| 1 lá ngẫu nhiên trên tay.'
+  UpgradedDescription: '{FriendS}Gây 1 lượt |Suy Nhược| lên mục tiêu.
+
+    {FriendP}Đầu lượt, |Nâng Cấp| 1 lá ngẫu nhiên trên tay.'
+  ExtraDescription1: '{FriendA}Chọn 1 lá trên tay để |Nâng Cấp|. Nếu được nâng cấp, gây {ActiveVulnerable} lượt |Dễ Tổn Hại| lên 1 kẻ địch ngẫu nhiên.'
+  UpgradedExtraDescription1: '{FriendA}Chọn 1 lá trên tay để |Nâng Cấp|. Nếu được nâng cấp, gây {ActiveVulnerable} lượt |Dễ Tổn Hại| lên 1 kẻ địch ngẫu nhiên.'
+  ExtraDescription3: '{FriendU}|Nâng Cấp| mọi lá khác trên tay. Gây 1 lượt |Suy Nhược| lên từng kẻ địch.'
+  UpgradedExtraDescription3: '{FriendU}|Nâng Cấp| mọi lá khác trên tay. Gây 1 lượt |Suy Nhược| lên từng kẻ địch.'
+KgU54:
+  Name: Rumia
+  Description: '{FriendS}Mất 2 sinh lực và nhận 1 |Né Tránh|.
+
+    {FriendP}Nếu lượt này bạn mất sinh lực, gây {PassiveDamage} sát thương lên kẻ địch ít sinh lực nhất.'
+  UpgradedDescription: '{FriendS}Mất 2 sinh lực và nhận 1 |Né Tránh|.
+
+    {FriendP}Nếu lượt này bạn mất sinh lực, gây {PassiveDamage} sát thương lên kẻ địch ít sinh lực nhất.'
+  ExtraDescription1: '{FriendA}Mất 2 sinh lực và gây {ActiveDamage} sát thương lên mục tiêu.'
+  UpgradedExtraDescription1: '{FriendA}Mất 2 sinh lực và gây {ActiveDamage} sát thương lên mục tiêu.'
+  ExtraDescription2: '{FriendA2}Gây {SecondActiveDamage} sát thương lên từng kẻ địch. Sát thương tăng 1 cho mỗi sinh lực đã mất lượt này.'
+  UpgradedExtraDescription2: '{FriendA2}Gây {SecondActiveDamage} sát thương lên từng kẻ địch. Sát thương tăng 2 cho mỗi sinh lực đã mất lượt này và lượt trước.'
+  ExtraDescription3: '{FriendU}Mọi đòn tấn công của bạn có |Hút Máu| lượt này.'
+  UpgradedExtraDescription3: '{FriendU}Mọi đòn tấn công của bạn có |Hút Máu| lượt này.'
+KgU55:
+  Name: Medicine Melancholy
+  Description: '{FriendS}Gây 3 |Nhiễm Độc| lên mục tiêu.
+
+    {FriendP}Gây 2 |Nhiễm Độc| lên mọi đơn vị trong trận.'
+  UpgradedDescription: '{FriendS}Gây 3 |Nhiễm Độc| lên mục tiêu.
+
+    {FriendP}Gây 2 |Nhiễm Độc| lên mọi đơn vị trong trận, cộng thêm 1 |Nhiễm Độc| lên từng kẻ địch.'
+  ExtraDescription1: '{FriendA}Tự gây 5 |Nhiễm Độc|. Đầu lượt sau, nhận |Hỏa Lực| bằng |Nhiễm Độc| hiện tại.'
+  UpgradedExtraDescription1: '{FriendA}Tự gây 5 |Nhiễm Độc| và hồi 5 sinh lực. Đầu lượt sau, nhận |Hỏa Lực| bằng |Nhiễm Độc| hiện tại.'
+  ExtraDescription3: '{FriendU}Chuyển toàn bộ |Nhiễm Độc| của bạn đều sang từng kẻ địch, lập tức kích hoạt |Nhiễm Độc| của mỗi kẻ địch 1 lần và hồi sinh lực bằng 100% sát thương gây ra.'
+  UpgradedExtraDescription3: '{FriendU}Chuyển toàn bộ |Nhiễm Độc| của bạn đều sang từng kẻ địch, lập tức kích hoạt |Nhiễm Độc| của mỗi kẻ địch 1 lần và hồi sinh lực bằng 200% sát thương gây ra.'
+KgU56:
+  Name: Wriggle Nightbug
+  Description: '{FriendS}|Tiên Đoán| 2.
+
+    {FriendP}Nếu lượt này đã giao một lá |Đặt Trước|, |Tiên Đoán| 2.'
+  UpgradedDescription: '{FriendS}|Tiên Đoán| 2.
+
+    {FriendP}Nếu lượt này đã giao một lá |Đặt Trước|, |Tiên Đoán| 2.'
+  ExtraDescription1: '{FriendA}|Đặt Trước| một lá Tấn Công, Phòng Thủ hoặc Kỹ Năng. Đầu lượt sau, thêm ngẫu nhiên 1 lá loại đó từ chồng rút lên tay; rút 1 nếu không có.'
+  UpgradedExtraDescription1: '{FriendA}|Đặt Trước| một lá Tấn Công, Phòng Thủ hoặc Kỹ Năng. Đầu lượt sau, thêm ngẫu nhiên 1 lá loại đó từ chồng rút lên tay; rút 1 nếu không có.'
+  ExtraDescription3: '{FriendU}Chọn tối đa 2 lá từ chồng rút và thêm vào tay. |Tiên Đoán| 3 vào đầu lượt sau.'
+  UpgradedExtraDescription3: '{FriendU}Chọn tối đa 2 lá từ chồng rút và thêm vào tay. |Tiên Đoán| 3 vào đầu lượt sau.'
+KgInsectAttack:
+  Name: Tấn Công
+  Description: Đơn đặt được giao vào đầu lượt sau của bạn.
+KgInsectDefense:
+  Name: Phòng Thủ
+  Description: Đơn đặt được giao vào đầu lượt sau của bạn.
+KgInsectSkill:
+  Name: Kỹ Năng
+  Description: Đơn đặt được giao vào đầu lượt sau của bạn.
+KgU57:
+  Name: Trăng Tàn
+  Description: Rút 1 lá.
+  UpgradedDescription: Rút 1 lá.
+KgU58:
+  Name: Trăng Sáng Rực
+  Description: Rút 1 lá.
+  UpgradedDescription: Rút 1 lá.
+KgR31:
+  Name: Cảnh Mượn
+  Description: Chọn 1 trong 3 lá ngẫu nhiên từ Kỹ Năng Hiếm của Kagerou hoặc 4 Kỹ Năng Hiếm liên mod và thêm vào tay. Nó tạm tốn 0 và nhận |Trục Xuất| và |Hư Vô|.
+  UpgradedDescription: Chọn 1 trong 5 lá ngẫu nhiên từ Kỹ Năng Hiếm của Kagerou hoặc 4 Kỹ Năng Hiếm liên mod và thêm vào tay. Nó tạm tốn 0 và nhận |Trục Xuất| và |Hư Vô|.
+KgL01:
+  Name: 'Vu Nữ Gió: Cưỡi Ngọn Gió'
+  Description: Nhận 1 |Né Tránh| và <sprite="ManaSprite" name="G">. Rút 1 lá.
+  UpgradedDescription: Nhận 2 |Né Tránh| và <sprite="ManaSprite" name="G">. Rút 1 lá.
+KgL02:
+  Name: 'Amanojaku: Trăng Đảo Ngược'
+  Description: '|Đảo Trăng|. Gây 1 |Dễ Tổn Hại| lên tất cả kẻ địch.'
+  UpgradedDescription: '|Đảo Trăng|. Gây 2 |Dễ Tổn Hại| lên tất cả kẻ địch.'
+KgL03:
+  Name: Giao Dịch Dưới Trăng
+  Description: Trả 50 Vàng. Chọn 1 trong 3 lá Hiếm ngẫu nhiên thêm vào tay; chi phí thành 0 và nhận |Tan Biến|.
+  UpgradedDescription: Trả 25 Vàng. Chọn 1 trong 5 lá Hiếm ngẫu nhiên thêm vào tay; chi phí thành 0 và nhận |Tan Biến|.
+KgL04:
+  Name: 'Thiên Nhân: Đá Trụ Dịu Thủy Triều'
+  Description: Nhận {Shield} |Rào Chắn|. Gây 2 |Tạm Giảm Hỏa Lực| lên tất cả kẻ địch.
+KgT11:
+  Name: Cá Nướng
+  Description: ''
+  FlavorText: Chắc bạn không thật sự ăn thứ này đâu... phải không?
+KgT12:
+  Name: Yakitori
+  Description: ''
+  FlavorText: Chắc bạn không thật sự ăn thứ này đâu... phải không?
+KgU59:
+  Name: Tôi Không Mệt!
+  Description: Trong phần còn lại của trận, tự động |Trục Xuất| mọi bản sao của |Thở Phào|.
+  UpgradedDescription: Trong phần còn lại của trận, tự động |Trục Xuất| mọi bản sao của |Thở Phào|.
+KgDispatchChoice:
+  Name: Sói Bóng Đêm
+  Description: Uy Lực {Might}
+KgH01:
+  Name: Sói Cô Độc
+  Description: 'Chỉ giữ lại sói mạnh nhất. Giới hạn 1. Cộng 10 vào Uy Lực hiện tại và cơ bản. Nhân đôi lượng Uy Lực tăng thêm và phần thưởng từ Hỏa Lực.
+
+    Chủ động vào Trăng Tròn.'
+  UpgradedDescription: 'Chỉ giữ lại sói mạnh nhất. Giới hạn 1. Cộng 10 vào Uy Lực hiện tại và cơ bản. Nhân đôi lượng Uy Lực tăng thêm và phần thưởng từ Hỏa Lực.
+
+    Chủ động vào Trăng Tròn.'
+KgH02:
+  Name: Thủ Lĩnh Bầy
+  Description: Sói mạnh nhất nhận 2 Uy Lực. Phái con mạnh nhất trước.
+  UpgradedDescription: Sói mạnh nhất nhận 2 Uy Lực. Phái con mạnh nhất trước.
+KgH03:
+  Name: Chó Trung Thành
+  Description: 'Con sói đầu tiên quay lại mỗi lượt giữ nguyên Uy Lực.
+
+    |Đảo Trăng|.'
+  UpgradedDescription: 'Con sói đầu tiên quay lại mỗi lượt giữ nguyên Uy Lực.
+
+    |Đảo Trăng|.'
+KgH04:
+  Name: Tiếp Viện
+  Description: 'Triệu hồi lại thêm 1 sói đầu lượt.
+
+    Triệu hồi lại 1 sói.'
+  UpgradedDescription: 'Triệu hồi lại thêm 1 sói đầu lượt.
+
+    Triệu hồi lại 1 sói.'
+KgH05:
+  Name: Hú Liên Hoàn
+  Description: Mỗi khi phái sói, mọi sói còn lại nhận 1 Uy Lực.
+  UpgradedDescription: Mỗi khi phái sói, mọi sói còn lại nhận 1 Uy Lực.
+KgH06:
+  Name: Không Thiên Vị
+  Description: Cuối lượt, sói yếu nhất nhận 3 Uy Lực.
+  UpgradedDescription: Cuối lượt, sói yếu nhất nhận 3 Uy Lực.
+KgH07:
+  Name: Bước Chân Ánh Trăng
+  Description: 'Triệu hồi lại 1 sói ở lần Né Tránh thành công đầu tiên mỗi lượt.
+
+    |Đảo Trăng|.'
+  UpgradedDescription: 'Triệu hồi lại 1 sói ở lần Né Tránh thành công đầu tiên mỗi lượt.
+
+    |Đảo Trăng|.'
+KgH08:
+  Name: Sơ Hở
+  Description: Khi Né Tránh thành công, sói yếu nhất nhận 2 Uy Lực.
+  UpgradedDescription: Khi Né Tránh thành công, sói yếu nhất nhận 2 Uy Lực.
+KgH09:
+  Name: Bầy Sói Thoắt Ẩn
+  Description: 'Nhận 1 Né Tránh lần đầu mỗi lượt bạn phái con sói cuối cùng.
+
+    Phái 1 sói vào kẻ địch ít sinh lực nhất.'
+  UpgradedDescription: 'Nhận 1 Né Tránh lần đầu mỗi lượt bạn phái con sói cuối cùng.
+
+    Phái 1 sói vào kẻ địch ít sinh lực nhất.'
+KgH10:
+  Name: Sói Cưng
+  Description: Cuối lượt, sói mạnh nhất nhận 2 Uy Lực.
+  UpgradedDescription: Cuối lượt, sói mạnh nhất nhận 2 Uy Lực.
+KgH11:
+  Name: Bao Vây
+  Description: 'Cú cắn gây thêm 2 sát thương cho mỗi sói khác có mặt.
+
+    Phái 1 sói vào kẻ địch ít sinh lực nhất.'
+  UpgradedDescription: 'Cú cắn gây thêm 2 sát thương cho mỗi sói khác có mặt.
+
+    Phái 1 sói vào kẻ địch ít sinh lực nhất.'
+KgH12:
+  Name: Đồng Điệu
+  Description: 'Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.
+
+    |Đảo Trăng|.'
+  UpgradedDescription: 'Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.
+
+    |Đảo Trăng|.'
+KgH13:
+  Name: Bám Sát
+  Description: 'Sói quay lại nhận 2 Uy Lực.
+
+    Triệu hồi lại 1 sói.'
+  UpgradedDescription: 'Sói quay lại nhận 2 Uy Lực.
+
+    Triệu hồi lại 1 sói.'
+KgH14:
+  Name: Khắc Ấn Nanh
+  Description: Khắc vĩnh viễn |Nanh| lên pha hiện tại.
+  UpgradedDescription: Khắc vĩnh viễn |Nanh| lên pha hiện tại.
+KgH15:
+  Name: Khắc Ấn Nhà
+  Description: Khắc vĩnh viễn |Nhà| lên pha hiện tại.
+  UpgradedDescription: Khắc vĩnh viễn |Nhà| lên pha hiện tại.
+KgH16:
+  Name: Khắc Ấn Ánh Sáng
+  Description: Khắc vĩnh viễn |Ánh Sáng| lên pha hiện tại.
+  UpgradedDescription: Khắc vĩnh viễn |Ánh Sáng| lên pha hiện tại.
+KgH17:
+  Name: Đứng Lại!
+  Description: 'Gây {Damage} sát thương.
+
+    Nếu có phái sói, gây 2 Tạm Giảm Hỏa Lực.'
+  UpgradedDescription: 'Gây {Damage} sát thương.
+
+    Nếu có phái sói, gây 2 Tạm Giảm Hỏa Lực.'
+KgH18:
+  Name: Che Cho Tôi!
+  Description: Thu hồi 1 sói đang ở thế tấn công để nhận {Block} Khiên.
+  UpgradedDescription: Thu hồi 1 sói đang ở thế tấn công để nhận {Block} Khiên.
+KgH19:
+  Name: Vào Bóng Tối
+  Description: Thu hồi 1 sói đang ở thế tấn công để nhận 1 Né Tránh.
+  UpgradedDescription: Thu hồi 1 sói đang ở thế tấn công để nhận 1 Né Tránh.
+KgH20:
+  Name: Vây Ráp
+  Description: 'Gây {Damage} sát thương.
+
+    Phái mọi sói ở thế tấn công vào mục tiêu.'
+  UpgradedDescription: 'Gây {Damage} sát thương.
+
+    Phái mọi sói ở thế tấn công vào mục tiêu.'
+KgH21:
+  Name: Bậc Thầy Điều Khiển
+  Description: Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.
+  UpgradedDescription: Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.
+KgH22:
+  Name: Bầy Sói Lớn Dần
+  Description: 'Đặt giới hạn sói cơ bản thành 4 và gọi 1.
+
+    Không có tác dụng với Sói Cô Độc.'
+  UpgradedDescription: 'Đặt giới hạn sói cơ bản thành 4 và gọi 1.
+
+    Không có tác dụng với Sói Cô Độc.'
+KgH23:
+  Name: Đòn Kết Liễu
+  Description: 'Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.
+
+    Chủ động vào Trăng Tròn.'
+  UpgradedDescription: 'Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.
+
+    Chủ động vào Trăng Tròn.'
+KgH24:
+  Name: Đứng Đầu Hàng
+  Description: Khi đầy giới hạn và đủ sói có mặt, mỗi lần gọi dư sẽ phái 1 sói vào kẻ địch ít sinh lực nhất.
+  UpgradedDescription: Khi đầy giới hạn và đủ sói có mặt, mỗi lần gọi dư sẽ phái 1 sói vào kẻ địch ít sinh lực nhất.
+KgH25:
+  Name: Trong Bóng Ngươi
+  Description: Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.
+  UpgradedDescription: Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.
+KgH26:
+  Name: Đứng Gác
+  Description: 'Sói kế tiếp nhận 2 Uy Lực và vào thế |Phản Đòn|.
+
+    Nếu mọi sói có mặt đều ở thế |Phản Đòn|, chuyển 1 con sang thế tấn công thay thế.'
+  UpgradedDescription: 'Sói kế tiếp nhận 2 Uy Lực và vào thế |Phản Đòn|.
+
+    Nếu mọi sói có mặt đều ở thế |Phản Đòn|, chuyển 1 con sang thế tấn công thay thế.'
+KgH27:
+  Name: Gác Đêm
+  Description: Chuyển tối đa 2 sói tấn công sang thế |Phản Đòn|.
+  UpgradedDescription: Chuyển tối đa 2 sói tấn công sang thế |Phản Đòn|.
+KgH28:
+  Name: Nanh Đổi Nanh
+  Description: '|Phản Đòn| gây thêm 3 sát thương.'
+  UpgradedDescription: '|Phản Đòn| gây thêm 3 sát thương.'
+KgH29:
+  Name: Đổi Gác
+  Description: Triệu hồi lại 1 sói sau lần |Phản Đòn| đầu tiên mỗi lượt.
+  UpgradedDescription: Triệu hồi lại 1 sói sau lần |Phản Đòn| đầu tiên mỗi lượt.
+KgH30:
+  Name: Vệ Binh Cảnh Giác
+  Description: Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.
+  UpgradedDescription: Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.
+KgH31:
+  Name: Song Nguyệt
+  Description: Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận 1 |Né Tránh| và rút 1 lá.
+  UpgradedDescription: Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận 1 |Né Tránh| và rút 1 lá.
+KgH32:
+  Name: Đáp Lại Tiếng Gọi
+  Description: Sau lá đầu tiên có |Hô Ứng| đánh mỗi lượt, gọi 1 sói.
+  UpgradedDescription: Sau lá đầu tiên có |Hô Ứng| đánh mỗi lượt, gọi 1 sói.
+KgH33:
+  Name: Tàn Ảnh
+  Description: Con sói đầu tiên được phái mỗi lượt để lại 1 phân thân |Phản Đòn| cùng Uy Lực. Không chiếm chỗ và tan biến đầu lượt sau.
+  UpgradedDescription: Con sói đầu tiên được phái mỗi lượt để lại 1 phân thân |Phản Đòn| cùng Uy Lực. Không chiếm chỗ và tan biến đầu lượt sau.
+KgH34:
+  Name: Tụ Họp Dưới Trăng
+  Description: Tăng giới hạn sói thêm 1 lượt này, tối đa 5. Gọi 1 sói.
+  UpgradedDescription: Tăng giới hạn sói thêm 1 lượt này, tối đa 5. Gọi 1 sói.
+KgH35:
+  Name: Cắn Xé
+  Description: Phái 1 sói cắn mục tiêu 2 lần.
+  UpgradedDescription: Phái 1 sói cắn mục tiêu 3 lần.
+KgH36:
+  Name: Mệnh Lệnh Vuốt
+  Description: Gắn vĩnh viễn |Điều Phái| cho 1 lá Tấn Công trong bộ bài.
+  UpgradedDescription: 'Gắn vĩnh viễn |Điều Phái| cho 1 lá Tấn Công trong bộ bài.
+
+    Nhận <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgH37:
+  Name: Mặt Tối Của Trăng
+  Description: Sau lần Chuyển Pha chủ động đầu tiên mỗi lượt, kích hoạt thêm hiệu ứng cơ bản của pha đối lập.
+  UpgradedDescription: Sau lần Chuyển Pha chủ động đầu tiên mỗi lượt, kích hoạt thêm hiệu ứng cơ bản của pha đối lập.
+KgH38:
+  Name: Lật Ngược Thế Cờ
+  Description: 'Sói kế tiếp vào thế |Phản Đòn|.
+
+    Sau mỗi lần |Phản Đòn|, mọi sói nhận 2 Uy Lực trong trận này.'
+  UpgradedDescription: 'Sói kế tiếp vào thế |Phản Đòn|.
+
+    Sau mỗi lần |Phản Đòn|, mọi sói nhận 2 Uy Lực trong trận này.'
+KgH39:
+  Name: Trả Đũa Cả Bầy
+  Description: Sau một lần |Phản Đòn|, mỗi sói ở thế tấn công đánh bồi 1 lần vào kẻ tấn công.
+  UpgradedDescription: Sau một lần |Phản Đòn|, mỗi sói ở thế tấn công đánh bồi 1 lần vào kẻ tấn công.
+KgH40:
+  Name: Chờ Thời Cơ
+  Description: Cuối lượt bạn, con sói đầu tiên được phái lượt sau nhận thêm 1 cú cắn cho mỗi sói đang ở thế tấn công.
+  UpgradedDescription: Cuối lượt bạn, con sói đầu tiên được phái lượt sau nhận thêm 1 cú cắn cho mỗi sói đang ở thế tấn công.

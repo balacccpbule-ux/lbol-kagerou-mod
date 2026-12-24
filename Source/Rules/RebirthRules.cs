@@ -27,7 +27,7 @@ namespace KagerouPrototype {
   public static float Pitch(int stage)=>1f+Math.Max(0,Math.Min(10,stage))/10f;
  }
  public static class FurRules {
-  public static int Generated(int level)=>3;
+  public static int Generated(int level)=>2;
   public static int Spirit(int wolfLevel,int bonus)=>wolfLevel>=1?Math.Max(0,bonus):0;
  }
 }

@@ -1,0 +1,76 @@
+KgWolfBlood:
+  Name: Linaje del lobo
+  Description: 'Añade {BaseMana} a la base de maná. Se añaden algunas cartas exclusivas de |Kagerou| al repertorio.
+
+    Usa Fiereza para transformarte.
+
+    Obtén Poder temporal al inicio de tu turno y Evasión tras derrotar a un enemigo.
+
+    Inicio de turno: 1 Poder temporal. Al derrotar a un enemigo: 1 Evasión.'
+  FlavorText: Gentileza nacida de la sabiduría; colmillos reservados para incidentes.
+  GuestDescription: 'Añade {BaseMana} a la base de maná y algunas cartas de |Kagerou Imaizumi| al repertorio.
+
+    Al inicio de tu turno, obtén 1 de Poder temporal. Obtén 1 de Evasión cuando muere un enemigo.
+
+    Transfórmate con 10 de Fiereza. Cada transformación aumenta el umbral en 2.'
+KgMoonMantle:
+  Name: Manto de la caza
+  Description: 'Añade {BaseMana} a la base de maná.
+
+    Empieza con 2 lobos. Reclama 1 cada turno.
+
+    Solo cambios activos. Luna nueva invoca lobos, Cuarto creciente sube Poderío, Luna llena da <sprite="ManaSprite" name="P"> y te transforma, Cuarto menguante da Evasión.
+
+    Otras fases combinan efectos menores de ambos lados.
+
+    Obtén 2 de Espíritu en la primera transformación de cada combate.
+
+    Tras tu primera transformación de cada combate, puedes dar |Llamada| a 1 carta de tu mano para ese combate.'
+  FlavorText: La luna crece y mengua; las sombras del bambú lo saben.
+  GuestDescription: 'Añade {BaseMana} a la base de maná y algunas cartas de |Kagerou Imaizumi| al repertorio.
+
+    Tras jugar una carta de Defensa básica, avanza 1 fase y obtén sus recompensas.
+
+    Los cambios naturales no otorgan recompensas.'
+KgWolfFumo:
+  Name: Fumo de loba
+  Description: Tras curarte por otro efecto, cura {Value1} de vida.
+  FlavorText: ¡Guau! ¡Guau!
+KgYuukaFumo:
+  Name: Fumo de Yuuka Kazami
+  Description: 'Al inicio del combate, añade una Yuuka Kazami mejorada con |Etéreo| a tu mano.
+
+    Su coste temporal es <sprite="ManaSprite" name="2">.
+
+    Mientras haya una Yuuka invocada en mano, roba 1 carta extra al inicio de tu turno y luego añade hasta 3 |Flores de pleno verano|, limitado por el espacio en mano.
+
+    Las cartas robadas extra van al |Exilio| y se reemplazan por Flores mientras ella permanezca.
+
+    Las Flores tienen |Etéreo| y se juegan solas al entrar en tu mano.
+
+    Cada una otorga {FlowerMana}, como máximo 3 veces por turno en total.
+
+    Al final del procesamiento de inicio de turno, cada Yuuka invocada pierde 2 de Unidad y se va al llegar a 0.'
+  FlavorText: “Mar de flores”
+KgMalletEcho:
+  Name: Eco del Mazo
+  Description: Al inicio de cada combate, obtén {Value1} de |Poder|, {Value1} de |Espíritu|, {Value2} de |Poder temporal| y {Value2} de |Espíritu temporal|.
+KgEndlessDarkness:
+  Name: Oscuridad infinita
+  Description: 'Al recogerla, elimina todas las cartas de Defensa de tu mazo; gana 10 de vida máxima por cada carta eliminada.
+
+    Al inicio de cada combate, obtén 10 de |Poder|, pierde 10 de |Espíritu| y juega automáticamente 3 cartas de Habilidad Raras de Kagerou al azar con coste temporal 0.
+
+    Al inicio de cada turno, pierde 10+n de vida y 5+n de vida máxima (n = número de turno actual).
+
+    Cada vez que derrotes personalmente a un enemigo, cura 10 de vida y gana 10 de vida máxima.'
+  FlavorText: Definitivamente te encontraré.
+KgKogasaCharm:
+  Name: Amuleto recuerdo de susto
+  Description: Al inicio de cada uno de tus turnos, aplica |Mejora| al azar a {Value1} cartas de tu mano.
+  FlavorText: 'Hasta una mujer lobo saltó con esa sorpresa: ¡gran éxito!'
+KgMoonMirror:
+  Name: Espejo de luna gemela
+  Description: 'Cada fase lunar gana 1 espacio de inscripción extra.
+
+    Ahora puede aparecer Luz lunar gemela.'

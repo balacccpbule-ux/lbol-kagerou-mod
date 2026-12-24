@@ -1,0 +1,20 @@
+KgScarletHowl:
+  Title: Znak wilka
+  Content: Szkarłatne wycie pod księżycem
+  Description: 'Wejdź w |Wilcza forma|.
+
+    Zadaj {Damage} obrażeń 3 razy.
+
+    |Celny|.'
+KgSilentMoon:
+  Title: Znak księżyca
+  Content: Łowy w świetle księżyca
+  Description: 'Wezwij 1 wilka.
+
+    Odwołaj wszystkie nieobecne wilki.
+
+    Wejdź aktywnie w Pełnię.
+
+    Wyślij wszystkie wilki w postawie ataku. Pierwszy gryzie wszystkich wrogów. Reszta gryzie wroga z najmniejszym życiem.
+
+    Każde ugryzienie zadaje tym razem 7 dodatkowych obrażeń.'

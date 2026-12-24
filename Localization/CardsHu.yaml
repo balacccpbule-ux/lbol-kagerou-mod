@@ -1,0 +1,1584 @@
+KgI01:
+  Name: Rávetés
+  Description: Okoz {Damage} sebzést.
+  UpgradedDescription: Okoz {Damage} sebzést.
+KgI02:
+  Name: Fedezékbe húzódás
+  Description: Szerezz {Block} |Blokkolás|-t.
+  UpgradedDescription: Szerezz {Block} |Blokkolás|-t.
+KgI03:
+  Name: Közös vadászat
+  Description: Okoz {Damage} sebzést.
+  UpgradedDescription: Okoz {Damage} sebzést.
+KgI04:
+  Name: Falkahívás
+  Description: 'Hívj 1 farkast.
+
+    |Holdfordulat|.'
+  UpgradedDescription: 'Hívj 1 farkast.
+
+    |Holdfordulat|.'
+KgI05:
+  Name: Karmok élezése
+  Description: 'Szerezz 2 |Ideiglenes Tűzerő|-t.
+
+    Húzz 1 lapot.'
+  UpgradedDescription: 'Szerezz 3 |Ideiglenes Tűzerő|-t.
+
+    Húzz 1 Támadó lapot.'
+KgI06:
+  Name: Holdőrség
+  Description: '|Holdváltás| 1.
+
+    Szerezz {Block} |Blokkolás|-t.'
+  UpgradedDescription: '|Holdváltás| 1.
+
+    Szerezz {Block} |Blokkolás|-t.'
+KgI07:
+  Name: A vér íze
+  Description: 'Veszíts 1 életet.
+
+    Húzz 2 lapot.'
+  UpgradedDescription: 'Veszíts 2-szer 1 életet.
+
+    Húzz 3 lapot.'
+KgC01:
+  Name: Keresztezett karmok
+  Description: 'Okoz {Damage} sebzést {TextValue1} alkalommal.
+
+    Ha egyik találat sem okoz életsebzést, alkalmazz 1 |Sebezhetőség|-et a célpontra.'
+  UpgradedDescription: 'Okoz {Damage} sebzést {TextValue1} alkalommal.
+
+    Ha egyik találat sem okoz életsebzést, alkalmazz 1 |Sebezhetőség|-et a célpontra.'
+KgC02:
+  Name: Söprés
+  Description: Okoz {Damage} sebzést minden ellenségre.
+  UpgradedDescription: Okoz {Damage} sebzést minden ellenségre. A |Lélek| növeli ezt a sebzést.
+KgC03:
+  Name: Farkasfog „Vérszomjas farkasfog”
+  Description: 'Okoz {Damage} sebzést {BloodFangStrikes} alkalommal.
+
+    Minden ebben a harcban aktivált |Farkasalak| 1 találatot ad hozzá.
+
+    Amikor egy találat életvesztést okoz egy ellenségnek, tölts vissza {RecoveryPerHit} életet.
+
+    Ha ez a kijátszás legalább {TextValue1} életet tölt vissza, húzz {TextValue2} Támadást. Ezek |Ideiglenes költség|-e {FreeMana}, és |Száműz|-t kapnak.'
+  UpgradedDescription: 'Okoz {Damage} sebzést {BloodFangStrikes} alkalommal.
+
+    Minden ebben a harcban aktivált |Farkasalak| 1 találatot ad hozzá.
+
+    Amikor egy találat életvesztést okoz egy ellenségnek, tölts vissza {RecoveryPerHit} életet.
+
+    Ha ez a kijátszás legalább {TextValue1} életet tölt vissza, húzz {TextValue2} Támadást. Ezek |Ideiglenes költség|-e {FreeMana}, és |Száműz|-t kapnak.'
+KgC04:
+  Name: Szíriusz „Gyors rávetés”
+  Description: 'Okoz {Damage} sebzést {Hits} alkalommal.
+
+    Ha bármelyik találat életvesztést okoz a célpontnak, szerezz {TextValue1} |Kitérés|-t. Különben szerezz {Shield} |Védőfal|-at.'
+  UpgradedDescription: 'Okoz {Damage} sebzést {Hits} alkalommal.
+
+    Ha bármelyik találat életvesztést okoz a célpontnak, szerezz {TextValue1} |Kitérés|-t. Különben szerezz {Shield} |Védőfal|-at.'
+KgC05:
+  Name: Üvöltés „Furcsa üvöltés”
+  Description: 'Alkalmazz {TextValue1} kör |Gyenge|-t és {RoarPowerReduction} |Ideiglenes Csökkentett Tűzerő|-t minden ellenségre.
+
+    A csökkenés megegyezik az ebben a körben végrehajtott átalakulásaid számával.'
+  UpgradedDescription: 'Alkalmazz {TextValue1} kör |Gyenge|-t és {RoarPowerReduction} |Ideiglenes Csökkentett Tűzerő|-t minden ellenségre.
+
+    A csökkenés megegyezik az ebben a körben végrehajtott átalakulásaid számával.'
+  NonbattleDescription: 'Alkalmazz {TextValue1} kör |Gyenge|-t minden ellenségre.
+
+    Alkalmazz |Ideiglenes Csökkentett Tűzerő|-t minden ellenségre az ebben a körben végrehajtott átalakulásaid számával megegyezően.'
+  UpgradedNonbattleDescription: 'Alkalmazz {TextValue1} kör |Gyenge|-t minden ellenségre.
+
+    Alkalmazz |Ideiglenes Csökkentett Tűzerő|-t minden ellenségre az ebben a körben végrehajtott átalakulásaid számával megegyezően.'
+KgC06:
+  Name: Átalakulás „Csillagfog”
+  Description: 'Okoz {Damage} sebzést {Hits} alkalommal.
+
+    Veszítsd el az összes |Tűzerő|-t és |Ideiglenes Tűzerő|-t.'
+  UpgradedDescription: 'Okoz {Damage} sebzést {Hits} alkalommal.
+
+    A |Tűzerő| kétszer olyan hatékony minden találatra.
+
+    Veszítsd el az összes |Tűzerő|-t és |Ideiglenes Tűzerő|-t.'
+KgC07:
+  Name: Guggoló védekezés
+  Description: Szerezz {Block} |Blokkolás|-t.
+  UpgradedDescription: Szerezz {Block} |Blokkolás|-t.
+KgC08:
+  Name: Levélfátyol
+  Description: Szerezz {Block} |Blokkolás|-t és {TextValue1} |Kitérés|-t.
+  UpgradedDescription: Szerezz {Block} |Blokkolás|-t és {TextValue1} |Kitérés|-t.
+KgC09:
+  Name: Holdőrzés
+  Description: 'Válassz: maradj, szerezz {TextValue1} |Kitérés|-t és húzz 1 lapot; vagy |Holdváltás| 1.
+
+    Szerezz {Block} |Blokkolás|-t.'
+  UpgradedDescription: 'Válassz: maradj, szerezz {TextValue1} |Kitérés|-t és húzz 1 lapot; vagy |Holdváltás| 1.
+
+    Szerezz {Block} |Blokkolás|-t.'
+KgC10:
+  Name: Tövises menedék
+  Description: 'Veszíts {ThornLifeCost} életet.
+
+    Szerezz {Block} |Blokkolás|-t.
+
+    Szerezz {ThornFirepower} |Ideiglenes Tűzerő|-t.'
+  UpgradedDescription: 'Veszíts {ThornLifeCost} életet.
+
+    Szerezz {Block} |Blokkolás|-t.
+
+    Szerezz {ThornFirepower} |Ideiglenes Tűzerő|-t.'
+KgC11:
+  Name: Előre tervezés
+  Description: 'Szerezz {Block} |Blokkolás|-t.
+
+    |Farkasalak|-ban ehelyett szerezz {Shield} |Védőfal|-at.'
+  UpgradedDescription: 'Szerezz {Block} |Blokkolás|-t.
+
+    |Farkasalak|-ban ehelyett szerezz {Shield} |Védőfal|-at.'
+KgC12:
+  Name: Mit nézel?
+  Description: 'Szerezz {TextValue1} |Ideiglenes Tűzerő|-t.
+
+    |Száműz| legfeljebb {TextValue2} |Farkasszőr|-t a húzópakliból, dobópakliból és kézből.
+
+    Ha legalább egy |Száműz|-ve lett, szerezz {TextValue3} |Kitérés|-t és húzz 1 lapot.'
+  UpgradedDescription: 'Szerezz {TextValue1} |Ideiglenes Tűzerő|-t.
+
+    |Száműz| legfeljebb {TextValue2} |Farkasszőr|-t a húzópakliból, dobópakliból és kézből.
+
+    Ha legalább egy |Száműz|-ve lett, szerezz {TextValue3} |Kitérés|-t és húzz 1 lapot.'
+KgC13:
+  Name: Hallgatni a szelet
+  Description: '|Jósol| 3.
+
+    Húzz 1 lapot.'
+  UpgradedDescription: '|Jósol| 5.
+
+    Húzz 1 lapot.'
+KgC14:
+  Name: Holdfürdő
+  Description: '|Holdváltás| {TextValue1}.
+
+    Húzz {TextValue2} lapot.'
+  UpgradedDescription: '|Holdváltás| {TextValue1}.
+
+    Húzz {TextValue2} lapot.'
+KgC15:
+  Name: Oldallépés
+  Description: 'Szerezz {TextValue1} |Kitérés|-t.
+
+    Húzz {TextValue2} lapot.'
+  UpgradedDescription: 'Szerezz {TextValue1} |Kitérés|-t.
+
+    Húzz {TextValue2} lapot.'
+KgC16:
+  Name: Nézd, a hold!
+  Description: '|Holdváltás| 1.
+
+    Húzz 1 lapot.'
+  UpgradedDescription: '|Holdváltás| 2.
+
+    Húzz 2 lapot.'
+KgC17:
+  Name: A farkas útja
+  Description: Minden alkalommal, amikor |Farkasalak|-ba lépsz, szerezz 1 további |Tűzerő|-t.
+  UpgradedDescription: Minden alkalommal, amikor |Farkasalak|-ba lépsz, szerezz 1 további |Tűzerő|-t.
+KgC18:
+  Name: A társaim
+  Description: 'Szerezz {Block} |Blokkolás|-t.
+
+    Játszd ki az összes megidézetlen Szövetséges lapot a húzópakliból, dobópakliból és kézből.
+
+    Az ezekben a zónákban már megidézett Szövetségesek {CompanionSupportGain} Egységet kapnak és a kézbe kerülnek.
+
+    Köröd elején véletlenszerűen szerezz {TextValue1} |Lélek|-et vagy {TextValue1} |Tűzerő|-t.
+
+    Köröd végén szerezz {TextValue2} |Blokkolás|-t minden különböző, kézben |Visszatart|-ott Szövetségesért, legfeljebb {TextValue3} típusért. A |Lélek| mindegyikre érvényes.'
+  UpgradedDescription: 'Szerezz {Block} |Blokkolás|-t.
+
+    Játszd ki az összes megidézetlen Szövetséges lapot a húzópakliból, dobópakliból és kézből.
+
+    Az ezekben a zónákban már megidézett Szövetségesek {CompanionSupportGain} Egységet kapnak és a kézbe kerülnek.
+
+    Köröd elején véletlenszerűen szerezz {TextValue1} |Lélek|-et vagy {TextValue1} |Tűzerő|-t.
+
+    Köröd végén szerezz {TextValue2} |Blokkolás|-t minden különböző, kézben |Visszatart|-ott Szövetségesért, legfeljebb {TextValue3} típusért. A |Lélek| és a |Tűzerő| mindegyikre érvényes.'
+KgU01:
+  Name: Páncélszakító karmok
+  Description: 'Távolíts el minden |Blokkolás|-t és |Védőfal|-at a célpontról.
+
+    Okoz {Damage} sebzést {Hits} alkalommal.'
+  UpgradedDescription: 'Távolíts el minden |Blokkolás|-t és |Védőfal|-at a célpontról.
+
+    Okoz {Damage} sebzést {Hits} alkalommal.'
+KgU02:
+  Name: Seb feltépése
+  Description: 'Okoz {Damage} sebzést 2 alkalommal.
+
+    Ha a {SelfName} életsebzést okoz, alkalmazz 1 |Sebezhetőség|-et és |Gyenge|-t.'
+  UpgradedDescription: 'Okoz {Damage} sebzést 2 alkalommal.
+
+    Ha a {SelfName} életsebzést okoz, alkalmazz 2 |Sebezhetőség|-et és |Gyenge|-t.'
+KgU03:
+  Name: Repülő üldözés
+  Description: Adj {TextValue1} |Repülő fej| lapot a kezedbe.
+  UpgradedDescription: Adj {TextValue1} |Repülő fej| lapot a kezedbe.
+KgU04:
+  Name: Szélpenge
+  Description: 'Okoz {Damage} sebzést minden ellenségre.
+
+    Szerezz {TextValue1} |Kitérés|-t.'
+  UpgradedDescription: 'Okoz {Damage} sebzést minden ellenségre.
+
+    Szerezz {TextValue1} |Kitérés|-t.'
+KgU05:
+  Name: Farkasjel „Csillaggyűrű-rávetés”
+  Description: 'Válassz |Holdváltás| {TextValue1} vagy {TextValue2}.
+
+    Okoz {Damage} sebzést {TextValue3} alkalommal.'
+  UpgradedDescription: 'Válassz |Holdváltás| {TextValue1}, {TextValue2} vagy {TextValue3}.
+
+    Okoz {Damage} sebzést {TextValue4} alkalommal.'
+KgU06:
+  Name: Sandevasion
+  Description: 'Szerezz {GrazeGain} |Kitérés|-t.
+
+    Okoz {GrazeStrikePreview} sebzést.
+
+    Minden |Kitérés| {DamagePerGraze} sebzést ad hozzá.'
+  UpgradedDescription: 'Szerezz {GrazeGain} |Kitérés|-t.
+
+    Okoz {GrazeStrikePreview} sebzést.
+
+    Minden |Kitérés| {DamagePerGraze} sebzést ad hozzá.'
+  NonbattleDescription: 'Szerezz {GrazeGain} |Kitérés|-t.
+
+    Okoz {ConfigDamage} alapsebzést plusz {DamagePerGraze}-t minden akkori |Kitérés|-edért.'
+  UpgradedNonbattleDescription: 'Szerezz {GrazeGain} |Kitérés|-t.
+
+    Okoz {ConfigDamage} alapsebzést plusz {DamagePerGraze}-t minden akkori |Kitérés|-edért.'
+KgU07:
+  Name: Szörnyfog
+  Description: 'Veszíts {TextValue1} életet.
+
+    Okoz {Damage} sebzést.
+
+    Szerezz {TextValue2} |Tűzerő|-t.'
+  UpgradedDescription: 'Veszíts {TextValue1} életet.
+
+    Okoz {Damage} sebzést.
+
+    Szerezz {TextValue2} |Tűzerő|-t.'
+KgU08:
+  Name: Várni az alkalomra
+  Description: 'Okoz {Damage} sebzést.
+
+    Szerezz {ReflectionAmount} |Tükröződés|-t.'
+  UpgradedDescription: 'Okoz {Damage} sebzést.
+
+    Szerezz {ReflectionAmount} |Tükröződés|-t.'
+KgU09:
+  Name: Éjszakai őrjárat
+  Description: Szerezz {Block} |Blokkolás|-t és 2 |Felfrissülés|-t.
+  UpgradedDescription: Szerezz {Block} |Blokkolás|-t és 3 |Felfrissülés|-t.
+KgU10:
+  Name: Őrző szentjánosbogarak
+  Description: 'Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+
+    Ha megidézett Szövetséges van a kezedben, szerezz {OpeningCounterAmount} |Nyitó ellentámadás|-t.'
+  UpgradedDescription: 'Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+
+    Ha megidézett Szövetséges van a kezedben, szerezz {OpeningCounterAmount} |Nyitó ellentámadás|-t.'
+KgU11:
+  Name: Ösztönös védekezés
+  Description: 'Szerezz {Block} |Blokkolás|-t.
+
+    |Farkasalak|-ban szerezz {Shield} |Védőfal|-at.'
+  UpgradedDescription: 'Szerezz {Block} |Blokkolás|-t.
+
+    |Farkasalak|-ban szerezz {Shield} |Védőfal|-at.'
+KgU12:
+  Name: Holdkelte várása
+  Description: '|Holdváltás| {TextValue1}.
+
+    |Lélek félretétele| legfeljebb {TextValue2}.
+
+    Szerezz {Block} |Blokkolás|-t.'
+  UpgradedDescription: '|Holdváltás| {TextValue1}.
+
+    |Lélek félretétele| legfeljebb {TextValue2}.
+
+    Szerezz {Block} |Blokkolás|-t.'
+KgU13:
+  Name: Ágellenállás
+  Description: 'Szerezz {Block} |Blokkolás|-t.
+
+    Szerezz {TextValue1} |Nyitó ellentámadás|-t.'
+  UpgradedDescription: 'Szerezz {Block} |Blokkolás|-t.
+
+    Szerezz {TextValue1} |Nyitó ellentámadás|-t.'
+KgU14:
+  Name: Vérhívó üvöltés
+  Description: 'Veszíts {TextValue2} külön alkalommal {TextValue1} életet.
+
+    Szerezz {TextValue3} |Ideiglenes Tűzerő|-t.
+
+    Húzz {TextValue4} lapot.'
+  UpgradedDescription: 'Veszíts {TextValue2} külön alkalommal {TextValue1} életet.
+
+    Szerezz {TextValue3} |Ideiglenes Tűzerő|-t.
+
+    Húzz {TextValue4} lapot.'
+KgU15:
+  Name: Holdfény az ujjakban
+  Description: 'Szerezz {TextValue1} |Ideiglenes Lélek|-et.
+
+    |Holdváltás| {TextValue2}.'
+  UpgradedDescription: 'Szerezz {TextValue1} |Ideiglenes Lélek|-et.
+
+    |Holdváltás| {TextValue2}.'
+KgU16:
+  Name: Holdfigyelés
+  Description: Húzz 1 lapot.
+  UpgradedDescription: Húzz 1 lapot.
+KgU17:
+  Name: Félretenni későbbre
+  Description: 'Húzz {TextValue1} lapot.
+
+    |Visszatart|-hatsz egy másik nem X költségű lapot a kezedben.
+
+    Következő körben az első normál kijátszása {OneAnyMana}-val kevesebbe kerül.'
+  UpgradedDescription: 'Húzz {TextValue1} lapot.
+
+    |Visszatart|-hatsz egy másik nem X költségű lapot a kezedben.
+
+    Következő körben az első normál kijátszása {OneAnyMana}-val kevesebbe kerül.'
+KgU18:
+  Name: Válaszd a holdadat
+  Description: 'Válassz |Holdváltás| 1 vagy 2.
+
+    A |Holdváltás| 1 választása [mana:1U] térít vissza.
+
+    Szerezz a választott távolsággal egyenlő Ideiglenes Lelket.'
+  UpgradedDescription: 'Válassz |Holdváltás| 1, 2 vagy 3.
+
+    A |Holdváltás| 1 választása [mana:1U] térít vissza.
+
+    Szerezz a választott távolsággal egyenlő Ideiglenes Lelket.'
+KgU19:
+  Name: Levelek lerázása
+  Description: 'Szerezz 2 |Felfrissülés|-t.
+
+    Húzz 1 lapot.'
+  UpgradedDescription: 'Szerezz 3 |Felfrissülés|-t.
+
+    Húzz 1 lapot.'
+KgU20:
+  Name: Nyugodt légzés
+  Description: Húzz 3 lapot, majd |Száműz| 2 lapot a kezedből.
+  UpgradedDescription: Húzz 4 lapot, majd |Száműz| legfeljebb 2 lapot a kezedből.
+KgU21:
+  Name: Holdfényes pihenő
+  Description: 'Szerezz [mana:2R] és [mana:2U].
+
+    |Túlhúzás| 1.'
+  UpgradedDescription: 'Szerezz [mana:3R] és [mana:3U].
+
+    |Túlhúzás| 2.'
+KgU22:
+  Name: Ugye?
+  Description: 'Minden körben, amikor |Farkasalak|-ba lépsz, szerezz 1 |Lélek|-et.
+
+    A kör eleji húzás után |Száműz| legfeljebb 1 Állapot lapot a kezedből.'
+  UpgradedDescription: 'Minden körben, amikor |Farkasalak|-ba lépsz, szerezz 2 |Lélek|-et.
+
+    A kör eleji húzás után |Száműz| legfeljebb 2 Állapot lapot a kezedből.'
+KgU23:
+  Name: Elhaladó árny lélegzete
+  Description: Körönként az első {TextValue1} ellenséges támadásért, amelyet |Kitérés|-sel kerülsz el, szerezz {TextValue2} |Ideiglenes Lélek|-et a következő köröd elején.
+  UpgradedDescription: Körönként az első {TextValue1} ellenséges támadásért, amelyet |Kitérés|-sel kerülsz el, szerezz {TextValue2} |Ideiglenes Lélek|-et a következő köröd elején.
+KgU24:
+  Name: Holdnapló
+  Description: 'Minden körben először, amikor kézi |Holdváltás| jutalmat kapsz, húzz 1 lapot.
+
+    |Holdváltás| 1.'
+  UpgradedDescription: 'Minden körben először, amikor kézi |Holdváltás| jutalmat kapsz, húzz 1 lapot.
+
+    |Holdváltás| 1.'
+KgU25:
+  Name: Megvaduló vér
+  Description: Amikor először veszítesz életet, szerezz 1 |Vadasság|-ot. Minden köröd elején visszaáll.
+  UpgradedDescription: Amikor először veszítesz életet, szerezz 2 |Vadasság|-ot. Minden köröd elején visszaáll.
+KgU26:
+  Name: Pihenés az erdőben
+  Description: Amikor a |Farkasalak| véget ér, szerezz 5 |Védőfal|-at és 1 |Kitérés|-t.
+  UpgradedDescription: Amikor a |Farkasalak| véget ér, szerezz 8 |Védőfal|-at és 1 |Kitérés|-t.
+KgU27:
+  Name: Sekibanki
+  Description: '{FriendS}Okoz {Damage} sebzést {TextValue1} alkalommal.
+
+    {FriendP}Köröd végén: Okoz {PassiveDamage} sebzést egy véletlenszerű ellenségre.'
+  ExtraDescription1: '{FriendA}Okoz {ActiveDamage} sebzést a legkevesebb életerejű ellenségre.'
+  ExtraDescription3: '{FriendU}Okoz {UltimateDamage} sebzést {TextValue1} alkalommal a legkevesebb életerejű ellenségre. Húzz {TextValue2} lapot.'
+  UpgradedDescription: '{FriendS}Okoz {Damage} sebzést {TextValue1} alkalommal.
+
+    {FriendP}Köröd végén: Okoz {PassiveDamage} sebzést egy véletlenszerű ellenségre.'
+  UpgradedExtraDescription1: '{FriendA}Okoz {ActiveDamage} sebzést a legkevesebb életerejű ellenségre.'
+  UpgradedExtraDescription3: '{FriendU}Okoz {UltimateDamage} sebzést {TextValue1} alkalommal a legkevesebb életerejű ellenségre. Húzz {TextValue2} lapot.'
+  ExtraDescription2: '{FriendA2}Okoz {SecondActiveDamage} sebzést minden ellenségre. Alkalmazz 1 kör |Sebezhetőség|-et.'
+  UpgradedExtraDescription2: '{FriendA2}Okoz {SecondActiveDamage} sebzést minden ellenségre. Alkalmazz 1 kör |Sebezhetőség|-et.'
+KgU28:
+  Name: Wakasagihime
+  Description: '{FriendS}Szerezz {SummonShield} |Védőfal|-at.
+
+    {FriendP}Köröd végén: Szerezz {PassiveShield} |Védőfal|-at.'
+  ExtraDescription1: '{FriendA}Szerezz {ActiveBlock} |Blokkolás|-t és {TextValue4} |Kitérés|-t.'
+  ExtraDescription3: '{FriendU}Szerezz {UltimateShield} |Védőfal|-at. Szerezz {TextValue6} |Felfrissülés|-t.'
+  UpgradedDescription: '{FriendS}Szerezz {SummonShield} |Védőfal|-at.
+
+    {FriendP}Köröd végén: Szerezz {PassiveShield} |Védőfal|-at.'
+  UpgradedExtraDescription1: '{FriendA}Szerezz {ActiveBlock} |Blokkolás|-t és {TextValue4} |Kitérés|-t.'
+  UpgradedExtraDescription3: '{FriendU}Szerezz {UltimateShield} |Védőfal|-at. Szerezz {TextValue6} |Felfrissülés|-t.'
+  ExtraDescription2: '{FriendA2}Szerezz {SecondActiveSpirit} |Ideiglenes Lélek|-et. |Holdfordulat|.'
+  UpgradedExtraDescription2: '{FriendA2}Szerezz {SecondActiveSpirit} |Ideiglenes Lélek|-et. |Holdfordulat|.'
+KgR01:
+  Name: Fogjel „Holdfényes szemfogak”
+  Description: 'Okoz {Damage} sebzést kétszer.
+
+    Farkasalakban minden találat 6 sebzést nyer a harc legaktívabb körének minden átalakulásáért.'
+  UpgradedDescription: 'Okoz {Damage} sebzést kétszer.
+
+    Farkasalakban minden találat 8 sebzést nyer a harc legaktívabb körének minden átalakulásáért.'
+KgR02:
+  Name: Görögdinnyemag-zápor!
+  Description: Okoz {Damage} sebzést {TextValue1} alkalommal, minden találat véletlenszerű ellenséget céloz.
+  UpgradedDescription: Okoz {Damage} sebzést {TextValue1} alkalommal, minden találat véletlenszerű ellenséget céloz.
+KgR03:
+  Name: Bekerítés áttörése
+  Description: 'Távolíts el legfeljebb 20 |Blokkolás|-t és 20 |Védőfal|-at a célpontról.
+
+    Okoz az eltávolított összeggel egyenlő sebzést.
+
+    Szerezz 1 |Kitérés|-t.'
+  UpgradedDescription: 'Távolíts el legfeljebb 30 |Blokkolás|-t és 30 |Védőfal|-at a célpontról.
+
+    Okoz az eltávolított összeggel egyenlő sebzést.
+
+    Szerezz 2 |Kitérés|-t.'
+KgR04:
+  Name: Holdnyugta, hajnal
+  Description: 'Költsd el az összes |Elérhető Ideiglenes Lélek|-et, hogy pontonként {TextValue1}-gyel növeld a sebzést.
+
+    Okoz {Damage} sebzést minden ellenségre.
+
+    |Pontos|. |Száműz|.'
+  UpgradedDescription: 'Költsd el az összes |Elérhető Ideiglenes Lélek|-et, hogy pontonként {TextValue1}-gyel növeld a sebzést.
+
+    Okoz {Damage} sebzést minden ellenségre.
+
+    |Pontos|. |Száműz|.'
+KgR05:
+  Name: Eltévedve a bambuszban
+  Description: Szerezz {TextValue1} |Kitérés|-t és {Shield} |Védőfal|-at.
+  UpgradedDescription: Szerezz {TextValue1} |Kitérés|-t és {Shield} |Védőfal|-at.
+KgR06:
+  Name: Holdfény-szentély
+  Description: 'Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+
+    |Holdváltás| {TextValue3}.'
+  UpgradedDescription: 'Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+
+    |Holdváltás| {TextValue3}.'
+KgR07:
+  Name: Üvöltés „Telihold üvöltése”
+  Description: 'Lépj be a |Telihold|-ba.
+
+    Ha már |Telihold|-ban vagy, aktiváld újra.
+
+    {TextValue1} kézi |Holdváltás|-nak számít.'
+  UpgradedDescription: 'Lépj be a |Telihold|-ba.
+
+    Ha már |Telihold|-ban vagy, aktiváld újra.
+
+    {TextValue1} kézi |Holdváltás|-nak számít.'
+KgR08:
+  Name: Hold bevésése
+  Description: Vésd fel tartósan a |Fog|, |Otthon| vagy |Fény| jelet az aktuális fázisra.
+  UpgradedDescription: Vésd fel tartósan a |Fog|, |Otthon| vagy |Fény| jelet az aktuális fázisra.
+KgR09:
+  Name: Holdárny-mesterség
+  Description: 'Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
+
+    |Holdfordulat|.'
+  UpgradedDescription: 'Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
+
+    |Holdfordulat|.'
+KgR10:
+  Name: Lélegzet a bambuszok közt
+  Description: '|Lélek félretétele| legfeljebb {TextValue1}.
+
+    Szerezz {Block} |Blokkolás|-t.'
+  UpgradedDescription: '|Lélek félretétele| legfeljebb {TextValue1}.
+
+    Szerezz {Block} |Blokkolás|-t.'
+KgR11:
+  Name: Lélegzés a holddal
+  Description: Minden körödben szerezz {TextValue2} |Ideiglenes Lélek|-et az első {TextValue1} különböző holdfázisba való kézi belépéskor.
+  UpgradedDescription: Minden körödben szerezz {TextValue2} |Ideiglenes Lélek|-et az első {TextValue1} különböző holdfázisba való kézi belépéskor.
+KgR12:
+  Name: Elfújta a szél
+  Description: 'Lépj |Farkasalak|-ba.
+
+    Szerezz |Ideiglenes Tűzerő|-t, amely megegyezik az e harcbeli átalakulásaid alapbónuszainak összegével (ezt is beleértve).
+
+    Szerezz ugyanennyi |Blokkolás|-t, |Lélek| hatása nélkül.'
+  UpgradedDescription: 'Lépj |Farkasalak|-ba.
+
+    Szerezz |Ideiglenes Tűzerő|-t, amely megegyezik az e harcbeli átalakulásaid alapbónuszainak összegével (ezt is beleértve).
+
+    Szerezz ugyanennyi |Blokkolás|-t, |Lélek| hatása nélkül.'
+KgR13:
+  Name: Forró fenevadvér
+  Description: Minden alkalommal, amikor |Farkasalak|-ba lépsz, szerezz további {TextValue1} |Ideiglenes Tűzerő|-t és <sprite="ManaSprite" name="R">-t, majd húzz {TextValue3} lapot.
+  UpgradedDescription: Minden alkalommal, amikor |Farkasalak|-ba lépsz, szerezz további {TextValue1} |Ideiglenes Tűzerő|-t és <sprite="ManaSprite" name="P">-t, majd húzz {TextValue3} lapot.
+KgR14:
+  Name: Mély holdlenyomat
+  Description: 'Minden körödben teljesíts egy |Ellentétes fázisok| párt a második fázis alapjutalmának megismétléséhez.
+
+    Páronként körönként egyszer.'
+  UpgradedDescription: 'Minden körödben teljesíts egy |Ellentétes fázisok| párt a második fázis alapjutalmának megismétléséhez.
+
+    Páronként körönként egyszer.'
+KgR15:
+  Name: A hold soha nem nyugszik le
+  Description: Húzz 1 lapot.
+  UpgradedDescription: Húzz 1 lapot.
+KgR16:
+  Name: Hold a bambuszon túl
+  Description: Körönként az első 2 alkalommal, amikor |Kitérés|-sel elkerülsz egy ellenséges támadást, szerezz [mana:1G] és 2 |Felfrissülés|-t.
+  UpgradedDescription: Körönként az első 3 alkalommal, amikor |Kitérés|-sel elkerülsz egy ellenséges támadást, szerezz [mana:1G] és 2 |Felfrissülés|-t.
+KgR17:
+  Name: Bátorság a visszafogottságban
+  Description: 'Szerezz {TextValue1} |Védőfal|-at.
+
+    Köröd végén, ha ebben a körben nem használtál Támadó lapot, a következő kör első {TextValue2} Támadó lapja egyszer többször játszódik le.'
+  UpgradedDescription: 'Szerezz {TextValue1} |Védőfal|-at.
+
+    Köröd végén, ha ebben a körben nem használtál Támadó lapot, a következő kör első {TextValue2} Támadó lapja egyszer többször játszódik le.'
+KgT01:
+  Name: Repülő fej
+  Description: Okoz {Damage} sebzést.
+  UpgradedDescription: Okoz {Damage} sebzést.
+KgC19:
+  Name: Szőrápolás
+  Description: '|Száműz| legfeljebb {TextValue1} |Farkasszőr|-t a húzópakliból, dobópakliból és kézből.'
+  UpgradedDescription: '|Száműz| legfeljebb {TextValue1} |Farkasszőr|-t a húzópakliból, dobópakliból és kézből.'
+KgC20:
+  Name: Ruhák kirázása
+  Description: 'Szerezz {Block} |Blokkolás|-t.
+
+    |Száműz| legfeljebb {TextValue1} |Farkasszőr|-t a húzópakliból, dobópakliból és kézből.'
+  UpgradedDescription: 'Szerezz {Block} |Blokkolás|-t.
+
+    |Száműz| legfeljebb {TextValue1} |Farkasszőr|-t a húzópakliból, dobópakliból és kézből.'
+KgU29:
+  Name: Szőr kisimítása
+  Description: Minden {TextValue1} |Száműz|-ött |Farkasszőr| után szerezz {TextValue2} |Blokkolás|-t.
+  UpgradedDescription: Minden {TextValue1} |Száműz|-ött |Farkasszőr| után szerezz {TextValue2} |Blokkolás|-t.
+KgU30:
+  Name: Előre tervezés
+  Description: 'Tegyél 1 nem X költségű lapot a dobópakliból a húzópakli tetejére.
+
+    Következő normál kijátszása {PreparedMana}-ba kerül.'
+  UpgradedDescription: 'Tegyél 1 nem X költségű lapot a dobópakliból a húzópakli tetejére.
+
+    Következő normál kijátszása {PreparedMana}-ba kerül.'
+KgR18:
+  Name: Yuuka Kazami
+  Description: '{FriendS}Távolíts el tartósan minden |Farkasszőr|-t ebből a harcból (a száműzést is beleértve) és a paklidból.
+
+    |Száműz| minden Állapot és Balszerencse lapot a kezedből, húzó- és dobópaklidból.
+
+    Ha legalább {FurRewardThreshold} |Farkasszőr| lett eltávolítva, szerezz {FurRewardMana}-t és adj |{FlowerMemoryName}| lapot a kezedbe. |Éteri|-t kap és ideiglenesen {FreeMana}-ba kerül.
+
+    Megidézés után tedd ezt a lapot a dobópakliba.
+
+    {FriendP}Köröd végén: Szerezz {OneGreenMana}-t és húzz {PassiveDraw} lapot. |Száműz| {PassiveExileCount} Állapot lapot a kezedből.'
+  ExtraDescription1: '{FriendA}Adj |Mágiaágyú| lapot a kezedbe.
+
+    Ideiglenesen {FreeMana}-ba kerül.'
+  ExtraDescription3: '{FriendU}Pusztíts el erőszakkal egy véletlenszerű ellenséget.'
+  UpgradedDescription: '{FriendS}Távolíts el tartósan minden |Farkasszőr|-t ebből a harcból (a száműzést is beleértve) és a paklidból.
+
+    |Száműz| minden Állapot és Balszerencse lapot a kezedből, húzó- és dobópaklidból.
+
+    Ha legalább {FurRewardThreshold} |Farkasszőr| lett eltávolítva, szerezz {FurRewardMana}-t és adj |{FlowerMemoryName}| lapot a kezedbe. |Éteri|-t kap és ideiglenesen {FreeMana}-ba kerül.
+
+    Megidézés után tedd ezt a lapot a dobópakliba.
+
+    {FriendP}Köröd végén: Szerezz {OneGreenMana}-t és húzz {PassiveDraw} lapot. |Száműz| {PassiveExileCount} Állapot lapot a kezedből.'
+  UpgradedExtraDescription1: '{FriendA}Adj |Mágiaágyú+| lapot a kezedbe.
+
+    Ideiglenesen {FreeMana}-ba kerül.'
+  UpgradedExtraDescription3: '{FriendU}Pusztíts el erőszakkal egy véletlenszerű ellenséget.'
+KgR19:
+  Name: „Szőr” pulóver kötése
+  Description: '|Száműz| minden |Farkasszőr|-t a húzópakliból, dobópakliból és kézből.
+
+    Adj egy |Szőrmekabát|-ot a kezedbe.
+
+    Ritkasága a |Száműz|-ött számtól függ: {TextValue1} Gyakori, {TextValue2} Nem gyakori, {TextValue3} Ritka.
+
+    Játszhatatlan |Farkasszőr| nélkül.
+
+    {FurAvailability}'
+  UpgradedDescription: '|Száműz| minden |Farkasszőr|-t a húzópakliból, dobópakliból és kézből.
+
+    Adj egy fejlesztett |Szőrmekabát|-ot a kezedbe.
+
+    Ritkasága a |Száműz|-ött számtól függ: {TextValue1} Gyakori, {TextValue2} Nem gyakori, {TextValue3} Ritka.
+
+    Játszhatatlan |Farkasszőr| nélkül.
+
+    {FurAvailability}'
+KgR20:
+  Name: Parázs felszítása
+  Description: 'Válassz legfeljebb 1 száműzött lapot a {SelfName}-n kívül. Játszd ki véletlenszerű célpontokra.
+
+    Ha nincs megfelelő lap, húzz {TextValue1} lapot.'
+  UpgradedDescription: 'Válassz legfeljebb 1 száműzött lapot a {SelfName}-n kívül. Játszd ki véletlenszerű célpontokra.
+
+    Ha nincs megfelelő lap, húzz {TextValue1} lapot.'
+KgR21:
+  Name: Levelekből gyújtós
+  Description: Körönként az első {TextValue1} alkalommal, amikor |Száműz|-öl egy lapot, szerezz [mana:{TextValue2}R].
+  UpgradedDescription: Körönként az első {TextValue1} alkalommal, amikor |Száműz|-öl egy lapot, szerezz [mana:{TextValue2}R].
+KgT02:
+  Name: Szőrmekabát
+  Description: Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+  UpgradedDescription: Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+KgT03:
+  Name: Szőrmekabát
+  Description: Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+  UpgradedDescription: Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+KgT04:
+  Name: Szőrmekabát
+  Description: Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+  UpgradedDescription: Szerezz {Block} |Blokkolás|-t és {Shield} |Védőfal|-at.
+KgT05:
+  Name: Farkasszőr
+  Description: 'Szerezz {FurPowerAmount} <sprite="Point" name="Power">-t.
+
+    A kezedbe kerülve automatikusan kijátszódik.'
+  UpgradedDescription: 'Szerezz {FurPowerAmount} <sprite="Point" name="Power">-t.
+
+    A kezedbe kerülve automatikusan kijátszódik.'
+KgR22:
+  Name: Tudományos szőrápolás
+  Description: 'Minden kör elején szerezz {TextValue1} |Felfrissülés|-t.
+
+    Azonnal aktiváld egyszer ezt a hatást.
+
+    Minden {TextValue2} |Száműz|-ött lap után húzz 1 lapot.'
+  UpgradedDescription: 'Minden kör elején szerezz {TextValue1} |Felfrissülés|-t.
+
+    Azonnal aktiváld egyszer ezt a hatást.
+
+    Minden {TextValue2} |Száműz|-ött lap után húzz 1 lapot.'
+KgU31:
+  Name: Vadászat a fázisokon át
+  Description: 'Okoz {Damage} sebzést.
+
+    Növeld a sebzést {MoonDamageFactor}-rel minden különböző fázisért, amibe ebben és az előző körben beléptél.
+
+    Újholdkor vagy Teliholdkor küldd az összes támadóállású farkast a legkevesebb életerejű ellenségre.'
+  UpgradedDescription: 'Okoz {Damage} sebzést.
+
+    Növeld a sebzést {MoonDamageFactor}-rel minden különböző fázisért, amibe ebben és az előző körben beléptél.
+
+    Újholdkor vagy Teliholdkor küldd az összes támadóállású farkast a legkevesebb életerejű ellenségre.'
+KgR23:
+  Name: Visszatérés a természethez
+  Description: '|Száműz| {TextValue1} véletlenszerű lapot a húzó- és dobópakliból együttvéve.
+
+    Majd okozz {Damage} sebzést {TextValue2} alkalommal.
+
+    Okozz {TextValue4} további sebzést minden {TextValue3} lapért a |Száműz|-ben.
+
+    Ez a lap |nem száműzhető|.'
+  UpgradedDescription: '|Száműz| {TextValue1} véletlenszerű lapot a húzó- és dobópakliból együttvéve.
+
+    Majd okozz {Damage} sebzést {TextValue2} alkalommal.
+
+    Okozz {TextValue4} további sebzést minden {TextValue3} lapért a |Száműz|-ben.
+
+    Ez a lap |nem száműzhető|.'
+KgC21:
+  Name: Farkaskefe
+  Description: 'Okoz {Damage} sebzést.
+
+    Miután a {SelfName} legyőz egy ellenséget, növeld tartósan a {SelfName} sebzését {TextValue1}-gyel.'
+  UpgradedDescription: 'Okoz {Damage} sebzést.
+
+    Miután a {SelfName} legyőz egy ellenséget, növeld tartósan a {SelfName} sebzését {TextValue1}-gyel.'
+KgR24:
+  Name: A hold üldözése árnyak közt
+  Description: 'Minden holdfázisba lépéskor szerezz {TextValue1} |Ideiglenes Tűzerő|-t.
+
+    Kézi |Holdváltás| után még {TextValue2} |Holdváltás|.
+
+    |Holdváltás| 1.'
+  UpgradedDescription: 'Minden holdfázisba lépéskor szerezz {TextValue1} |Ideiglenes Tűzerő|-t.
+
+    Kézi |Holdváltás| után még {TextValue2} |Holdváltás|.
+
+    |Holdváltás| 1.'
+KgR25:
+  Name: Háromszögfog
+  Description: 'Lépj |Farkasalak|-ba most és minden köröd elején.
+
+    Megduplázza a |Vadasság| szerzését; az átalakulásoknak nincs korlátja.
+
+    Azonnal |Száműz| minden újonnan kapott |Farkasszőr|-t, és szerezz laponként 1 |Ideiglenes Tűzerő|-t.
+
+    Szerezz <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">-t és húzz 2 lapot.
+
+    Feloldás után visszaállítja a |Vadasság| küszöbét {InitialWildThreshold}-re.
+
+    A második köröd végén (ezt is beleértve) okozz magadnak |Pontos| sebzést a maximális életed {ExpiryDamagePercent}%-ában.'
+  UpgradedDescription: 'Lépj |Farkasalak|-ba most és minden köröd elején.
+
+    Megduplázza a |Vadasság| szerzését; az átalakulásoknak nincs korlátja.
+
+    Azonnal |Száműz| minden újonnan kapott |Farkasszőr|-t, és szerezz laponként 1 |Ideiglenes Tűzerő|-t.
+
+    Szerezz <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">-t és húzz 2 lapot.
+
+    Feloldás után visszaállítja a |Vadasság| küszöbét {InitialWildThreshold}-re.
+
+    A harmadik köröd végén (ezt is beleértve) okozz magadnak |Pontos| sebzést a maximális életed {ExpiryDamagePercent}%-ában.'
+KgR26:
+  Name: Határtalan holdárny
+  Description: 'Minden köröd elején lépj |Telihold|-ba.
+
+    Minden |Farkasszőr| 0-ba kerül ebben a harcban.
+
+    Amikor |Farkasszőr|-t játszol ki, szerezz 1 |Lélek|-et.'
+  UpgradedDescription: 'Minden köröd elején lépj |Telihold|-ba.
+
+    Minden |Farkasszőr| 0-ba kerül ebben a harcban.
+
+    Amikor |Farkasszőr|-t játszol ki, szerezz 1 |Lélek|-et.'
+KgR27:
+  Name: Tökéletes higgadtság
+  Description: Amikor |Farkasalak|-ba lépsz, ehelyett adj |Szusszanás (Védőfal)| lapot a kezedbe.
+  UpgradedDescription: Amikor |Farkasalak|-ba lépsz, ehelyett adj |Szusszanás (Védőfal)| lapot a kezedbe.
+KgC22:
+  Name: Tiszta hold karmok
+  Description: 'Okoz {Damage} sebzést minden ellenségre.
+
+    A sebzés a |Lélek| bónusz kétszeresét is megkapja.'
+  UpgradedDescription: 'Okoz {Damage} sebzést minden ellenségre.
+
+    A sebzés a |Lélek| bónusz kétszeresét is megkapja.'
+KgC23:
+  Name: Kölcsönzött fény karmok
+  Description: 'Okoz {Damage} sebzést. A |Lélek| növeli ezt a sebzést.
+
+    Ha ebben a körben áthaladtál az |Első negyed|-en vagy |Telihold|-on, szerezz {TextValue1} |Ideiglenes Lélek|-et.'
+  UpgradedDescription: 'Okoz {Damage} sebzést. A |Lélek| növeli ezt a sebzést.
+
+    Ha ebben a körben áthaladtál az |Első negyed|-en vagy |Telihold|-on, szerezz {TextValue1} |Ideiglenes Lélek|-et.'
+KgC24:
+  Name: Lélegzetgyűjtő lépés
+  Description: 'Költsd el az összes |Elérhető Ideiglenes Lélek|-et.
+
+    Szerezz {TextValue1} |Kitérés|-t, plusz {TextValue1}-t minden elköltött {TextValue2} után.'
+  UpgradedDescription: 'Költsd el az összes |Elérhető Ideiglenes Lélek|-et.
+
+    Szerezz {TextValue1} |Kitérés|-t, plusz {TextValue1}-t minden elköltött {TextValue2} után.'
+KgC25:
+  Name: Oldallépés a holdfénybe
+  Description: 'Okoz {Damage} sebzést.
+
+    |Holdváltás| {TextValue1}.'
+  UpgradedDescription: 'Okoz {Damage} sebzést.
+
+    |Holdváltás| {TextValue1}.'
+KgU32:
+  Name: Hold és árny együtt
+  Description: '|Holdváltás| 1.
+
+    A jelenlévő farkasok {TextValue2} Erőt kapnak.'
+  UpgradedDescription: '|Holdváltás| 1.
+
+    A jelenlévő farkasok {TextValue2} Erőt kapnak.'
+KgU33:
+  Name: Holdtörő csapás
+  Description: 'Költsd el az összes |Ideiglenes Lélek|-et, hogy pontonként {TextValue1}-gyel növeld a sebzést.
+
+    Okoz {Damage} sebzést.'
+  UpgradedDescription: 'Költsd el az összes |Ideiglenes Lélek|-et, hogy pontonként {TextValue1}-gyel növeld a sebzést.
+
+    Okoz {Damage} sebzést.'
+KgR28:
+  Name: A hold két arca
+  Description: Cseréld fel az |Elérhető Ideiglenes Tűzerő|-t és az |Elérhető Ideiglenes Lélek|-et.
+  UpgradedDescription: Cseréld fel az |Elérhető Ideiglenes Tűzerő|-t és az |Elérhető Ideiglenes Lélek|-et.
+KgChoice0:
+  Name: Újhold
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: Növekvő sarló
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: Első negyed
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: Növekvő hold
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: Telihold
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: Fogyó hold
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: Utolsó negyed
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: Fogyó sarló
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: Előrelépés egy fázissal
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: Előrelépés két fázissal
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: Előrelépés három fázissal
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: Ne fizess semmit
+  Description: Nem fizet pénzt.
+KgChoice12:
+  Name: Fizess 30 pénzt
+  Description: Fizess {TextValue1} pénzt.
+KgChoice13:
+  Name: Fizetés befejezése
+  Description: Fizetés leállítása.
+KgChoice14:
+  Name: Fizess 1 színtelen manát
+  Description: Fizess [mana:{TextValue1}C].
+KgChoice15:
+  Name: Fizess 1 fehér manát
+  Description: Fizess [mana:{TextValue1}W].
+KgChoice16:
+  Name: Fizess 1 kék manát
+  Description: Fizess [mana:{TextValue1}U].
+KgChoice17:
+  Name: Fizess 1 fekete manát
+  Description: Fizess [mana:{TextValue1}B].
+KgChoice18:
+  Name: Fizess 1 piros manát
+  Description: Fizess [mana:{TextValue1}R].
+KgChoice19:
+  Name: Fizess 1 zöld manát
+  Description: Fizess [mana:{TextValue1}G].
+KgChoice20:
+  Name: Fizess 1 filozófus manát
+  Description: Fizess [mana:{TextValue1}P].
+KgChoice21:
+  Name: Megerősítés
+  Description: Megerősítés.
+KgChoice22:
+  Name: Egy leheletnyi illat
+  Description: 'Szerezz {TextValue1} |Tűzerő|-t és [mana:{TextValue2}G].
+
+    Húzz {TextValue2} lapot.
+
+    {TextValue3} körig tart (ezt is beleértve).
+
+    Ha az idő lejártakor még nem nyertél, veszítsd el a kölcsönzött |Tűzerő|-t és {TextValue4} életet, majd kapj {TextValue5} |Ideiglenes Csökkentett Tűzerő|-t és {TextValue5} |Ideiglenes Lélekcsökkenés|-t a körre.
+
+    Ez az életvesztés halálos lehet.'
+KgChoice23:
+  Name: Virágok teljes pompában
+  Description: 'Szerezz {TextValue1} |Tűzerő|-t és [mana:{TextValue2}G].
+
+    Húzz {TextValue2} lapot.
+
+    {TextValue3} körig tart (ezt is beleértve).
+
+    Ha az idő lejártakor még nem nyertél, veszítsd el a kölcsönzött |Tűzerő|-t és {TextValue4} életet, majd kapj {TextValue5} |Ideiglenes Csökkentett Tűzerő|-t és {TextValue5} |Ideiglenes Lélekcsökkenés|-t a körre.
+
+    Ez az életvesztés halálos lehet.'
+KgChoice24:
+  Name: Egy leheletnyi illat
+  Description: 'Szerezz {TextValue1} |Tűzerő|-t és [mana:{TextValue2}G].
+
+    Húzz {TextValue2} lapot.
+
+    {TextValue3} körig tart (ezt is beleértve).
+
+    Ha az idő lejártakor még nem nyertél, veszítsd el a kölcsönzött |Tűzerő|-t és {TextValue4} életet, majd kapj {TextValue5} |Ideiglenes Csökkentett Tűzerő|-t és {TextValue5} |Ideiglenes Lélekcsökkenés|-t a körre.
+
+    Ez az életvesztés halálos lehet.'
+KgChoice25:
+  Name: Virágok teljes pompában
+  Description: 'Szerezz {TextValue1} |Tűzerő|-t és [mana:{TextValue2}G].
+
+    Húzz {TextValue2} lapot.
+
+    {TextValue3} körig tart (ezt is beleértve).
+
+    Ha az idő lejártakor még nem nyertél, veszítsd el a kölcsönzött |Tűzerő|-t és {TextValue4} életet, majd kapj {TextValue5} |Ideiglenes Csökkentett Tűzerő|-t és {TextValue5} |Ideiglenes Lélekcsökkenés|-t a körre.
+
+    Ez az életvesztés halálos lehet.'
+KgChoice26:
+  Name: 0 félretétele
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: 1 félretétele
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: 2 félretétele
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: 3 félretétele
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: 4 félretétele
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: 5 félretétele
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: Marad
+  Description: 'Maradj a jelenlegi holdfázisban.
+
+    Szerezz {StayGraze} |Kitérés|-t. Húzz 1 lapot.'
+KgChoice33:
+  Name: 0 elköltése
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: 1 elköltése
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: 2 elköltése
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: 3 elköltése
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: 4 elköltése
+  Description: '{SpiritOption}'
+KgC26:
+  Name: Csoszogó lépés
+  Description: 'Szerezz <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">-t.
+
+    Szerezz 1 |Kitérés|-t.'
+  UpgradedDescription: 'Szerezz <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">-t.
+
+    Szerezz 1 |Kitérés|-t.'
+KgC27:
+  Name: Holdkelte a bambusz felett
+  Description: 'Szerezz [mana:2U].
+
+    Húzz 1 lapot.'
+  UpgradedDescription: 'Szerezz [mana:2U].
+
+    Húzz 2 lapot.'
+KgC28:
+  Name: A hamvakból
+  Description: 'Tegyél vissza 1 lapot a |Száműz|-ből a kezedbe.
+
+    Ha nincs, húzz 1 lapot.
+
+    Használat után távolítsd el ezt a lapot a harcból.'
+  UpgradedDescription: 'Tegyél vissza 1 lapot a |Száműz|-ből a kezedbe.
+
+    Ha nincs, húzz 1 lapot.
+
+    Használat után távolítsd el ezt a lapot a harcból.'
+KgU34:
+  Name: Holdfelirat
+  Description: Vésd fel tartósan a |Fény| jelet egy választott fázisra.
+  UpgradedDescription: Vésd fel tartósan a |Fény| jelet egy választott fázisra.
+KgU35:
+  Name: Éjszakai válasz
+  Description: 'Tegyél legfeljebb 2 lapot a |Száműz|-ből a húzópakli tetejére.
+
+    Húzz 1 lapot.
+
+    Használat után távolítsd el ezt a lapot a harcból.'
+  UpgradedDescription: 'Tegyél legfeljebb 2 lapot a |Száműz|-ből a húzópakli tetejére.
+
+    Húzz 1 lapot.
+
+    Használat után távolítsd el ezt a lapot a harcból.'
+KgT06:
+  Name: Mágiaágyú
+  Description: 'Okoz {Damage} sebzést minden ellenségre.
+
+    A |Tűzerő| {PowerMultiplier}-szer hat erre a lapra.'
+  UpgradedDescription: 'Okoz {Damage} sebzést minden ellenségre.
+
+    A |Tűzerő| {PowerMultiplier}-szer hat erre a lapra.'
+KgFumoSummerFlower:
+  Name: Nyárközepi virágok
+  Description: 'Amikor a kezedbe kerül, automatikusan kijátszódik egy véletlenszerű ellenségre.
+
+    Okoz {Damage} sebzést.
+
+    Növeld az összes Nyárközepi virág sebzését {Value1}-gyel ebben a harcban.
+
+    Szerezz [mana:1G].
+
+    Minden Nyárközepi virág megosztozik a körönkénti [mana:3G] korláton.'
+  UpgradedDescription: 'Amikor a kezedbe kerül, automatikusan kijátszódik egy véletlenszerű ellenségre.
+
+    Okoz {Damage} sebzést.
+
+    Növeld az összes Nyárközepi virág sebzését {Value1}-gyel ebben a harcban.
+
+    Szerezz [mana:1G].
+
+    Minden Nyárközepi virág megosztozik a körönkénti [mana:3G] korláton.'
+KgU36:
+  Name: Gyerünk, gyerünk!
+  Description: 'Válassz egy megidézett Szövetségest a kezedből vagy a dobópakliból. Tedd vissza a kezedbe, ha a dobópakliban volt.
+
+    Átadhatsz neki legfeljebb {TransferCap} |Egység|-et egy másik megidézett Szövetségestől a kezedben.'
+  UpgradedDescription: 'Válassz egy megidézett Szövetségest a kezedből vagy a dobópakliból. Tedd vissza a kezedbe, ha a dobópakliban volt.
+
+    Átadhatsz neki legfeljebb {TransferCap} |Egység|-et egy másik megidézett Szövetségestől a kezedben.'
+KgU37:
+  Name: Hé, pajtás!
+  Description: Válassz egy Szövetséges lapot a húzópakliból és tedd a kezedbe.
+  UpgradedDescription: 'Válassz egy Szövetséges lapot a húzópakliból és tedd a kezedbe.
+
+    Megkapja a |Visszatart|-ot.'
+KgU38:
+  Name: Sen-YO!
+  Description: '|Válassz|: az ebben a körben kijátszott következő Támadó lap kétszer játszódik le;
+
+    vagy az ebben a körben kijátszott következő Védekező lap kétszer játszódik le.'
+  UpgradedDescription: '|Válassz|: a következő Támadó lap kétszer játszódik le;
+
+    vagy a következő Védekező lap kétszer játszódik le.'
+  ExtraDescription1: Az ebben a körben kijátszott következő Támadó lap kétszer játszódik le.
+  ExtraDescription2: Az ebben a körben kijátszott következő Védekező lap kétszer játszódik le.
+  UpgradedExtraDescription1: A következő Támadó lap kétszer játszódik le.
+  UpgradedExtraDescription2: A következő Védekező lap kétszer játszódik le.
+KgR29:
+  Name: Bevésett ösztön
+  Description: Válassz egy másik lapot a paklidból. Tartósan |Hívás|-t kap.
+  UpgradedDescription: 'Válassz egy másik lapot a paklidból. Tartósan |Hívás|-t kap.
+
+    Szerezz <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">-t.'
+KgU39:
+  Name: Ismerős hívás
+  Description: Egy másik lap a kezedben |Hívás|-t kap ebben a harcban.
+  UpgradedDescription: Egy másik lap a kezedben |Hívás|-t kap ebben a harcban.
+KgU40:
+  Name: Válasz a hívásra
+  Description: 'Szerezz {Block} Blokkolást.
+
+    Egy másik lap a kezedben |Hívás|-t kap ebben a harcban.'
+  UpgradedDescription: 'Szerezz {Block} Blokkolást.
+
+    Egy másik lap a kezedben |Hívás|-t kap ebben a harcban.'
+KgU41:
+  Name: Ésszerű farkasnő
+  Description: 'A |Farkasalak| 2 körödig tart és nem hoz létre |Farkasszőr|-t.
+
+    Átalakulva a |Vadasság| nem érheti el a küszöbét. Egy aktív Ritka Farkasalak képesség felülírja ezt.'
+  UpgradedDescription: 'A |Farkasalak| 2 körödig tart és nem hoz létre |Farkasszőr|-t.
+
+    Átalakulva a |Vadasság| nem érheti el a küszöbét. Egy aktív Ritka Farkasalak képesség felülírja ezt.'
+KgR30:
+  Name: Visszatérő vadság
+  Description: 'Ha a húzási lépésen kívül húzod fel, ideiglenesen {FreeMana}-ba kerül.
+
+    Amikor |Farkasalak|-ba lépsz, szerezz további {ReturnMana}-t.'
+  UpgradedDescription: 'Ha a húzási lépésen kívül húzod fel, ideiglenesen {FreeMana}-ba kerül.
+
+    Amikor |Farkasalak|-ba lépsz, szerezz további {ReturnMana}-t.
+
+    Lépj |Farkasalak|-ba most.'
+KgU42:
+  Name: A belső fenevad
+  Description: Amikor |Vadasság|-ot szerzel, szerezz további {TextValue1} |Vadasság|-ot.
+  UpgradedDescription: Amikor |Vadasság|-ot szerzel, szerezz további {TextValue1} |Vadasság|-ot.
+KgU43:
+  Name: Rés kihasználása
+  Description: 'Minden 5 |Holdváltás| után tedd egy véletlenszerű Támadást a húzópakliból a kezedbe.
+
+    |Holdváltás| 1 kétszer.'
+  UpgradedDescription: 'Minden 3 |Holdváltás| után tedd egy véletlenszerű Támadást a húzópakliból a kezedbe.
+
+    |Holdváltás| 1 kétszer.'
+KgC29:
+  Name: Zöld ág védelme
+  Description: 'Szerezz {Block} Blokkolást.
+
+    Ha ebben a körben legalább kétszer |Holdváltás|-t használtál, szerezz 1 |Amulett|-et.'
+  UpgradedDescription: 'Szerezz {Block} Blokkolást.
+
+    Ha ebben a körben legalább kétszer |Holdváltás|-t használtál, szerezz 1 |Amulett|-et.'
+KgU44:
+  Name: Holdfényes visszatérés
+  Description: 'Okoz {Damage} sebzést.
+
+    Ha ebben a körben legalább kétszer |Holdváltás|-t használtál, a |Lélek| növeli a sebzést.
+
+    Szerezz |Védőfal|-at, amely {BarrierPerShift} × az e körbeli |Holdváltás|-aid száma, |Lélek|-kel növelve.'
+  UpgradedDescription: 'Okoz {Damage} sebzést.
+
+    Ha ebben a körben legalább kétszer |Holdváltás|-t használtál, a |Lélek| növeli a sebzést.
+
+    Szerezz |Védőfal|-at, amely {BarrierPerShift} × az e körbeli |Holdváltás|-aid száma, |Lélek|-kel növelve.'
+KgC30:
+  Name: Holdfényes vágta
+  Description: '|Holdváltás| 1 kétszer.
+
+    Hívd vissza az összes távol lévő farkast.'
+  UpgradedDescription: '|Holdváltás| 1 kétszer.
+
+    Hívd vissza az összes távol lévő farkast.'
+KgU45:
+  Name: Holdfelé lendület
+  Description: A körödben kijátszott első 1 Támadás után |Holdváltás| 1.
+  UpgradedDescription: A körödben kijátszott első 2 Támadás mindegyike után |Holdváltás| 1.
+KgU46:
+  Name: Visszatartani
+  Description: 'Amikor a |Vadasság| legközelebb eléri a küszöbét ebben a körben, átalakulás helyett adj |Nem bírom tovább!| lapot a kezedbe.
+
+    Szerezz {Value1} |Vadasság|-ot.'
+  UpgradedDescription: 'Amikor a |Vadasság| legközelebb eléri a küszöbét ebben a körben, átalakulás helyett adj |Nem bírom tovább!| lapot a kezedbe.
+
+    Szerezz {Value1} |Vadasság|-ot.'
+KgT07:
+  Name: Nem bírom tovább!
+  Description: Azonnal lépj |Farkasalak|-ba.
+  UpgradedDescription: Azonnal lépj |Farkasalak|-ba.
+KgU47:
+  Name: Farkasszőr tű
+  Description: 'Okoz {Damage} sebzést.
+
+    Növeld az összes {SelfName} lap sebzését {Value1}-gyel ebben a harcban.
+
+    Keverj egy |Másolat|-ot a {SelfName}-ból a húzópakliba.
+
+    |Farkasszőr| kijátszása után játssz ki egy {SelfName} lapot a dobópakliból egy véletlenszerű ellenségre.'
+  UpgradedDescription: 'Okoz {Damage} sebzést.
+
+    Növeld az összes {SelfName} lap sebzését {Value1}-gyel ebben a harcban.
+
+    Keverj egy |Másolat|-ot a {SelfName}-ból a húzópakliba.
+
+    |Farkasszőr| kijátszása után játssz ki egy {SelfName} lapot egy véletlenszerű ellenségre. Előbb fejlesztett másolatot a kézből, vagy egyet a dobópakliból.'
+KgT08:
+  Name: Erősítés hívása
+  Description: Adj egy fejlesztett |Sekibanki|-t és egy fejlesztett |Wakasagihime|-t a kezedbe. Ideiglenesen {Mana}-ba kerülnek.
+  UpgradedDescription: Adj egy fejlesztett |Sekibanki|-t és egy fejlesztett |Wakasagihime|-t a kezedbe. Ideiglenesen {Mana}-ba kerülnek.
+KgU48:
+  Name: Expedíciós napló
+  Description: 'Köröd elején, ha a kezedben van, szerezz {Value1} életet.
+
+    Szerezz {JournalMaxHp} maximális életet, ami az ebben a menetben ténylegesen visszatöltött élet {Value2}%-a.
+
+    A gyógyulás megmarad a harcok közt, és tartalmazza a Hasadékbeli pihenést és más harcon kívüli gyógyulást.'
+  UpgradedDescription: 'Köröd elején, ha a kezedben van, szerezz {Value1} életet.
+
+    Szerezz {JournalMaxHp} maximális életet, ami az ebben a menetben ténylegesen visszatöltött élet {Value2}%-a.
+
+    A gyógyulás megmarad a harcok közt, és tartalmazza a Hasadékbeli pihenést és más harcon kívüli gyógyulást.'
+  NonbattleDescription: 'Köröd elején, ha a kezedben van, szerezz {Value1} életet.
+
+    Szerezz maximális életet, ami az ebben a menetben ténylegesen visszatöltött élet {Value2}%-a.
+
+    A gyógyulás megmarad a harcok közt, és tartalmazza a Hasadékbeli pihenést és más harcon kívüli gyógyulást.'
+  UpgradedNonbattleDescription: 'Köröd elején, ha a kezedben van, szerezz {Value1} életet.
+
+    Szerezz maximális életet, ami az ebben a menetben ténylegesen visszatöltött élet {Value2}%-a.
+
+    A gyógyulás megmarad a harcok közt, és tartalmazza a Hasadékbeli pihenést és más harcon kívüli gyógyulást.'
+KgU49:
+  Name: Vége van neked
+  Description: 'Minden |Farkasalak|-ba történő átalakulás után a következő kézzel kijátszott Támadás |Pontos|.
+
+    Feloldás után alkalmazz {Value1} |Sebezhetőség|-et minden megtámadott ellenségre.'
+  UpgradedDescription: 'Minden |Farkasalak|-ba történő átalakulás után a következő kézzel kijátszott Támadás |Pontos|.
+
+    Feloldás után alkalmazz {Value1} |Sebezhetőség|-et minden megtámadott ellenségre.'
+KgU50:
+  Name: Visszanézni a holdra
+  Description: Okoz {Damage} sebzést.
+  UpgradedDescription: Okoz {Damage} sebzést.
+  NonbattleDescription: 'Lépj a következő vagy előző |Holdfázis|-ba. Ha nincs aktív fázis, lépj egy véletlenszerűbe.
+
+    Okoz {Damage} sebzést.'
+  UpgradedNonbattleDescription: 'Lépj a következő vagy előző |Holdfázis|-ba. Ha nincs aktív fázis, lépj egy véletlenszerűbe.
+
+    Okoz {Damage} sebzést.'
+  ExtraDescription1: Nincs aktív fázis. Lépj egy véletlenszerű fázisba.
+  ExtraDescription2: Lépj előre a(z) |{ForwardMoon}| vagy hátra a(z) |{BackwardMoon}| fázisba.
+KgT09:
+  Name: Szusszanás
+  Description: 'Szerezz {Block} |Blokkolás|-t.
+
+    Szerezz {Value1} |Ideiglenes Csökkentett Tűzerő|-t és {Value2} |Ideiglenes Lélek|-et.'
+  UpgradedDescription: 'Szerezz {Block} |Blokkolás|-t.
+
+    Szerezz {Value1} |Ideiglenes Csökkentett Tűzerő|-t és {Value2} |Ideiglenes Lélek|-et.'
+KgU51:
+  Name: Kitartani
+  Description: A harc végéig minden |Szusszanás| példány |fejlesztett|.
+  UpgradedDescription: A harc végéig minden |Szusszanás| példány |fejlesztett|.
+KgT10:
+  Name: Szusszanás (Védőfal)
+  Description: 'Szerezz {Shield} |Védőfal|-at.
+
+    Szerezz {Value1} |Ideiglenes Csökkentett Tűzerő|-t és {Value2} |Ideiglenes Lélek|-et.'
+  UpgradedDescription: 'Szerezz {Shield} |Védőfal|-at.
+
+    Szerezz {Value1} |Ideiglenes Csökkentett Tűzerő|-t és {Value2} |Ideiglenes Lélek|-et.'
+KgBossFur:
+  Name: Farkasszőr
+  Description: Szerezz {Value1} <sprite="Point" name="Power">-t.
+KgU52:
+  Name: Mystia Lorelei
+  Description: '{FriendS}Szerezz 6 <sprite="Point" name="Power">-t.
+
+    {FriendP}Alkalmazz {PassiveDown} |Ideiglenes Csökkentett Tűzerő|-t egy támadni készülő véletlenszerű ellenségre.'
+  UpgradedDescription: '{FriendS}Szerezz 6 <sprite="Point" name="Power">-t.
+
+    {FriendP}Alkalmazz {PassiveDown} |Ideiglenes Csökkentett Tűzerő|-t egy támadni készülő véletlenszerű ellenségre.'
+  ExtraDescription1: '{FriendA}Szerezz {ActivePower} <sprite="Point" name="Power">-t.'
+  UpgradedExtraDescription1: '{FriendA}Szerezz {ActivePower} <sprite="Point" name="Power">-t.'
+  ExtraDescription3: '{FriendU}Gyógyíts 4 életet és szerezz {UltimatePower} <sprite="Point" name="Power">-t.'
+  UpgradedExtraDescription3: '{FriendU}Gyógyíts 4 életet és szerezz {UltimatePower} <sprite="Point" name="Power">-t.'
+KgU53:
+  Name: Kogasa Tatara
+  Description: '{FriendS}Alkalmazz 1 kör |Gyenge|-t a célpontra.
+
+    {FriendP}|Fejlesztés| egy véletlenszerű lapra a kezedben.'
+  UpgradedDescription: '{FriendS}Alkalmazz 1 kör |Gyenge|-t a célpontra.
+
+    {FriendP}Kör elején |Fejlesztés| egy véletlenszerű lapra a kezedben.'
+  ExtraDescription1: '{FriendA}Válassz egy lapot a kezedből |Fejlesztés|-re. Ha így fejlődött, alkalmazz {ActiveVulnerable} kör |Sebezhetőség|-et egy véletlenszerű ellenségre.'
+  UpgradedExtraDescription1: '{FriendA}Válassz egy lapot a kezedből |Fejlesztés|-re. Ha így fejlődött, alkalmazz {ActiveVulnerable} kör |Sebezhetőség|-et egy véletlenszerű ellenségre.'
+  ExtraDescription3: '{FriendU}|Fejlesztés| minden más lapra a kezedben. Alkalmazz 1 kör |Gyenge|-t minden ellenségre.'
+  UpgradedExtraDescription3: '{FriendU}|Fejlesztés| minden más lapra a kezedben. Alkalmazz 1 kör |Gyenge|-t minden ellenségre.'
+KgU54:
+  Name: Rumia
+  Description: '{FriendS}Veszíts 2 életet és szerezz 1 |Kitérés|-t.
+
+    {FriendP}Ha ebben a körben életet vesztettél, okozz {PassiveDamage} sebzést a legkevesebb életerejű ellenségre.'
+  UpgradedDescription: '{FriendS}Veszíts 2 életet és szerezz 1 |Kitérés|-t.
+
+    {FriendP}Ha ebben a körben életet vesztettél, okozz {PassiveDamage} sebzést a legkevesebb életerejű ellenségre.'
+  ExtraDescription1: '{FriendA}Veszíts 2 életet és okozz {ActiveDamage} sebzést a célpontra.'
+  UpgradedExtraDescription1: '{FriendA}Veszíts 2 életet és okozz {ActiveDamage} sebzést a célpontra.'
+  ExtraDescription2: '{FriendA2}Okoz {SecondActiveDamage} sebzést minden ellenségre. A sebzés 1-gyel nő minden e körben elvesztett életért.'
+  UpgradedExtraDescription2: '{FriendA2}Okoz {SecondActiveDamage} sebzést minden ellenségre. A sebzés 2-vel nő minden ebben és az előző körben elvesztett életért.'
+  ExtraDescription3: '{FriendU}Ebben a körben minden támadásod |Életlopás|-sal rendelkezik.'
+  UpgradedExtraDescription3: '{FriendU}Ebben a körben minden támadásod |Életlopás|-sal rendelkezik.'
+KgU55:
+  Name: Medicine Melancholy
+  Description: '{FriendS}Alkalmazz 3 |Méreg|-t a célpontra.
+
+    {FriendP}Alkalmazz 2 |Méreg|-t minden egységre a harcban.'
+  UpgradedDescription: '{FriendS}Alkalmazz 3 |Méreg|-t a célpontra.
+
+    {FriendP}Alkalmazz 2 |Méreg|-t minden egységre a harcban, plusz 1 extra |Méreg|-t minden ellenségre.'
+  ExtraDescription1: '{FriendA}Alkalmazz 5 |Méreg|-t magadra. A következő kör elején szerezz |Tűzerő|-t a jelenlegi |Méreg| mennyiségeddel egyenlően.'
+  UpgradedExtraDescription1: '{FriendA}Alkalmazz 5 |Méreg|-t magadra és gyógyíts 5 életet. A következő kör elején szerezz |Tűzerő|-t a jelenlegi |Méreg| mennyiségeddel egyenlően.'
+  ExtraDescription3: '{FriendU}Add át az összes |Méreg|-det egyenlően minden ellenségnek, azonnal aktiváld mindegyik |Méreg|-ét egyszer, és gyógyulj az okozott sebzés 100%-ával.'
+  UpgradedExtraDescription3: '{FriendU}Add át az összes |Méreg|-det egyenlően minden ellenségnek, azonnal aktiváld mindegyik |Méreg|-ét egyszer, és gyógyulj az okozott sebzés 200%-ával.'
+KgU56:
+  Name: Wriggle Nightbug
+  Description: '{FriendS}|Jósol| 2.
+
+    {FriendP}Ha ebben a körben |Előrendelés| lap érkezett, |Jósol| 2.'
+  UpgradedDescription: '{FriendS}|Jósol| 2.
+
+    {FriendP}Ha ebben a körben |Előrendelés| lap érkezett, |Jósol| 2.'
+  ExtraDescription1: '{FriendA}|Előrendelés| egy Támadó, Védekező vagy Képesség lapot. A következő kör elején adj egy véletlenszerű ilyen típusú lapot a húzópakliból a kezedbe; húzz 1-et, ha nincs.'
+  UpgradedExtraDescription1: '{FriendA}|Előrendelés| egy Támadó, Védekező vagy Képesség lapot. A következő kör elején adj egy véletlenszerű ilyen típusú lapot a húzópakliból a kezedbe; húzz 1-et, ha nincs.'
+  ExtraDescription3: '{FriendU}Válassz legfeljebb 2 lapot a húzópakliból és add a kezedbe. |Jósol| 3 a következő kör elején.'
+  UpgradedExtraDescription3: '{FriendU}Válassz legfeljebb 2 lapot a húzópakliból és add a kezedbe. |Jósol| 3 a következő kör elején.'
+KgInsectAttack:
+  Name: Támadás
+  Description: A rendelések a következő köröd elején érkeznek meg.
+KgInsectDefense:
+  Name: Védekezés
+  Description: A rendelések a következő köröd elején érkeznek meg.
+KgInsectSkill:
+  Name: Képesség
+  Description: A rendelések a következő köröd elején érkeznek meg.
+KgU57:
+  Name: Halványuló hold
+  Description: Húzz 1 lapot.
+  UpgradedDescription: Húzz 1 lapot.
+KgU58:
+  Name: Ragyogó holdfény
+  Description: Húzz 1 lapot.
+  UpgradedDescription: Húzz 1 lapot.
+KgR31:
+  Name: Kölcsönvett jelenet
+  Description: Válassz 1 lapot 3 véletlenszerű közül Kagerou Ritka Képességeiből vagy a 4 cross-mod Ritka Képességből, és add a kezedbe. Ideiglenesen 0-ba kerül, és |Száműz| meg |Éteri| tulajdonságot kap.
+  UpgradedDescription: Válassz 1 lapot 5 véletlenszerű közül Kagerou Ritka Képességeiből vagy a 4 cross-mod Ritka Képességből, és add a kezedbe. Ideiglenesen 0-ba kerül, és |Száműz| meg |Éteri| tulajdonságot kap.
+KgL01:
+  Name: 'Szélleány: Szellőn lovagolva'
+  Description: Szerezz 1 |Kitérés|-t és <sprite="ManaSprite" name="G">-t. Húzz 1 lapot.
+  UpgradedDescription: Szerezz 2 |Kitérés|-t és <sprite="ManaSprite" name="G">-t. Húzz 1 lapot.
+KgL02:
+  Name: 'Amanojaku: Fordított hold'
+  Description: '|Holdfordulat|. Alkalmazz 1 |Sebezhetőség|-et minden ellenségre.'
+  UpgradedDescription: '|Holdfordulat|. Alkalmazz 2 |Sebezhetőség|-et minden ellenségre.'
+KgL03:
+  Name: Holdfényes üzlet
+  Description: Fizess 50 Aranyat. Válassz 1-et 3 véletlenszerű Ritka lap közül a kezedbe; költsége 0 lesz és |Eltűnés|-t kap.
+  UpgradedDescription: Fizess 25 Aranyat. Válassz 1-et 5 véletlenszerű Ritka lap közül a kezedbe; költsége 0 lesz és |Eltűnés|-t kap.
+KgL04:
+  Name: 'Égi: Árapálycsitító zárókő'
+  Description: Szerezz {Shield} |Védőfal|-at. Alkalmazz 2 |Ideiglenes Csökkentett Tűzerő|-t minden ellenségre.
+KgT11:
+  Name: Sült hal
+  Description: ''
+  FlavorText: Ugye ezt tényleg nem ennéd meg... ugye?
+KgT12:
+  Name: Yakitori
+  Description: ''
+  FlavorText: Ugye ezt tényleg nem ennéd meg... ugye?
+KgU59:
+  Name: Nem vagyok fáradt!
+  Description: A harc végéig automatikusan |Száműz| minden |Szusszanás| példányt.
+  UpgradedDescription: A harc végéig automatikusan |Száműz| minden |Szusszanás| példányt.
+KgDispatchChoice:
+  Name: Árnyékfarkas
+  Description: Erő {Might}
+KgH01:
+  Name: Magányos farkas
+  Description: 'Csak a legerősebb farkast tartsd meg. Korlát 1. Adj 10-et a jelenlegi és alap Erejéhez. Duplázza a további Erő-nyereséget és a Tűzerőből származó Erő-bónuszt.
+
+    Lépj aktívan Teliholdba.'
+  UpgradedDescription: 'Csak a legerősebb farkast tartsd meg. Korlát 1. Adj 10-et a jelenlegi és alap Erejéhez. Duplázza a további Erő-nyereséget és a Tűzerőből származó Erő-bónuszt.
+
+    Lépj aktívan Teliholdba.'
+KgH02:
+  Name: Falkavezér
+  Description: A legerősebb farkas 2 Erőt kap. Először a legerősebbet küldd.
+  UpgradedDescription: A legerősebb farkas 2 Erőt kap. Először a legerősebbet küldd.
+KgH03:
+  Name: Hűséges kutya
+  Description: 'A körönként először visszatérő farkas megtartja az Erejét.
+
+    |Holdfordulat|.'
+  UpgradedDescription: 'A körönként először visszatérő farkas megtartja az Erejét.
+
+    |Holdfordulat|.'
+KgH04:
+  Name: Erősítés
+  Description: 'Hívj vissza 1 extra farkast kör elején.
+
+    Hívj vissza 1 farkast.'
+  UpgradedDescription: 'Hívj vissza 1 extra farkast kör elején.
+
+    Hívj vissza 1 farkast.'
+KgH05:
+  Name: Gördülő üvöltések
+  Description: Amikor egy farkast elküldesz, az összes itt maradó farkas 1 Erőt kap.
+  UpgradedDescription: Amikor egy farkast elküldesz, az összes itt maradó farkas 1 Erőt kap.
+KgH06:
+  Name: Nincs kedvenc
+  Description: Kör végén a leggyengébb farkas 3 Erőt kap.
+  UpgradedDescription: Kör végén a leggyengébb farkas 3 Erőt kap.
+KgH07:
+  Name: Holdfényes lépések
+  Description: 'Körönként az első sikeres Kitéréskor hívj vissza 1 farkast.
+
+    |Holdfordulat|.'
+  UpgradedDescription: 'Körönként az első sikeres Kitéréskor hívj vissza 1 farkast.
+
+    |Holdfordulat|.'
+KgH08:
+  Name: Egy rés
+  Description: Sikeres Kitéréskor a leggyengébb farkas 2 Erőt kap.
+  UpgradedDescription: Sikeres Kitéréskor a leggyengébb farkas 2 Erőt kap.
+KgH09:
+  Name: Eltűnő falka
+  Description: 'Szerezz 1 Kitérést körönként először, amikor elküldöd az utolsó farkasodat.
+
+    Küldj 1 farkast a legkevesebb életerejű ellenségre.'
+  UpgradedDescription: 'Szerezz 1 Kitérést körönként először, amikor elküldöd az utolsó farkasodat.
+
+    Küldj 1 farkast a legkevesebb életerejű ellenségre.'
+KgH10:
+  Name: Kedvenc
+  Description: Kör végén a legerősebb farkas 2 Erőt kap.
+  UpgradedDescription: Kör végén a legerősebb farkas 2 Erőt kap.
+KgH11:
+  Name: Bekerítve
+  Description: 'A harapások minden más jelenlévő farkas után 2 extra sebzést okoznak.
+
+    Küldj 1 farkast a legkevesebb életerejű ellenségre.'
+  UpgradedDescription: 'A harapások minden más jelenlévő farkas után 2 extra sebzést okoznak.
+
+    Küldj 1 farkast a legkevesebb életerejű ellenségre.'
+KgH12:
+  Name: Lépést tartva
+  Description: 'Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.
+
+    |Holdfordulat|.'
+  UpgradedDescription: 'Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.
+
+    |Holdfordulat|.'
+KgH13:
+  Name: Tartsd a tempót
+  Description: 'A visszatérő farkasok 2 Erőt kapnak.
+
+    Hívj vissza 1 farkast.'
+  UpgradedDescription: 'A visszatérő farkasok 2 Erőt kapnak.
+
+    Hívj vissza 1 farkast.'
+KgH14:
+  Name: Fogfelirat
+  Description: Vésd fel tartósan a |Fog| jelet az aktuális fázisra.
+  UpgradedDescription: Vésd fel tartósan a |Fog| jelet az aktuális fázisra.
+KgH15:
+  Name: Otthonfelirat
+  Description: Vésd fel tartósan az |Otthon| jelet az aktuális fázisra.
+  UpgradedDescription: Vésd fel tartósan az |Otthon| jelet az aktuális fázisra.
+KgH16:
+  Name: Fényfelirat
+  Description: Vésd fel tartósan a |Fény| jelet az aktuális fázisra.
+  UpgradedDescription: Vésd fel tartósan a |Fény| jelet az aktuális fázisra.
+KgH17:
+  Name: Állj!
+  Description: 'Okoz {Damage} sebzést.
+
+    Ha farkas lett elküldve, alkalmazz 2 Ideiglenes Csökkentett Tűzerőt.'
+  UpgradedDescription: 'Okoz {Damage} sebzést.
+
+    Ha farkas lett elküldve, alkalmazz 2 Ideiglenes Csökkentett Tűzerőt.'
+KgH18:
+  Name: Fedezz!
+  Description: Vond vissza 1 támadóállású farkasodat, hogy {Block} Blokkolást szerezz.
+  UpgradedDescription: Vond vissza 1 támadóállású farkasodat, hogy {Block} Blokkolást szerezz.
+KgH19:
+  Name: Az árnyakba
+  Description: Vond vissza 1 támadóállású farkasodat, hogy 1 Kitérést szerezz.
+  UpgradedDescription: Vond vissza 1 támadóállású farkasodat, hogy 1 Kitérést szerezz.
+KgH20:
+  Name: Bekerítés
+  Description: 'Okoz {Damage} sebzést.
+
+    Küldd az összes támadóállású farkast a célpontra.'
+  UpgradedDescription: 'Okoz {Damage} sebzést.
+
+    Küldd az összes támadóállású farkast a célpontra.'
+KgH21:
+  Name: Mikromester
+  Description: Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.
+  UpgradedDescription: Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.
+KgH22:
+  Name: Növekvő falka
+  Description: 'Az alap farkaskorlátot 4-re állítja és 1-et hív.
+
+    Magányos farkassal nincs hatása.'
+  UpgradedDescription: 'Az alap farkaskorlátot 4-re állítja és 1-et hív.
+
+    Magányos farkassal nincs hatása.'
+KgH23:
+  Name: Halálos csapás
+  Description: 'A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.
+
+    Lépj aktívan Teliholdba.'
+  UpgradedDescription: 'A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.
+
+    Lépj aktívan Teliholdba.'
+KgH24:
+  Name: Első a sorban
+  Description: Teljes farkaskorlátnál, ha mind jelen van, minden felesleges hívás 1 farkast küld a legkevesebb életerejű ellenségre.
+  UpgradedDescription: Teljes farkaskorlátnál, ha mind jelen van, minden felesleges hívás 1 farkast küld a legkevesebb életerejű ellenségre.
+KgH25:
+  Name: Árnyékodban
+  Description: Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.
+  UpgradedDescription: Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.
+KgH26:
+  Name: Őrségben
+  Description: 'A következő farkas 2 Erőt kap és |Ellentámadás| állásba lép.
+
+    Ha minden jelenlévő farkas |Ellentámadás|-ban van, inkább készíts fel 1-et támadásra.'
+  UpgradedDescription: 'A következő farkas 2 Erőt kap és |Ellentámadás| állásba lép.
+
+    Ha minden jelenlévő farkas |Ellentámadás|-ban van, inkább készíts fel 1-et támadásra.'
+KgH27:
+  Name: Éjszakai őrség
+  Description: Tegyél legfeljebb 2 támadó farkast |Ellentámadás| állásba.
+  UpgradedDescription: Tegyél legfeljebb 2 támadó farkast |Ellentámadás| állásba.
+KgH28:
+  Name: Fogat fogért
+  Description: Az |Ellentámadás| 3-mal több sebzést okoz.
+  UpgradedDescription: Az |Ellentámadás| 3-mal több sebzést okoz.
+KgH29:
+  Name: Őrségváltás
+  Description: Hívj vissza 1 farkast körönként az első |Ellentámadás| után.
+  UpgradedDescription: Hívj vissza 1 farkast körönként az első |Ellentámadás| után.
+KgH30:
+  Name: Figyelő őr
+  Description: Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.
+  UpgradedDescription: Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.
+KgH31:
+  Name: Ikertelihold
+  Description: Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz 1 |Kitérés|-t és húzz 1 lapot.
+  UpgradedDescription: Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz 1 |Kitérés|-t és húzz 1 lapot.
+KgH32:
+  Name: Válasz a hívásra
+  Description: Körönként az első |Hívás|-os lap után hívj 1 farkast.
+  UpgradedDescription: Körönként az első |Hívás|-os lap után hívj 1 farkast.
+KgH33:
+  Name: Utókép
+  Description: Körönként az első elküldött farkas egy azonos Erejű |Ellentámadás| mását hagyja hátra. Nem foglal helyet, és következő köröd elején elhalványul.
+  UpgradedDescription: Körönként az első elküldött farkas egy azonos Erejű |Ellentámadás| mását hagyja hátra. Nem foglal helyet, és következő köröd elején elhalványul.
+KgH34:
+  Name: Holdfényes gyülekező
+  Description: Növeld a farkaskorlátot 1-gyel ebben a körben, legfeljebb 5-ig. Hívj 1 farkast.
+  UpgradedDescription: Növeld a farkaskorlátot 1-gyel ebben a körben, legfeljebb 5-ig. Hívj 1 farkast.
+KgH35:
+  Name: Tépő harapások
+  Description: Küldj 1 farkast, hogy 2-szer harapja meg a célpontot.
+  UpgradedDescription: Küldj 1 farkast, hogy 3-szor harapja meg a célpontot.
+KgH36:
+  Name: Karomparancs
+  Description: Adj tartósan |Küldés|-t egy Támadásnak a paklidban.
+  UpgradedDescription: 'Adj tartósan |Küldés|-t egy Támadásnak a paklidban.
+
+    Szerezz <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">-t.'
+KgH37:
+  Name: A hold sötét oldala
+  Description: Körönként az első aktív Holdváltásod után aktiváld az ellentétes fázis alaphatását is.
+  UpgradedDescription: Körönként az első aktív Holdváltásod után aktiváld az ellentétes fázis alaphatását is.
+KgH38:
+  Name: Fordítsd meg a kockát
+  Description: 'A következő farkas |Ellentámadás| állásba lép.
+
+    Minden |Ellentámadás| után minden farkas 2 Erőt kap ebben a harcban.'
+  UpgradedDescription: 'A következő farkas |Ellentámadás| állásba lép.
+
+    Minden |Ellentámadás| után minden farkas 2 Erőt kap ebben a harcban.'
+KgH39:
+  Name: Falkabosszú
+  Description: Egy |Ellentámadás| után minden támadóállású farkas egyszer utánaüt a támadónak.
+  UpgradedDescription: Egy |Ellentámadás| után minden támadóállású farkas egyszer utánaüt a támadónak.
+KgH40:
+  Name: Várni az alkalomra
+  Description: Köröd végén a következő körben először elküldött farkas 1 extra harapást kap minden támadóállású farkas után.
+  UpgradedDescription: Köröd végén a következő körben először elküldött farkas 1 extra harapást kap minden támadóállású farkas után.

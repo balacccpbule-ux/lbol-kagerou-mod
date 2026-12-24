@@ -38,3 +38,4 @@ for locale,spirit,call in zip(('ZhHans','ZhHant','En','Ja','Ko'),('灵力','靈�
  assert call in ex['KgMoonMantle']['Description']
  assert '2' in status['KgInscription']['Brief']
 print('PASS: starter and two tiers, 6 new powers, 8 star icons and 5 locales')
+

@@ -86,7 +86,10 @@ public abstract partial class KgVisibleState : StatusEffect {
     var route=p.Ability("R24")>0?p.Rules.ForecastChainedShift(distance,p.ManualMoonBonus,p.MoonChaseDistance):new[]{p.Rules.ForecastShift(distance,p.ManualMoonBonus)};
     text+=(distance>1?"\n":"")+Format($"转月{distance}",$"Moonshift {distance}")+"\n"+ChoiceMoonForecast(p.Rules,route,p.MaxHp,distance,p.WolfBarrierOverride,p.Ability("R24"),p);
    }
-  }else if(p.MoonMode)return PackMoonText.PathOnly+" · "+string.Join(" → ",System.Linq.Enumerable.Select(entries,x=>PhaseNames[x.Phase]));else text=MoonPreview058.Header+"\n"+ForecastText(p.Rules,entries,false,p.MaxHp,barrierPercent:p.WolfBarrierOverride,compact:true,sequential:true,chasePower:p.Ability("R24")).TrimStart('\n');
+  }else if(p.MoonMode){
+   if(p.HasStatusEffect<KgAbilityR26>())return LBoL.Core.StringDecorator.Decorate(string.Join("\n",System.Linq.Enumerable.Select(entries,x=>PhaseNames[x.Phase]+" · "+PackMoonText.Info(x.Phase,p.Rules).Replace("\n"," · "))));
+   return PackMoonText.PathOnly+" · "+string.Join(" → ",System.Linq.Enumerable.Select(entries,x=>PhaseNames[x.Phase]));
+  }else text=MoonPreview058.Header+"\n"+ForecastText(p.Rules,entries,false,p.MaxHp,barrierPercent:p.WolfBarrierOverride,compact:true,sequential:true,chasePower:p.Ability("R24")).TrimStart('\n');
   return LBoL.Core.StringDecorator.Decorate(text);
  }
  private static string ForecastNote(BattleRules rules)=>"";
@@ -114,7 +117,7 @@ public abstract partial class KgVisibleState : StatusEffect {
    if(!f.Valid){text+=separator+label+"："+Wolf055Text.Pick("无月相，无奖励","無月相，無獎勵","No phase, no reward","月相なし、報酬なし","월상 없음, 보상 없음");continue;}
    int grade=f.Levels.Level-1;
    string reward=PhaseReward(f.Phase,grade,barrierPercent>0,r.MoonMode);
-   if(pairs!=null&&pairs.Enter(f.Phase,copies)>0)reward+=Wolf055Text.Pick($"（深印再领基础奖励 ×{copies}）",$"（深印再領基礎獎勵 ×{copies}）",$" (Imprint: base reward ×{copies} extra)",$"（深印：基本報酬を追加で{copies}回）",$" (각인: 기본 보상 추가 {copies}회)");
+   if(pairs!=null&&pairs.Enter(f.Phase,copies)>0)reward+=Wolf055Text.PickFormat($"（深印再领基础奖励 ×{copies}）",$"（深印再領基礎獎勵 ×{copies}）",$" (Imprint: base reward ×{copies} extra)",$"（深印：基本報酬を追加で{copies}回）",$" (각인: 기본 보상 추가 {copies}회)");
    if(chasePower>0)reward+=Format($"，另得{chasePower}点暂得火力",$", +{chasePower} Temporary Firepower");
    text+=separator+MoonPreview058.Row(label,PhaseNames[f.Phase],f.Levels.Level,reward)+
     (r.MoonMode||compact&&f.Levels.Level==8&&(sequential?projectedExtraUsed:r.MoonExtraTurnUsed)?"":HighRewardText(f.Levels.Level,r.AllowsLunarExtraTurn));
@@ -132,7 +135,18 @@ public abstract partial class KgVisibleState : StatusEffect {
  private static readonly string[] JapanesePhases={"新月","三日月","上弦の月","満ちゆく月","満月","欠けゆく月","下弦の月","有明月"};
  private static readonly string[] TraditionalPhases={"新月","蛾眉月","上弦月","盈凸月","滿月","虧凸月","下弦月","殘月"};
  private static readonly string[] KoreanPhases={"신월","초승달","상현달","차오르는 달","보름달","기우는 달","하현달","그믐달"};
- public static string[] PhaseNames=>LBoL.Core.Localization.CurrentLocale==LBoL.Core.Locale.Ko?KoreanPhases:LBoL.Core.Localization.CurrentLocale==LBoL.Core.Locale.Ja?JapanesePhases:LBoL.Core.Localization.CurrentLocale==LBoL.Core.Locale.ZhHant?TraditionalPhases:English?EnglishPhases:ChinesePhases;
+ private static readonly System.Collections.Generic.Dictionary<LBoL.Core.Locale,string[]> ExtraPhases=new System.Collections.Generic.Dictionary<LBoL.Core.Locale,string[]>();
+ public static string[] PhaseNames{get{
+  var loc=LBoL.Core.Localization.CurrentLocale;
+  if(loc==LBoL.Core.Locale.ZhHans)return ChinesePhases;
+  if(loc==LBoL.Core.Locale.ZhHant)return TraditionalPhases;
+  if(loc==LBoL.Core.Locale.En)return EnglishPhases;
+  if(loc==LBoL.Core.Locale.Ja)return JapanesePhases;
+  if(loc==LBoL.Core.Locale.Ko)return KoreanPhases;
+  if(ExtraPhases.TryGetValue(loc,out var cached))return cached;
+  var arr=new string[8];for(int i=0;i<8;i++)arr[i]=Text(ChinesePhases[i],EnglishPhases[i]);
+  return ExtraPhases[loc]=arr;
+ }}
  private static string FullMoonMana(int level){
   var wolf=new WolfReward{Level=level};
   return Text("获得","gain ")+KgManaIcons.Group(new LBoL.Base.ManaGroup{Red=wolf.RedMana,Blue=wolf.BlueMana,Philosophy=wolf.PhilosophyMana});
@@ -153,11 +167,11 @@ public abstract partial class KgVisibleState : StatusEffect {
   int level=grade+1,stat=MoonBenefits.SpiritFireOrGraze(level),mana=MoonBenefits.ColoredMana(level);
   switch(phase){
    case 0:return MoonGuide060.StatReward(false,level);
-   case 1:return Format($"获得{mana}点红色法力",$"gain {mana} red mana");
+   case 1:return KgManaIcons.Format(Format($"获得{mana}点红色法力",$"gain {mana} red mana"));
    case 2:return MoonGuide060.StatReward(true,level);
-   case 3:return Format($"获得{mana}点绿色法力",$"gain {mana} green mana");
+   case 3:return KgManaIcons.Format(Format($"获得{mana}点绿色法力",$"gain {mana} green mana"));
    case 4:return Wolf055Text.FullMoonReward(WolfReward.BaseDefense,barrierRest,moonMode?MoonBenefits.FullMoonBonusMana(level):0);
-   case 5:return Format($"获得{mana}点蓝色法力",$"gain {mana} blue mana");
+   case 5:return KgManaIcons.Format(Format($"获得{mana}点蓝色法力",$"gain {mana} blue mana"));
    case 6:return Format($"抽{MoonBenefits.LastQuarterDraw(level)}张牌",$"draw {MoonBenefits.LastQuarterDraw(level)} cards");
    default:return Format($"获得{stat}层闪避",$"gain {stat} Graze");
   }
@@ -240,7 +254,10 @@ public sealed class KgMoonPhaseRuleDef:KgStatusTemplate {protected override stri
 public sealed class KgRotationRule:KgVisibleState {public string RotationDetail=>string.Empty;}
 public sealed class KgMoonShiftRuleDef:KgStatusTemplate {protected override string StatusArt=>"status-moon-duration";}
 [EntityLogic(typeof(KgMoonShiftRuleDef))] public sealed class KgMoonShiftRule:KgVisibleState {}
-public sealed class KgWildDef : KgStatusTemplate { protected override string StatusArt => "status-wild"; }
+public sealed class KgWildDef : KgStatusTemplate {
+ protected override string StatusArt => "status-wild";
+ public override LBoL.ConfigData.StatusEffectConfig MakeConfig(){var c=base.MakeConfig();ConfigAccess.Set(c,"HasCount",true);return c;}
+}
 [EntityLogic(typeof(KgWildDef))] public sealed class KgWild : KgVisibleState { }
 public sealed class KgWolfDef : KgStatusTemplate {
  protected override string StatusArt => "status-wolf";

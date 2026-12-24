@@ -1,0 +1,51 @@
+line:kg.rinnosuke.notice: „Ó, a külső világból származó szőrápoló eszközök vannak a sarokpolcon... Megnézzük, mielőtt a boltossal beszélünk?”
+line:kg.rinnosuke.option: '[Vásárlás] Fizess {0} <sprite="Point" name="Gold">-t |{1}|+ vagy |{2}|+-ért. Gyógyíts {3} életet.'
+line:kg.rinnosuke.leave: '[Menj a pulthoz]'
+line:kg.rinnosuke.ask: „Boltos, az a fehér henger a polcon és mellette a fa kefe... tényleg külső világbeli szőrápoló eszközök?”
+line:kg.rinnosuke.explain: „Valóban. Antisztatikus sörtéjű kefe és szöszhenger — igazán illik egy sűrű, könnyen gubancolódó bundájú vendéghez.”
+line:kg.rinnosuke.pick: „Hmm... ha a Kourindou szavatolja, viszek egyet! Nem bánod, ha közben kérek egy csésze meleg teát?”
+line:kg.rinnosuke.bye: „Tessék. Egyik sem tartalmaz ezüstöt, így teljes biztonságban vagy. Na és, van valami régi ritkaságod eladásra?”
+line:kg.kogasa.option: '[Jaj!] Szerezz {0}-t.'
+line:kg.kogasa.yelp: „Gah—!? Honnan ugrottál elő?! Majdnem lerepült a fülem...”
+line:kg.kogasa.delight: „Hűha! Tényleg megijesztettem egy farkasnőt! Hurrá~! Vedd el ezt a kis talizmánt emlékbe, magam kovácsoltam!”
+line:kg.kogasa.blush: „Khmm, csak játszottam! ...Bár ez a kis talizmán tényleg egész kellemes.”
+line:kg.kogasa.boast: „Hehe! Most már tudod, milyen ijesztő vagyok igazából!”
+line:kg.kogasa.helpless: „Veled tényleg nem lehet bírni...”
+line:kg.kogasa.walk: (Ketten karöltve mennek tovább.)
+line:kg.invite.mystia.opening: Érmék csilingelnek a kasszában. Mystia nyárssal üti a tálon a ritmust. Kyouko Kasodani integet a dombról, és a Choujuu Gigaku belekezd egy dallamba!
+line:kg.invite.mystia.verse: „Az utolsó nyárs, jó forró! Kinek kell az utolsó, ki viszi az egészet? ♪”
+line:kg.invite.mystia.echo: 'Kyouko visszaénekli: „Ki viszi az egészet? ♪”'
+line:kg.invite.mystia.hum: „Én viszem az egészet! ♪ ...Hé? Hiszen már pukkadásig ettem!”
+line:kg.invite.mystia.invite: „Kagerou, a füleid tartják a ritmust! Kell egy mély hang a kórushoz. Gyere énekelni velünk!”
+line:kg.invite.mystia.option: '[Énekelj velük] Szerezz |{0}|-t.'
+line:kg.invite.mystia.decline: '[Talán legközelebb]'
+line:kg.invite.mystia.hurry: „Még egy versszak és rendelek egy másodikat! Vissza kell szereznem a Hourai Ékszerágát. Legközelebb!”
+line:kg.invite.mystia.farewell: „Akkor ez neked szól. Jó utat! ♪”
+line:kg.invite.mystia.goodbye: „Jó utat! ♪” Kyouko visszhangja még két dombon át követi Kagerout.
+line:kg.invite.mystia.ask: „Csak egy refrén! Vissza kell szereznem a Hourai Ékszerágát, és azok a tündérek megint elállják az utat…”
+line:kg.invite.mystia.reply: „Hallod? Tapsolnak a ritmusra! Kyouko, ha Kagerou belép, küldd a hangját keletre!”
+line:kg.invite.mystia.whisper: „Akkor mi nyugatra surranunk,” suttogja Kagerou. Kyouko a szájára kapja a kezét. „Ezt jobb nem visszhangozni!”
+line:kg.invite.mystia.aside.solo: Mystia kétszer koppint a tálra. A harmadik ütésre Kageroura mutat a nyárssal.
+line:kg.invite.mystia.aside.lights: Rumia sötétségbe borítja a színpadot. Wriggle három szentjánosbogara egyesével felvillan, közvetlenül Kagerou orra előtt.
+line:kg.invite.mystia.aside.duet: Wakasagihime a víz alól dúdol. Sekibanki három feje egyszerre válaszol. „Az a három nem én voltam!” tiltakozik Kyouko.
+line:kg.invite.mystia.aside.wriggle: Wriggle jelére a szentjánosbogarak a nyárs ritmusára villognak. Kagerou a legfényesebbet nézi. Ezúttal nincs korai belépés!
+line:kg.invite.mystia.aside.rumia: Rumia leoltja a fényeket. Kagerou hegyezi a fülét a ritmusra. „Így kell ezttt?” szűrődik ki a sötétből.
+line:kg.invite.mystia.aside.sekibanki: Sekibanki fejei egyesével bújnak elő a függöny mögül. „Csak EGY mély hangot kértem!” kiáltja Mystia.
+line:kg.invite.mystia.aside.wakasa: Wakasagihime megcsapkodja a patak felszínét. Kagerou füle a ritmusra rándul.
+line:kg.invite.mystia.aside.kogasa: Kogasa pattanva kinyitja az esernyőjét. Kagerou magas hangon felsikkant. Kyouko tökéletesen utánozza, sóhajjal együtt.
+line:kg.invite.mystia.aside.medicine: Medicine megráz két csengettyűt, aztán a tenyerébe zárja őket. Egy ütem csend, csak Kagerounak.
+line:kg.invite.mystia.aside.yuuka: 'A Yuuka melletti napraforgók egyszerre fordulnak a színpad felé. Kagerou suttogja: „Az egész sornak autogramot kell adnom?”'
+line:kg.invite.mystia.cheer: „Auuuuuu! ♪”
+line:kg.invite.mystia.applause: Az üvöltés végiggördül a keleti gerincen. A tündérek a visszhang után rohannak, a bódé előtti tömeg meg „Ráadást!” kiabál.
+line:kg.invite.mystia.join: „Felébresztetted az egész tömeget! Kyouko, vigyázz a bódéra. Segítek Kagerounak visszaszerezni azt az ágat. Ráadás, ha visszatérünk!”
+line:kg.invite.mystia.sendoff: „Én éneklem a szólót, ha visszajöttök!” kiáltja Kyouko. Nevetve besurrannak a bambuszok közé a nyugati ösvényen.
+line:kg.invite.rumia.option: '[Fedezékbe] Szerezz |{0}|-t.'
+line:kg.invite.rumia.ask: „Rumia, el tudod rejteni azt az útszakaszt? Pont az orruk előtt akarok elsiklani.”
+line:kg.invite.rumia.reply: „Tényleeeg? Én is jövök. ...Fogd a kezem, jó? Az utolsó fa kemény volt.”
+line:kg.invite.rumia.aside: „Kogasa, tartsd előre az esernyődet. Hé? Az a fa az imént azt mondta, ‚jaj’?”
+line:kg.invite.rumia.cheer: „Én vezetek. A kezem, Rumia. Az a farkam!”
+line:kg.invite.medicine.option: '[Kapd el a szelet] Szerezz |{0}|-t.'
+line:kg.invite.medicine.ask: „Közvetlenül mögöttünk vannak! Medicine, el tudod küldeni őket egy kis kerülőre?”
+line:kg.invite.medicine.reply: „Hallod, Su-san? Csak egy leheletnyit szélirányba. Kagerou, maradj mellettem, rendben?”
+line:kg.invite.medicine.aside: „Wakasagihime a patakban van? Távol a víztől, Su-san. Mi elálljuk a másik utat.”
+line:kg.invite.medicine.cheer: „Hapci! ...Megfordult a szél! Gyorsan, erre!”

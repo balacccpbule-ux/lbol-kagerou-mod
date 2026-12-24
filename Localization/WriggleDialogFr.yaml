@@ -1,0 +1,11 @@
+line:kg.wriggle.intro: Une salve frôle les oreilles de Kagerou. Tandis qu'elle bondit au-dessus du ruisseau, des lucioles illuminent l'embranchement devant.
+line:kg.wriggle.meet: '|{0}|  « Baisse-toi, Kagerou ! ...Ouf, juste à temps. Tu cherches la Branche de Joyaux d''Hourai ? Les fées devant viennent de changer de garde ! »'
+line:kg.wriggle.opt.invite: '[Faire équipe] Gagnez |{0}|.'
+line:kg.wriggle.opt.rest: '[Monter la garde] Soigne 15 PV. Gagnez 15 <sprite="Point" name="Power">.'
+line:kg.wriggle.invite.ask: « Donne-moi un coup de main, Wriggle ! Repère une ouverture et renvoie une luciole. Ensuite on charge ensemble ! »
+line:kg.wriggle.invite.reply: '|{0}|  « Déjà envoyées ! Deux éclairs à droite. J''attire leur feu. Suis les lumières ! »'
+line:kg.wriggle.aside: '|{0}|  « Sekibanki, envoie une tête au-dessus des bambous pour nous guider ! ...Une seule ! Tu embrouilles les lucioles ! »'
+line:kg.wriggle.invite.cheer: « Compris ! Trois, deux... Hé, attends ! On avait dit ensemble ! »
+line:kg.wriggle.invite.done: Les lumières filent à travers le barrage. |{0}| rejoint le groupe.
+line:kg.wriggle.rest.reply: '|{0}|  « Reprends ton souffle derrière ce rocher. Je fais le guet ! Bouge quand les lumières s''éteignent. Elles auront le dos tourné. »'
+line:kg.wriggle.rest.done: Les lumières s'éteignent. Kagerou sprinte le long de la berge. Soigne 15 PV et gagnez 15 <sprite="Point" name="Power">.

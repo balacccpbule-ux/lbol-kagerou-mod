@@ -1,0 +1,20 @@
+KgScarletHowl:
+  Title: Wolfszeichen
+  Content: Scharlachrotes Heulen unter dem Mond
+  Description: 'Betritt die |Wolfsform|.
+
+    Füge 3-mal {Damage} Schaden zu.
+
+    |Präzise|.'
+KgSilentMoon:
+  Title: Mondzeichen
+  Content: Mondlichtjagd
+  Description: 'Rufe 1 Wolf.
+
+    Rufe alle abwesenden Wölfe zurück.
+
+    Betritt aktiv den Vollmond.
+
+    Entsende alle Wölfe in Angriffsstellung. Der erste beißt alle Gegner. Die übrigen beißen je den Gegner mit den wenigsten LP.
+
+    Jeder Biss verursacht diesmal 7 zusätzlichen Schaden.'

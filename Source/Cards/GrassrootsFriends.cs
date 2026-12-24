@@ -168,7 +168,7 @@ namespace KagerouPrototype
         {
             var eligible = Battle.HandZone.Where(c => c != this && c.CanUpgrade).ToArray();
             if (eligible.Length > 0) yield return new UpgradeCardsAction(eligible);
-            foreach (var enemy in Battle.AllAliveEnemies.ToArray()) yield return DebuffAction<Weak>(enemy, duration: 1);
+            foreach (var enemy in Battle.AllAliveEnemies.ToArray()) if (!Battle.BattleShouldEnd && enemy.IsAlive) yield return DebuffAction<Weak>(enemy, duration: 1);
         }
     }
 
@@ -290,7 +290,7 @@ namespace KagerouPrototype
             yield return new ApplyStatusEffectAction<Poison>(Battle.Player, 2);
             int foeDose = IsUpgraded ? 3 : 2;
             foreach (var enemy in Battle.AllAliveEnemies.ToArray())
-                if (enemy.IsAlive) yield return DebuffAction<Poison>(enemy, level: foeDose);
+                if (!Battle.BattleShouldEnd && enemy.IsAlive) yield return DebuffAction<Poison>(enemy, level: foeDose);
         }
         protected override IEnumerable<BattleAction> Active(UnitSelector selector)
         {
@@ -306,7 +306,7 @@ namespace KagerouPrototype
             {
                 yield return new RemoveStatusEffectAction(selfPoison);
                 foreach (var enemy in Battle.AllAliveEnemies.ToArray())
-                    if (enemy.IsAlive) yield return DebuffAction<Poison>(enemy, level: transferred);
+                    if (!Battle.BattleShouldEnd && enemy.IsAlive) yield return DebuffAction<Poison>(enemy, level: transferred);
             }
 
             int totalDamage = 0;

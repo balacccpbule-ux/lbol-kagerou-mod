@@ -1,0 +1,630 @@
+KgWild:
+  Name: Dã Tính
+  Description: 'Nhận 1 Dã Tính khi kẻ địch mất sinh lực do sát thương; nhận 2 khi bạn mất sinh lực.
+
+    Chạm ngưỡng sẽ tiêu hết Dã Tính và biến hình.
+
+    Ngưỡng khởi đầu là {InitialWildThreshold} và tăng {WildThresholdStep} sau mỗi lần biến hình thực sự.
+
+    {WildLimit}
+
+    Đặt lại bộ đếm kích hoạt đầu lượt.
+
+    {Detail}'
+  Brief: 'Nhận 1 Dã Tính khi kẻ địch mất sinh lực do sát thương; nhận 2 khi bạn mất sinh lực.
+
+    Chạm ngưỡng sẽ tiêu hết Dã Tính và biến hình.
+
+    Ngưỡng khởi đầu là {InitialWildThreshold} và tăng {WildThresholdStep} sau mỗi lần biến hình thực sự.
+
+    {WildLimit}
+
+    Đặt lại bộ đếm kích hoạt đầu lượt.'
+KgWolf:
+  Name: Dạng Sói
+  Description: 'Biến hình để nhận Hỏa Lực Tạm Thời và tiếp tế, hồi máu và tạo Lông Sói.
+
+    Hỏa Lực Tạm Thời: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Thêm 2 |{RestCardName}| vào tay.
+
+    Nhận <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> và rút 1 lá.
+
+    {WolfDetail}'
+  Brief: 'Biến hình để nhận Hỏa Lực Tạm Thời và tiếp tế, hồi máu và tạo Lông Sói.
+
+    Hỏa Lực Tạm Thời: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Thêm 2 |{RestCardName}| vào tay.
+
+    Nhận <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> và rút 1 lá.'
+KgFatigue:
+  Name: Mệt Mỏi
+  Description: Cơ chế này đã bị gỡ bỏ.
+  Brief: Cơ chế này đã bị gỡ bỏ.
+KgPendingFatigue:
+  Name: Rã Rời
+  Description: Cơ chế này đã bị gỡ bỏ.
+  Brief: Cơ chế này đã bị gỡ bỏ.
+KgCounter:
+  Name: Phản Khai Cuộc
+  Description: Đến đầu lượt sau, khi đòn đánh của kẻ địch không gây mất sinh lực, gây {Level} sát thương tấn công lên kẻ đó, chịu ảnh hưởng bởi |Linh Lực| hiện tại.
+  Brief: Đến lượt sau, khi đòn đánh của kẻ địch không gây sát thương sinh lực cho bạn, gây sát thương lên kẻ đó bằng Phản Khai Cuộc, tăng theo |Linh Lực|.
+KgInvigorated:
+  Name: Hưng Phấn
+  Description: Mỗi khi Trục Xuất Lông Sói, tiêu 1 Hưng Phấn để nhận <sprite="ManaSprite" name="C">. Không tăng sát thương.
+  Brief: Mỗi khi Trục Xuất Lông Sói, tiêu 1 Hưng Phấn để nhận <sprite="ManaSprite" name="C">. Không tăng sát thương.
+KgPhase0:
+  Name: Trăng Non
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: Trăng Lưỡi Liềm Đầu Tháng
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: Trăng Thượng Huyền
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: Trăng Khuyết Đầu Tháng
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: Trăng Tròn
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: Trăng Khuyết Cuối Tháng
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: Trăng Hạ Huyền
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: Trăng Lưỡi Liềm Cuối Tháng
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityR27:
+  Name: Điềm Tĩnh Tuyệt Đối
+  Description: Khi vào |Dạng Sói|, thêm |Thở Phào (Rào Chắn)| vào tay thay thế.
+  Brief: Khi vào |Dạng Sói|, thêm |Thở Phào (Rào Chắn)| vào tay thay thế.
+KgAbilityC17:
+  Name: Đạo Của Sói
+  Description: Mỗi khi vào |Dạng Sói|, nhận thêm {Level} |Hỏa Lực|.
+  Brief: Mỗi khi vào |Dạng Sói|, nhận thêm {Level} |Hỏa Lực|.
+KgAbilityC18:
+  Name: Đồng Đội Của Tôi
+  Description: '{CompanionGrowthDetail}
+
+    Cuối lượt, nhận {Level} |Khiên| cho mỗi loại Đồng Đội khác nhau được |Bảo Lưu| thành công trên tay, ảnh hưởng bởi |Linh Lực| hiện tại; nâng cấp tính thêm |Hỏa Lực|. Tối đa ba loại mỗi lượt; Đồng Đội trùng tên tính một lần. Nhiều bản cộng dồn |Khiên| cơ bản.
+
+    Đã tính: {RetainedCount}/3.'
+  Brief: 'Đầu lượt, mỗi bản cho 2 Linh Lực hoặc 2 Hỏa Lực xác suất bằng nhau.
+
+    Cuối lượt, tối đa ba Đồng Đội khác nhau được bảo lưu trên tay cho Khiên, tăng theo Linh Lực và (nâng cấp) Hỏa Lực. Các bản cộng dồn Khiên cơ bản. Đồng Đội trùng tên tính một lần.'
+KgAbilityU22:
+  Name: Phải Không?
+  Description: 'Mỗi lượt, khi vào |Dạng Sói|, nhận {Level} |Linh Lực|.
+
+    Sau khi rút đầu lượt, |Trục Xuất| tối đa {Level} lá Trạng Thái trên tay.'
+  Brief: 'Mỗi lượt, khi vào |Dạng Sói|, nhận 1 |Linh Lực|.
+
+    Sau khi rút đầu lượt, |Trục Xuất| tối đa 1 lá Trạng Thái trên tay.'
+KgAbilityU23:
+  Name: Hơi Thở Bóng Lướt
+  Description: Né Tránh thành công chuẩn bị Linh Lực Tạm Thời cho lượt sau.
+  Brief: Mỗi bản ghi 2 Linh Lực Tạm Thời cho mỗi đòn trong 2 đòn địch đầu tiên né được mỗi vòng (nâng cấp là 3). Nhận vào đầu lượt sau. Các bản tính riêng; đòn Chính Xác hoặc không né được không kích hoạt.
+KgAbilityU24:
+  Name: Nhật Ký Nguyệt Ảnh
+  Description: Sau lần |Chuyển Pha| thủ công hiệu lực đầu tiên mỗi lượt, rút {Level} lá.
+  Brief: Sau lần |Chuyển Pha| thủ công hiệu lực đầu tiên mỗi lượt, rút {Level} lá.
+KgAbilityU25:
+  Name: Máu Hoang Sục Sôi
+  Description: Lần đầu mất sinh lực, nhận {Level} |Dã Tính|. Đặt lại vào đầu mỗi lượt của bạn.
+  Brief: Nhận thêm |Dã Tính| lần đầu mất sinh lực. Đặt lại vào đầu mỗi lượt của bạn.
+KgAbilityU26:
+  Name: Nghỉ Trong Rừng
+  Description: Mỗi khi kết thúc |Dạng Sói|, nhận 5 |Rào Chắn| và 1 |Né Tránh|; nâng cấp nhận 8 |Rào Chắn| và 1 |Né Tránh|. Các bản cộng dồn.
+  Brief: Mỗi khi kết thúc |Dạng Sói|, nhận 5 |Rào Chắn| và 1 |Né Tránh|; nâng cấp nhận 8 |Rào Chắn| và 1 |Né Tránh|. Các bản cộng dồn.
+KgAbilityR13:
+  Name: Huyết Thú Sôi Trào
+  Description: Mỗi lần |Dạng Sói| cho thêm {FuryBonus} |Hỏa Lực Tạm Thời| và {FuryMana}; rút {FuryDraw} lá.
+  Brief: Mỗi lần |Dạng Sói| rút thêm 1 lá với mỗi Huyết Thú Sôi Trào. Bản thường cho [mana:1R] và 1 |Hỏa Lực Tạm Thời|; bản nâng cấp cho [mana:1P] và 2 |Hỏa Lực Tạm Thời|.
+KgAbilityR14:
+  Name: Dấu Ấn Trăng Sâu
+  Description: 'Hoàn thành cặp pha đối lập lượt này để lặp lại thưởng cơ bản của pha sau. Hoàn thành ở Trăng Tròn kích hoạt Dạng Sói lần nữa.
+
+    Mỗi cặp: một lần mỗi lượt, lặp lại thưởng {Level} lần. Thưởng cấp 6–8 không lặp lại.
+
+    {PairDetail}'
+  Brief: 'Hoàn thành cặp pha đối lập lượt này để lặp lại thưởng cơ bản của pha sau. Hoàn thành ở Trăng Tròn kích hoạt Dạng Sói lần nữa.
+
+    Mỗi bản năng lực lặp lại thưởng 1 lần. Mỗi cặp hoàn thành 1 lần mỗi lượt; thưởng cấp 6–8 không lặp lại.'
+KgRelativeMoonRule:
+  Name: Pha Đối Lập
+  Description: 'Hai pha cách nhau nửa chu kỳ. Các cặp tính pha thực sự đã vào lượt này, gồm cả trước khi đánh Năng Lực.
+
+    Cách 4 bước: Trăng Non / Trăng Tròn, Trăng Lưỡi Liềm Đầu Tháng / Trăng Khuyết Cuối Tháng, Trăng Thượng Huyền / Trăng Hạ Huyền, Trăng Khuyết Đầu Tháng / Trăng Lưỡi Liềm Cuối Tháng.
+
+    Mỗi cặp hoàn thành 1 lần mỗi lượt.'
+  Brief: 'Hai pha cách nhau nửa chu kỳ. Các cặp tính pha thực sự đã vào lượt này, gồm cả trước khi đánh Năng Lực.
+
+    Cách 4 bước: Trăng Non / Trăng Tròn, Trăng Lưỡi Liềm Đầu Tháng / Trăng Khuyết Cuối Tháng, Trăng Thượng Huyền / Trăng Hạ Huyền, Trăng Khuyết Đầu Tháng / Trăng Lưỡi Liềm Cuối Tháng.
+
+    Mỗi cặp hoàn thành 1 lần mỗi lượt.'
+KgAbilityR16:
+  Name: Trăng Ngoài Rừng Trúc
+  Description: '{Level} lần đầu mỗi vòng khi bạn |Né Tránh| đòn đánh của kẻ địch, nhận [mana:1G] và 2 |Hưng Phấn|.'
+  Brief: '{Level} lần đầu mỗi vòng khi bạn |Né Tránh| đòn đánh của kẻ địch, nhận [mana:1G] và 2 |Hưng Phấn|.'
+KgAbilityR17:
+  Name: Dũng Khí Trong Kiềm Chế
+  Description: 'Cuối lượt, nếu không đánh lá Tấn Công nào vòng này, chuẩn bị đánh thêm 1 lần cho {Level} lá Tấn Công đầu tiên lượt sau.
+
+    Đòn tự động cũng tính. Lượt đánh thêm không tốn thêm lượt tích trữ. Đòn đã lặp bởi hiệu ứng khác không lặp cũng không tính.
+
+    Nhiều bản cộng dồn lượt tích; chỉ tồn tại hết lượt kế tiếp.
+
+    {RestDetail}'
+  Brief: 'Sau một lượt không tấn công, chuẩn bị đánh thêm 1 lần cho 2 lá Tấn Công đầu tiên lượt sau (nâng cấp là 3).
+
+    Đòn tự động cũng tính. Lượt đánh thêm không tốn thêm lượt tích trữ. Đòn đã lặp bởi hiệu ứng khác không lặp cũng không tính.
+
+    Nhiều bản cộng dồn lượt tích; chỉ tồn tại hết lượt kế tiếp.'
+KgAbilityR22:
+  Name: Chải Lông Khoa Học
+  Description: 'Đầu lượt bạn, nhận {Level} |Hưng Phấn|.
+
+    Mỗi bản rút 1 lá cho mỗi 4 lá bị |Trục Xuất|, tính riêng xuyên lượt.'
+  Brief: 'Nhận 3/5 |Hưng Phấn| ngay và đầu mỗi lượt.
+
+    Mỗi khi 4 lá bị |Trục Xuất|, rút 1 lá.'
+KgAbilityR21:
+  Name: Lá Làm Củi
+  Description: '{Level} lần đầu mỗi lượt bạn |Trục Xuất| một lá, nhận [mana:1R].'
+  Brief: '2 lần đầu mỗi lượt bạn |Trục Xuất| một lá, nhận [mana:1R] (nâng cấp 3 lần).
+
+    Lá bị |Trục Xuất| trước khi đánh Năng Lực này cũng tính.'
+KgAbilityR24:
+  Name: Đuổi Trăng Qua Bóng
+  Description: 'Vào một pha cho Hỏa Lực Tạm Thời; Chuyển Pha thủ công thêm một lần đuổi theo. Thưởng lặp lại không phải lần vào mới.
+
+    Mỗi lần vào: {Level} Hỏa Lực Tạm Thời. Chuyển Pha thêm: {ChaseSteps}.
+
+    Các bản chỉ cộng dồn Hỏa Lực Tạm Thời.'
+  Brief: 'Vào một pha cho Hỏa Lực Tạm Thời; Chuyển Pha thủ công thêm một lần đuổi theo. Thưởng lặp lại không phải lần vào mới.
+
+    Thường: 2 Hỏa Lực Tạm Thời mỗi lần vào và Chuyển Pha thêm 1. Nâng cấp: 3 Hỏa Lực Tạm Thời và Chuyển Pha thêm 1.
+
+    Các bản chỉ cộng dồn Hỏa Lực Tạm Thời.'
+KgAbilityU29:
+  Name: Vuốt Mượt Lông
+  Description: Mỗi 1 |Lông Sói| bị |Trục Xuất|, nhận {Level} |Khiên|.
+  Brief: Mỗi 1 |Lông Sói| bị |Trục Xuất|, nhận {Level} |Khiên|.
+KgAbilityR25:
+  Name: Nanh Tam Giác
+  Description: 'Vào |Dạng Sói| đầu mỗi lượt của bạn.
+
+    Nhân đôi lượng |Dã Tính| nhận được; biến hình không còn giới hạn kích hoạt.
+
+    Ngay lập tức |Trục Xuất| |Lông Sói| mới nhận và nhận 1 |Hỏa Lực Tạm Thời| mỗi lá.
+
+    Còn {Level} lượt. Khi hết hạn, tự gây sát thương |Chính Xác| bằng {ExpiryDamagePercent}% sinh lực tối đa.'
+  Brief: 'Vào |Dạng Sói| đầu mỗi lượt của bạn.
+
+    Nhân đôi lượng |Dã Tính| nhận được; biến hình không còn giới hạn kích hoạt.
+
+    Ngay lập tức |Trục Xuất| |Lông Sói| mới nhận và nhận 1 |Hỏa Lực Tạm Thời| mỗi lá.
+
+    Còn {Level} lượt. Khi hết hạn, tự gây sát thương |Chính Xác| bằng {ExpiryDamagePercent}% sinh lực tối đa.'
+KgFlowerDebt:
+  Name: Khế Ước Hoa Thần
+  Description: 'Sức mạnh vay mượn còn {FlowerTurns} lượt nữa.
+
+    Nếu chưa thắng khi hết giờ, mất |Hỏa Lực| đã mượn và sinh lực thỏa thuận, rồi nhận 6 |Tạm Giảm Hỏa Lực| và 6 |Giảm Linh Lực Tạm Thời| trong lượt.
+
+    Lượng sinh lực mất này có thể gây tử vong.'
+  Brief: 'Sức mạnh vay mượn còn {FlowerTurns} lượt nữa.
+
+    Nếu chưa thắng khi hết giờ, mất |Hỏa Lực| đã mượn và sinh lực thỏa thuận, rồi nhận 6 |Tạm Giảm Hỏa Lực| và 6 |Giảm Linh Lực Tạm Thời| trong lượt.
+
+    Lượng sinh lực mất này có thể gây tử vong.'
+KgMoonMemory:
+  Name: Tinh Thông Bóng Trăng
+  Description: Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
+  Brief: Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
+KgMoonShiftRule:
+  Name: Chuyển Pha
+  Description: '{ManualMoonForecast}
+
+    Tiến theo khoảng cách đã chọn và chỉ nhận thưởng điểm đến. Chưa có pha thì vào ngẫu nhiên pha đầu.'
+  Brief: '{ManualMoonForecast}
+
+    Tiến theo khoảng cách đã chọn và chỉ nhận thưởng điểm đến. Chưa có pha thì vào ngẫu nhiên pha đầu.'
+KgAbilityR26:
+  Name: Bóng Trăng Vô Tận
+  Description: 'Đầu mỗi lượt của bạn, vào |Trăng Tròn|.
+
+    Mọi |Lông Sói| tốn 0 trong trận này.
+
+    Mỗi khi đánh |Lông Sói|, nhận 1 |Linh Lực|.'
+  Brief: 'Đầu mỗi lượt của bạn, vào |Trăng Tròn|.
+
+    Mọi |Lông Sói| tốn 0 trong trận này.
+
+    Mỗi khi đánh |Lông Sói|, nhận 1 |Linh Lực|.'
+KgBankedSpirit:
+  Name: Trữ Linh Lực
+  Description: Nhận {Level} Linh Lực Tạm Thời vào đầu lượt sau.
+  Brief: Chọn tối đa lượng Linh Lực Tạm Thời khả dụng nêu trên để cất đi và nhận lại đầu lượt sau, sau Mệt Mỏi và thưởng trăng tự nhiên. Có thể trữ 0. Lá này tính Khiên sau khi trữ. Trữ không kích hoạt Đuổi Trăng. Xóa sau trận.
+KgSpiritSpendRule:
+  Name: Chuyển Đổi Thuộc Tính Tạm Thời
+  Description: Thuộc tính tạm thời khả dụng là giá trị nhỏ hơn giữa trạng thái tạm thời dương và tổng thuộc tính hiện tại (tối thiểu 0).
+  Brief: Chỉ tiêu thuộc tính tạm thời dương khả dụng, giữ nguyên thuộc tính vĩnh viễn và trạng thái âm. Điểm lẻ dưới ngưỡng vẫn bị tiêu. Sát thương dùng lượng thực trả; nhiều mục tiêu trả 1 lần, đánh lặp trả lại. Hoán đổi trao đổi Hỏa Lực Tạm Thời và Linh Lực Tạm Thời khả dụng, không sao chép.
+KgPreparedRule:
+  Name: Chuẩn Bị
+  Description: Quy tắc bảo lưu và chuẩn bị chi phí.
+  Brief: 'Để Dành Sau: Bảo lưu 1 lá không có chi phí X khác. Nếu giữ đến lượt sau, lần đánh thường đầu tiên giảm [mana:1A]. Giảm giá không cộng dồn trên cùng lá và hết hạn cuối lượt. Tính Trước: đặt 1 lá không có chi phí X từ chồng bỏ lên đỉnh chồng rút; lần đánh thường kế tiếp tốn [mana:1A] (nâng cấp 0) rồi khôi phục chi phí. Đánh tự động không tiêu lượt giảm.'
+KgFriendRule:
+  Name: Truy Đuổi Của Sekibanki
+  Description: Trước mỗi đòn, nhắm kẻ địch có sinh lực hiện tại thấp nhất.
+  Brief: Trước mỗi đòn, nhắm kẻ địch có sinh lực hiện tại thấp nhất.
+KgFurRule:
+  Name: Lông Sói Tự Động
+  Description: 'Tự trả chi phí và đánh khi vào tay.
+
+    Lông Sói tạo từ biến hình có |Lấp Đầy|.
+
+    Đánh nó cho 1 <sprite="Point" name="Power">; trục xuất trực tiếp thì không.'
+  Brief: 'Lông Sói tự trả 1 mana, đánh rồi bị Trục Xuất. Hết mana sẽ chờ rồi tiếp tục khi có mana. Trục xuất bằng hiệu ứng khác không tốn mana này.
+
+    Lông Sói tạo từ biến hình có |Lấp Đầy|.
+
+    Đánh nó cho 1 <sprite="Point" name="Power">; trục xuất trực tiếp thì không.'
+KgAbilityR11:
+  Name: Hít Thở Cùng Trăng
+  Description: Nhận Linh Lực Tạm Thời khi chủ động vào các pha trăng khác nhau mỗi lượt.
+  Brief: Mỗi bản cho 1 Linh Lực Tạm Thời cho mỗi đích thủ công khác nhau trong 2 đích đầu mỗi lượt (nâng cấp là 3). Vào tự nhiên, pha bị bỏ qua và thưởng lặp không tính. Các bản theo dõi riêng và đặt lại đầu lượt sau.
+KgDelayedManaLoss:
+  Name: Rút Cạn Mana
+  Description: Đầu lượt sau, ngẫu nhiên mất {Level} mana.
+  Brief: Ngẫu nhiên mất {Level} mana vào đầu lượt sau.
+KgMoonPhaseRule:
+  Name: Pha Trăng
+  Brief: '{HuntPhaseRule}'
+  Description: '{HuntPhaseRule}'
+KgRabbitHunt:
+  Name: Đuổi Thỏ
+  Description: Sau khi tấn công kẻ địch thỏ, lặp lại đòn tấn công 1 lần lên cùng mục tiêu.
+  Brief: Sau khi tấn công kẻ địch thỏ, lặp lại đòn tấn công 1 lần lên cùng mục tiêu.
+KgMoonflipRule:
+  Name: Đảo Trăng
+  Description: '{MoonflipForecast}
+
+    Vào pha đối lập và nhận thưởng. Chưa có pha thì vào ngẫu nhiên.
+
+    Tính là 1 Chuyển Pha thủ công; không đi qua pha trung gian.'
+  Brief: '{MoonflipForecast}
+
+    Vào pha đối lập và nhận thưởng. Chưa có pha thì vào ngẫu nhiên.
+
+    Tính là 1 Chuyển Pha thủ công; không đi qua pha trung gian.'
+KgSenYoAttackTurn:
+  Name: Sen-YO! — Tấn Công (Lượt Này)
+  Description: 'Đánh lại lá Tấn Công mà không trả thêm mana.
+
+    Còn {Level} lần. Hết hạn khi kết thúc lượt hiện tại.'
+  Brief: Đánh lại lá Tấn Công mà không trả thêm mana. Chỉ lượt này.
+KgSenYoAttackHold:
+  Name: Sen-YO! — Tấn Công
+  Description: 'Đánh lại lá Tấn Công mà không trả thêm mana.
+
+    Còn {Level} lần. Duy trì qua các lượt trong trận này.'
+  Brief: Đánh lại lá Tấn Công mà không trả thêm mana. Số lần duy trì qua các lượt.
+KgSenYoDefenseTurn:
+  Name: Sen-YO! — Phòng Thủ (Lượt Này)
+  Description: 'Đánh lại lá Phòng Thủ mà không trả thêm mana.
+
+    Còn {Level} lần. Hết hạn khi kết thúc lượt hiện tại.'
+  Brief: Đánh lại lá Phòng Thủ mà không trả thêm mana. Chỉ lượt này.
+KgSenYoDefenseHold:
+  Name: Sen-YO! — Phòng Thủ
+  Description: 'Đánh lại lá Phòng Thủ mà không trả thêm mana.
+
+    Còn {Level} lần. Duy trì qua các lượt trong trận này.'
+  Brief: Đánh lại lá Phòng Thủ mà không trả thêm mana. Số lần duy trì qua các lượt.
+KgSummonRule:
+  Name: Hô Ứng
+  Description: Mỗi khi biến hình, chuyển lá này từ chồng rút hoặc chồng bỏ lên tay. Tự nó không triệu hồi sói.
+  Brief: Mỗi khi biến hình, chuyển lá này từ chồng rút hoặc chồng bỏ lên tay. Tự nó không triệu hồi sói.
+KgAbilityU41:
+  Name: Người Sói Lý Trí
+  Description: '|Dạng Sói| kéo dài 2 lượt của bạn và không tạo |Lông Sói|.
+
+    Khi đang biến hình, |Dã Tính| không thể chạm ngưỡng. Một năng lực Dạng Sói Hiếm đang hoạt động sẽ bỏ qua giới hạn này.'
+  Brief: '|Dạng Sói| kéo dài 2 lượt của bạn và không tạo |Lông Sói|.
+
+    Khi đang biến hình, |Dã Tính| không thể chạm ngưỡng. Một năng lực Dạng Sói Hiếm đang hoạt động sẽ bỏ qua giới hạn này.'
+KgAbilityR30:
+  Name: Dã Tính Trở Lại
+  Description: Mỗi khi vào Dạng Sói, nhận thêm <sprite="ManaSprite" name="P">×{Level}.
+  Brief: Mỗi khi vào Dạng Sói, nhận thêm <sprite="ManaSprite" name="P">.
+KgAbilityU42:
+  Name: Quái Thú Bên Trong
+  Description: Mỗi khi nhận Dã Tính, nhận thêm {Level} Dã Tính.
+  Brief: Mỗi khi nhận Dã Tính, nhận thêm 1 Dã Tính.
+KgAbilityU43:
+  Name: Nắm Lấy Sơ Hở
+  Description: 'Mỗi 5 Chuyển Pha (nâng cấp 3), đưa 1 lá Tấn Công ngẫu nhiên từ chồng rút lên tay. Tiến độ giữ qua lượt; mỗi bản tính riêng.
+
+    {ProgressDetail}'
+  Brief: Mỗi 5 Chuyển Pha (nâng cấp 3), đưa 1 lá Tấn Công ngẫu nhiên từ chồng rút lên tay. Tiến độ giữ qua lượt; mỗi bản tính riêng.
+KgAbilityU45:
+  Name: Đà Hướng Nguyệt
+  Description: 'Sau mỗi đòn trong 1 (nâng cấp 2) lá Tấn Công đầu lượt của bạn, Chuyển Pha 1. Mỗi bản tính riêng.
+
+    {ProgressDetail}'
+  Brief: Sau mỗi đòn trong 1 (nâng cấp 2) lá Tấn Công đầu lượt của bạn, Chuyển Pha 1. Mỗi bản tính riêng.
+KgHoldingBack:
+  Name: Nhịn Lại
+  Description: 'Ngưỡng |Dã Tính| kế tiếp lượt này sẽ trao |Không Nhịn Nổi Nữa!|. Nếu tay đầy, lá vào chồng bỏ.
+
+    Tốn một lần kích hoạt Dã Tính. Xử lý |Dạng Sói| khi đánh lá bài.'
+  Brief: Ngưỡng |Dã Tính| kế tiếp lượt này sẽ trao |Không Nhịn Nổi Nữa!|. Nếu tay đầy, lá vào chồng bỏ.
+KgExileImmunityRule:
+  Name: Không Thể Trục Xuất
+  Description: Lá này không thể bị đưa vào chồng |Trục Xuất|.
+  Brief: Lá này không thể bị đưa vào chồng |Trục Xuất|.
+KgAbilityU49:
+  Name: Ngươi Tiêu Rồi
+  Brief: 'Sau mỗi lần biến hình thành |Dạng Sói|, lá Tấn Công kế tiếp bạn đánh thủ công sẽ |Chính Xác|.
+
+    Sau khi xử lý, gây {Level} |Dễ Tổn Hại| lên mỗi kẻ địch bị đánh.'
+  Description: 'Sau mỗi lần biến hình thành |Dạng Sói|, lá Tấn Công kế tiếp bạn đánh thủ công sẽ |Chính Xác|.
+
+    Sau khi xử lý, gây {Level} |Dễ Tổn Hại| lên mỗi kẻ địch bị đánh.
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: Cố Gắng
+  Description: Trong phần còn lại của trận, mọi bản sao của |Thở Phào| đều được |nâng cấp|.
+  Brief: Trong phần còn lại của trận, mọi bản sao của |Thở Phào| đều được |nâng cấp|.
+KgBossHunt:
+  Name: Săn Dưới Trăng Trúc
+  Description: '{Form} · Dã Tính {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    Ở dạng người, nhận 2 Dã Tính mỗi đòn mất máu và 2 sau mỗi hành động. Chạm ngưỡng thì chuẩn bị biến hình. Trở về dạng người sau thế sói.
+
+    Mỗi hành động đẩy trăng qua 1 pha. Vào Trăng Tròn ở dạng người nhận thêm 4 Dã Tính. Vào Trăng Non nhận 4 Khiên.'
+  Brief: Trùm biến hình tại ngưỡng Dã Tính. Hành động của cô ấy đẩy pha trăng.
+KgInsectNotice:
+  Name: Thông Báo Côn Trùng
+  Description: 'Đơn đặt được giao vào đầu lượt sau của bạn.
+
+    {Orders}'
+  Brief: Đơn đặt được giao vào đầu lượt sau của bạn.
+KgAbilityU59:
+  Name: Tôi Không Mệt!
+  Description: Trong phần còn lại của trận, tự động |Trục Xuất| mọi bản sao của |Thở Phào|.
+  Brief: Trong phần còn lại của trận, tự động |Trục Xuất| mọi bản sao của |Thở Phào|.
+KgLifesteal:
+  Name: Hút Máu
+  Description: Mỗi khi đòn đánh của bạn gây sát thương sinh lực không bị chặn lượt này (trừ Khiên và Rào Chắn), hồi từng đó sinh lực.
+  Brief: Đòn đánh hồi sinh lực bằng sát thương sinh lực thực tế gây ra (trừ Khiên và Rào Chắn).
+KgMedicineVenomPower:
+  Name: Độc Triều
+  Description: Đầu lượt sau (trước khi |Nhiễm Độc| kích hoạt), nhận |Hỏa Lực| bằng |Nhiễm Độc| hiện tại × {Level}.
+  Brief: Đầu lượt sau trước khi |Nhiễm Độc| kích hoạt, nhận |Hỏa Lực| bằng |Nhiễm Độc| hiện tại.
+KgReserveRule:
+  Name: Đặt Trước
+  Description: Chọn Tấn Công, Phòng Thủ hoặc Kỹ Năng. Đầu lượt sau, chuyển 1 lá ngẫu nhiên loại đó từ chồng rút lên tay; rút 1 nếu không có.
+  Brief: Chọn Tấn Công, Phòng Thủ hoặc Kỹ Năng để giao từ chồng rút đầu lượt sau (hoặc rút 1 nếu không có).
+KgMalletChampionStatus:
+  Name: Tiếng Vọng Quá Khứ
+  Description: 'Hệ phái: {Archetype} ({MechanismState})
+
+    Chơi bằng bộ bài Tiếng Vọng Của Vồ Kagerou gần nhất đã thắng Seija (Rút {DrawCount} · Tay {HandCount} · Bỏ {DiscardCount} · Trục Xuất {ExileCount}).
+
+    Pha 1 tăng 4/5/6 mana (4–5 lá) và nhận +2 Hỏa Lực sau mỗi 2 lượt. Khi ≤50% HP, Quá Tải Huyết Nguyệt kích hoạt: xóa hiệu ứng xấu, nhận 30 Khiên & 20 Rào Chắn, rồi 7 mana, 6 lá và +2 Hỏa Lực mỗi lượt.
+
+    Kagerou nhận 1 Hỏa Lực Tạm Thời mỗi Lông Sói bạn nhận. Đánh hoặc trục xuất lá đó hủy 1 điểm, một lần mỗi lá.'
+  Brief: Chơi bộ bài thắng Tiếng Vọng Của Vồ gần nhất, thức tỉnh Quá Tải Huyết Nguyệt ở nửa máu và báo trước chuỗi bài chính xác.
+KgHuntingPack:
+  Name: Sói Bóng Đêm
+  Brief: 'Chỉ có thể phái sói ở thế tấn công. Chúng cắn theo Uy Lực rồi rời đi.
+
+    Hỏa Lực tăng Uy Lực của mỗi sói.
+
+    Triệu hồi lại 1 mỗi lượt với Uy Lực cơ bản. Màu vàng đánh dấu sói kế tiếp.'
+  Description: 'Tại đây {Waiting}/{PackSize} · Giới hạn {PackCap} · Sẵn sàng {AvailableWolves}
+
+    Chỉ có thể phái sói ở thế tấn công. Chúng cắn theo Uy Lực rồi rời đi.
+
+    Hỏa Lực tăng Uy Lực của mỗi sói.
+
+    Triệu hồi lại 1 mỗi lượt với Uy Lực cơ bản. Màu vàng đánh dấu sói kế tiếp.
+
+    |Phản Đòn| Không thể phái đi. Khi đòn địch sắp gây mất máu, chặn tối đa bằng Uy Lực sói, gây Uy Lực lên kẻ tấn công rồi rời đi.'
+KgWolfGuardRule:
+  Name: Phản Đòn
+  Brief: Không thể phái đi. Khi đòn địch sắp gây mất máu, chặn tối đa bằng Uy Lực sói, gây Uy Lực lên kẻ tấn công rồi rời đi.
+  Description: Không thể phái đi. Khi đòn địch sắp gây mất máu, chặn tối đa bằng Uy Lực sói, gây Uy Lực lên kẻ tấn công rồi rời đi.
+KgInscription:
+  Name: Khắc Ấn
+  Brief: Mỗi pha giữ 1 dấu ấn (hoặc 2 với Gương Song Nguyệt). Đầy thì dấu cũ nhất bị thay.
+  Description: Mỗi pha giữ 1 dấu ấn (hoặc 2 với Gương Song Nguyệt). Đầy thì dấu cũ nhất bị thay.
+KgAbilityR09:
+  Name: Nguyệt Đạo
+  Brief: Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
+  Description: Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
+KgAbilityH01:
+  Name: Sói Cô Độc
+  Brief: Giới hạn sói 1. Uy Lực cơ bản +10. Nhân đôi lượng Uy Lực tăng và thưởng từ Hỏa Lực.
+  Description: Giới hạn sói 1. Uy Lực cơ bản +10. Nhân đôi lượng Uy Lực tăng và thưởng từ Hỏa Lực.
+KgAbilityH02:
+  Name: Thủ Lĩnh Bầy
+  Brief: Phái con sói có Uy Lực cao nhất trước.
+  Description: Phái con sói có Uy Lực cao nhất trước.
+KgAbilityH03:
+  Name: Chó Trung Thành
+  Brief: Con sói đầu tiên quay lại mỗi lượt giữ nguyên Uy Lực.
+  Description: Con sói đầu tiên quay lại mỗi lượt giữ nguyên Uy Lực.
+KgAbilityH04:
+  Name: Tiếp Viện
+  Brief: Triệu hồi lại thêm 1 sói đầu lượt.
+  Description: Triệu hồi lại thêm 1 sói đầu lượt.
+KgAbilityH05:
+  Name: Hú Liên Hoàn
+  Brief: Mỗi khi phái sói, mọi sói còn lại nhận 1 Uy Lực.
+  Description: Mỗi khi phái sói, mọi sói còn lại nhận 1 Uy Lực.
+KgAbilityH06:
+  Name: Không Thiên Vị
+  Brief: Cuối lượt, sói yếu nhất nhận 3 Uy Lực.
+  Description: Cuối lượt, sói yếu nhất nhận 3 Uy Lực.
+KgAbilityH07:
+  Name: Bước Chân Ánh Trăng
+  Brief: Triệu hồi lại 1 sói ở lần Né Tránh thành công đầu tiên mỗi lượt.
+  Description: Triệu hồi lại 1 sói ở lần Né Tránh thành công đầu tiên mỗi lượt.
+KgAbilityH08:
+  Name: Sơ Hở
+  Brief: Khi Né Tránh thành công, sói yếu nhất nhận 2 Uy Lực.
+  Description: Khi Né Tránh thành công, sói yếu nhất nhận 2 Uy Lực.
+KgAbilityH09:
+  Name: Bầy Sói Thoắt Ẩn
+  Brief: Nhận 1 Né Tránh lần đầu mỗi lượt bạn phái con sói cuối cùng.
+  Description: Nhận 1 Né Tránh lần đầu mỗi lượt bạn phái con sói cuối cùng.
+KgAbilityH10:
+  Name: Sói Cưng
+  Brief: Cuối lượt, sói mạnh nhất nhận {MightBonus} Uy Lực.
+  Description: Cuối lượt, sói mạnh nhất nhận {MightBonus} Uy Lực.
+KgAbilityH11:
+  Name: Bao Vây
+  Brief: Cú cắn gây thêm 2 sát thương cho mỗi sói khác có mặt.
+  Description: Cú cắn gây thêm 2 sát thương cho mỗi sói khác có mặt.
+KgAbilityH12:
+  Name: Đồng Điệu
+  Brief: Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.
+  Description: Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.
+KgAbilityH13:
+  Name: Bám Sát
+  Brief: Sói quay lại nhận 2 Uy Lực.
+  Description: Sói quay lại nhận 2 Uy Lực.
+KgAbilityH21:
+  Name: Bậc Thầy Điều Khiển
+  Brief: Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.
+  Description: Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.
+KgAbilityH22:
+  Name: Bầy Sói Lớn Dần
+  Brief: Giới hạn sói 4. Vô hiệu với Sói Cô Độc.
+  Description: Giới hạn sói 4. Vô hiệu với Sói Cô Độc.
+KgAbilityH23:
+  Name: Đòn Kết Liễu
+  Brief: Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.
+  Description: Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.
+KgAbilityH24:
+  Name: Đứng Đầu Hàng
+  Brief: Khi đầy giới hạn và đủ sói có mặt, mỗi lần gọi dư sẽ phái 1 sói vào kẻ địch ít sinh lực nhất.
+  Description: Khi đầy giới hạn và đủ sói có mặt, mỗi lần gọi dư sẽ phái 1 sói vào kẻ địch ít sinh lực nhất.
+KgAbilityH25:
+  Name: Trong Bóng Ngươi
+  Brief: Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.
+  Description: Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.
+KgAbilityH28:
+  Name: Nanh Đổi Nanh
+  Brief: '|Phản Đòn| gây thêm 3 sát thương.'
+  Description: '|Phản Đòn| gây thêm 3 sát thương.'
+KgAbilityH29:
+  Name: Đổi Gác
+  Brief: Triệu hồi lại 1 sói sau lần |Phản Đòn| đầu tiên mỗi lượt.
+  Description: Triệu hồi lại 1 sói sau lần |Phản Đòn| đầu tiên mỗi lượt.
+KgAbilityH30:
+  Name: Vệ Binh Cảnh Giác
+  Brief: Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.
+  Description: Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.
+KgAbilityH31:
+  Name: Song Nguyệt
+  Brief: Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận {Level} |Né Tránh| và rút {Level} lá.
+  Description: Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận {Level} |Né Tránh| và rút {Level} lá.
+KgAbilityH32:
+  Name: Đáp Lại Tiếng Gọi
+  Brief: Sau lá đầu tiên có |Hô Ứng| đánh mỗi lượt, gọi 1 sói.
+  Description: Sau lá đầu tiên có |Hô Ứng| đánh mỗi lượt, gọi 1 sói.
+KgMarkFang:
+  Name: Nanh
+  Brief: Khi chủ động vào, sói có Uy Lực thấp nhất nhận 2 Uy Lực.
+  Description: Khi chủ động vào, sói có Uy Lực thấp nhất nhận 2 Uy Lực.
+KgMarkHome:
+  Name: Nhà
+  Brief: Khi chủ động vào, triệu hồi lại 1 sói. Nếu đủ mặt, con mạnh nhất nhận 1 Uy Lực thay thế.
+  Description: Khi chủ động vào, triệu hồi lại 1 sói. Nếu đủ mặt, con mạnh nhất nhận 1 Uy Lực thay thế.
+KgMarkLight:
+  Name: Ánh Sáng
+  Brief: Khi chủ động vào, rút thêm 1 lá.
+  Description: Khi chủ động vào, rút thêm 1 lá.
+KgAbilityH33:
+  Name: Tàn Ảnh
+  Brief: Con sói đầu tiên được phái mỗi lượt để lại 1 phân thân |Phản Đòn| cùng Uy Lực. Không chiếm chỗ và tan biến đầu lượt sau.
+  Description: Con sói đầu tiên được phái mỗi lượt để lại 1 phân thân |Phản Đòn| cùng Uy Lực. Không chiếm chỗ và tan biến đầu lượt sau.
+KgDispatchRule:
+  Name: Điều Phái
+  Brief: Mỗi khi lá này tấn công kẻ địch, phái 1 sói ở thế tấn công vào kẻ đó.
+  Description: Mỗi khi lá này tấn công kẻ địch, phái 1 sói ở thế tấn công vào kẻ đó.
+KgAbilityH37:
+  Name: Mặt Tối Của Trăng
+  Brief: Sau lần Chuyển Pha chủ động đầu tiên mỗi lượt, kích hoạt thêm hiệu ứng cơ bản của pha đối lập.
+  Description: Sau lần Chuyển Pha chủ động đầu tiên mỗi lượt, kích hoạt thêm hiệu ứng cơ bản của pha đối lập.
+KgAbilityH38:
+  Name: Lật Ngược Thế Cờ
+  Brief: Sau mỗi lần |Phản Đòn|, mọi sói nhận 2 Uy Lực trong trận này.
+  Description: Sau mỗi lần |Phản Đòn|, mọi sói nhận 2 Uy Lực trong trận này.
+KgAbilityH39:
+  Name: Trả Đũa Cả Bầy
+  Brief: Sau một lần |Phản Đòn|, mỗi sói ở thế tấn công đánh bồi 1 lần vào kẻ tấn công.
+  Description: Sau một lần |Phản Đòn|, mỗi sói ở thế tấn công đánh bồi 1 lần vào kẻ tấn công.
+KgAbilityH40:
+  Name: Chờ Thời Cơ
+  Brief: Cuối lượt bạn, con sói đầu tiên được phái lượt sau nhận thêm 1 cú cắn cho mỗi sói đang ở thế tấn công.
+  Description: Cuối lượt bạn, con sói đầu tiên được phái lượt sau nhận thêm 1 cú cắn cho mỗi sói đang ở thế tấn công.

@@ -1,0 +1,630 @@
+KgWild:
+  Name: Wildheit
+  Description: 'Erhalte 1 Wildheit, wenn ein Gegner LP durch Schaden verliert; erhalte 2, wenn du LP verlierst.
+
+    Bei der Schwelle wird alle Wildheit verbraucht und du verwandelst dich.
+
+    Die Schwelle beginnt bei {InitialWildThreshold} und steigt nach jeder echten Verwandlung um {WildThresholdStep}.
+
+    {WildLimit}
+
+    Setze den Auslösezähler zu Beginn deines Zuges zurück.
+
+    {Detail}'
+  Brief: 'Erhalte 1 Wildheit, wenn ein Gegner LP durch Schaden verliert; erhalte 2, wenn du LP verlierst.
+
+    Bei der Schwelle wird alle Wildheit verbraucht und du verwandelst dich.
+
+    Die Schwelle beginnt bei {InitialWildThreshold} und steigt nach jeder echten Verwandlung um {WildThresholdStep}.
+
+    {WildLimit}
+
+    Setze den Auslösezähler zu Beginn deines Zuges zurück.'
+KgWolf:
+  Name: Wolfsform
+  Description: 'Verwandle dich, um Temporäre Feuerkraft und Vorräte zu erhalten, zu heilen und Wolfsfell zu erzeugen.
+
+    Temporäre Feuerkraft: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Füge deiner Hand 2 |{RestCardName}| hinzu.
+
+    Erhalte <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> und ziehe 1 Karte.
+
+    {WolfDetail}'
+  Brief: 'Verwandle dich, um Temporäre Feuerkraft und Vorräte zu erhalten, zu heilen und Wolfsfell zu erzeugen.
+
+    Temporäre Feuerkraft: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Füge deiner Hand 2 |{RestCardName}| hinzu.
+
+    Erhalte <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> und ziehe 1 Karte.'
+KgFatigue:
+  Name: Erschöpfung
+  Description: Diese Mechanik wurde entfernt.
+  Brief: Diese Mechanik wurde entfernt.
+KgPendingFatigue:
+  Name: Müdigkeit
+  Description: Diese Mechanik wurde entfernt.
+  Brief: Diese Mechanik wurde entfernt.
+KgCounter:
+  Name: Eröffnungskonter
+  Description: 'Bis zum Beginn deines nächsten Zuges: Wenn ein gegnerischer Angriff keinen LP-Verlust verursacht, füge seinem Urheber {Level} Angriffsschaden zu, beeinflusst durch deinen aktuellen |Geist|.'
+  Brief: 'Bis zu deinem nächsten Zug: Wenn ein gegnerischer Angriff dir keinen LP-Schaden zufügt, füge diesem Gegner Schaden in Höhe deines Eröffnungskonters zu, erhöht durch |Geist|.'
+KgInvigorated:
+  Name: Belebung
+  Description: Immer wenn du ein Wolfsfell ins Exil schickst, verbrauche 1 Belebung, um <sprite="ManaSprite" name="C"> zu erhalten. Erhöht keinen Schaden.
+  Brief: Immer wenn du ein Wolfsfell ins Exil schickst, verbrauche 1 Belebung, um <sprite="ManaSprite" name="C"> zu erhalten. Erhöht keinen Schaden.
+KgPhase0:
+  Name: Neumond
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: Zunehmende Sichel
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: Erstes Viertel
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: Zunehmender Mond
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: Vollmond
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: Abnehmender Mond
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: Letztes Viertel
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: Abnehmende Sichel
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityR27:
+  Name: Perfekte Fassung
+  Description: Wenn du die |Wolfsform| annimmst, füge stattdessen |Durchatmen (Barriere)| deiner Hand hinzu.
+  Brief: Wenn du die |Wolfsform| annimmst, füge stattdessen |Durchatmen (Barriere)| deiner Hand hinzu.
+KgAbilityC17:
+  Name: Weg des Wolfes
+  Description: Immer wenn du die |Wolfsform| annimmst, erhalte zusätzlich {Level} |Feuerkraft|.
+  Brief: Immer wenn du die |Wolfsform| annimmst, erhalte zusätzlich {Level} |Feuerkraft|.
+KgAbilityC18:
+  Name: Meine Gefährtinnen
+  Description: '{CompanionGrowthDetail}
+
+    Erhalte am Zugende {Level} |Block| pro unterschiedlichem Typ erfolgreich mit |Beibehalten| auf der Hand gehaltener Verbündeter, beeinflusst durch aktuellen |Geist|; verbessert auch durch |Feuerkraft|. Höchstens drei Typen pro Zug; gleichnamige Verbündete zählen einmal. Mehrere Kopien addieren ihren Basis-|Block|.
+
+    Bisher gezählt: {RetainedCount}/3.'
+  Brief: 'Zu Beginn deines Zuges gewährt jede Kopie mit gleicher Wahrscheinlichkeit 2 Geist oder 2 Feuerkraft.
+
+    Am Zugende gewähren bis zu drei verschiedene auf der Hand beibehaltene Verbündete Block, erhöht durch Geist und (verbessert) Feuerkraft. Kopien addieren ihren Basis-Block. Gleichnamige Verbündete zählen einmal.'
+KgAbilityU22:
+  Name: Nicht wahr?
+  Description: 'Erhalte in jedem Zug beim Betreten der |Wolfsform| {Level} |Geist|.
+
+    Nach dem Ziehen zu Zugbeginn schicke bis zu {Level} Statuskarten deiner Hand ins |Exil|.'
+  Brief: 'Erhalte in jedem Zug beim Betreten der |Wolfsform| 1 |Geist|.
+
+    Nach dem Ziehen zu Zugbeginn kannst du bis zu 1 Statuskarte deiner Hand ins |Exil| schicken.'
+KgAbilityU23:
+  Name: Atem eines vorüberziehenden Schattens
+  Description: Erfolgreiches Ausweichen bereitet Temporären Geist für deinen nächsten Zug vor.
+  Brief: Jede Kopie verzeichnet 2 Temporären Geist für jeden der ersten 2 pro Runde erfolgreich ausgewichenen gegnerischen Angriffe (verbessert 3). Erhalte ihn zu Beginn des nächsten Zuges. Kopien zählen getrennt; Präzise oder nicht ausgewichene Angriffe lösen dies nicht aus.
+KgAbilityU24:
+  Name: Mondtagebuch
+  Description: Nach der ersten wirksamen manuellen |Mondverschiebung| in jedem deiner Züge ziehe {Level} Karten.
+  Brief: Nach der ersten wirksamen manuellen |Mondverschiebung| in jedem deiner Züge ziehe {Level} Karten.
+KgAbilityU25:
+  Name: Wildes Blut
+  Description: Das erste Mal, wenn du LP verlierst, erhalte {Level} |Wildheit|. Wird zu Beginn jedes deiner Züge zurückgesetzt.
+  Brief: Erhalte zusätzliche |Wildheit|, wenn du erstmals LP verlierst. Wird zu Beginn jedes deiner Züge zurückgesetzt.
+KgAbilityU26:
+  Name: Ruhe im Wald
+  Description: Immer wenn die |Wolfsform| endet, erhalte 5 |Barriere| und 1 |Ausweichen|; verbessert 8 |Barriere| und 1 |Ausweichen|. Mehrere Kopien addieren sich.
+  Brief: Immer wenn die |Wolfsform| endet, erhalte 5 |Barriere| und 1 |Ausweichen|; verbessert 8 |Barriere| und 1 |Ausweichen|. Mehrere Kopien addieren sich.
+KgAbilityR13:
+  Name: Kochendes Bestienblut
+  Description: Jede |Wolfsform| gewährt {FuryBonus} zusätzliche |Temporäre Feuerkraft| und {FuryMana}; ziehe {FuryDraw} Karten.
+  Brief: Jede |Wolfsform| zieht 1 zusätzliche Karte pro Kochendes Bestienblut. Eine normale Kopie gewährt [mana:1R] und 1 |Temporäre Feuerkraft|; eine verbesserte [mana:1P] und 2 |Temporäre Feuerkraft|.
+KgAbilityR14:
+  Name: Tiefe Mondprägung
+  Description: 'Vervollständige in diesem Zug ein Gegenphasen-Paar, um die Grundbelohnung der zweiten Phase zu wiederholen. Bei Vollmond löst dies die Wolfsform erneut aus.
+
+    Jedes Paar: einmal pro eigenem Zug, wiederholt Belohnungen {Level}-mal. Boni der Stufen 6–8 werden nicht wiederholt.
+
+    {PairDetail}'
+  Brief: 'Vervollständige in diesem Zug ein Gegenphasen-Paar, um die Grundbelohnung der zweiten Phase zu wiederholen. Bei Vollmond löst dies die Wolfsform erneut aus.
+
+    Jede Fähigkeitskopie wiederholt Belohnungen einmal. Jedes Paar kann einmal pro eigenem Zug vollendet werden; Boni der Stufen 6–8 werden nicht wiederholt.'
+KgRelativeMoonRule:
+  Name: Gegenphasen
+  Description: 'Zwei Phasen, einen halben Zyklus voneinander entfernt. Paare zählen tatsächlich in diesem Zug betretene Phasen, auch vor dem Spielen der Fähigkeit.
+
+    4 Schritte Abstand: Neumond / Vollmond, Zunehmende Sichel / Abnehmender Mond, Erstes Viertel / Letztes Viertel, Zunehmender Mond / Abnehmende Sichel.
+
+    Jedes Paar kann einmal pro eigenem Zug vollendet werden.'
+  Brief: 'Zwei Phasen, einen halben Zyklus voneinander entfernt. Paare zählen tatsächlich in diesem Zug betretene Phasen, auch vor dem Spielen der Fähigkeit.
+
+    4 Schritte Abstand: Neumond / Vollmond, Zunehmende Sichel / Abnehmender Mond, Erstes Viertel / Letztes Viertel, Zunehmender Mond / Abnehmende Sichel.
+
+    Jedes Paar kann einmal pro eigenem Zug vollendet werden.'
+KgAbilityR16:
+  Name: Mond hinter dem Bambus
+  Description: Die ersten {Level}-mal pro Runde, wenn du einem gegnerischen Angriff mit |Ausweichen| entgehst, erhalte [mana:1G] und 2 |Belebung|.
+  Brief: Die ersten {Level}-mal pro Runde, wenn du einem gegnerischen Angriff mit |Ausweichen| entgehst, erhalte [mana:1G] und 2 |Belebung|.
+KgAbilityR17:
+  Name: Mut in der Zurückhaltung
+  Description: 'Am Ende deines Zuges, falls in dieser Runde keine Angriffskarten gespielt wurden, bereite die ersten {Level} Angriffskarten des nächsten Zuges darauf vor, einmal zusätzlich gespielt zu werden.
+
+    Automatische Angriffe zählen ebenfalls. Zusätzliche Ausführungen verbrauchen keine weitere Ladung. Bereits durch einen anderen Effekt wiederholte Angriffe werden weder wiederholt noch gezählt.
+
+    Mehrere Kopien addieren ihre Ladungen; sie halten nur für den direkt folgenden Zug.
+
+    {RestDetail}'
+  Brief: 'Nach einem Zug ohne Angriffe bereite die ersten 2 Angriffskarten des nächsten Zuges darauf vor, einmal zusätzlich gespielt zu werden (verbessert 3).
+
+    Automatische Angriffe zählen ebenfalls. Zusätzliche Ausführungen verbrauchen keine weitere Ladung. Bereits durch einen anderen Effekt wiederholte Angriffe werden weder wiederholt noch gezählt.
+
+    Mehrere Kopien addieren ihre Ladungen; sie halten nur für den direkt folgenden Zug.'
+KgAbilityR22:
+  Name: Wissenschaftliche Fellpflege
+  Description: 'Erhalte zu Beginn deines Zuges {Level} |Belebung|.
+
+    Jede Kopie zieht 1 Karte pro 4 ins |Exil| geschickten Karten, zugübergreifend getrennt gezählt.'
+  Brief: 'Erhalte jetzt und zu Beginn jedes deiner Züge 3/5 |Belebung|.
+
+    Immer wenn 4 Karten ins |Exil| gehen, ziehe 1 Karte.'
+KgAbilityR21:
+  Name: Laub als Zunder
+  Description: Die ersten {Level}-mal pro Zug, wenn du eine Karte ins |Exil| schickst, erhalte [mana:1R].
+  Brief: 'Die ersten 2-mal pro Zug, wenn du eine Karte ins |Exil| schickst, erhalte [mana:1R] (verbessert 3-mal).
+
+    Vor dem Spielen dieser Fähigkeit ins |Exil| geschickte Karten zählen ebenfalls.'
+KgAbilityR24:
+  Name: Den Mond durch Schatten jagen
+  Description: 'Das Betreten einer Phase gewährt Temporäre Feuerkraft; eine manuelle Mondverschiebung fügt eine Verfolgung hinzu. Wiederholte Belohnungen zählen nicht als neue Eintritte.
+
+    Jeder Eintritt: {Level} Temporäre Feuerkraft. Zusätzliche Mondverschiebung: {ChaseSteps}.
+
+    Kopien stapeln nur ihre Temporäre Feuerkraft.'
+  Brief: 'Das Betreten einer Phase gewährt Temporäre Feuerkraft; eine manuelle Mondverschiebung fügt eine Verfolgung hinzu. Wiederholte Belohnungen zählen nicht als neue Eintritte.
+
+    Normal: 2 Temporäre Feuerkraft pro Eintritt und zusätzliche Mondverschiebung 1. Verbessert: 3 Temporäre Feuerkraft und zusätzliche Mondverschiebung 1.
+
+    Kopien stapeln nur ihre Temporäre Feuerkraft.'
+KgAbilityU29:
+  Name: Das Fell glätten
+  Description: Für jedes 1 ins |Exil| geschickte |Wolfsfell| erhältst du {Level} |Block|.
+  Brief: Für jedes 1 ins |Exil| geschickte |Wolfsfell| erhältst du {Level} |Block|.
+KgAbilityR25:
+  Name: Dreieckszahn
+  Description: 'Betritt zu Beginn jedes deiner Züge die |Wolfsform|.
+
+    Verdoppelt den Gewinn von |Wildheit|; Verwandlungen haben kein Limit.
+
+    Schicke neu erhaltenes |Wolfsfell| sofort ins |Exil| und erhalte 1 |Temporäre Feuerkraft| pro Karte.
+
+    Noch {Level} deiner Züge übrig. Bei Ablauf fügst du dir |Präzise|-Schaden in Höhe von {ExpiryDamagePercent}% deiner maximalen LP zu.'
+  Brief: 'Betritt zu Beginn jedes deiner Züge die |Wolfsform|.
+
+    Verdoppelt den Gewinn von |Wildheit|; Verwandlungen haben kein Limit.
+
+    Schicke neu erhaltenes |Wolfsfell| sofort ins |Exil| und erhalte 1 |Temporäre Feuerkraft| pro Karte.
+
+    Noch {Level} deiner Züge übrig. Bei Ablauf fügst du dir |Präzise|-Schaden in Höhe von {ExpiryDamagePercent}% deiner maximalen LP zu.'
+KgFlowerDebt:
+  Name: Pakt der Blumengöttin
+  Description: 'Die geliehene Kraft hält noch {FlowerTurns} Züge an.
+
+    Wenn du bei Ablauf noch nicht gewonnen hast, verliere die geliehene |Feuerkraft| sowie die vereinbarten LP und erhalte für diesen Zug 6 |Temporär Feuerkraft Senken| und 6 |Temporär Geist Senken|.
+
+    Dieser LP-Verlust kann tödlich sein.'
+  Brief: 'Die geliehene Kraft hält noch {FlowerTurns} Züge an.
+
+    Wenn du bei Ablauf noch nicht gewonnen hast, verliere die geliehene |Feuerkraft| sowie die vereinbarten LP und erhalte für diesen Zug 6 |Temporär Feuerkraft Senken| und 6 |Temporär Geist Senken|.
+
+    Dieser LP-Verlust kann tödlich sein.'
+KgMoonMemory:
+  Name: Meisterschaft des Mondschattens
+  Description: Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
+  Brief: Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
+KgMoonShiftRule:
+  Name: Mondverschiebung
+  Description: '{ManualMoonForecast}
+
+    Rücke um die gewählte Distanz vor und erhalte nur die Zielbelohnung. Ohne Phase wird eine zufällige Startphase gesetzt.'
+  Brief: '{ManualMoonForecast}
+
+    Rücke um die gewählte Distanz vor und erhalte nur die Zielbelohnung. Ohne Phase wird eine zufällige Startphase gesetzt.'
+KgAbilityR26:
+  Name: Grenzenloser Mondschatten
+  Description: 'Betritt zu Beginn jedes deiner Züge den |Vollmond|.
+
+    Jedes |Wolfsfell| kostet in diesem Kampf 0.
+
+    Immer wenn du ein |Wolfsfell| spielst, erhalte 1 |Geist|.'
+  Brief: 'Betritt zu Beginn jedes deiner Züge den |Vollmond|.
+
+    Jedes |Wolfsfell| kostet in diesem Kampf 0.
+
+    Immer wenn du ein |Wolfsfell| spielst, erhalte 1 |Geist|.'
+KgBankedSpirit:
+  Name: Geist speichern
+  Description: Erhalte zu Beginn deines nächsten Zuges {Level} Temporären Geist.
+  Brief: Wähle bis zur angegebenen Menge verfügbaren Temporären Geistes, um ihn jetzt zu entfernen und im nächsten Zug nach Erschöpfung und der natürlichen Mondbelohnung zurückzuerhalten. Du kannst null speichern. Diese Karte berechnet Block nach dem Speichern. Speichern löst Mond-Jagen nicht aus. Nach dem Kampf gelöscht.
+KgSpiritSpendRule:
+  Name: Umwandlung temporärer Attribute
+  Description: Verfügbare temporäre Attribute sind der kleinere Wert aus positivem temporärem Status und aktuellem Gesamtattribut (mindestens 0).
+  Brief: Verbrauche nur das verfügbare positive temporäre Attribut; dauerhafte Attribute und negative Status bleiben unberührt. Restpunkte unter einer Schwelle werden dennoch verbraucht. Schaden richtet sich nach dem tatsächlich gezahlten Betrag; mehrere Ziele zahlen einmal, Wiederholungen zahlen erneut. Tauschen wechselt verfügbare Temporäre Feuerkraft und Temporären Geist, ohne Werte zu kopieren.
+KgPreparedRule:
+  Name: Vorbereitung
+  Description: Regeln für Beibehalten und Kostenvorbereitung.
+  Brief: 'Für später aufheben: Behalte eine andere Karte ohne X-Kosten bei. Bleibt sie bis zum nächsten Zug, kostet ihr erstes normales Ausspielen [mana:1A] weniger. Dieser Rabatt stapelt sich nicht auf derselben Karte und verfällt am Zugende. Vorausplanen: Lege eine Karte ohne X-Kosten vom Ablagestapel oben auf den Nachziehstapel; ihr nächstes normales Ausspielen kostet [mana:1A] (verbessert 0) und stellt dann ihre Kosten wieder her. Automatisches Ausspielen verbraucht diese Rabatte nicht.'
+KgFriendRule:
+  Name: Sekibankis Verfolgung
+  Description: Zielt vor jedem Treffer auf den Gegner mit den aktuell wenigsten LP.
+  Brief: Zielt vor jedem Treffer auf den Gegner mit den aktuell wenigsten LP.
+KgFurRule:
+  Name: Automatisches Wolfsfell
+  Description: 'Zahlt automatisch seine Kosten und spielt sich beim Ziehen auf die Hand.
+
+    Durch Verwandlung erzeugtes Wolfsfell hat |Nachschub|.
+
+    Ausspielen gewährt 1 <sprite="Point" name="Power">; direktes Exilieren nicht.'
+  Brief: 'Wolfsfell zahlt automatisch 1 Mana, wird gespielt und ins Exil geschickt. Fehlt Mana, wartet es und setzt fort, sobald Mana verfügbar ist. Exilieren durch andere Effekte zahlt diese Kosten nicht.
+
+    Durch Verwandlung erzeugtes Wolfsfell hat |Nachschub|.
+
+    Ausspielen gewährt 1 <sprite="Point" name="Power">; direktes Exilieren nicht.'
+KgAbilityR11:
+  Name: Mit dem Mond atmen
+  Description: Erhalte Temporären Geist beim manuellen Betreten verschiedener Mondphasen in jedem Zug.
+  Brief: Jede Kopie gewährt 1 Temporären Geist für jedes der ersten 2 verschiedenen manuellen Ziele pro Zug (verbessert 3). Natürliche Wechsel, übersprungene Phasen und wiederholte Belohnungen zählen nicht. Kopien werden getrennt verfolgt und zu Beginn des nächsten Zuges zurückgesetzt.
+KgDelayedManaLoss:
+  Name: Mana-Entzug
+  Description: Verliere zu Beginn deines nächsten Zuges zufällig {Level} Mana.
+  Brief: Verliere zu Beginn deines nächsten Zuges zufällig {Level} Mana.
+KgMoonPhaseRule:
+  Name: Mondphasen
+  Brief: '{HuntPhaseRule}'
+  Description: '{HuntPhaseRule}'
+KgRabbitHunt:
+  Name: Hasenjagd
+  Description: Wiederhole nach einem Angriff auf einen Hasengegner den Angriff einmal gegen dasselbe Ziel.
+  Brief: Wiederhole nach einem Angriff auf einen Hasengegner den Angriff einmal gegen dasselbe Ziel.
+KgMoonflipRule:
+  Name: Mondwechsel
+  Description: '{MoonflipForecast}
+
+    Betritt die gegenüberliegende Phase und erhalte ihre Belohnungen. Ohne Phase betritt eine zufällige.
+
+    Zählt als 1 manuelle Mondverschiebung; Zwischenphasen werden nicht durchschritten.'
+  Brief: '{MoonflipForecast}
+
+    Betritt die gegenüberliegende Phase und erhalte ihre Belohnungen. Ohne Phase betritt eine zufällige.
+
+    Zählt als 1 manuelle Mondverschiebung; Zwischenphasen werden nicht durchschritten.'
+KgSenYoAttackTurn:
+  Name: Sen-YO! — Angriff (Dieser Zug)
+  Description: 'Spiele Angriffskarten ohne zusätzliches Mana erneut.
+
+    Noch {Level} Anwendungen. Verfällt am Ende des aktuellen Zuges.'
+  Brief: Spiele Angriffskarten ohne zusätzliches Mana erneut. Nur in diesem Zug.
+KgSenYoAttackHold:
+  Name: Sen-YO! — Angriff
+  Description: 'Spiele Angriffskarten ohne zusätzliches Mana erneut.
+
+    Noch {Level} Anwendungen. Bleibt für diesen Kampf über Züge hinweg bestehen.'
+  Brief: Spiele Angriffskarten ohne zusätzliches Mana erneut. Ladungen bleiben über Züge hinweg bestehen.
+KgSenYoDefenseTurn:
+  Name: Sen-YO! — Verteidigung (Dieser Zug)
+  Description: 'Spiele Verteidigungskarten ohne zusätzliches Mana erneut.
+
+    Noch {Level} Anwendungen. Verfällt am Ende des aktuellen Zuges.'
+  Brief: Spiele Verteidigungskarten ohne zusätzliches Mana erneut. Nur in diesem Zug.
+KgSenYoDefenseHold:
+  Name: Sen-YO! — Verteidigung
+  Description: 'Spiele Verteidigungskarten ohne zusätzliches Mana erneut.
+
+    Noch {Level} Anwendungen. Bleibt für diesen Kampf über Züge hinweg bestehen.'
+  Brief: Spiele Verteidigungskarten ohne zusätzliches Mana erneut. Ladungen bleiben über Züge hinweg bestehen.
+KgSummonRule:
+  Name: Ruf
+  Description: Immer wenn du dich verwandelst, nimm diese Karte vom Nachzieh- oder Ablagestapel auf die Hand. Beschwört selbst keinen Wolf.
+  Brief: Immer wenn du dich verwandelst, nimm diese Karte vom Nachzieh- oder Ablagestapel auf die Hand. Beschwört selbst keinen Wolf.
+KgAbilityU41:
+  Name: Eine vernünftige Werwölfin
+  Description: '|Wolfsform| hält 2 deiner Züge an und erzeugt kein |Wolfsfell|.
+
+    Während der Verwandlung kann |Wildheit| ihre Schwelle nicht erreichen. Eine aktive seltene Wolfsform-Fähigkeit hebt diese Einschränkung auf.'
+  Brief: '|Wolfsform| hält 2 deiner Züge an und erzeugt kein |Wolfsfell|.
+
+    Während der Verwandlung kann |Wildheit| ihre Schwelle nicht erreichen. Eine aktive seltene Wolfsform-Fähigkeit hebt diese Einschränkung auf.'
+KgAbilityR30:
+  Name: Zurückkehrende Wildheit
+  Description: Immer wenn du die Wolfsform annimmst, erhalte zusätzlich <sprite="ManaSprite" name="P">×{Level}.
+  Brief: Immer wenn du die Wolfsform annimmst, erhalte zusätzlich <sprite="ManaSprite" name="P">.
+KgAbilityU42:
+  Name: Die Bestie im Inneren
+  Description: Immer wenn du Wildheit erhältst, erhalte zusätzlich {Level} Wildheit.
+  Brief: Immer wenn du Wildheit erhältst, erhalte zusätzlich 1 Wildheit.
+KgAbilityU43:
+  Name: Die Gelegenheit ergreifen
+  Description: 'Nach jeweils 5 Mondverschiebungen (verbessert 3) nimm einen zufälligen Angriff aus dem Nachziehstapel auf die Hand. Fortschritt bleibt über Züge erhalten; jede Kopie zählt getrennt.
+
+    {ProgressDetail}'
+  Brief: Nach jeweils 5 Mondverschiebungen (verbessert 3) nimm einen zufälligen Angriff aus dem Nachziehstapel auf die Hand. Fortschritt bleibt über Züge erhalten; jede Kopie zählt getrennt.
+KgAbilityU45:
+  Name: Mondwärtiger Schwung
+  Description: 'Nach jedem der ersten 1 (verbessert 2) gespielten Angriffe in deinem Zug: Mondverschiebung 1. Jede Kopie zählt getrennt.
+
+    {ProgressDetail}'
+  Brief: 'Nach jedem der ersten 1 (verbessert 2) gespielten Angriffe in deinem Zug: Mondverschiebung 1. Jede Kopie zählt getrennt.'
+KgHoldingBack:
+  Name: Zurückhalten
+  Description: 'Die nächste |Wildheit|-Schwelle in diesem Zug gewährt |Kann es nicht zurückhalten!|. Bei voller Hand geht sie auf den Ablagestapel.
+
+    Dies verbraucht einen Wildheits-Auslöser. Löse die |Wolfsform| aus, wenn du die Karte spielst.'
+  Brief: Die nächste |Wildheit|-Schwelle in diesem Zug gewährt |Kann es nicht zurückhalten!|. Bei voller Hand geht sie auf den Ablagestapel.
+KgExileImmunityRule:
+  Name: Kann nicht ins Exil
+  Description: Diese Karte kann nicht ins |Exil| gelegt werden.
+  Brief: Diese Karte kann nicht ins |Exil| gelegt werden.
+KgAbilityU49:
+  Name: Jetzt bist du dran
+  Brief: 'Nach jeder Verwandlung in die |Wolfsform| ist der nächste manuell gespielte Angriff |Präzise|.
+
+    Wende nach dessen Auflösung {Level} |Verwundbar| auf jeden angegriffenen Gegner an.'
+  Description: 'Nach jeder Verwandlung in die |Wolfsform| ist der nächste manuell gespielte Angriff |Präzise|.
+
+    Wende nach dessen Auflösung {Level} |Verwundbar| auf jeden angegriffenen Gegner an.
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: Durchhalten
+  Description: Für den Rest dieses Kampfes sind alle Kopien von |Durchatmen| |verbessert|.
+  Brief: Für den Rest dieses Kampfes sind alle Kopien von |Durchatmen| |verbessert|.
+KgBossHunt:
+  Name: Bambusmond-Jagd
+  Description: '{Form} · Wildheit {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    In menschlicher Form erhältst du 2 Wildheit pro LP-kostendem Treffer und 2 nach jedem Zug. Bei der Schwelle bereitest du die Verwandlung vor. Rückkehr in menschliche Form nach der Wolfshaltung.
+
+    Jede Aktion rückt den Mond um eine Phase weiter. Vollmond in menschlicher Form gewährt 4 zusätzliche Wildheit. Neumond gewährt 4 Block.'
+  Brief: Die Bossin verwandelt sich bei ihrer Wildheitsschwelle. Ihre Aktionen bewegen den Mond.
+KgInsectNotice:
+  Name: Insektenmitteilung
+  Description: 'Bestellungen werden zu Beginn deines nächsten Zuges geliefert.
+
+    {Orders}'
+  Brief: Bestellungen werden zu Beginn deines nächsten Zuges geliefert.
+KgAbilityU59:
+  Name: Ich bin nicht müde!
+  Description: Für den Rest dieses Kampfes gehen alle Kopien von |Durchatmen| automatisch ins |Exil|.
+  Brief: Für den Rest dieses Kampfes gehen alle Kopien von |Durchatmen| automatisch ins |Exil|.
+KgLifesteal:
+  Name: Lebensraub
+  Description: Immer wenn dein Angriff in diesem Zug ungeblockten LP-Schaden verursacht (ohne Block und Barriere), heile ebenso viele LP.
+  Brief: Angriffe heilen LP in Höhe des tatsächlich verursachten LP-Schadens (ohne Block und Barriere).
+KgMedicineVenomPower:
+  Name: Giftwelle
+  Description: Erhalte zu Beginn des nächsten Zuges (bevor |Gift| auslöst) |Feuerkraft| in Höhe deines aktuellen |Gift| × {Level}.
+  Brief: Erhalte zu Beginn des nächsten Zuges vor dem Auslösen von |Gift| |Feuerkraft| in Höhe deines aktuellen |Gift|.
+KgReserveRule:
+  Name: Reservierung
+  Description: Wähle Angriff, Verteidigung oder Fähigkeit. Nimm zu Beginn des nächsten Zuges eine zufällige Karte dieses Typs aus dem Nachziehstapel auf die Hand; ziehe 1, falls keine vorhanden ist.
+  Brief: Wähle Angriff, Verteidigung oder Fähigkeit zur Lieferung aus dem Nachziehstapel zu Beginn des nächsten Zuges (oder ziehe 1, falls keine vorhanden ist).
+KgMalletChampionStatus:
+  Name: Echo deines vergangenen Selbst
+  Description: 'Archetyp: {Archetype} ({MechanismState})
+
+    Spielt dein letztes siegreiches Kagerou-Schlegelecho-Deck gegen Seija (Nachziehstapel {DrawCount} · Hand {HandCount} · Ablagestapel {DiscardCount} · Exil {ExileCount}).
+
+    Phase 1 skaliert 4/5/6 Mana (4–5 Karten) und erhält alle 2 Züge +2 Feuerkraft. Bei ≤50% LP aktiviert sich Blutmond-Überladung: entfernt Schwächungen, gewährt 30 Block & 20 Barriere, dann 7 Mana, 6 Karten und +2 Feuerkraft jeden Zug.
+
+    Kagerou erhält 1 Temporäre Feuerkraft pro Wolfsfell, das du bekommst. Ausspielen oder Exilieren annulliert 1 Punkt (einmal pro Karte).'
+  Brief: Spielt dein letztes siegreiches Schlegelecho-Deck, weckt Blutmond-Überladung bei halben LP und kündigt exakte Kartenfolgen an.
+KgHuntingPack:
+  Name: Schattenwolf
+  Brief: 'Nur Wölfe in Angriffsstellung können entsandt werden. Sie beißen für ihre Macht und ziehen sich zurück.
+
+    Feuerkraft erhöht die Macht jedes Wolfs.
+
+    Rufe jeden Zug 1 mit Basismacht zurück. Gold markiert den nächsten Wolf.'
+  Description: 'Hier {Waiting}/{PackSize} · Limit {PackCap} · Verfügbar {AvailableWolves}
+
+    Nur Wölfe in Angriffsstellung können entsandt werden. Sie beißen für ihre Macht und ziehen sich zurück.
+
+    Feuerkraft erhöht die Macht jedes Wolfs.
+
+    Rufe jeden Zug 1 mit Basismacht zurück. Gold markiert den nächsten Wolf.
+
+    |Konter| Kann nicht entsandt werden. Wenn ein gegnerischer Angriff LP kosten würde, blockt er bis zur Macht des Wolfs, fügt dem Angreifer seine Macht zu und geht.'
+KgWolfGuardRule:
+  Name: Konter
+  Brief: Kann nicht entsandt werden. Wenn ein gegnerischer Angriff LP kosten würde, blockt er bis zur Macht des Wolfs, fügt dem Angreifer seine Macht zu und geht.
+  Description: Kann nicht entsandt werden. Wenn ein gegnerischer Angriff LP kosten würde, blockt er bis zur Macht des Wolfs, fügt dem Angreifer seine Macht zu und geht.
+KgInscription:
+  Name: Inschrift
+  Brief: Jede Phase hält 1 Marke (oder 2 mit Zwillingsmondspiegel). Die älteste Marke wird ersetzt, wenn sie voll ist.
+  Description: Jede Phase hält 1 Marke (oder 2 mit Zwillingsmondspiegel). Die älteste Marke wird ersetzt, wenn sie voll ist.
+KgAbilityR09:
+  Name: Mondmeisterschaft
+  Brief: Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
+  Description: Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
+KgAbilityH01:
+  Name: Einsamer Wolf
+  Brief: Wolfslimit 1. Basismacht +10. Verdoppelt Machtgewinne und den Machtbonus durch Feuerkraft.
+  Description: Wolfslimit 1. Basismacht +10. Verdoppelt Machtgewinne und den Machtbonus durch Feuerkraft.
+KgAbilityH02:
+  Name: Rudelführer
+  Brief: Entsende zuerst den Wolf mit der höchsten Macht.
+  Description: Entsende zuerst den Wolf mit der höchsten Macht.
+KgAbilityH03:
+  Name: Treuer Hund
+  Brief: Der erste zurückkehrende Wolf pro Zug behält seine Macht.
+  Description: Der erste zurückkehrende Wolf pro Zug behält seine Macht.
+KgAbilityH04:
+  Name: Verstärkung
+  Brief: Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.
+  Description: Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.
+KgAbilityH05:
+  Name: Rollendes Heulen
+  Brief: Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 1 Macht.
+  Description: Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 1 Macht.
+KgAbilityH06:
+  Name: Keine Lieblinge
+  Brief: Am Zugende erhält der schwächste Wolf 3 Macht.
+  Description: Am Zugende erhält der schwächste Wolf 3 Macht.
+KgAbilityH07:
+  Name: Mondlichtschritte
+  Brief: Rufe beim ersten erfolgreichen Ausweichen pro Zug 1 Wolf zurück.
+  Description: Rufe beim ersten erfolgreichen Ausweichen pro Zug 1 Wolf zurück.
+KgAbilityH08:
+  Name: Eine Öffnung
+  Brief: Bei erfolgreichem Ausweichen erhält der schwächste Wolf 2 Macht.
+  Description: Bei erfolgreichem Ausweichen erhält der schwächste Wolf 2 Macht.
+KgAbilityH09:
+  Name: Schwindendes Rudel
+  Brief: Erhalte 1 Ausweichen, wenn du erstmals pro Zug deinen letzten Wolf entsendest.
+  Description: Erhalte 1 Ausweichen, wenn du erstmals pro Zug deinen letzten Wolf entsendest.
+KgAbilityH10:
+  Name: Liebling
+  Brief: Am Zugende erhält der stärkste Wolf {MightBonus} Macht.
+  Description: Am Zugende erhält der stärkste Wolf {MightBonus} Macht.
+KgAbilityH11:
+  Name: Umzingelt
+  Brief: Bisse verursachen 2 zusätzlichen Schaden pro weiterem anwesenden Wolf.
+  Description: Bisse verursachen 2 zusätzlichen Schaden pro weiterem anwesenden Wolf.
+KgAbilityH12:
+  Name: Im Gleichschritt
+  Brief: Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
+  Description: Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
+KgAbilityH13:
+  Name: Mithalten
+  Brief: Zurückkehrende Wölfe erhalten 2 Macht.
+  Description: Zurückkehrende Wölfe erhalten 2 Macht.
+KgAbilityH21:
+  Name: Mikromeister
+  Brief: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
+  Description: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
+KgAbilityH22:
+  Name: Wachsendes Rudel
+  Brief: Wolfslimit 4. Inaktiv mit Einsamer Wolf.
+  Description: Wolfslimit 4. Inaktiv mit Einsamer Wolf.
+KgAbilityH23:
+  Name: Todesstoß
+  Brief: Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.
+  Description: Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.
+KgAbilityH24:
+  Name: Erster in der Reihe
+  Brief: Bei vollem Wolfslimit mit allen Wölfen anwesend entsendet jeder überschüssige Ruf 1 Wolf auf den Gegner mit den wenigsten LP.
+  Description: Bei vollem Wolfslimit mit allen Wölfen anwesend entsendet jeder überschüssige Ruf 1 Wolf auf den Gegner mit den wenigsten LP.
+KgAbilityH25:
+  Name: In deinem Schatten
+  Brief: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
+  Description: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
+KgAbilityH28:
+  Name: Zahn um Zahn
+  Brief: '|Konter| verursacht 3 zusätzlichen Schaden.'
+  Description: '|Konter| verursacht 3 zusätzlichen Schaden.'
+KgAbilityH29:
+  Name: Wachablösung
+  Brief: Rufe nach dem ersten |Konter| pro Zug 1 Wolf zurück.
+  Description: Rufe nach dem ersten |Konter| pro Zug 1 Wolf zurück.
+KgAbilityH30:
+  Name: Wachsame Garde
+  Brief: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
+  Description: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
+KgAbilityH31:
+  Name: Zwillingsmondlicht
+  Brief: Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte {Level} |Ausweichen| und ziehe {Level} Karte.
+  Description: Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte {Level} |Ausweichen| und ziehe {Level} Karte.
+KgAbilityH32:
+  Name: Dem Ruf folgen
+  Brief: Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.
+  Description: Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.
+KgMarkFang:
+  Name: Zahn
+  Brief: Beim aktiven Eintritt erhält der Wolf mit der geringsten Macht 2 Macht.
+  Description: Beim aktiven Eintritt erhält der Wolf mit der geringsten Macht 2 Macht.
+KgMarkHome:
+  Name: Heim
+  Brief: Beim aktiven Eintritt rufe 1 Wolf zurück. Sind alle anwesend, erhält stattdessen der stärkste 1 Macht.
+  Description: Beim aktiven Eintritt rufe 1 Wolf zurück. Sind alle anwesend, erhält stattdessen der stärkste 1 Macht.
+KgMarkLight:
+  Name: Licht
+  Brief: Beim aktiven Eintritt ziehe 1 zusätzliche Karte.
+  Description: Beim aktiven Eintritt ziehe 1 zusätzliche Karte.
+KgAbilityH33:
+  Name: Nachbild
+  Brief: Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.
+  Description: Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.
+KgDispatchRule:
+  Name: Entsenden
+  Brief: Immer wenn diese Karte einen Gegner angreift, entsende 1 Wolf in Angriffsstellung auf diesen Gegner.
+  Description: Immer wenn diese Karte einen Gegner angreift, entsende 1 Wolf in Angriffsstellung auf diesen Gegner.
+KgAbilityH37:
+  Name: Dunkle Seite des Mondes
+  Brief: Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.
+  Description: Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.
+KgAbilityH38:
+  Name: Das Blatt wenden
+  Brief: Nach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht.
+  Description: Nach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht.
+KgAbilityH39:
+  Name: Rache des Rudels
+  Brief: Nach einem |Konter| setzt jeder Wolf in Angriffsstellung einmal gegen den Angreifer nach.
+  Description: Nach einem |Konter| setzt jeder Wolf in Angriffsstellung einmal gegen den Angreifer nach.
+KgAbilityH40:
+  Name: Auf den Moment warten
+  Brief: Am Ende deines Zuges erhält der erste Wolf, den du im nächsten Zug entsendest, 1 zusätzlichen Biss pro Wolf in Angriffsstellung.
+  Description: Am Ende deines Zuges erhält der erste Wolf, den du im nächsten Zug entsendest, 1 zusätzlichen Biss pro Wolf in Angriffsstellung.

@@ -1,0 +1,630 @@
+KgWild:
+  Name: Selvageria
+  Description: 'Ganhe 1 de Selvageria quando um inimigo perder vida por dano; ganhe 2 quando você perder vida.
+
+    No limiar, consuma toda a Selvageria e transforme-se.
+
+    O limiar começa em {InitialWildThreshold} e sobe {WildThresholdStep} após cada transformação real.
+
+    {WildLimit}
+
+    Reinicia a contagem no início do seu turno.
+
+    {Detail}'
+  Brief: 'Ganhe 1 de Selvageria quando um inimigo perder vida por dano; ganhe 2 quando você perder vida.
+
+    No limiar, consuma toda a Selvageria e transforme-se.
+
+    O limiar começa em {InitialWildThreshold} e sobe {WildThresholdStep} após cada transformação real.
+
+    {WildLimit}
+
+    Reinicia a contagem no início do seu turno.'
+KgWolf:
+  Name: Forma de lobo
+  Description: 'Transforme-se para ganhar Poder de Fogo Temporário e suprimentos, curar e gerar Pelo de lobo.
+
+    Poder de Fogo Temporário: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Adicione 2 |{RestCardName}| à mão.
+
+    Ganhe <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> e compre 1 carta.
+
+    {WolfDetail}'
+  Brief: 'Transforme-se para ganhar Poder de Fogo Temporário e suprimentos, curar e gerar Pelo de lobo.
+
+    Poder de Fogo Temporário: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Adicione 2 |{RestCardName}| à mão.
+
+    Ganhe <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> e compre 1 carta.'
+KgFatigue:
+  Name: Fadiga
+  Description: Esta mecânica foi removida.
+  Brief: Esta mecânica foi removida.
+KgPendingFatigue:
+  Name: Cansaço
+  Description: Esta mecânica foi removida.
+  Brief: Esta mecânica foi removida.
+KgCounter:
+  Name: Contra-abertura
+  Description: Até o início do seu próximo turno, quando um ataque inimigo não causar perda de vida, cause {Level} de dano de ataque à origem dele, afetado pelo seu |Espírito| atual.
+  Brief: Até o próximo turno, quando um ataque inimigo não lhe causar dano à vida, cause a esse inimigo dano igual à sua Contra-abertura, aumentado por |Espírito|.
+KgInvigorated:
+  Name: Revigoramento
+  Description: Sempre que enviar um Pelo de lobo para Exilar, consuma 1 de Revigoramento para ganhar <sprite="ManaSprite" name="C">. Não aumenta o dano.
+  Brief: Sempre que enviar um Pelo de lobo para Exilar, consuma 1 de Revigoramento para ganhar <sprite="ManaSprite" name="C">. Não aumenta o dano.
+KgPhase0:
+  Name: Lua nova
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: Lua crescente
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: Quarto crescente
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: Gibosa crescente
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: Lua cheia
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: Gibosa minguante
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: Quarto minguante
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: Lua minguante
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityR27:
+  Name: Compostura perfeita
+  Description: Ao entrar em |Forma de lobo|, adicione |Tomar fôlego (Barreira)| à sua mão em vez disso.
+  Brief: Ao entrar em |Forma de lobo|, adicione |Tomar fôlego (Barreira)| à sua mão em vez disso.
+KgAbilityC17:
+  Name: O caminho do lobo
+  Description: Sempre que entrar em |Forma de lobo|, ganhe {Level} de |Poder de Fogo| adicional.
+  Brief: Sempre que entrar em |Forma de lobo|, ganhe {Level} de |Poder de Fogo| adicional.
+KgAbilityC18:
+  Name: Minhas companheiras
+  Description: '{CompanionGrowthDetail}
+
+    No fim do turno, ganhe {Level} de |Bloqueio| para cada tipo distinto de Aliada com |Reter| na mão, afetado pelo |Espírito| atual; se melhorada, também pelo |Poder de Fogo|. Conte no máximo três tipos por turno; Aliadas de mesmo nome contam uma vez. Múltiplas cópias somam seu |Bloqueio| base.
+
+    Contadas até agora: {RetainedCount}/3.'
+  Brief: 'No início do seu turno, cada cópia concede 2 de Espírito ou 2 de Poder de Fogo com igual chance.
+
+    No fim do turno, até três Aliadas distintas retidas na mão concedem Bloqueio, aumentada por Espírito e, se melhorada, Poder de Fogo. Cópias somam seu Bloqueio base. Aliadas de mesmo nome contam uma vez.'
+KgAbilityU22:
+  Name: Não é?
+  Description: 'Todo turno, ao entrar em |Forma de lobo|, ganhe {Level} de |Espírito|.
+
+    Após comprar no início do turno, envie até {Level} cartas de Status da mão para |Exilar|.'
+  Brief: 'Todo turno, ao entrar em |Forma de lobo|, ganhe 1 de |Espírito|.
+
+    Após comprar no início do turno, envie até 1 carta de Status da sua mão para |Exilar|.'
+KgAbilityU23:
+  Name: Sopro de uma sombra passageira
+  Description: Desvios bem-sucedidos preparam Espírito Temporário para o próximo turno.
+  Brief: Cada cópia registra 2 de Espírito Temporário para cada um dos primeiros 2 ataques inimigos evitados por rodada (ou 3 se melhorada). Receba no início do próximo turno. Cópias contam separadamente; ataques Precisos ou não evitados não ativam isso.
+KgAbilityU24:
+  Name: Diário lunar
+  Description: Após o primeiro |Desvio lunar| manual efetivo de cada turno, compre {Level} cartas.
+  Brief: Após o primeiro |Desvio lunar| manual efetivo de cada turno, compre {Level} cartas.
+KgAbilityU25:
+  Name: O sangue ferve
+  Description: Na primeira vez que perder vida, ganhe {Level} de |Selvageria|. Reinicia no início de cada turno.
+  Brief: Ganhe |Selvageria| extra na primeira vez que perder vida. Reinicia no início de cada turno.
+KgAbilityU26:
+  Name: Descanso na mata
+  Description: Sempre que |Forma de lobo| terminar, ganhe 5 de |Barreira| e 1 de |Desvio|; melhorada, 8 de |Barreira| e 1 de |Desvio|. Cópias se somam.
+  Brief: Sempre que |Forma de lobo| terminar, ganhe 5 de |Barreira| e 1 de |Desvio|; melhorada, 8 de |Barreira| e 1 de |Desvio|. Cópias se somam.
+KgAbilityR13:
+  Name: Sangue bestial fervente
+  Description: Cada |Forma de lobo| concede {FuryBonus} de |Poder de Fogo Temporário| extra e {FuryMana}; compre {FuryDraw} cartas.
+  Brief: Cada |Forma de lobo| compra 1 carta extra por Sangue bestial fervente. Uma cópia normal dá [mana:1R] e 1 de |Poder de Fogo Temporário|; melhorada, [mana:1P] e 2 de |Poder de Fogo Temporário|.
+KgAbilityR14:
+  Name: Marca lunar profunda
+  Description: 'Complete um par de fases opostas neste turno para repetir a recompensa básica da segunda fase. Completar em Lua cheia ativa Forma de lobo novamente.
+
+    Cada par: uma vez por turno, repete recompensas {Level} vezes. Bônus dos níveis 6–8 não são repetidos.
+
+    {PairDetail}'
+  Brief: 'Complete um par de fases opostas neste turno para repetir a recompensa básica da segunda fase. Completar em Lua cheia ativa Forma de lobo novamente.
+
+    Cada cópia da habilidade repete recompensas uma vez. Cada par completa uma vez por turno; bônus dos níveis 6–8 não são repetidos.'
+KgRelativeMoonRule:
+  Name: Fases opostas
+  Description: 'Duas fases a meio ciclo de distância. Pares contam fases realmente entradas neste turno, inclusive antes de jogar a Habilidade.
+
+    A 4 passos: Lua nova / Lua cheia, Lua crescente / Gibosa minguante, Quarto crescente / Quarto minguante, Gibosa crescente / Lua minguante.
+
+    Cada par pode ser completado uma vez por turno.'
+  Brief: 'Duas fases a meio ciclo de distância. Pares contam fases realmente entradas neste turno, inclusive antes de jogar a Habilidade.
+
+    A 4 passos: Lua nova / Lua cheia, Lua crescente / Gibosa minguante, Quarto crescente / Quarto minguante, Gibosa crescente / Lua minguante.
+
+    Cada par pode ser completado uma vez por turno.'
+KgAbilityR16:
+  Name: Lua além do bambu
+  Description: Nas primeiras {Level} vezes por rodada que evitar um ataque inimigo com |Desvio|, ganhe [mana:1G] e 2 de |Revigoramento|.
+  Brief: Nas primeiras {Level} vezes por rodada que evitar um ataque inimigo com |Desvio|, ganhe [mana:1G] e 2 de |Revigoramento|.
+KgAbilityR17:
+  Name: Coragem na contenção
+  Description: 'No fim do seu turno, se nenhuma carta de Ataque foi jogada nesta rodada, prepare para jogar as primeiras {Level} cartas de Ataque do próximo turno uma vez adicional.
+
+    Ataques automáticos também contam. Jogadas extras não consomem outra carga. Ataques já repetidos por outro efeito não repetem nem contam.
+
+    Múltiplas cópias somam cargas; elas duram apenas o turno seguinte.
+
+    {RestDetail}'
+  Brief: 'Após um turno sem ataques, prepare para jogar as primeiras 2 cartas de Ataque do próximo turno uma vez adicional (3 se melhorada).
+
+    Ataques automáticos também contam. Jogadas extras não consomem outra carga. Ataques já repetidos por outro efeito não repetem nem contam.
+
+    Múltiplas cópias somam cargas; elas duram apenas o turno seguinte.'
+KgAbilityR22:
+  Name: Higiene científica
+  Description: 'No início do seu turno, ganhe {Level} de |Revigoramento|.
+
+    Cada cópia compra 1 carta a cada 4 cartas enviadas para |Exilar|, contadas separadamente entre turnos.'
+  Brief: 'Ganhe 3/5 de |Revigoramento| agora e no início de cada turno.
+
+    Sempre que 4 cartas forem para |Exilar|, compre 1 carta.'
+KgAbilityR21:
+  Name: Folhas em lenha
+  Description: Nas primeiras {Level} vezes por turno que enviar uma carta para |Exilar|, ganhe [mana:1R].
+  Brief: 'Nas primeiras 2 vezes por turno que enviar uma carta para |Exilar|, ganhe [mana:1R] (3 vezes se melhorada).
+
+    Cartas enviadas para |Exilar| antes desta Habilidade também contam.'
+KgAbilityR24:
+  Name: Perseguindo a lua pelas sombras
+  Description: 'Entrar em uma fase concede Poder de Fogo Temporário; um Desvio lunar manual adiciona uma perseguição. Recompensas repetidas não são novas entradas.
+
+    Cada entrada: {Level} de Poder de Fogo Temporário. Desvio lunar adicional: {ChaseSteps}.
+
+    Cópias empilham apenas seu Poder de Fogo Temporário.'
+  Brief: 'Entrar em uma fase concede Poder de Fogo Temporário; um Desvio lunar manual adiciona uma perseguição. Recompensas repetidas não são novas entradas.
+
+    Normal: 2 de Poder de Fogo Temporário por entrada e Desvio lunar adicional 1. Melhorada: 3 de Poder de Fogo Temporário e Desvio lunar adicional 1.
+
+    Cópias empilham apenas seu Poder de Fogo Temporário.'
+KgAbilityU29:
+  Name: Alisar o pelo
+  Description: Para cada 1 |Pelo de lobo| enviado para |Exilar|, ganhe {Level} de |Bloqueio|.
+  Brief: Para cada 1 |Pelo de lobo| enviado para |Exilar|, ganhe {Level} de |Bloqueio|.
+KgAbilityR25:
+  Name: Presa triangular
+  Description: 'Entre em |Forma de lobo| no início de cada turno.
+
+    Dobra o ganho de |Selvageria|; transformações não têm limite.
+
+    Envie imediatamente para |Exilar| todo novo |Pelo de lobo| obtido e ganhe 1 de |Poder de Fogo Temporário| por carta.
+
+    Restam {Level} dos seus turnos. Ao expirar, cause dano |Preciso| a si mesma igual a {ExpiryDamagePercent}% da sua vida máxima.'
+  Brief: 'Entre em |Forma de lobo| no início de cada turno.
+
+    Dobra o ganho de |Selvageria|; transformações não têm limite.
+
+    Envie imediatamente para |Exilar| todo novo |Pelo de lobo| obtido e ganhe 1 de |Poder de Fogo Temporário| por carta.
+
+    Restam {Level} dos seus turnos. Ao expirar, cause dano |Preciso| a si mesma igual a {ExpiryDamagePercent}% da sua vida máxima.'
+KgFlowerDebt:
+  Name: Pacto da Deusa das Flores
+  Description: 'O poder emprestado dura mais {FlowerTurns} turnos.
+
+    Se não tiver vencido ao acabar o tempo, perca o |Poder de Fogo| emprestado e a vida combinada, e ganhe 6 de |Redução Temporária de Poder de Fogo| e 6 de |Redução Temporária de Espírito| neste turno.
+
+    Essa perda de vida pode ser letal.'
+  Brief: 'O poder emprestado dura mais {FlowerTurns} turnos.
+
+    Se não tiver vencido ao acabar o tempo, perca o |Poder de Fogo| emprestado e a vida combinada, e ganhe 6 de |Redução Temporária de Poder de Fogo| e 6 de |Redução Temporária de Espírito| neste turno.
+
+    Essa perda de vida pode ser letal.'
+KgMoonMemory:
+  Name: Maestria da sombra lunar
+  Description: Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
+  Brief: Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
+KgMoonShiftRule:
+  Name: Desvio lunar
+  Description: '{ManualMoonForecast}
+
+    Avance a distância escolhida e receba apenas a recompensa do destino. Sem fase, define uma fase inicial aleatória.'
+  Brief: '{ManualMoonForecast}
+
+    Avance a distância escolhida e receba apenas a recompensa do destino. Sem fase, define uma fase inicial aleatória.'
+KgAbilityR26:
+  Name: Sombra lunar sem limites
+  Description: 'No início de cada um dos seus turnos, entre em |Lua cheia|.
+
+    Todo |Pelo de lobo| custa 0 neste combate.
+
+    Sempre que jogar um |Pelo de lobo|, ganhe 1 de |Espírito|.'
+  Brief: 'No início de cada um dos seus turnos, entre em |Lua cheia|.
+
+    Todo |Pelo de lobo| custa 0 neste combate.
+
+    Sempre que jogar um |Pelo de lobo|, ganhe 1 de |Espírito|.'
+KgBankedSpirit:
+  Name: Guardar Espírito
+  Description: Ganhe {Level} de Espírito Temporário no início do próximo turno.
+  Brief: Escolha até a quantidade indicada de Espírito Temporário disponível para remover agora e recuperar no próximo turno, após Fadiga e a recompensa lunar natural. Você pode guardar zero. Esta carta calcula Bloqueio após guardar. Guardar não ativa Perseguindo a lua. Limpo após o combate.
+KgSpiritSpendRule:
+  Name: Conversão de atributos temporários
+  Description: Atributos temporários disponíveis são o menor entre o status temporário positivo e o atributo total atual, no mínimo 0.
+  Brief: Gaste apenas o atributo temporário positivo disponível, mantendo atributos permanentes e status negativos inalterados. Pontos restantes abaixo de um limiar também são gastos. O dano usa o valor realmente pago; vários alvos pagam uma vez, repetições pagam de novo. Trocar permuta Poder de Fogo Temporário e Espírito Temporário disponíveis sem copiar valores.
+KgPreparedRule:
+  Name: Preparação
+  Description: Regras de retenção e preparação de custo.
+  Brief: 'Guardar para depois: retenha outra carta sem custo X. Se retida até o próximo turno, seu primeiro uso normal custa [mana:1A] a menos. Esse desconto não acumula na mesma carta e expira no fim do turno. Planejar adiante: coloque uma carta sem custo X do descarte no topo da compra; seu próximo uso normal custa [mana:1A] (0 se melhorada) e depois restaura seu custo. Usos automáticos não consomem esses descontos.'
+KgFriendRule:
+  Name: Perseguição de Sekibanki
+  Description: Antes de cada golpe, mire no inimigo com menos vida atual.
+  Brief: Antes de cada golpe, mire no inimigo com menos vida atual.
+KgFurRule:
+  Name: Pelo de lobo automático
+  Description: 'Paga automaticamente seu custo e joga-se ao entrar na mão.
+
+    Pelo de lobo gerado por transformação tem |Repor|.
+
+    Jogar concede 1 <sprite="Point" name="Power">; exilar diretamente não.'
+  Brief: 'Pelo de lobo paga automaticamente 1 mana, joga-se e vai para Exilar. Sem mana disponível espera e retoma quando ganhar mana. Exilar por outro efeito não paga este custo.
+
+    Pelo de lobo gerado por transformação tem |Repor|.
+
+    Jogar concede 1 <sprite="Point" name="Power">; exilar diretamente não.'
+KgAbilityR11:
+  Name: Respirando com a lua
+  Description: Ganhe Espírito Temporário ao entrar manualmente em fases lunares distintas por turno.
+  Brief: Cada cópia concede 1 de Espírito Temporário para cada um dos primeiros 2 destinos manuais distintos por turno (ou 3 se melhorada). Entradas naturais, fases puladas e recompensas repetidas não contam. Cópias acompanham separadamente e reiniciam no início do próximo turno.
+KgDelayedManaLoss:
+  Name: Dreno de mana
+  Description: No início do próximo turno, perca aleatoriamente {Level} de mana.
+  Brief: Perca aleatoriamente {Level} de mana no início do próximo turno.
+KgMoonPhaseRule:
+  Name: Fases lunares
+  Brief: '{HuntPhaseRule}'
+  Description: '{HuntPhaseRule}'
+KgRabbitHunt:
+  Name: Perseguição do coelho
+  Description: Após atacar um inimigo coelho, repita o ataque uma vez contra o mesmo alvo.
+  Brief: Após atacar um inimigo coelho, repita o ataque uma vez contra o mesmo alvo.
+KgMoonflipRule:
+  Name: Virada lunar
+  Description: '{MoonflipForecast}
+
+    Entre na fase oposta e receba suas recompensas. Sem fase, entre em uma aleatória.
+
+    Conta como 1 Desvio lunar manual; fases intermediárias não são percorridas.'
+  Brief: '{MoonflipForecast}
+
+    Entre na fase oposta e receba suas recompensas. Sem fase, entre em uma aleatória.
+
+    Conta como 1 Desvio lunar manual; fases intermediárias não são percorridas.'
+KgSenYoAttackTurn:
+  Name: Sen-YO! — Ataque (Este turno)
+  Description: 'Jogue cartas de Ataque novamente sem pagar mana adicional.
+
+    {Level} usos restantes. Expira no fim do turno atual.'
+  Brief: Jogue cartas de Ataque novamente sem pagar mana adicional. Apenas neste turno.
+KgSenYoAttackHold:
+  Name: Sen-YO! — Ataque
+  Description: 'Jogue cartas de Ataque novamente sem pagar mana adicional.
+
+    {Level} usos restantes. Persiste entre turnos neste combate.'
+  Brief: Jogue cartas de Ataque novamente sem pagar mana adicional. Cargas persistem entre turnos.
+KgSenYoDefenseTurn:
+  Name: Sen-YO! — Defesa (Este turno)
+  Description: 'Jogue cartas de Defesa novamente sem pagar mana adicional.
+
+    {Level} usos restantes. Expira no fim do turno atual.'
+  Brief: Jogue cartas de Defesa novamente sem pagar mana adicional. Apenas neste turno.
+KgSenYoDefenseHold:
+  Name: Sen-YO! — Defesa
+  Description: 'Jogue cartas de Defesa novamente sem pagar mana adicional.
+
+    {Level} usos restantes. Persiste entre turnos neste combate.'
+  Brief: Jogue cartas de Defesa novamente sem pagar mana adicional. Cargas persistem entre turnos.
+KgSummonRule:
+  Name: Chamado
+  Description: Sempre que se transformar, mova esta carta da pilha de compra ou descarte para sua mão. Não invoca um lobo por si só.
+  Brief: Sempre que se transformar, mova esta carta da pilha de compra ou descarte para sua mão. Não invoca um lobo por si só.
+KgAbilityU41:
+  Name: Uma lobisomem racional
+  Description: '|Forma de lobo| dura 2 dos seus turnos e não gera |Pelo de lobo|.
+
+    Enquanto transformada, |Selvageria| não pode atingir seu limiar. Uma habilidade rara de Forma de lobo ativa anula essa restrição.'
+  Brief: '|Forma de lobo| dura 2 dos seus turnos e não gera |Pelo de lobo|.
+
+    Enquanto transformada, |Selvageria| não pode atingir seu limiar. Uma habilidade rara de Forma de lobo ativa anula essa restrição.'
+KgAbilityR30:
+  Name: Selvageria retornando
+  Description: Sempre que entrar em Forma de lobo, ganhe <sprite="ManaSprite" name="P">×{Level} adicional.
+  Brief: Sempre que entrar em Forma de lobo, ganhe <sprite="ManaSprite" name="P"> adicional.
+KgAbilityU42:
+  Name: A fera interior
+  Description: Sempre que ganhar Selvageria, ganhe {Level} de Selvageria adicional.
+  Brief: Sempre que ganhar Selvageria, ganhe 1 de Selvageria adicional.
+KgAbilityU43:
+  Name: Aproveitar a abertura
+  Description: 'A cada 5 Desvios lunares (3 se melhorada), coloque um Ataque aleatório da pilha de compra na mão. O progresso continua entre turnos; cada cópia conta separadamente.
+
+    {ProgressDetail}'
+  Brief: A cada 5 Desvios lunares (3 se melhorada), coloque um Ataque aleatório da pilha de compra na mão. O progresso continua entre turnos; cada cópia conta separadamente.
+KgAbilityU45:
+  Name: Ímpeto lunar
+  Description: 'Após cada um dos primeiros 1 (2 se melhorada) Ataques jogados no seu turno, Desvio lunar 1. Cada cópia conta separadamente.
+
+    {ProgressDetail}'
+  Brief: Após cada um dos primeiros 1 (2 se melhorada) Ataques jogados no seu turno, Desvio lunar 1. Cada cópia conta separadamente.
+KgHoldingBack:
+  Name: Segurar
+  Description: 'O próximo limiar de |Selvageria| neste turno concede |Não consigo segurar!|. Se a mão estiver cheia, vai para o descarte.
+
+    Consome um gatilho de Selvageria. Resolva |Forma de lobo| ao jogar a carta.'
+  Brief: O próximo limiar de |Selvageria| neste turno concede |Não consigo segurar!|. Se a mão estiver cheia, vai para o descarte.
+KgExileImmunityRule:
+  Name: Não pode ser exilada
+  Description: Esta carta não pode ser colocada na pilha de |Exilar|.
+  Brief: Esta carta não pode ser colocada na pilha de |Exilar|.
+KgAbilityU49:
+  Name: Você já era
+  Brief: 'Após cada transformação em |Forma de lobo|, o próximo Ataque jogado manualmente é |Preciso|.
+
+    Após resolver, aplique {Level} de |Vulnerável| a cada inimigo atacado.'
+  Description: 'Após cada transformação em |Forma de lobo|, o próximo Ataque jogado manualmente é |Preciso|.
+
+    Após resolver, aplique {Level} de |Vulnerável| a cada inimigo atacado.
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: Aguentar
+  Description: Pelo resto deste combate, todas as cópias de |Tomar fôlego| são |melhoradas|.
+  Brief: Pelo resto deste combate, todas as cópias de |Tomar fôlego| são |melhoradas|.
+KgBossHunt:
+  Name: Caçada sob a lua de bambu
+  Description: '{Form} · Selvageria {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    Em forma humana, ganhe 2 de Selvageria por golpe que custe vida e 2 após cada movimento. No limiar, prepare para se transformar. Retorna à forma humana após a postura de lobo.
+
+    Cada movimento avança a lua uma fase. Entrar em Lua cheia em forma humana concede 4 de Selvageria extra. Entrar em Lua nova concede 4 de Bloqueio.'
+  Brief: A chefe se transforma no seu limiar de Selvageria. Seus movimentos avançam a lua.
+KgInsectNotice:
+  Name: Aviso de inseto
+  Description: 'Pedidos são entregues no início do seu próximo turno.
+
+    {Orders}'
+  Brief: Pedidos são entregues no início do seu próximo turno.
+KgAbilityU59:
+  Name: Não estou cansada!
+  Description: Pelo resto deste combate, envie automaticamente para |Exilar| todas as cópias de |Tomar fôlego|.
+  Brief: Pelo resto deste combate, envie automaticamente para |Exilar| todas as cópias de |Tomar fôlego|.
+KgLifesteal:
+  Name: Roubo de vida
+  Description: Sempre que seu ataque causar dano à vida não bloqueado neste turno (excluindo Bloqueio e Barreira), cure essa mesma quantidade de vida.
+  Brief: Ataques curam vida igual ao dano real à vida causado (excluindo Bloqueio e Barreira).
+KgMedicineVenomPower:
+  Name: Onda de veneno
+  Description: No início do próximo turno (antes do |Veneno| ativar), ganhe |Poder de Fogo| igual ao seu |Veneno| atual × {Level}.
+  Brief: No início do próximo turno antes do |Veneno| ativar, ganhe |Poder de Fogo| igual ao seu |Veneno| atual.
+KgReserveRule:
+  Name: Reserva
+  Description: Escolha Ataque, Defesa ou Habilidade. No início do próximo turno, mova uma carta aleatória desse tipo da pilha de compra para a mão; compre 1 se não houver.
+  Brief: Escolha Ataque, Defesa ou Habilidade para entregar da pilha de compra no início do próximo turno (ou compre 1 se não houver).
+KgMalletChampionStatus:
+  Name: Eco do seu passado
+  Description: 'Arquétipo: {Archetype} ({MechanismState})
+
+    Joga com seu último baralho vencedor de Eco do Malho de Kagerou que derrotou Seija (Compra {DrawCount} · Mão {HandCount} · Descarte {DiscardCount} · Exílio {ExileCount}).
+
+    A Fase 1 escala 4/5/6 mana (4–5 jogadas) e ganha +2 de Poder de Fogo a cada 2 turnos. Em ≤50% PV ativa Sobrecarga da Lua de Sangue: limpa penalidades, dá 30 de Bloqueio & 20 de Barreira, depois 7 mana, 6 jogadas e +2 de Poder de Fogo todo turno.
+
+    Kagerou ganha 1 de Poder de Fogo Temporário por Pelo de lobo que você receber. Jogar ou exilar essa carta cancela 1 ponto, uma vez por carta.'
+  Brief: Joga seu último baralho vencedor de Eco do Malho, desperta Sobrecarga da Lua de Sangue com metade da vida e telegrafa sequências exatas.
+KgHuntingPack:
+  Name: Lobo sombrio
+  Brief: 'Apenas lobos em postura de ataque podem ser enviados. Eles mordem pela sua Força e saem.
+
+    Poder de Fogo aumenta a Força de cada lobo.
+
+    Recolha 1 por turno com Força base. Dourado marca o próximo lobo.'
+  Description: 'Aqui {Waiting}/{PackSize} · Limite {PackCap} · Disponíveis {AvailableWolves}
+
+    Apenas lobos em postura de ataque podem ser enviados. Eles mordem pela sua Força e saem.
+
+    Poder de Fogo aumenta a Força de cada lobo.
+
+    Recolha 1 por turno com Força base. Dourado marca o próximo lobo.
+
+    |Contra-ataque| Não pode ser enviado. Quando um ataque inimigo custaria vida, bloqueia até a Força do lobo, causa sua Força ao atacante e sai.'
+KgWolfGuardRule:
+  Name: Contra-ataque
+  Brief: Não pode ser enviado. Quando um ataque inimigo custaria vida, bloqueia até a Força do lobo, causa sua Força ao atacante e sai.
+  Description: Não pode ser enviado. Quando um ataque inimigo custaria vida, bloqueia até a Força do lobo, causa sua Força ao atacante e sai.
+KgInscription:
+  Name: Inscrição
+  Brief: Cada fase guarda 1 marca, ou 2 com o Espelho da lua gêmea. A marca mais antiga é substituída quando cheia.
+  Description: Cada fase guarda 1 marca, ou 2 com o Espelho da lua gêmea. A marca mais antiga é substituída quando cheia.
+KgAbilityR09:
+  Name: Maestria lunar
+  Brief: Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
+  Description: Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
+KgAbilityH01:
+  Name: Lobo solitário
+  Brief: Limite de lobos 1. Força base +10. Dobra ganhos de Força e o bônus de Força de Poder de Fogo.
+  Description: Limite de lobos 1. Força base +10. Dobra ganhos de Força e o bônus de Força de Poder de Fogo.
+KgAbilityH02:
+  Name: Líder da matilha
+  Brief: Envie primeiro o lobo com maior Força.
+  Description: Envie primeiro o lobo com maior Força.
+KgAbilityH03:
+  Name: Cão fiel
+  Brief: O primeiro lobo a retornar a cada turno mantém sua Força.
+  Description: O primeiro lobo a retornar a cada turno mantém sua Força.
+KgAbilityH04:
+  Name: Reforços
+  Brief: Recolha 1 lobo extra no início do turno.
+  Description: Recolha 1 lobo extra no início do turno.
+KgAbilityH05:
+  Name: Uivos contínuos
+  Brief: Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 1 de Força.
+  Description: Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 1 de Força.
+KgAbilityH06:
+  Name: Sem favoritos
+  Brief: No fim do turno, o lobo mais fraco ganha 3 de Força.
+  Description: No fim do turno, o lobo mais fraco ganha 3 de Força.
+KgAbilityH07:
+  Name: Passos ao luar
+  Brief: Recolha um lobo no primeiro Desvio bem-sucedido de cada turno.
+  Description: Recolha um lobo no primeiro Desvio bem-sucedido de cada turno.
+KgAbilityH08:
+  Name: Uma abertura
+  Brief: Em um Desvio bem-sucedido, o lobo mais fraco ganha 2 de Força.
+  Description: Em um Desvio bem-sucedido, o lobo mais fraco ganha 2 de Força.
+KgAbilityH09:
+  Name: Matilha evanescente
+  Brief: Ganhe 1 de Desvio na primeira vez por turno que enviar seu último lobo.
+  Description: Ganhe 1 de Desvio na primeira vez por turno que enviar seu último lobo.
+KgAbilityH10:
+  Name: Favorito
+  Brief: No fim do turno, o lobo mais forte ganha {MightBonus} de Força.
+  Description: No fim do turno, o lobo mais forte ganha {MightBonus} de Força.
+KgAbilityH11:
+  Name: Cercado
+  Brief: Mordidas causam 2 de dano extra por outro lobo presente.
+  Description: Mordidas causam 2 de dano extra por outro lobo presente.
+KgAbilityH12:
+  Name: No passo
+  Brief: Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.
+  Description: Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.
+KgAbilityH13:
+  Name: Acompanhar
+  Brief: Lobos que retornam ganham 2 de Força.
+  Description: Lobos que retornam ganham 2 de Força.
+KgAbilityH21:
+  Name: Mestre do micro
+  Brief: Quando uma carta jogada da mão envia ou recua 1 lobo, escolha qual.
+  Description: Quando uma carta jogada da mão envia ou recua 1 lobo, escolha qual.
+KgAbilityH22:
+  Name: Matilha crescente
+  Brief: Limite de lobos 4. Inativo com Lobo solitário.
+  Description: Limite de lobos 4. Inativo com Lobo solitário.
+KgAbilityH23:
+  Name: Golpe fatal
+  Brief: O primeiro lobo enviado com pelo menos 10 de Força a cada turno morde mais uma vez.
+  Description: O primeiro lobo enviado com pelo menos 10 de Força a cada turno morde mais uma vez.
+KgAbilityH24:
+  Name: Primeiro da fila
+  Brief: No limite de lobos com todos presentes, cada chamado excedente envia 1 lobo ao inimigo com menos vida.
+  Description: No limite de lobos com todos presentes, cada chamado excedente envia 1 lobo ao inimigo com menos vida.
+KgAbilityH25:
+  Name: Na sua sombra
+  Brief: Uma vez por turno, quando um Ataque que não envia lobos acertar, o próximo lobo faz um ataque extra igual à sua Força e permanece.
+  Description: Uma vez por turno, quando um Ataque que não envia lobos acertar, o próximo lobo faz um ataque extra igual à sua Força e permanece.
+KgAbilityH28:
+  Name: Presa por presa
+  Brief: '|Contra-ataque| causa 3 de dano a mais.'
+  Description: '|Contra-ataque| causa 3 de dano a mais.'
+KgAbilityH29:
+  Name: Troca de guarda
+  Brief: Recolha 1 lobo após o primeiro |Contra-ataque| de cada turno.
+  Description: Recolha 1 lobo após o primeiro |Contra-ataque| de cada turno.
+KgAbilityH30:
+  Name: Guarda atenta
+  Brief: Após a primeira carta de Defesa jogada em cada turno, o próximo lobo entra em postura de |Contra-ataque|.
+  Description: Após a primeira carta de Defesa jogada em cada turno, o próximo lobo entra em postura de |Contra-ataque|.
+KgAbilityH31:
+  Name: Luar gêmeo
+  Brief: Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe {Level} de |Desvio| e compre {Level} carta.
+  Description: Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe {Level} de |Desvio| e compre {Level} carta.
+KgAbilityH32:
+  Name: Atender ao chamado
+  Brief: Após a primeira carta com |Chamado| jogada em cada turno, chame 1 lobo.
+  Description: Após a primeira carta com |Chamado| jogada em cada turno, chame 1 lobo.
+KgMarkFang:
+  Name: Presa
+  Brief: Ao entrar ativamente, o lobo com menor Força ganha 2 de Força.
+  Description: Ao entrar ativamente, o lobo com menor Força ganha 2 de Força.
+KgMarkHome:
+  Name: Lar
+  Brief: Ao entrar ativamente, recolha 1 lobo. Se todos estiverem presentes, o mais forte ganha 1 de Força em vez disso.
+  Description: Ao entrar ativamente, recolha 1 lobo. Se todos estiverem presentes, o mais forte ganha 1 de Força em vez disso.
+KgMarkLight:
+  Name: Luz
+  Brief: Ao entrar ativamente, compre 1 carta extra.
+  Description: Ao entrar ativamente, compre 1 carta extra.
+KgAbilityH33:
+  Name: Pós-imagem
+  Brief: O primeiro lobo enviado a cada turno deixa um duplo em |Contra-ataque| com a mesma Força. Não ocupa espaço e desaparece no início do seu próximo turno.
+  Description: O primeiro lobo enviado a cada turno deixa um duplo em |Contra-ataque| com a mesma Força. Não ocupa espaço e desaparece no início do seu próximo turno.
+KgDispatchRule:
+  Name: Envio
+  Brief: Sempre que esta carta atacar um inimigo, envie 1 lobo em postura de ataque contra esse inimigo.
+  Description: Sempre que esta carta atacar um inimigo, envie 1 lobo em postura de ataque contra esse inimigo.
+KgAbilityH37:
+  Name: Lado escuro da lua
+  Brief: Após seu primeiro Desvio lunar ativo a cada turno, ative também o efeito base da fase oposta.
+  Description: Após seu primeiro Desvio lunar ativo a cada turno, ative também o efeito base da fase oposta.
+KgAbilityH38:
+  Name: Virar o jogo
+  Brief: Após cada |Contra-ataque|, todos os lobos ganham 2 de Força neste combate.
+  Description: Após cada |Contra-ataque|, todos os lobos ganham 2 de Força neste combate.
+KgAbilityH39:
+  Name: Retaliação da matilha
+  Brief: Após um |Contra-ataque|, cada lobo em postura de ataque dá um golpe extra contra o atacante.
+  Description: Após um |Contra-ataque|, cada lobo em postura de ataque dá um golpe extra contra o atacante.
+KgAbilityH40:
+  Name: Esperar o momento
+  Brief: No fim do seu turno, o primeiro lobo que você enviar no próximo turno ganha 1 mordida extra por lobo em postura de ataque.
+  Description: No fim do seu turno, o primeiro lobo que você enviar no próximo turno ganha 1 mordida extra por lobo em postura de ataque.

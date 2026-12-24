@@ -1,0 +1,30 @@
+KgKagerouMirror:
+  Name: Kagerou Imaizumi (Espejo)
+  Move:
+  - Garras lunares
+  - Guardia de bambú
+  - Transformación de luna llena
+  - Zarpazo
+  Title: Mujer lobo espejada
+KgImaizumiKagerou:
+  Name: Kagerou Imaizumi
+  Title: Moradora del bosque de bambú bajo la luna llena
+  Move:
+  - Golpe de garra
+  - Guardia de bambú
+  - Aullido de luna llena
+  - Zarpazo
+KgMalletChampion:
+  Name: Kagerou Imaizumi (Frenesí del Mazo)
+  Title: Eco desatado de la luna llena
+  Move:
+  - Asalto de garras
+  - Guardia lupina
+  - Aullido de luna llena
+  - Oleada del Mazo
+KgGrassrootsWitness:
+  Name: Sekibanki y Wakasagihime
+  Title: Red de youkai de base
+KgWriggleWitness:
+  Name: Wriggle Nightbug
+  Title: Luz serpeante en la oscuridad

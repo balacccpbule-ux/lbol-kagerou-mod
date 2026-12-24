@@ -1,0 +1,20 @@
+KgScarletHowl:
+  Title: Sinal do lobo
+  Content: Uivo escarlate sob a lua
+  Description: 'Entre em |Forma de lobo|.
+
+    Cause {Damage} de dano 3 vezes.
+
+    |Preciso|.'
+KgSilentMoon:
+  Title: Sinal lunar
+  Content: Caçada ao luar
+  Description: 'Chame 1 lobo.
+
+    Recolha todos os lobos ausentes.
+
+    Entre ativamente em Lua cheia.
+
+    Envie todos os lobos em postura de ataque. O primeiro morde todos os inimigos. Os outros mordem cada um o inimigo com menos vida.
+
+    Cada mordida causa 7 de dano extra desta vez.'

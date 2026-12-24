@@ -1,0 +1,630 @@
+KgWild:
+  Name: Vadasság
+  Description: 'Szerezz 1 Vadasságot, ha egy ellenség sebzésből életet veszít; szerezz 2-t, ha te veszítesz életet.
+
+    A küszöbnél fogyaszd el az összes Vadasságot és alakulj át.
+
+    A küszöb {InitialWildThreshold}-ról indul és minden valódi átalakulás után {WildThresholdStep}-gyel nő.
+
+    {WildLimit}
+
+    Köröd elején nullázd a számlálót.
+
+    {Detail}'
+  Brief: 'Szerezz 1 Vadasságot, ha egy ellenség sebzésből életet veszít; szerezz 2-t, ha te veszítesz életet.
+
+    A küszöbnél fogyaszd el az összes Vadasságot és alakulj át.
+
+    A küszöb {InitialWildThreshold}-ról indul és minden valódi átalakulás után {WildThresholdStep}-gyel nő.
+
+    {WildLimit}
+
+    Köröd elején nullázd a számlálót.'
+KgWolf:
+  Name: Farkasalak
+  Description: 'Alakulj át Ideiglenes Tűzerőért és készletért, gyógyulj és hozz létre Farkasszőrt.
+
+    Ideiglenes Tűzerő: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Adj 2 |{RestCardName}| lapot a kezedbe.
+
+    Szerezz <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">-t és húzz 1 lapot.
+
+    {WolfDetail}'
+  Brief: 'Alakulj át Ideiglenes Tűzerőért és készletért, gyógyulj és hozz létre Farkasszőrt.
+
+    Ideiglenes Tűzerő: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Adj 2 |{RestCardName}| lapot a kezedbe.
+
+    Szerezz <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">-t és húzz 1 lapot.'
+KgFatigue:
+  Name: Fáradtság
+  Description: Ez a mechanika eltávolításra került.
+  Brief: Ez a mechanika eltávolításra került.
+KgPendingFatigue:
+  Name: Kimerültség
+  Description: Ez a mechanika eltávolításra került.
+  Brief: Ez a mechanika eltávolításra került.
+KgCounter:
+  Name: Nyitó ellentámadás
+  Description: Következő köröd elejéig, ha egy ellenséges támadás nem okoz életvesztést, okozz {Level} támadási sebzést a támadójára, jelenlegi |Lélek|-eddel növelve.
+  Brief: Következő körödig, ha egy ellenséges támadás nem okoz neked életsebzést, okozz annak az ellenségnek a Nyitó ellentámadásoddal egyenlő, |Lélek|-kel növelt sebzést.
+KgInvigorated:
+  Name: Felfrissülés
+  Description: Amikor Száműzöl egy Farkasszőrt, fogyassz el 1 Felfrissülést, hogy <sprite="ManaSprite" name="C">-t szerezz. Nem növeli a sebzést.
+  Brief: Amikor Száműzöl egy Farkasszőrt, fogyassz el 1 Felfrissülést, hogy <sprite="ManaSprite" name="C">-t szerezz. Nem növeli a sebzést.
+KgPhase0:
+  Name: Újhold
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: Növekvő sarló
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: Első negyed
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: Növekvő hold
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: Telihold
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: Fogyó hold
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: Utolsó negyed
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: Fogyó sarló
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityR27:
+  Name: Tökéletes higgadtság
+  Description: Amikor |Farkasalak|-ba lépsz, ehelyett adj |Szusszanás (Védőfal)| lapot a kezedbe.
+  Brief: Amikor |Farkasalak|-ba lépsz, ehelyett adj |Szusszanás (Védőfal)| lapot a kezedbe.
+KgAbilityC17:
+  Name: A farkas útja
+  Description: Minden alkalommal, amikor |Farkasalak|-ba lépsz, szerezz további {Level} |Tűzerő|-t.
+  Brief: Minden alkalommal, amikor |Farkasalak|-ba lépsz, szerezz további {Level} |Tűzerő|-t.
+KgAbilityC18:
+  Name: A társaim
+  Description: '{CompanionGrowthDetail}
+
+    Kör végén szerezz {Level} |Blokkolás|-t minden különböző, kézben sikeresen |Visszatart|-ott Szövetséges típusért, jelenlegi |Lélek|-eddel növelve; fejlesztve |Tűzerő|-vel is. Körönként legfeljebb három típus; azonos nevűek egyszer számítanak. Több példány összeadja az alap |Blokkolás|-t.
+
+    Eddig számolva: {RetainedCount}/3.'
+  Brief: 'Köröd elején minden példány egyenlő eséllyel 2 Lelket vagy 2 Tűzerőt ad.
+
+    Kör végén legfeljebb három különböző, kézben visszatartott Szövetséges ad Blokkolást, Lélekkel és (fejlesztve) Tűzerővel növelve. A példányok összeadják az alap Blokkolást. Azonos nevűek egyszer számítanak.'
+KgAbilityU22:
+  Name: Ugye?
+  Description: 'Minden körben, amikor |Farkasalak|-ba lépsz, szerezz {Level} |Lélek|-et.
+
+    A kör eleji húzás után |Száműz| legfeljebb {Level} Állapot lapot a kezedből.'
+  Brief: 'Minden körben, amikor |Farkasalak|-ba lépsz, szerezz 1 |Lélek|-et.
+
+    A kör eleji húzás után |Száműz| legfeljebb 1 Állapot lapot a kezedből.'
+KgAbilityU23:
+  Name: Elhaladó árny lélegzete
+  Description: A sikeres Kitérések Ideiglenes Lelket készítenek elő a következő körre.
+  Brief: Minden példány 2 Ideiglenes Lelket jegyez fel körönként az első 2 sikeresen Kitért ellenséges támadásért (fejlesztve 3). A következő kör elején kapod meg. A példányok külön számítanak; Pontos vagy nem kitért támadások nem aktiválják.
+KgAbilityU24:
+  Name: Holdnapló
+  Description: Minden köröd első hatékony kézi |Holdváltás|-a után húzz {Level} lapot.
+  Brief: Minden köröd első hatékony kézi |Holdváltás|-a után húzz {Level} lapot.
+KgAbilityU25:
+  Name: Megvaduló vér
+  Description: Amikor először veszítesz életet, szerezz {Level} |Vadasság|-ot. Minden köröd elején visszaáll.
+  Brief: Szerezz extra |Vadasság|-ot, amikor először veszítesz életet. Minden köröd elején visszaáll.
+KgAbilityU26:
+  Name: Pihenés az erdőben
+  Description: Amikor a |Farkasalak| véget ér, szerezz 5 |Védőfal|-at és 1 |Kitérés|-t; fejlesztve 8 |Védőfal|-at és 1 |Kitérés|-t. A példányok összeadódnak.
+  Brief: Amikor a |Farkasalak| véget ér, szerezz 5 |Védőfal|-at és 1 |Kitérés|-t; fejlesztve 8 |Védőfal|-at és 1 |Kitérés|-t. A példányok összeadódnak.
+KgAbilityR13:
+  Name: Forró fenevadvér
+  Description: Minden |Farkasalak| extra {FuryBonus} |Ideiglenes Tűzerő|-t és {FuryMana}-t ad; húzz {FuryDraw} lapot.
+  Brief: Minden |Farkasalak| 1 extra lapot húz Forró fenevadvérenként. A normál példány [mana:1R] és 1 |Ideiglenes Tűzerő|-t ad; a fejlesztett [mana:1P] és 2 |Ideiglenes Tűzerő|-t.
+KgAbilityR14:
+  Name: Mély holdlenyomat
+  Description: 'Teljesíts egy ellentétes fázispárt ebben a körben a második fázis alapjutalmának megismétléséhez. Teliholdnál újra aktiválja a Farkasalakot.
+
+    Minden pár: saját körönként egyszer, {Level} alkalommal ismétli a jutalmakat. A 6–8. szint bónuszai nem ismétlődnek.
+
+    {PairDetail}'
+  Brief: 'Teljesíts egy ellentétes fázispárt ebben a körben a második fázis alapjutalmának megismétléséhez. Teliholdnál újra aktiválja a Farkasalakot.
+
+    Minden képességpéldány egyszer ismétli a jutalmakat. Minden pár körönként egyszer teljesíthető; a 6–8. szint bónuszai nem ismétlődnek.'
+KgRelativeMoonRule:
+  Name: Ellentétes fázisok
+  Description: 'Két fázis fél ciklusnyira egymástól. A párok az e körben ténylegesen megjárt fázisokat számolják, a Képesség előttieket is.
+
+    4 lépésre: Újhold / Telihold, Növekvő sarló / Fogyó hold, Első negyed / Utolsó negyed, Növekvő hold / Fogyó sarló.
+
+    Minden pár saját körönként egyszer teljesíthető.'
+  Brief: 'Két fázis fél ciklusnyira egymástól. A párok az e körben ténylegesen megjárt fázisokat számolják, a Képesség előttieket is.
+
+    4 lépésre: Újhold / Telihold, Növekvő sarló / Fogyó hold, Első negyed / Utolsó negyed, Növekvő hold / Fogyó sarló.
+
+    Minden pár saját körönként egyszer teljesíthető.'
+KgAbilityR16:
+  Name: Hold a bambuszon túl
+  Description: Körönként az első {Level} alkalommal, amikor |Kitérés|-sel elkerülsz egy ellenséges támadást, szerezz [mana:1G] és 2 |Felfrissülés|-t.
+  Brief: Körönként az első {Level} alkalommal, amikor |Kitérés|-sel elkerülsz egy ellenséges támadást, szerezz [mana:1G] és 2 |Felfrissülés|-t.
+KgAbilityR17:
+  Name: Bátorság a visszafogottságban
+  Description: 'Köröd végén, ha ebben a körben nem használtál Támadó lapot, készítsd elő a következő kör első {Level} Támadó lapját egy extra kijátszásra.
+
+    Az automatikus támadások is számítanak. Az extra kijátszások nem fogyasztanak újabb töltetet. Más hatás által már ismételt támadások nem ismétlődnek és nem számítanak.
+
+    Több példány összeadja a tölteteit; csak a közvetlen következő körig tartanak.
+
+    {RestDetail}'
+  Brief: 'Támadásmentes kör után készítsd elő a következő kör első 2 Támadó lapját egy extra kijátszásra (fejlesztve 3).
+
+    Az automatikus támadások is számítanak. Az extra kijátszások nem fogyasztanak újabb töltetet. Más hatás által már ismételt támadások nem ismétlődnek és nem számítanak.
+
+    Több példány összeadja a tölteteit; csak a közvetlen következő körig tartanak.'
+KgAbilityR22:
+  Name: Tudományos szőrápolás
+  Description: 'Köröd elején szerezz {Level} |Felfrissülés|-t.
+
+    Minden példány 4 |Száműz|-ött lap után 1 lapot húz, körökön át külön számolva.'
+  Brief: 'Szerezz most és minden köröd elején 3/5 |Felfrissülés|-t.
+
+    Minden 4 |Száműz|-ött lap után húzz 1 lapot.'
+KgAbilityR21:
+  Name: Levelekből gyújtós
+  Description: Körönként az első {Level} alkalommal, amikor |Száműz|-öl egy lapot, szerezz [mana:1R].
+  Brief: 'Körönként az első 2 alkalommal, amikor |Száműz|-öl egy lapot, szerezz [mana:1R] (fejlesztve 3-szor).
+
+    A Képesség kijátszása előtt |Száműz|-ött lapok is számítanak.'
+KgAbilityR24:
+  Name: A hold üldözése árnyak közt
+  Description: 'Fázisba lépés Ideiglenes Tűzerőt ad; a kézi Holdváltás üldözést ad hozzá. Az ismételt jutalmak nem új belépések.
+
+    Minden belépés: {Level} Ideiglenes Tűzerő. További Holdváltás: {ChaseSteps}.
+
+    A példányok csak az Ideiglenes Tűzerőt halmozzák.'
+  Brief: 'Fázisba lépés Ideiglenes Tűzerőt ad; a kézi Holdváltás üldözést ad hozzá. Az ismételt jutalmak nem új belépések.
+
+    Normál: belépésenként 2 Ideiglenes Tűzerő és további Holdváltás 1. Fejlesztett: 3 Ideiglenes Tűzerő és további Holdváltás 1.
+
+    A példányok csak az Ideiglenes Tűzerőt halmozzák.'
+KgAbilityU29:
+  Name: Szőr kisimítása
+  Description: Minden 1 |Száműz|-ött |Farkasszőr| után szerezz {Level} |Blokkolás|-t.
+  Brief: Minden 1 |Száműz|-ött |Farkasszőr| után szerezz {Level} |Blokkolás|-t.
+KgAbilityR25:
+  Name: Háromszögfog
+  Description: 'Lépj |Farkasalak|-ba minden köröd elején.
+
+    Megduplázza a |Vadasság| szerzését; az átalakulásoknak nincs korlátja.
+
+    Azonnal |Száműz| minden újonnan kapott |Farkasszőr|-t, és szerezz laponként 1 |Ideiglenes Tűzerő|-t.
+
+    Még {Level} köröd van hátra. Lejáratkor okozz magadnak |Pontos| sebzést a maximális életed {ExpiryDamagePercent}%-ában.'
+  Brief: 'Lépj |Farkasalak|-ba minden köröd elején.
+
+    Megduplázza a |Vadasság| szerzését; az átalakulásoknak nincs korlátja.
+
+    Azonnal |Száműz| minden újonnan kapott |Farkasszőr|-t, és szerezz laponként 1 |Ideiglenes Tűzerő|-t.
+
+    Még {Level} köröd van hátra. Lejáratkor okozz magadnak |Pontos| sebzést a maximális életed {ExpiryDamagePercent}%-ában.'
+KgFlowerDebt:
+  Name: A Virágistennő egyezsége
+  Description: 'A kölcsönzött erő még {FlowerTurns} körig tart.
+
+    Ha az idő lejártakor még nem nyertél, veszítsd el a kölcsönzött |Tűzerő|-t és a megbeszélt életet, majd kapj 6 |Ideiglenes Csökkentett Tűzerő|-t és 6 |Ideiglenes Lélekcsökkenés|-t a körre.
+
+    Ez az életvesztés halálos lehet.'
+  Brief: 'A kölcsönzött erő még {FlowerTurns} körig tart.
+
+    Ha az idő lejártakor még nem nyertél, veszítsd el a kölcsönzött |Tűzerő|-t és a megbeszélt életet, majd kapj 6 |Ideiglenes Csökkentett Tűzerő|-t és 6 |Ideiglenes Lélekcsökkenés|-t a körre.
+
+    Ez az életvesztés halálos lehet.'
+KgMoonMemory:
+  Name: Holdárny-mesterség
+  Description: Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
+  Brief: Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
+KgMoonShiftRule:
+  Name: Holdváltás
+  Description: '{ManualMoonForecast}
+
+    Lépj előre a választott távolsággal és csak a céljutalmat kapd meg. Fázis nélkül véletlenszerű kezdőfázist állít be.'
+  Brief: '{ManualMoonForecast}
+
+    Lépj előre a választott távolsággal és csak a céljutalmat kapd meg. Fázis nélkül véletlenszerű kezdőfázist állít be.'
+KgAbilityR26:
+  Name: Határtalan holdárny
+  Description: 'Minden köröd elején lépj |Telihold|-ba.
+
+    Minden |Farkasszőr| 0-ba kerül ebben a harcban.
+
+    Amikor |Farkasszőr|-t játszol ki, szerezz 1 |Lélek|-et.'
+  Brief: 'Minden köröd elején lépj |Telihold|-ba.
+
+    Minden |Farkasszőr| 0-ba kerül ebben a harcban.
+
+    Amikor |Farkasszőr|-t játszol ki, szerezz 1 |Lélek|-et.'
+KgBankedSpirit:
+  Name: Lélek félretétele
+  Description: Szerezz {Level} Ideiglenes Lelket a következő köröd elején.
+  Brief: Válassz a megadott mennyiségig elérhető Ideiglenes Lelket, hogy most eltávolítsd, és a következő körben a Fáradtság és a természetes holdjutalom után visszakapd. Nullát is félretehetsz. Ez a lap a félretétel után számítja a Blokkolást. A félretétel nem aktiválja a Holdüldözést. Harc után törlődik.
+KgSpiritSpendRule:
+  Name: Ideiglenes tulajdonság-átalakítás
+  Description: Az elérhető ideiglenes tulajdonság a pozitív ideiglenes állapot és az aktuális össztulajdonság kisebbike (minimum 0).
+  Brief: Csak az elérhető pozitív ideiglenes tulajdonságot költsd el, az állandó tulajdonságokat és negatív állapotokat hagyva érintetlenül. A küszöb alatti maradék pontok is elköltődnek. A sebzés a ténylegesen fizetett mennyiséget használja; több célpont egyszer fizet, ismétlések újra fizetnek. A csere felcseréli az elérhető Ideiglenes Tűzerőt és Ideiglenes Lelket másolás nélkül.
+KgPreparedRule:
+  Name: Előkészület
+  Description: Visszatartási és költség-előkészítési szabályok.
+  Brief: 'Félretenni későbbre: tarts vissza egy másik nem X költségű lapot. Ha a következő körig megmarad, első normál kijátszása [mana:1A]-val olcsóbb. Ez a kedvezmény nem halmozódik ugyanazon a lapon és kör végén lejár. Előre tervezés: tegyél egy nem X költségű lapot a dobópakliból a húzópakli tetejére; következő normál kijátszása [mana:1A] (fejlesztve 0), majd visszaáll a költsége. Automatikus kijátszások nem fogyasztják.'
+KgFriendRule:
+  Name: Sekibanki üldözése
+  Description: Minden találat előtt a jelenleg legkevesebb életerejű ellenséget célozza.
+  Brief: Minden találat előtt a jelenleg legkevesebb életerejű ellenséget célozza.
+KgFurRule:
+  Name: Automatikus Farkasszőr
+  Description: 'Kézbe kerülve automatikusan kifizeti költségét és kijátszódik.
+
+    Az átalakulással létrehozott Farkasszőrnek |Újratölt| tulajdonsága van.
+
+    Kijátszása 1 <sprite="Point" name="Power">-t ad; közvetlen száműzése nem.'
+  Brief: 'A Farkasszőr automatikusan kifizet 1 manát, kijátszódik és Száműződik. Mana híján vár és folytatódik, ha manát kapsz. Más hatással való száműzése nem fizeti ezt a költséget.
+
+    Az átalakulással létrehozott Farkasszőrnek |Újratölt| tulajdonsága van.
+
+    Kijátszása 1 <sprite="Point" name="Power">-t ad; közvetlen száműzése nem.'
+KgAbilityR11:
+  Name: Lélegzés a holddal
+  Description: Szerezz Ideiglenes Lelket, ha körönként kézzel különböző holdfázisokba lépsz.
+  Brief: Minden példány 1 Ideiglenes Lelket ad az első 2 különböző kézi úti célért körönként (fejlesztve 3). Természetes belépések, átugrott fázisok és ismételt jutalmak nem számítanak. A példányok külön követődnek és következő kör elején visszaállnak.
+KgDelayedManaLoss:
+  Name: Manaelszívás
+  Description: A következő köröd elején véletlenszerűen veszíts {Level} manát.
+  Brief: Véletlenszerűen veszíts {Level} manát a következő köröd elején.
+KgMoonPhaseRule:
+  Name: Holdfázisok
+  Brief: '{HuntPhaseRule}'
+  Description: '{HuntPhaseRule}'
+KgRabbitHunt:
+  Name: Nyúlhajsza
+  Description: Nyúl ellenség megtámadása után ismételd meg a támadást egyszer ugyanazon a célponton.
+  Brief: Nyúl ellenség megtámadása után ismételd meg a támadást egyszer ugyanazon a célponton.
+KgMoonflipRule:
+  Name: Holdfordulat
+  Description: '{MoonflipForecast}
+
+    Lépj az ellentétes fázisba és kapd meg a jutalmait. Fázis nélkül lépj egy véletlenszerűbe.
+
+    1 kézi Holdváltásnak számít; köztes fázisokon nem halad át.'
+  Brief: '{MoonflipForecast}
+
+    Lépj az ellentétes fázisba és kapd meg a jutalmait. Fázis nélkül lépj egy véletlenszerűbe.
+
+    1 kézi Holdváltásnak számít; köztes fázisokon nem halad át.'
+KgSenYoAttackTurn:
+  Name: Sen-YO! — Támadás (Ebben a körben)
+  Description: 'Játszd újra a Támadó lapokat extra mana nélkül.
+
+    {Level} használat maradt. A jelenlegi kör végén lejár.'
+  Brief: Játszd újra a Támadó lapokat extra mana nélkül. Csak ebben a körben.
+KgSenYoAttackHold:
+  Name: Sen-YO! — Támadás
+  Description: 'Játszd újra a Támadó lapokat extra mana nélkül.
+
+    {Level} használat maradt. Megmarad a körök közt ebben a harcban.'
+  Brief: Játszd újra a Támadó lapokat extra mana nélkül. A töltetek megmaradnak a körök közt.
+KgSenYoDefenseTurn:
+  Name: Sen-YO! — Védekezés (Ebben a körben)
+  Description: 'Játszd újra a Védekező lapokat extra mana nélkül.
+
+    {Level} használat maradt. A jelenlegi kör végén lejár.'
+  Brief: Játszd újra a Védekező lapokat extra mana nélkül. Csak ebben a körben.
+KgSenYoDefenseHold:
+  Name: Sen-YO! — Védekezés
+  Description: 'Játszd újra a Védekező lapokat extra mana nélkül.
+
+    {Level} használat maradt. Megmarad a körök közt ebben a harcban.'
+  Brief: Játszd újra a Védekező lapokat extra mana nélkül. A töltetek megmaradnak a körök közt.
+KgSummonRule:
+  Name: Hívás
+  Description: Amikor átalakulsz, vidd ezt a lapot a húzó- vagy dobópakliból a kezedbe. Önmagában nem idéz farkast.
+  Brief: Amikor átalakulsz, vidd ezt a lapot a húzó- vagy dobópakliból a kezedbe. Önmagában nem idéz farkast.
+KgAbilityU41:
+  Name: Ésszerű farkasnő
+  Description: 'A |Farkasalak| 2 körödig tart és nem hoz létre |Farkasszőr|-t.
+
+    Átalakulva a |Vadasság| nem érheti el a küszöbét. Egy aktív Ritka Farkasalak képesség felülírja ezt.'
+  Brief: 'A |Farkasalak| 2 körödig tart és nem hoz létre |Farkasszőr|-t.
+
+    Átalakulva a |Vadasság| nem érheti el a küszöbét. Egy aktív Ritka Farkasalak képesség felülírja ezt.'
+KgAbilityR30:
+  Name: Visszatérő vadság
+  Description: Minden Farkasalakba lépéskor szerezz további <sprite="ManaSprite" name="P">×{Level}-t.
+  Brief: Minden Farkasalakba lépéskor szerezz további <sprite="ManaSprite" name="P">-t.
+KgAbilityU42:
+  Name: A belső fenevad
+  Description: Minden Vadasság szerzéskor szerezz további {Level} Vadasságot.
+  Brief: Minden Vadasság szerzéskor szerezz további 1 Vadasságot.
+KgAbilityU43:
+  Name: Rés kihasználása
+  Description: 'Minden 5 Holdváltás (fejlesztve 3) után tegyél egy véletlenszerű Támadást a húzópakliból a kezedbe. A haladás körök közt megmarad; minden példány külön számol.
+
+    {ProgressDetail}'
+  Brief: Minden 5 Holdváltás (fejlesztve 3) után tegyél egy véletlenszerű Támadást a húzópakliból a kezedbe. A haladás körök közt megmarad; minden példány külön számol.
+KgAbilityU45:
+  Name: Holdfelé lendület
+  Description: 'A körödben kijátszott első 1 (fejlesztve 2) Támadás mindegyike után Holdváltás 1. Minden példány külön számol.
+
+    {ProgressDetail}'
+  Brief: A körödben kijátszott első 1 (fejlesztve 2) Támadás mindegyike után Holdváltás 1. Minden példány külön számol.
+KgHoldingBack:
+  Name: Visszatartani
+  Description: 'A következő |Vadasság| küszöb ebben a körben |Nem bírom tovább!| lapot ad. Ha tele a kéz, a dobópakliba megy.
+
+    Ez egy Vadasság-aktiválást használ fel. Oldd fel a |Farkasalak|-ot a lap kijátszásakor.'
+  Brief: A következő |Vadasság| küszöb ebben a körben |Nem bírom tovább!| lapot ad. Ha tele a kéz, a dobópakliba megy.
+KgExileImmunityRule:
+  Name: Nem száműzhető
+  Description: Ez a lap nem helyezhető a |Száműz| pakliba.
+  Brief: Ez a lap nem helyezhető a |Száműz| pakliba.
+KgAbilityU49:
+  Name: Vége van neked
+  Brief: 'Minden |Farkasalak|-ba történő átalakulás után a következő kézzel kijátszott Támadás |Pontos|.
+
+    Feloldás után alkalmazz {Level} |Sebezhetőség|-et minden megtámadott ellenségre.'
+  Description: 'Minden |Farkasalak|-ba történő átalakulás után a következő kézzel kijátszott Támadás |Pontos|.
+
+    Feloldás után alkalmazz {Level} |Sebezhetőség|-et minden megtámadott ellenségre.
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: Kitartani
+  Description: A harc végéig minden |Szusszanás| példány |fejlesztett|.
+  Brief: A harc végéig minden |Szusszanás| példány |fejlesztett|.
+KgBossHunt:
+  Name: Bambuszhold vadászat
+  Description: '{Form} · Vadasság {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    Emberi alakban szerezz 2 Vadasságot minden életvesztő találatért és 2-t minden lépés után. A küszöbnél készülj fel az átalakulásra. Farkasállás után térj vissza emberi alakba.
+
+    Minden lépés 1 fázissal lépteti a holdat. Teliholdba lépés emberi alakban 4 extra Vadasságot ad. Újholdba lépés 4 Blokkolást ad.'
+  Brief: A főellenfél a Vadasság küszöbén alakul át. Lépései mozgatják a holdat.
+KgInsectNotice:
+  Name: Rovarüzenet
+  Description: 'A rendelések a következő köröd elején érkeznek meg.
+
+    {Orders}'
+  Brief: A rendelések a következő köröd elején érkeznek meg.
+KgAbilityU59:
+  Name: Nem vagyok fáradt!
+  Description: A harc végéig automatikusan |Száműz| minden |Szusszanás| példányt.
+  Brief: A harc végéig automatikusan |Száműz| minden |Szusszanás| példányt.
+KgLifesteal:
+  Name: Életlopás
+  Description: Amikor támadásod ebben a körben nem blokkolt életsebzést okoz (Blokkolás és Védőfal nélkül), gyógyíts ugyanannyi életet.
+  Brief: A támadások a ténylegesen okozott életsebzéssel egyenlő életet gyógyítanak (Blokkolás és Védőfal nélkül).
+KgMedicineVenomPower:
+  Name: Méregáradat
+  Description: A következő kör elején (a |Méreg| aktiválása előtt) szerezz jelenlegi |Méreg| × {Level} |Tűzerő|-t.
+  Brief: A következő kör elején a |Méreg| aktiválása előtt szerezz jelenlegi |Méreg| mennyiségű |Tűzerő|-t.
+KgReserveRule:
+  Name: Előrendelés
+  Description: Válassz Támadást, Védekezést vagy Képességet. A következő kör elején tégy egy véletlenszerű ilyen típusú lapot a húzópakliból a kezedbe; húzz 1-et, ha nincs.
+  Brief: Válassz Támadást, Védekezést vagy Képességet a húzópakliból való szállításhoz a következő kör elején (vagy húzz 1-et, ha nincs).
+KgMalletChampionStatus:
+  Name: Múltbeli önmagad visszhangja
+  Description: 'Archetípus: {Archetype} ({MechanismState})
+
+    A Seiját legyőző utolsó Kalapács Visszhangja Kagerou pakliddal játszik (Húzó {DrawCount} · Kéz {HandCount} · Dobó {DiscardCount} · Száműz {ExileCount}).
+
+    Az 1. fázis 4/5/6 manán skálázódik (4–5 kijátszás) és minden 2. kör után +2 Tűzerőt kap. ≤50% HP-n aktiválódik a Vérhold Túlterhelés: leszedi a gyengítéseket, 30 Blokkolást és 20 Védőfalat ad, majd 7 mana, 6 kijátszás és +2 Tűzerő minden körben.
+
+    Kagerou 1 Ideiglenes Tűzerőt kap minden kapott Farkasszőrért. A lap kijátszása vagy száműzése 1 pontot töröl (laponként egyszer).'
+  Brief: Az utolsó győztes Kalapács Visszhangja pakliddal játszik, fél életerőnél felébreszti a Vérhold Túlterhelést és pontos lapláncokat jelez előre.
+KgHuntingPack:
+  Name: Árnyékfarkas
+  Brief: 'Csak támadóállású farkasok küldhetők. Erejükkel harapnak, majd távoznak.
+
+    A Tűzerő növeli minden farkas Erejét.
+
+    Hívj vissza 1-et körönként alap Erővel. Az arany jelöli a következő farkast.'
+  Description: 'Itt {Waiting}/{PackSize} · Korlát {PackCap} · Elérhető {AvailableWolves}
+
+    Csak támadóállású farkasok küldhetők. Erejükkel harapnak, majd távoznak.
+
+    A Tűzerő növeli minden farkas Erejét.
+
+    Hívj vissza 1-et körönként alap Erővel. Az arany jelöli a következő farkast.
+
+    |Ellentámadás| Nem küldhető. Ha ellenséges támadás életvesztést okozna, a farkas Erejéig blokkol, az Erejét a támadóra méri, majd távozik.'
+KgWolfGuardRule:
+  Name: Ellentámadás
+  Brief: Nem küldhető. Ha ellenséges támadás életvesztést okozna, a farkas Erejéig blokkol, az Erejét a támadóra méri, majd távozik.
+  Description: Nem küldhető. Ha ellenséges támadás életvesztést okozna, a farkas Erejéig blokkol, az Erejét a támadóra méri, majd távozik.
+KgInscription:
+  Name: Felirat
+  Brief: Minden fázis 1 jelet tárol (Ikerhold tükörrel 2-t). Ha megtelt, a legrégebbi lecserélődik.
+  Description: Minden fázis 1 jelet tárol (Ikerhold tükörrel 2-t). Ha megtelt, a legrégebbi lecserélődik.
+KgAbilityR09:
+  Name: Holdmesterség
+  Brief: Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
+  Description: Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
+KgAbilityH01:
+  Name: Magányos farkas
+  Brief: Farkaskorlát 1. Alap Erő +10. Megduplázza az Erő-nyereséget és a Tűzerőből származó Erő-bónuszt.
+  Description: Farkaskorlát 1. Alap Erő +10. Megduplázza az Erő-nyereséget és a Tűzerőből származó Erő-bónuszt.
+KgAbilityH02:
+  Name: Falkavezér
+  Brief: Először a legnagyobb Erejű farkast küldd.
+  Description: Először a legnagyobb Erejű farkast küldd.
+KgAbilityH03:
+  Name: Hűséges kutya
+  Brief: A körönként először visszatérő farkas megtartja az Erejét.
+  Description: A körönként először visszatérő farkas megtartja az Erejét.
+KgAbilityH04:
+  Name: Erősítés
+  Brief: Hívj vissza 1 extra farkast kör elején.
+  Description: Hívj vissza 1 extra farkast kör elején.
+KgAbilityH05:
+  Name: Gördülő üvöltések
+  Brief: Amikor egy farkast elküldesz, az összes itt maradó farkas 1 Erőt kap.
+  Description: Amikor egy farkast elküldesz, az összes itt maradó farkas 1 Erőt kap.
+KgAbilityH06:
+  Name: Nincs kedvenc
+  Brief: Kör végén a leggyengébb farkas 3 Erőt kap.
+  Description: Kör végén a leggyengébb farkas 3 Erőt kap.
+KgAbilityH07:
+  Name: Holdfényes lépések
+  Brief: Körönként az első sikeres Kitéréskor hívj vissza 1 farkast.
+  Description: Körönként az első sikeres Kitéréskor hívj vissza 1 farkast.
+KgAbilityH08:
+  Name: Egy rés
+  Brief: Sikeres Kitéréskor a leggyengébb farkas 2 Erőt kap.
+  Description: Sikeres Kitéréskor a leggyengébb farkas 2 Erőt kap.
+KgAbilityH09:
+  Name: Eltűnő falka
+  Brief: Szerezz 1 Kitérést körönként először, amikor elküldöd az utolsó farkasodat.
+  Description: Szerezz 1 Kitérést körönként először, amikor elküldöd az utolsó farkasodat.
+KgAbilityH10:
+  Name: Kedvenc
+  Brief: Kör végén a legerősebb farkas {MightBonus} Erőt kap.
+  Description: Kör végén a legerősebb farkas {MightBonus} Erőt kap.
+KgAbilityH11:
+  Name: Bekerítve
+  Brief: A harapások minden más jelenlévő farkas után 2 extra sebzést okoznak.
+  Description: A harapások minden más jelenlévő farkas után 2 extra sebzést okoznak.
+KgAbilityH12:
+  Name: Lépést tartva
+  Brief: Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.
+  Description: Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.
+KgAbilityH13:
+  Name: Tartsd a tempót
+  Brief: A visszatérő farkasok 2 Erőt kapnak.
+  Description: A visszatérő farkasok 2 Erőt kapnak.
+KgAbilityH21:
+  Name: Mikromester
+  Brief: Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.
+  Description: Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.
+KgAbilityH22:
+  Name: Növekvő falka
+  Brief: Farkaskorlát 4. Magányos farkassal inaktív.
+  Description: Farkaskorlát 4. Magányos farkassal inaktív.
+KgAbilityH23:
+  Name: Halálos csapás
+  Brief: A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.
+  Description: A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.
+KgAbilityH24:
+  Name: Első a sorban
+  Brief: Teljes farkaskorlátnál, ha mind jelen van, minden felesleges hívás 1 farkast küld a legkevesebb életerejű ellenségre.
+  Description: Teljes farkaskorlátnál, ha mind jelen van, minden felesleges hívás 1 farkast küld a legkevesebb életerejű ellenségre.
+KgAbilityH25:
+  Name: Árnyékodban
+  Brief: Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.
+  Description: Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.
+KgAbilityH28:
+  Name: Fogat fogért
+  Brief: Az |Ellentámadás| 3-mal több sebzést okoz.
+  Description: Az |Ellentámadás| 3-mal több sebzést okoz.
+KgAbilityH29:
+  Name: Őrségváltás
+  Brief: Hívj vissza 1 farkast körönként az első |Ellentámadás| után.
+  Description: Hívj vissza 1 farkast körönként az első |Ellentámadás| után.
+KgAbilityH30:
+  Name: Figyelő őr
+  Brief: Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.
+  Description: Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.
+KgAbilityH31:
+  Name: Ikertelihold
+  Brief: Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz {Level} |Kitérés|-t és húzz {Level} lapot.
+  Description: Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz {Level} |Kitérés|-t és húzz {Level} lapot.
+KgAbilityH32:
+  Name: Válasz a hívásra
+  Brief: Körönként az első |Hívás|-os lap után hívj 1 farkast.
+  Description: Körönként az első |Hívás|-os lap után hívj 1 farkast.
+KgMarkFang:
+  Name: Fog
+  Brief: Aktív belépéskor a legkisebb Erejű farkas 2 Erőt kap.
+  Description: Aktív belépéskor a legkisebb Erejű farkas 2 Erőt kap.
+KgMarkHome:
+  Name: Otthon
+  Brief: Aktív belépéskor hívj vissza 1 farkast. Ha mind jelen van, a legerősebb 1 Erőt kap helyette.
+  Description: Aktív belépéskor hívj vissza 1 farkast. Ha mind jelen van, a legerősebb 1 Erőt kap helyette.
+KgMarkLight:
+  Name: Fény
+  Brief: Aktív belépéskor húzz 1 extra lapot.
+  Description: Aktív belépéskor húzz 1 extra lapot.
+KgAbilityH33:
+  Name: Utókép
+  Brief: Körönként az első elküldött farkas egy azonos Erejű |Ellentámadás| mását hagyja hátra. Nem foglal helyet, és következő köröd elején elhalványul.
+  Description: Körönként az első elküldött farkas egy azonos Erejű |Ellentámadás| mását hagyja hátra. Nem foglal helyet, és következő köröd elején elhalványul.
+KgDispatchRule:
+  Name: Küldés
+  Brief: Minden alkalommal, amikor ez a lap megtámad egy ellenséget, küldj 1 támadóállású farkast arra az ellenségre.
+  Description: Minden alkalommal, amikor ez a lap megtámad egy ellenséget, küldj 1 támadóállású farkast arra az ellenségre.
+KgAbilityH37:
+  Name: A hold sötét oldala
+  Brief: Körönként az első aktív Holdváltásod után aktiváld az ellentétes fázis alaphatását is.
+  Description: Körönként az első aktív Holdváltásod után aktiváld az ellentétes fázis alaphatását is.
+KgAbilityH38:
+  Name: Fordítsd meg a kockát
+  Brief: Minden |Ellentámadás| után minden farkas 2 Erőt kap ebben a harcban.
+  Description: Minden |Ellentámadás| után minden farkas 2 Erőt kap ebben a harcban.
+KgAbilityH39:
+  Name: Falkabosszú
+  Brief: Egy |Ellentámadás| után minden támadóállású farkas egyszer utánaüt a támadónak.
+  Description: Egy |Ellentámadás| után minden támadóállású farkas egyszer utánaüt a támadónak.
+KgAbilityH40:
+  Name: Várni az alkalomra
+  Brief: Köröd végén a következő körben először elküldött farkas 1 extra harapást kap minden támadóállású farkas után.
+  Description: Köröd végén a következő körben először elküldött farkas 1 extra harapást kap minden támadóállású farkas után.

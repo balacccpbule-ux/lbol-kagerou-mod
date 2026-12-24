@@ -89,7 +89,7 @@ namespace KagerouPrototype {
    Rules.HasMoonMantle=HasExhibit<KgMoonMantle>();
    PendingTurnStartDecay=true;
    bool wolf=Rules.IsWolf;grazes=0;exilesThisTurn=0;moonDraw=bloodUsed=false;
-   var moon=Rules.BeginTurn(HasStatusEffect<KgAbilityR26>()?4:-1);BeginSolitude();var entry=MoonMode?default:CaptureMoon(moon);
+   var moon=Rules.BeginTurn(HasStatusEffect<KgAbilityR26>()?4:-1);BeginSolitude();var entry=!MoonMode||moon.Valid?CaptureMoon(moon):default;
    foreach(var a in SyncRebirth())yield return a;
    if(wolf&&!Rules.IsWolf){
     yield return PerformAction.TransformModel(this,MidnightPrank.HumanModelId(this));
@@ -100,7 +100,7 @@ namespace KagerouPrototype {
    foreach(var action in TickYuuka())yield return action;
    if(!IsAlive)yield break;
    foreach(var a in TickGrooming())yield return a;
-   if(!MoonMode)foreach(var a in EntryRewards(entry,true))yield return a;
+   if(!MoonMode||entry.Reward.Valid)foreach(var a in EntryRewards(entry,true))yield return a;
    if(!IsAlive||Battle.BattleShouldEnd)yield break;
    if(delayedSpirit>0)yield return new ApplyStatusEffectAction<TempSpirit>(this,delayedSpirit);
    foreach(var a in SyncMoonSpirit())yield return a;
@@ -230,7 +230,7 @@ namespace KagerouPrototype {
    // Return the cards present at transformation before any draw can reshuffle them.
    foreach(var recalled in ReturnSummonedCards())yield return recalled;
    // Transform snapshots this occurrence's ordinal before any nested reactions can transform again.
-   var rests = Enumerable.Range(0,w.Level).Select(_=>Library.CreateCard(barrierRest?"KgT10":"KgT09")).ToArray();
+   var rests = Enumerable.Range(0,2).Select(_=>Library.CreateCard(barrierRest?"KgT10":"KgT09")).ToArray();
    var addRest = new AddCardsToHandAction(rests);
    yield return addRest;
    if(!addRest.IsCanceled && addRest.Args.Cards.Length<rests.Length){
@@ -318,7 +318,7 @@ namespace KagerouPrototype {
    }
    foreach(var a in SetState(typeof(KgMoonMemory),Rules.MemoryBonus))yield return a;
    foreach(var a in SetState(typeof(KgWild),MoonMode?0:1))yield return a;
-   if(!MoonMode)GetStatusEffect<KgWild>().Level=Rules.Wild;
+   if(!MoonMode){var wild=GetStatusEffect<KgWild>();if(wild!=null){wild.Level=Rules.Wild;wild.Count=Rules.WildThreshold;wild.NotifyChanged();}}
    var form=GetStatusEffect<KgWolf>();
    if(Rules.IsWolf){if(form==null)yield return new ApplyStatusEffectAction<KgWolf>(this,count:Rules.TurnWolfCount);else form.Count=Rules.TurnWolfCount;}
    else if(form!=null)yield return new RemoveStatusEffectAction(form);

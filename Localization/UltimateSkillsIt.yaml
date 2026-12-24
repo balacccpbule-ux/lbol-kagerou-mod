@@ -1,0 +1,20 @@
+KgScarletHowl:
+  Title: Segno del lupo
+  Content: Ululato scarlatto sotto la luna
+  Description: 'Entra in |Forma di lupo|.
+
+    Infligge {Damage} danni 3 volte.
+
+    |Preciso|.'
+KgSilentMoon:
+  Title: Segno lunare
+  Content: Caccia al chiaro di luna
+  Description: 'Chiama 1 lupo.
+
+    Richiama tutti i lupi assenti.
+
+    Entra attivamente in Luna piena.
+
+    Invia tutti i lupi in posizione d''attacco. Il primo morde tutti i nemici. Gli altri mordono il nemico con meno vita.
+
+    Ogni morso infligge 7 danni extra questa volta.'

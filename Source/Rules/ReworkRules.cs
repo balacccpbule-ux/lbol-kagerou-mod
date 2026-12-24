@@ -184,7 +184,7 @@ namespace KagerouPrototype
    if(!MoonMode&&MoonExpires<=Round&&!SustainsMoon)Phase=-1;
    if(WolfExpires>0&&WolfExpires<=Round)WolfExpires=0;
    ActiveFatigue=PendingFatigue=0;
-   if(naturalTarget>=0)return EnterPhase(naturalTarget,false,0);
+   if(naturalTarget>=0)return EnterPhase(naturalTarget,false,0,forceMoonReward:true);
    if(Phase<0)return default;
    return EnterPhase(Round>1?(Phase+1)%8:Phase,false,0);
   }
@@ -192,7 +192,7 @@ namespace KagerouPrototype
   public void SetEnemyPhase(bool enemy){EnemyPhase=enemy;}
   public bool GainWild(int n){if(MoonMode||n<=0)return false;int before=Wild,threshold=WildThreshold;bool blocked=WildTransformationBlocked||(WildTriggersThisTurn>=2&&!TriangleFang);long gain=(long)n+Math.Max(0,WildGainBonus);if(TriangleFang)gain*=2;Wild=(int)Math.Min(blocked?threshold-1:threshold,(long)Wild+gain);if(Wild>before)WildGainSerial++;if(Wild<threshold)return false;Wild=0;if(WildTriggersThisTurn<int.MaxValue)WildTriggersThisTurn++;return true;}
   public WolfReward Transform(int? moonLevel=null,bool rolledBarrier=false){if(WolfCount<int.MaxValue)WolfCount++;int count=NextWolfLevel;if(NextWolfLevel<int.MaxValue)NextWolfLevel++;LastWolfLevel=count;MaxWolfLevel=Math.Max(MaxWolfLevel,count);wildRequirement=(int)Math.Min(int.MaxValue,(long)wildRequirement+WildStep);int duration=BeastWithin?2:1;WolfExpires=Math.Max(WolfExpires,Round+duration+(EnemyPhase?1:0));var reward=new WolfReward{Level=count,TransformationIndex=WolfCount,RolledBarrier=rolledBarrier};wolfHistory.Add(reward);return reward;}
-  public MoonReward EnterPhase(int phase,bool manual,int upgrade,int passedPhases=-1){
+  public MoonReward EnterPhase(int phase,bool manual,int upgrade,int passedPhases=-1,bool forceMoonReward=false){
    int destination=((phase%8)+8)%8;
    int departures=passedPhases>=0?passedPhases:HasMoon&&destination!=Phase?1:0;
    // Only a distance-based shift traverses intermediate phases. Direct entry
@@ -202,8 +202,8 @@ namespace KagerouPrototype
    // spending rotation there. Store this separately from run-persistent upgrades.
    if(MoonMode){
     Phase=destination;
-    if(!manual)return default; // position only, including opening and natural full moons
-    enteredMoons.Add(Phase);ManualCount++;
+    if(!manual&&!forceMoonReward)return default; // position only, including opening and natural full moons
+    enteredMoons.Add(Phase);if(manual)ManualCount++;
     return new MoonReward{Valid=true,Phase=Phase};
    }
    if(HasMoon&&HasMoonMantle&&mantleGrowthRoll!=null)

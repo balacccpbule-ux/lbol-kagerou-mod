@@ -14,9 +14,10 @@ exhibits = (root/'Source/ExhibitsAndUltimates.cs').read_text('utf-8-sig')
 for key, color in [('WolfBlood','Green'),('MoonMantle','Black')]:
     line = next(s for s in exhibits.splitlines() if 'class Kg'+key+'Def:' in s)
     check('"BaseManaColor",ManaColor.'+color in line,key+' must grant '+color)
-check(len(cards)==len(approved['cards'])==179 and cards['H25']['pool']=='月相','new card count or pool')
+check(len(cards)==len(approved['cards'])==183 and all(cards['H'+str(i)]['pool']=='月相' for i in (25,37,38,39,40)),'new card count or pool')
+check(cards['H38']['rarity']=='罕见' and cards['H39']['rarity']=='稀有','counter powers')
 check(cards["H36"]["pool"]=="月相" and cards["R29"]["pool"]=="野性","kit-specific imprint")
-for cid,a,b in [('I04','B','0'),('I05','G','G'),('H25','1B','B'),('U36','G','G'),('U37','G','G')]:
+for cid,a,b in [('I04','B','0'),('I05','G','G'),('H25','1B','B'),('H37','1UB','UB'),('H38','1U','U'),('H39','1RB','RB'),('H40','1B','B'),('U36','G','G'),('U37','G','G')]:
     x=cards[cid]
     check(x['cost']==a and x['upgraded_cost']==b,cid+' costs')
 for cid in ('C24','U12','R10','U23'):
@@ -36,6 +37,14 @@ for lang,word in zip(('ZhHans','ZhHant','En','Ja','Ko'),('追击','追擊','foll
     def entries(group):
         return yaml.safe_load((target/'Localization'/(group+lang+'.yaml')).read_text('utf-8-sig'))
     s,c,e=entries('StatusEffects'),entries('Cards'),entries('Exhibits')
+    for slot in ['H37','H38','H39','H40']:
+        card=c['Kg'+slot]
+        status=s['KgAbility'+slot]
+        check(card['Name']==status['Name'] and card['Description']==card['UpgradedDescription'],lang+' tiers '+slot)
+        check(status['Description']==card['Description'].split('\n')[-1],lang+' recurring effect '+slot)
+        if slot in ('H38','H39'):
+            check('|'+s['KgWolfGuardRule']['Name']+'|' in status['Description'],lang+' counter keyword '+slot)
+    check(all('{BaseMana}' in e[k]['GuestDescription'] for k in ('KgWolfBlood','KgMoonMantle')),lang+' guest exhibits')
     for field in ('Description','Brief'):
         check(word not in s['KgHuntingPack'][field] and 'next wolf bites and stays' not in s['KgHuntingPack'][field],lang+' stale default bite')
         check(word in s['KgAbilityH25'][field],lang+' ability status')

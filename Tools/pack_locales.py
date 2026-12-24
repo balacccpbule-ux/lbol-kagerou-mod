@@ -120,9 +120,11 @@ for n,lang in enumerate(('ZhHans','ZhHant','En','Ja','Ko')):
  for i,cost,up,rarity,art,title,body in items():
   key='H%02d'%i
   if i==34 and n==1:body[n]=body[n].replace('只','隻')
-  if 26<=i<=30 or i==33:
+  if 26<=i<=30 or i in (33,38,39):
    assert guardTitle in body[n],(lang,key)
    body[n]=body[n].replace(guardTitle,'|'+guardTitle+'|')
+  if i==38:persistent[i]=body[n].split('\n',1)[1]
+  if i==10:persistent[i]=body[n].replace('2','{MightBonus}')
   if i==31:body[n]=body[n].replace(['闪避','閃避','Graze','グレイズ','그레이즈'][n],'|'+['闪避','閃避','Graze','グレイズ','그레이즈'][n]+'|')
   if i==31:
    # Only the Graze amount changes. Keep the two required marks fixed.
@@ -131,14 +133,17 @@ for n,lang in enumerate(('ZhHans','ZhHant','En','Ja','Ko')):
   if i==17:body[n]=damage+'\n'+t('派遣成功时，对目标施加2点暂失火力。;If a wolf is sent, inflict 2 Temporary Firepower Down.;派遣に成功した時、対象の臨時火力を2下げる。;출격에 성공하면 대상의 일시 화력을 2 감소시킨다.')
   cards['Kg'+key]=const(Name=title[n],**both(body[n] + ('\n'+entry[opening[i]] if i in opening else '')))
   if i==35:cards['Kg'+key]=const(Name=title[n],**both(body[n],body[n].replace('2','3')))
-  if i<14 or 21<=i<=25 or 28<=i<=33:effects['KgAbility'+key]=status(title[n],persistent.get(i,body[n]))
+  if i<14 or 21<=i<=25 or 28<=i<=33 or 37<=i<=40:effects['KgAbility'+key]=status(title[n],persistent.get(i,body[n]))
  edit('Cards',cards)
  edit('StatusEffects',effects)
  mantle=t('提供基础法力{BaseMana}。;Adds {BaseMana} to the mana base.;基礎マナに{BaseMana}を加える。;기본 마나에 {BaseMana}를 추가한다.')+'\n'
  mantle+=t('开战时召唤2只狼影。每回合开始召回1只。;Start with 2 wolves. Recall 1 each turn.;開戦時に狼影を2体呼ぶ。ターン開始時に1体帰還。;전투 시작 시 늑대 2마리를 부른다. 턴 시작 시 1마리 복귀.')
  mantle+='\n'+t('主动转月时，新月召狼，上弦增威，满月获得1点彩色法力并狼化，下弦闪避。;Active shifts only. New calls wolves, First Quarter raises Might, Full grants 1 rainbow mana and transforms you, Last Quarter grants Graze.;能動移動時、新月は召喚、上弦は威、満月は1点の彩色マナを得て狼化、下弦はグレイズ。;직접 전환 시 신월은 소환, 상현은 위력, 보름달은 무지개 마나 1을 얻고 늑대화, 하현은 그레이즈.')+'\n'+t('其余月相兼有两侧的较弱效果。;Other phases combine weaker effects from both sides.;他の月相は両隣の弱い効果を併せ持つ。;나머지 월상은 양옆의 약한 효과를 함께 얻는다.')+'\n'+t('每场战斗首次狼化时获得2点灵力。;Gain 2 Spirit on the first transformation each battle.;戦闘ごとに初めて狼化する時、霊力2を得る。;전투마다 처음 늑대화할 때 영력 2를 얻는다.')
  mantle+='\n'+t('每场战斗首次|狼化|后，可使1张手牌获得|召唤|，持续本场战斗。;After your first transformation each combat, you may give 1 card in hand |Call| for that combat.;各戦闘で初めて狼化した後、手札を1枚まで選び、その戦闘中|呼応|を与えられる。;전투마다 처음 늑대화한 후 손패 1장에 이번 전투 동안 |호응|을 부여할 수 있다.')
- edit('Exhibits',{'KgMoonMantle':const(Name=t('群月披肩;Mantle of the Hunt;群月の羽衣;무리의 망토'),Description=mantle)})
+ guest_base=t('提供基础法力{BaseMana}，|今泉影狼|的部分专属卡牌会加入牌池。;Adds {BaseMana} to the mana base and some of |Kagerou Imaizumi|’s cards to the card pool.;基礎マナに{BaseMana}を加え、|今泉影狼|の一部の専用カードが出現するようになる。;기본 마나에 {BaseMana}를 추가하고 |이마이즈미 카게로|의 전용 카드 일부가 등장한다.')+'\n'
+ guest_blood=guest_base+t('自己的回合开始时，获得1点|暂得火力|。击败敌人时，获得1层|闪避|。;At the start of your turn, gain 1 Temporary Firepower. Gain 1 Graze when an enemy dies.;自分のターン開始時、臨時火力1を得る。敵が倒れるたびにグレイズ1を得る。;내 턴 시작 시 일시 화력을 1 얻는다. 적이 쓰러질 때마다 그레이즈를 1 얻는다.')+'\n'+t('|野性|达到10时|狼化|。每次狼化后，所需野性提高2点。;Transform at 10 Wildness. Each transformation raises the threshold by 2.;野性が10に達すると狼化する。狼化するたびに必要な野性が2増える。;야성이 10에 도달하면 늑대화한다. 늑대화할 때마다 필요한 야성이 2 증가한다.')
+ guest_mantle=guest_base+t('打出基础防御牌后，转月1，获得目标月相的奖励。;After playing a Basic Defense card, advance 1 phase and gain its rewards.;基本防御カードを使用した後、月相を1つ進め、その効果を得る。;기본 방어 카드를 사용한 후 월상을 1칸 진행하고 해당 효과를 얻는다.')+'\n'+t('自然转月不触发奖励。;Natural shifts grant no rewards.;自然な月相変化では効果を得ない。;자연 전환은 효과를 발동하지 않는다.')
+ edit('Exhibits',{'KgWolfBlood':const(GuestDescription=guest_blood),'KgMoonMantle':const(Name=t('群月披肩;Mantle of the Hunt;群月の羽衣;무리의 망토'),Description=mantle,GuestDescription=guest_mantle)})
  volley=t('派遣所有攻击姿态的狼影。首只扑咬所有敌人，其余依次扑咬生命最低的敌人。;Send all wolves in attack stance. The first bites all enemies. The rest each bite the enemy with the least life.;攻撃態勢の狼影を全て送る。最初の1体は敵全体に、残りは順にライフが最も低い敵に噛みつく。;공격 태세인 늑대를 모두 출격시킨다. 첫 늑대는 모든 적을 물고 나머지는 차례로 체력이 가장 낮은 적을 문다.')
  bonus=t('本次出击中，每次扑咬额外造成7点伤害。;Each bite deals 7 extra damage this time.;今回の噛みつきは1回ごとに追加で7ダメージを与える。;이번 물기는 한 번마다 피해를 7 더 준다.')
  edit('UltimateSkills',{'KgSilentMoon':const(Content=t('月下群猎;Moonlit Hunt;月下の群猟;달빛 사냥'),Description=call+'\n'+recall+'\n'+full+'\n'+volley+'\n'+bonus)})

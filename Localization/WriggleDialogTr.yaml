@@ -1,0 +1,11 @@
+line:kg.wriggle.intro: Bir yaylım Kagerou'nun kulaklarını sıyırır. Dereden atlarken ateşböcekleri ilerideki yol ayrımını aydınlatır.
+line:kg.wriggle.meet: '|{0}|  “Eğil, Kagerou! ...Oh, tam zamanında. Hourai Mücevher Dalının peşinde misin? İlerideki periler az önce nöbet değiştirdi!”'
+line:kg.wriggle.opt.invite: '[Ekip ol] |{0}| kazan.'
+line:kg.wriggle.opt.rest: '[Nöbet tut] 15 can iyileştir. 15 <sprite="Point" name="Power"> kazan.'
+line:kg.wriggle.invite.ask: “Yardım et, Wriggle! Bir açık ara ve geri bir ateşböceği yolla. Sonra birlikte saldırırız!”
+line:kg.wriggle.invite.reply: '|{0}|  “Gönderdim bile! Sağda iki parıltı. Ateşlerini üstüme çekeceğim. Işıkları takip et!”'
+line:kg.wriggle.aside: '|{0}|  “Sekibanki, bize yol göstermek için bambunun üstüne bir baş gönder! ...Sadece bir tane! Ateşböceklerinin kafasını karıştırıyorsun!”'
+line:kg.wriggle.invite.cheer: “Anlaşıldı! Üç, iki... Hey, dur! Birlikte demiştik!”
+line:kg.wriggle.invite.done: Işıklar mermi yağmurunun içinden fırlar. |{0}| gruba katılır.
+line:kg.wriggle.rest.reply: '|{0}|  “Şu kayanın arkasında soluklan. Ben nöbet tutarım! Işıklar sönünce harekete geç. Sırtları sana dönük olacak.”'
+line:kg.wriggle.rest.done: Işıklar söner. Kagerou kıyı boyunca koşar. 15 can iyileştir ve 15 <sprite="Point" name="Power"> kazan.

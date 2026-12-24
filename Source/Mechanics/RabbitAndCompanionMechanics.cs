@@ -148,7 +148,7 @@ namespace KagerouPrototype
             }
         }
 
-        public string CompanionGrowthDescription => Wolf055Text.Pick(
+        public string CompanionGrowthDescription => Wolf055Text.PickFormat(
             $"回合开始时，随机获得2点灵力或火力，结算{companionGrowthCopies}次。",
             $"回合開始時，隨機獲得2點靈力或火力，結算{companionGrowthCopies}次。",
             $"At turn start, randomly gain 2 Spirit or Firepower, repeated {companionGrowthCopies} times.",

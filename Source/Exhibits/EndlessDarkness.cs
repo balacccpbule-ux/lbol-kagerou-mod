@@ -81,7 +81,7 @@ namespace KagerouPrototype {
    for (int i = 0; i < 3 && Owner.IsAlive && !Battle.BattleShouldEnd; i++) {
     string id = pool[GameRun.BattleRng.NextInt(0, pool.Length - 1)];
     var card = Library.CreateCard(id);
-    card.SetTurnCost(ManaGroup.Empty);
+    if (!card.IsXCost) card.SetTurnCost(ManaGroup.Empty);
     yield return new PlayCardAction(card);
    }
   }

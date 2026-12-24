@@ -176,7 +176,7 @@ KgC18:
 
     每个自己的回合开始时，随机获得{TextValue1}点|灵力|或{TextValue1}点|火力|。
 
-    回合结束时，每|保留|一种同伴，获得{TextValue2}点|护盾|，受|灵力|加成。
+    回合结束时，在手牌中每|保留|一种同伴，获得{TextValue2}点|格挡|，受|灵力|加成。
 
     最多{TextValue3}种。'
   UpgradedDescription: '获得{Block}点|格挡|。
@@ -187,7 +187,7 @@ KgC18:
 
     每个自己的回合开始时，随机获得{TextValue1}点|灵力|或{TextValue1}点|火力|。
 
-    回合结束时，每|保留|一种同伴，获得{TextValue2}点|护盾|，受|灵力|和|火力|加成。
+    回合结束时，在手牌中每|保留|一种同伴，获得{TextValue2}点|格挡|，受|灵力|和|火力|加成。
 
     最多{TextValue3}种。'
 KgU01:
@@ -534,8 +534,8 @@ KgR15:
   UpgradedDescription: "抽1张牌。"
 KgR16:
   Name: 月隐竹深
-  Description: 每轮前2次成功|闪避|敌方攻击时，获得1点绿色法力，获得2点|振奋|。
-  UpgradedDescription: 每轮前3次成功|闪避|敌方攻击时，获得1点绿色法力，获得2点|振奋|。
+  Description: 每轮前2次成功|闪避|敌方攻击时，获得1点绿色法力，并获得2层|振奋|。
+  UpgradedDescription: 每轮前3次成功|闪避|敌方攻击时，获得1点绿色法力，并获得2层|振奋|。
 KgR17:
   Name: 知止而勇
   Description: '获得 {TextValue1} 点|护盾|。

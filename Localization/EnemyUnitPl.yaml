@@ -1,0 +1,30 @@
+KgKagerouMirror:
+  Name: Kagerou Imaizumi (Lustro)
+  Move:
+  - Księżycowe pazury
+  - Bambusowa garda
+  - Przemiana pełni księżyca
+  - Skok
+  Title: Odbita wilkołaczyca
+KgImaizumiKagerou:
+  Name: Kagerou Imaizumi
+  Title: Mieszkanka bambusowego lasu pod pełnią księżyca
+  Move:
+  - Cios pazurem
+  - Bambusowa garda
+  - Wycie pełni księżyca
+  - Skok
+KgMalletChampion:
+  Name: Kagerou Imaizumi (Szał Młota)
+  Title: Wyzwolone echo pełni księżyca
+  Move:
+  - Szarża pazurów
+  - Wilcza garda
+  - Wycie pełni księżyca
+  - Fala Młota
+KgGrassrootsWitness:
+  Name: Sekibanki i Wakasagihime
+  Title: Oddolna Sieć Youkai
+KgWriggleWitness:
+  Name: Wriggle Nightbug
+  Title: Światło pełzające w mroku

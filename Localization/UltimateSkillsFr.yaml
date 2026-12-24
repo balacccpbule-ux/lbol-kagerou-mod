@@ -1,0 +1,20 @@
+KgScarletHowl:
+  Title: Signe du loup
+  Content: Hurlement écarlate sous la lune
+  Description: 'Entrez en |Forme de loup|.
+
+    Inflige {Damage} points de dégâts 3 fois.
+
+    |Précis|.'
+KgSilentMoon:
+  Title: Signe lunaire
+  Content: Chasse au clair de lune
+  Description: 'Appelez 1 loup.
+
+    Rappelez tous les loups absents.
+
+    Entrez activement en Pleine lune.
+
+    Envoyez tous les loups en posture d''attaque. Le premier mord tous les ennemis. Les autres mordent chacun l''ennemi ayant le moins de PV.
+
+    Chaque morsure inflige 7 dégâts supplémentaires cette fois.'

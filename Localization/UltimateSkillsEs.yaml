@@ -1,0 +1,20 @@
+KgScarletHowl:
+  Title: Signo de lobo
+  Content: Aullido escarlata bajo la luna
+  Description: 'Entra en |Forma de lobo|.
+
+    Inflige {Damage} de daño 3 veces.
+
+    |Certero|.'
+KgSilentMoon:
+  Title: Signo lunar
+  Content: Caza bajo la luz lunar
+  Description: 'Invoca 1 lobo.
+
+    Reclama a todos los lobos ausentes.
+
+    Entra activamente en Luna llena.
+
+    Envía a todos los lobos en postura de ataque. El primero muerde a todos los enemigos. Los demás muerden cada uno al enemigo con menos vida.
+
+    Cada mordisco inflige 7 de daño extra esta vez.'

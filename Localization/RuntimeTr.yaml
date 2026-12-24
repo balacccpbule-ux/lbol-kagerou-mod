@@ -1,0 +1,482 @@
+? '
+
+  Additional entry after Moonshift {0}:'
+: '
+
+  Ay Kayışı {0} sonrası ek giriş:'
+? '
+
+  Additional entry from Chasing the Moon:'
+: '
+
+  Ayı Kovalamaktan ek giriş:'
+? '
+
+  Chasing the Moon: additional Moonshift {0}.'
+: '
+
+  Ayı Kovalamak: ek Ay Kayışı {0}.'
+? '
+
+  Completed: '
+: '
+
+  Tamamlandı: '
+? '
+
+  Does not include future random moon growth from Moonlit Mantle.'
+: '
+
+  Ay Pelerininden gelecekteki rastgele ay büyümesini içermez.'
+? '
+
+  Includes high-level entry rewards; excludes Deep Lunar Imprint and other Ability bonuses'
+: '
+
+  Yüksek seviye giriş ödüllerini içerir; Derin Ay İzi ve diğer Yetenek bonusları hariç'
+? '
+
+  Mantle combat growth +{0}: effective +{1}'
+: '
+
+  Pelerin savaş büyümesi +{0}: etkili +{1}'
+? '
+
+  Memories base +{0}: effective +{1}'
+: '
+
+  Anı tabanı +{0}: etkili +{1}'
+? '
+
+  No active phase: random destination; gain entry rewards once.'
+: '
+
+  Aktif evre yok: rastgele hedef; giriş ödülü bir kez.'
+? '
+
+  Refund 1 blue mana'
+: '
+
+  [mana:1U] iade et'
+? '
+
+  Temporary +{0}: effective +{1}'
+: '
+
+  Geçici +{0}: etkili +{1}'
+? '
+
+  {0} No phase: establish or sustain a phase before natural entry'
+: '
+
+  {0} Evre yok: doğal girişten önce bir evre kur veya sürdür'
+? '
+
+  {0} Unknown: random initial phase; distance determines destination.'
+: '
+
+  {0} Bilinmiyor: rastgele başlangıç evresi; mesafe hedefi belirler.'
+? '
+
+  {0} |{1}| level {2}: {3}'
+: '
+
+  {0} |{1}| seviye {2}: {3}'
+' (Imprint: base reward ×{0} extra)': ' (İz: taban ödül ×{0} ek)'
+' (Mantle {0}': ' (Pelerin {0}'
+' (extra turn already claimed this round; not granted again)': ' (ekstra tur bu raunt zaten alındı; yeniden verilmez)'
+' (in progress)': ' (sürüyor)'
+' (total cap {0})': ' (toplam sınır {0})'
+' / ': ' / '
+' Each actual entry additionally grants {0} Temporary Firepower.': ' Her gerçek giriş ek {0} Geçici Ateşgücü verir.'
+' Ends at |{0}| level {1}. ': ' |{0}| seviye {1} ile biter. '
+' Next: {0}.': ' Sıradaki: {0}.'
+' and {0} |{1}|': ' ve {0} |{1}|'
+' {0} times': ' {0} kez'
+'"Hehe..."': '"Hehe..."'
+'"Hey, you two—if you smash the console now, what are you going to play tomorrow night?"': '"Hey ikiniz — konsolu şimdi kırarsanız yarın gece ne oynayacaksınız?"'
+'"Hey—! Wipe that drool off before you say stuff like that!!"': '"Hey—! Böyle şeyler söylemeden önce salyanı sil!!"'
+'"Hmph, who cares about coming back tomorrow anyway!"': '"Hıh, yarın geri gelmek kimin umurunda!"'
+'"Just try laying a finger on it! ...I''ll come get it myself tomorrow night—don''t you dare slip up!"': '"Bir parmak sürmeyi dene bakalım! ...Yarın gece kendim gelip alacağım — sakın hata yapma!"'
+'"Oh? Then I''ll just go ahead and wipe that clear save of yours, shall I?"': “Öyle mi? O zaman ben de o bitirme kaydını silivereyim, olur mu?”
+'"Sorry to worry you. Take this charm as my thanks."': '"Endişelendirdiğim için özür. Teşekkür olarak bu tılsımı al."'
+'"Splendid—I''ll be waiting with freshly washed hands, then."': '"Harika — o halde ellerimi yeni yıkamış olarak bekliyor olacağım."'
+'"Take mine too. Ahem... Don''t go telling everyone about this."': '"Benimkini de al. Öhöm... Bunu herkese anlatma sakın."'
+'"Tewi, you''re so cute..."': '"Tewi, çok tatlısın..."'
+'"Whoa—! Ow... She left a pitfall on the way out? And where did this fur come from?"': '"Vay—! Ah... Çıkarken çukur mu bırakmış? Bu kürk de nereden çıktı?"'
+): )
+', ': ', '
+', +{0} Temporary Firepower': ', +{0} Geçici Ateşgücü'
+', 1 extra turn': ', 1 ekstra tur'
+', 1 extra turn (once per round; resets after the entire enemy phase)': ', 1 ekstra tur (raunt başına bir kez; tüm düşman evresi sonrası sıfırlanır)'
+', 1 turn of Flawless': ', 1 tur Kusursuz'
+', gain ': ', kazan: '
+', gain 1 extra turn (once per round) and |Time Is Limited|': ', 1 ekstra tur (raunt başına bir kez) ve |Zaman Sınırı| kazan'
+', gain 1 extra turn (once per round); gain |Time Is Limited| when the extra turn starts': ', 1 ekstra tur (raunt başına bir kez) kazan; ekstra tur başladığında |Zaman Sınırı| kazan'
+', gain 1 extra turn (once per round); gain |Time Limit| when the extra turn starts': ', 1 ekstra tur (raunt başına bir kez) kazan; ekstra tur başladığında |Zaman Sınırı| kazan'
+', gain 1 rainbow mana': ', [mana:1P] kazan'
+', gain 1 turn of |Flawless|': ', 1 tur |Kusursuz| kazan'
+', gain {0} Firepower': ', {0} Ateşgücü kazan'
+', gain {0} flat Barrier': ', {0} sabit Bariyer kazan'
+', temporary level bonus {0}': ', geçici seviye bonusu {0}'
+', then advance {0} more': ', sonra {0} daha ilerle'
+.: .
+20 base Barrier: 20 taban Bariyer
+20 base Block: 20 taban Blok
+50% chance to gain {0} |Block|; 50% chance to gain {1} |Barrier|.: '%50 olasılıkla {0} |Blok|; %50 olasılıkla {1} |Bariyer| kazan.'
+50% chance to gain |Block|; 50% chance to gain |Barrier|. The amount is (5 + 5 × {0})% of maximum life.: '%50 olasılıkla |Blok|; %50 olasılıkla |Bariyer| kazan. Miktar azami canın (5 + 5 × {0})% kadarıdır.'
+50% for {0} Block, 50% for {1} Barrier: '%50 {0} Blok, %50 {1} Bariyer'
+': ': ': '
+; clears at your next turn start: ; sonraki turunun başında temizlenir
+; effective bonus +{0}: ; etkili bonus +{0}
+; extra 2 Philosopher's mana: ; ek [mana:2P]
+'; lost to cap: {0}': '; sınır nedeniyle kayıp: {0}'
+'A Rational Werewolf: transforming generates no Wolf Fur.': 'Mantıklı Bir Kurt Kadın: dönüşmek Kurt Kürkü üretmez.'
+'A Rational Werewolf: while in Wolf Form, Wildness is capped at 1 below its threshold.': 'Mantıklı Bir Kurt Kadın: Kurt Formunda Vahşet eşiğinin 1 altında sınırlanır.'
+Achieve a Perfect Victory as Kagerou.: Kagerou ile Kusursuz Zafer elde et.
+Achieve a Perfect Victory on Lunatic as Kagerou.: Kagerou ile Lunatic zorlukta Kusursuz Zafer elde et.
+Add 2 |Wolf Fur| with |Replenish| to the discard pile.: Atılanlara |Yenile| özellikli 2 |Kurt Kürkü| ekle.
+Add {0} |Wolf Fur| to the discard pile.: Atılanlara {0} |Kurt Kürkü| ekle.
+Add {0} |Wolf Fur| with |Replenish| to the discard pile.: Atılanlara |Yenile| özellikli {0} |Kurt Kürkü| ekle.
+'Additional chase {0}; ': 'Ek takip {0}; '
+Advance one phase: Bir evre ilerle
+Advance or go back one phase and gain its reward. Without an active phase, enter a random one.: Bir evre ileri veya geri git ve ödülünü al. Aktif evre yoksa rastgele birine gir.
+After entry: Girişten sonra
+Afterimage: Ardıl Görüntü
+All enemies: Tüm düşmanlar
+All phases are at their permanent level cap: Tüm evreler kalıcı seviye sınırında
+All wolves gain {0} current and base Might this battle.: Tüm kurtlar bu savaşta {0} mevcut ve taban Güç kazanır.
+Already active or incompatible: Zaten aktif veya uyumsuz
+Always gain {0} |Barrier|.: Her zaman {0} |Bariyer| kazan.
+Always gain |Barrier| equal to (5 + 5 × {0})% of maximum life.: Her zaman azami canın (5 + 5 × {0})% kadarı |Bariyer| kazan.
+At the start of your turn, each copy grants 1 Spirit or Firepower with equal probability.: Turunun başında her kopya eşit olasılıkla 1 Ruh veya Ateşgücü verir.
+At the start of your turn, each copy grants 2 Spirit or Firepower with equal probability.: Turunun başında her kopya eşit olasılıkla 2 Ruh veya Ateşgücü verir.
+At this level, also gain {0} |Firepower| and {1} |Weariness|.: Bu seviyede ayrıca {0} |Ateşgücü| ve {1} |Bitkinlik| kazan.
+At this level, gain {0} |Weariness|.: Bu seviyede {0} |Bitkinlik| kazan.
+At turn start, randomly gain 1 Spirit or Firepower, repeated {0} times.: Tur başında rastgele 1 Ruh veya Ateşgücü, {0} kez tekrarlanır.
+At turn start, randomly gain 2 Spirit or Firepower, repeated {0} times.: Tur başında rastgele 2 Ruh veya Ateşgücü, {0} kez tekrarlanır.
+Attack stance: Saldırı duruşu
+? 'Attacked this round: {0}
+
+  Extra plays left: {1}; prepared for next turn: {2}'
+: 'Bu raunttaki saldırılar: {0}
+
+  Kalan ek oynayışlar: {1}; sonraki tur için hazırlanan: {2}'
+Auto: Oto
+? 'Bank {0} Spirit.
+
+  Spirit: {1} → {2}.
+
+  Gain {3} Temporary Spirit next turn.'
+: '{0} Ruh biriktir.
+
+  Ruh: {1} → {2}.
+
+  Sonraki tur {3} Geçici Ruh kazan.'
+Barrier: Bariyer
+Base Might +{0}: Taban Güç +{0}
+? 'Base rewards · FP = Firepower
+
+  Lines = opposites'
+: 'Taban ödüller · FP = Ateşgücü
+
+  Çizgiler = karşıtlar'
+Being fluffy... is such a hassle.: Pofuduk olmak... çok zahmetli.
+Block: Blok
+Call {0} {1}: '{0} {1} çağır'
+Call {0} {1}. At capacity, recall absent wolves instead.: '{0} {1} çağır. Kapasite doluyken uzaktaki kurtları geri çağır.'
+Can follow up once for {0} this turn.: Bu tur {0} için bir kez ek saldırı yapabilir.
+Cannot be sent. Prevent up to {0} unblocked attack damage and leave. Deal {1} to the attacker if still alive.: Gönderilemez. Engellenmemiş en fazla {0} saldırı hasarını önler ve ayrılır. Hayattaysa saldırgana {1} vurur.
+Cannot inscribe this mark here: Bu işaret buraya nakşedilemez
+Cannot raise the wolf limit: Kurt sınırı artırılamaz
+'Charges: {0}; next entry consumes {1}': 'Yükler: {0}; sonraki giriş {1} harcar'
+Chase {0}: Takip {0}
+Choose 1 Rare card to add to hand (0 cost, Vanish): Ele eklenecek 1 Nadir kart seç (0 bedel, Yok Olma)
+Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): 1 kart seç (Kagerou Nadir Becerileri veya 4 çapraz mod Nadir Becerisinden)
+Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Açılış elini çekmeden önce eline eklenecek yükseltilmiş 1 Nadir Kagerou kartı seç.
+Choose a Teammate to receive support.: Destek alacak bir Takım Arkadaşı seç.
+Choose a card in hand to Upgrade: Yükseltilecek eldeki bir kartı seç
+Choose how much Unity to transfer.: Aktarılacak Birlik miktarını seç.
+Choose the teammate giving Unity.: Birlik veren Takım Arkadaşını seç.
+Choose the teammate receiving Unity.: Birlik alan Takım Arkadaşını seç.
+Clipboard unavailable: Pano kullanılamıyor
+'Co-op: level 8 grants only the phase’s base reward.': 'İşbirliği: seviye 8 yalnızca evrenin temel ödülünü verir.'
+Counter stance: Karşılık duruşu
+Current: Mevcut
+'Current phase: ': 'Mevcut evre: '
+'Current phase: |{0}| (level {1})': 'Mevcut evre: |{0}| (seviye {1})'
+Dawn in the Bamboo Forest: Bambu Ormanında Şafak
+Deal {0}.: '{0} ver.'
+Defeat Kagerou Imaizumi as the Act 1 boss.: Kagerou Imaizumi'yi Bölüm 1 bossu olarak yen.
+Destination depends on the initial phase.: Hedef başlangıç evresine bağlıdır.
+Dispatch: Sevk
+Don't look down on a wolf—: Bir kurdu küçümseme—
+'Draw ': 'Çek: '
+Draw 1: 1 çek
+During Triangle Fang, double Wildness gain; Wildness transformations have no trigger limit.: Üçgen Diş sırasında Vahşet kazancı ikiye katlanır; Vahşet dönüşümlerinin sınırı yoktur.
+'During Triangle Fang: double Wildness gain, no per-round trigger limit.': 'Üçgen Diş sırasında: Vahşet kazancı ikiye katlanır, raunt başı sınır yok.'
+Enter all eight moon phases in one combat as Kagerou.: Kagerou ile tek bir savaşta sekiz ay evresinin tamamına gir.
+Enter |{0}|: '|{0}| evresine gir'
+'Enter |{0}|, then chase {1} to ': '|{0}| evresine gir, sonra {1} takip et: '
+Entry {0}: Giriş {0}
+Every transformation grants supplies, with no per-round limit.: Her dönüşüm raunt sınırı olmadan erzak verir.
+Extra turn +: Ekstra tur +
+'Extra turn: used': 'Ekstra tur: kullanıldı'
+Fang +2: Diş +2
+Fang · Low +2: Diş · Düşük +2
+Firepower: Ateşgücü
+First: İlk
+First Quarter: İlk Dördün
+'Flawless ': 'Kusursuz '
+From level 4, also gain 2 |Firepower| and |Weariness| equal to your level.: Seviye 4'ten itibaren ayrıca 2 |Ateşgücü| ve seviyen kadar |Bitkinlik| kazan.
+From level 4, gain |Weariness| equal to your level.: Seviye 4'ten itibaren seviyen kadar |Bitkinlik| kazan.
+Full Moon: Dolunay
+Gain {0} Graze: '{0} Sıyrılma kazan'
+Gain {0} Graze.: '{0} Sıyrılma kazan.'
+Gain {0} Temporary Firepower.: '{0} Geçici Ateşgücü kazan.'
+Gain {0} |Barrier|.: '{0} |Bariyer| kazan.'
+Gain {0} |Block|.: '{0} |Blok| kazan.'
+Gain {Value1} |Temporary Firepower|.: '{Value1} |Geçici Ateşgücü| kazan.'
+Give up to 1 card in hand Call: Eldeki en fazla 1 karta Çağrı ver
+Go back one phase: Bir evre geri git
+Graze: Sıyrılma
+'Graze ': 'Sıyrılma '
+HP: HP
+Heal 3 life each time. Excess healing becomes Barrier.: Her seferde 3 can iyileştirir. Fazla iyileşme Bariyer olur.
+Heal {0} life. Excess healing becomes |Barrier|.: '{0} can iyileştir. Fazla iyileşme |Bariyer| olur.'
+Healing decreases from 5 to −1 with each transformation; negative values cause life loss.: İyileşme her dönüşümde 5'ten −1'e düşer; negatif değerler can kaybına yol açar.
+Hehe, I'll definitely find you.: Hehe, seni kesinlikle bulacağım.
+Home: Yuva
+Home by Moonlight: Mehtapta Yuva
+Home · Recall 1: Yuva · 1 Geri Çağır
+Home · Recall 1 wolf. If all are present, the strongest gains {0} Might.: Yuva · 1 kurt geri çağır. Hepsi buradaysa en güçlüsü {0} Güç kazanır.
+Honestly, was scaring me that fun...? Don't pull a prank like that on me again!: Cidden beni korkutmak o kadar eğlenceli miydi...? Bana bir daha böyle şaka yapma!
+Howl at the Moon: Aya Ulu
+Human: İnsan
+I hope you'll keep me entertained this time.: Umarım bu sefer beni eğlendirebilirsin.
+I want to, I want to stay with you forever...: İstiyorum... sonsuza dek seninle kalmak istiyorum...
+'If no further transformation occurs: ': 'Başka dönüşüm olmazsa: '
+'Illustrator: ': 'Çizer: '
+Independent previews of Moonshift 1 / 2 (destination rewards only): Ay Kayışı 1 / 2 için bağımsız önizlemeler (yalnızca varış ödülleri)
+Kagerou: Kagerou
+Kagerou Imaizumi: Kagerou Imaizumi
+Kagerou feels thoroughly refreshed.: Kagerou tamamen tazelenmiş hissediyor.
+Last Quarter: Son Dördün
+Levels 1–3 generate no |Wolf Fur|. From level 4, add 4 |Wolf Fur| with |Replenish| to the discard pile.: Seviye 1–3 |Kurt Kürkü| üretmez. Seviye 4'ten itibaren atılanlara |Yenile| özellikli 4 |Kurt Kürkü| ekle.
+Levels 1–3 generate no |Wolf Fur|. From level 4, add half your level in |Wolf Fur| to the discard pile, rounded up.: Seviye 1–3 |Kurt Kürkü| üretmez. Seviye 4'ten itibaren atılanlara seviyenin yarısı (yukarı yuvarlanmış) kadar |Kurt Kürkü| ekle.
+Levels 1–3 heal 3 life; level 4 and above heal 1. Excess healing becomes |Barrier|.: Seviye 1–3 3 can iyileştirir; seviye 4 ve üstü 1 iyileştirir. Fazla iyileşme |Bariyer| olur.
+Light · Draw 1: Işık · 1 Çek
+'Lv ': 'Sv '
+'Lv 8 extra turn: once per round; Time Limit when it begins': 'Sv 8 ekstra tur: raunt başına bir kez; başladığında Zaman Sınırı'
+Lv {0}: Sv {0}
+? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
+
+  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
+: 'Ay evreleri sırayla döner. Her giriş hedefin seviyesine göre ödül verir. Taban seviye 1; sınır 8.
+
+  Yeni Ay → Büyüyen Hilal → İlk Dördün → Şişkin Büyüyen → Dolunay → Şişkin Küçülen → Son Dördün → Küçülen Hilal.'
+Moon rewards: Ay ödülleri
+Moonflip: Ay Dönüşü
+Moonflip preview (enter the opposite phase directly): Ay Dönüşü önizlemesi (doğrudan karşıt evreye girer)
+Moonshift 1: Ay Kayışı 1
+Moonshift {0}: Ay Kayışı {0}
+'Moonshift:': 'Ay Kayışı:'
+New Moon: Yeni Ay
+Next: Sonraki
+'Next follow-up: Wolfhair Needle{0} ({1}).': 'Sonraki ek saldırı: Kurt Kılı İğnesi{0} ({1}).'
+Next two turn starts (assuming no further cards played): Sonraki iki tur başı (başka kart oynanmadığı varsayılarak)
+? 'Night of the Blood Moon.
+
+  Gain 210 <sprite="Point" name="Power">. Double all further <sprite="Point" name="Power"> gains this run.
+
+  Normal enemies favor attacks. At the start of combat, all units gain 1, 2, or 4 Firepower in Acts 1, 2, and 3 respectively.'
+: 'Kanlı Ay Gecesi.
+
+  210 <sprite="Point" name="Power"> kazan. Bu koşudaki tüm <sprite="Point" name="Power"> kazançlarını ikiye katla.
+
+  Normal düşmanlar saldırıları tercih eder. Savaş başında tüm birimler Bölüm 1, 2 ve 3''te sırasıyla 1, 2 veya 4 Ateşgücü kazanır.'
+Night of the Full Moon.: Dolunay Gecesi.
+No Attack can gain Dispatch: Hiçbir Saldırı Sevk kazanamaz
+No active moon phase: Aktif ay evresi yok
+No active phase. Enter a random phase and gain its reward.: Aktif evre yok. Rastgele bir evreye gir ve ödülünü al.
+No follow-up ready.: Hazır ek saldırı yok.
+No other card can receive a permanent imprint: Başka hiçbir kart kalıcı iz alamaz
+No other hand card can receive an imprint: Eldeki başka hiçbir kart iz alamaz
+No passive effect: Pasif etki yok
+No phase, no reward: Evre yok, ödül yok
+No summoned Teammate in your hand or discard pile.: Elinde veya atılanlarda çağrılmış Takım Arkadaşı yok.
+No teammate in the draw pile.: Çekme destesinde Takım Arkadaşı yok.
+No turn recorded yet: Henüz kaydedilmiş tur yok
+No wolf available: Uygun kurt yok
+Not in combat: Savaş dışı
+? 'Only active shifts trigger the destination and its mark.
+
+  New calls wolves, First Quarter raises Might, Full grants 1 rainbow mana and transforms you, Last Quarter grants Graze. Other phases combine weaker effects from both sides.'
+: 'Yalnızca aktif kayışlar hedefi ve işaretini tetikler.
+
+  Yeni Ay kurt çağırır, İlk Dördün Gücü artırır, Dolunay [mana:1P] verip seni dönüştürür, Son Dördün Sıyrılma verir. Diğer evreler iki tarafın zayıf etkilerini birleştirir.'
+Permanent level {0}/3 (max).: Kalıcı seviye {0}/3 (maks).
+'Permanent level: {0} → {1} (max 3).': 'Kalıcı seviye: {0} → {1} (maks 3).'
+Permanently raise by 1 level, up to 3.: Kalıcı olarak 1 seviye artır (en fazla 3).
+Play: Oyna
+Present · {0}/{1}: Mevcut · {0}/{1}
+'Progress: {0}.': 'İlerleme: {0}.'
+Rainbow mana: Gökkuşağı mana
+Random first phase, rewards unknown: Rastgele ilk evre, ödüller bilinmiyor
+Random initial phase: Rastgele başlangıç evresi
+Random initial phase; distance determines destination. Enter and gain rewards only once, at the destination: Rastgele başlangıç evresi; mesafe hedefi belirler. Yalnızca hedefte bir kez gir ve ödül al
+Random phase; rewards unknown: Rastgele evre; ödüller bilinmiyor
+Ready: Hazır
+Refund 1 blue mana: '[mana:1U] iade et'
+Requires a non-X-cost card in the discard pile: Atılanlarda X bedelli olmayan bir kart gerektirir
+Requires an active moon phase: Aktif bir ay evresi gerektirir
+Requires at least 1 Wolf Fur in the draw pile, discard pile or hand: Çekme destesi, atılanlar veya elde en az 1 Kurt Kürkü gerektirir
+Requires two summoned teammates with transferable Unity.: Aktarılabilir Birliğe sahip iki çağrılmış Takım Arkadaşı gerektirir.
+Rewards by level for this phase: Bu evre için seviyeye göre ödüller
+Scry 3: Kehanet 3
+Second: İkinci
+'Seen this round: ': 'Bu rauntta görülen: '
+? 'So scary...
+
+  Humans are so scary...'
+: 'Çok korkunç...
+
+  İnsanlar çok korkunç...'
+? 'Spend {0} Temporary Spirit.
+
+  Spirit: {1} → {2}.
+
+  Base damage: {3}.'
+: '{0} Geçici Ruh harca.
+
+  Ruh: {1} → {2}.
+
+  Taban hasar: {3}.'
+Spirit: Ruh
+Take a Breather: Nefes Al
+Take a Breather (Barrier): Nefes Al (Bariyer)
+Temp FP: Geç. AG
+Temp Spirit: Geç. Ruh
+Temp. FP: Geç. AG
+Temp. FP +{0}: Geç. AG +{0}
+Temp. Spirit: Geç. Ruh
+Temporary Firepower: Geçici Ateşgücü
+Temporary Spirit: Geçici Ruh
+Tewi flees into the bamboo.: Tewi bambulara kaçar.
+The Whole Lunar Cycle: Tüm Ay Döngüsü
+'This choice: Moonshift {0} (destination only)': 'Bu seçim: Ay Kayışı {0} (yalnızca hedef)'
+This level generates no |Wolf Fur|.: Bu seviye |Kurt Kürkü| üretmez.
+This level grants no base |Firepower| or |Weariness|.: Bu seviye taban |Ateşgücü| veya |Bitkinlik| vermez.
+This level grants no |Weariness|.: Bu seviye |Bitkinlik| vermez.
+This time, I've come prepared.: Bu sefer hazırlıklı geldim.
+Three Howls in One Night: Bir Gecede Üç Uluma
+Total Firepower: Toplam Ateşgücü
+Transfer {0} Unity.: '{0} Birlik aktar.'
+Transform: Dönüş
+Transform and gain {0}.: Dönüş ve {0} kazan.
+Transform three times in one turn as Kagerou.: Kagerou ile tek bir turda üç kez dönüş.
+? 'Transformations this turn: {0}; highest single-turn count this combat: {1}.
+
+  Lasts for {2} more of your turns.'
+: 'Bu turdaki dönüşümler: {0}; bu savaştaki en yüksek tek tur sayısı: {1}.
+
+  {2} tur daha sürer.'
+Triggers at most once per round.: Raunt başına en fazla bir kez tetiklenir.
+Triggers at most once per round; afterwards, accumulate up to 1 below the next threshold.: Raunt başına en fazla bir kez tetiklenir; sonra sonraki eşiğin 1 altına kadar birikir.
+'True · ': 'Gerçek · '
+Turn: Tur
+Turn copied: Kopyalanan tur
+'Turns remaining: {0}; Weariness: {1}': 'Kalan turlar: {0}; Bitkinlik: {1}'
+Uses no slot. Fades at the start of your next turn.: Yer kaplamaz. Sonraki turunun başında kaybolur.
+Waiting for Wolf Form: Kurt Formu bekleniyor
+Waning Crescent: Küçülen Hilal
+Waning Gibbous: Şişkin Küçülen
+Waxing Crescent: Büyüyen Hilal
+Waxing Gibbous: Şişkin Büyüyen
+Werewolf of the Bamboo Forest: Bambu ormanının kurt kadını
+What did you do!?: Ne yaptın!?
+What, didn't get enough of a beating last time?: Ne, geçen seferki dayak yetmedi mi?
+Where are you...!: Neredesin...!
+Wildness triggers Wolf Form at most twice between the starts of your turns, then caps at 1 below its threshold.: Vahşet, tur başlangıçların arasında Kurt Formunu en fazla iki kez tetikler, sonra eşiğinin 1 altında durur.
+Wildness triggers Wolf Form at most twice per round.: Vahşet, raunt başına Kurt Formunu en fazla iki kez tetikler.
+Wildness triggers Wolf Form at most twice per round; afterwards, accumulate up to 1 below the next threshold.: Vahşet, raunt başına Kurt Formunu en fazla iki kez tetikler; sonra eşiğinin 1 altında durur.
+? 'Wildness {0}/{1}; next Wolf Form level {2}
+
+  Manual Moonshifts this round: {3}; Weariness: {4}'
+: 'Vahşet {0}/{1}; sonraki Kurt Formu seviyesi {2}
+
+  Bu raunt manuel Ay Kayışı: {3}; Bitkinlik: {4}'
+'Wildness: {0}/{1}.': 'Vahşet: {0}/{1}.'
+Win a run as Kagerou.: Kagerou ile bir koşu kazan.
+? 'With her companions beside her, Kagerou keeps a cooler head. The Wildness threshold for her first transformation rises to {0}.
+
+  She can no longer focus deeply enough for a level 8 moon phase to grant an extra turn.'
+: 'Yoldaşları yanındayken Kagerou soğukkanlılığını korur. İlk dönüşüm için Vahşet eşiği {0} değerine yükselir.
+
+  Seviye 8 bir ay evresinin ekstra tur vermesi için yeterince odaklanamaz.'
+Wolf: Kurt
+Wolf Form: Kurt Formu
+Wolf Form level: Kurt Formu seviyesi
+'Wolf Form: 3 Temporary Firepower, heal 3 life, gain {0}, gain {1}, draw 1 card.': 'Kurt Formu: 3 Geçici Ateşgücü, 3 can iyileştir, {0} kazan, {1} kazan, 1 kart çek.'
+'Wolf Fur available: {0}.': 'Mevcut Kurt Kürkü: {0}.'
+'Wolf supplies claimed this round: {0}/{1}; reset after all enemies finish acting.': 'Bu raunt alınan kurt erzağı: {0}/{1}; tüm düşmanlar hareket ettikten sonra sıfırlanır.'
+Wolf · Might {0}: Kurt · Güç {0}
+You again... Of all people.: Yine mi sen... Bunca insan arasından.
+You're back...: Geri döndün...
+You're the challenger here!!!: Buradaki meydan okuyan sensin!!!
+'[Borrow] Lose 67%{0} max life. Gain Mallet''s Echo.': '[Ödünç Al] Azami canın %67{0} kadarını kaybet. Tokmağın Yankısını kazan.'
+'[Make Peace] Gain 100 <sprite="Point" name="Power">.': '[Barış Yap] 100 <sprite="Point" name="Power"> kazan.'
+'[Scare] Frighten Tewi away. Gain 1 |Wolf Fur|.': '[Korkut] Tewi''yi korkutup kaçır. 1 |Kurt Kürkü| kazan.'
+always gain {0} Barrier: her zaman {0} Bariyer kazan
+discard pile: atılanlar
+draw {0} cards: '{0} kart çek'
+enter Wolf Form (level {0}), {1}, draw 1 card: Kurt Formuna gir (seviye {0}), {1}, 1 kart çek
+enter Wolf Form once, {0}: bir kez Kurt Formuna gir, {0}
+'gain ': 'kazan: '
+gain {0} Graze: '{0} Sıyrılma kazan'
+gain {0} Temporary Firepower: '{0} Geçici Ateşgücü kazan'
+gain {0} Temporary Firepower, heal {1} (excess becomes Barrier); {2}: '{0} Geçici Ateşgücü kazan, {1} iyileştir (fazlası Bariyer olur); {2}'
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier), and always gain {2}% of maximum life as Barrier: '{0} Geçici Ateşgücü kazan, {1} can iyileştir (fazlası Bariyer olur) ve her zaman azami canın %{2} kadarını Bariyer kazan'
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier); roll Block or Barrier equally at {2}% max life: '{0} Geçici Ateşgücü kazan, {1} can iyileştir (fazlası Bariyer olur); azami canın %{2} kadarı Blok veya Bariyer eşit şansla seç'
+gain {0} Temporary Firepower, {1}; {2}: '{0} Geçici Ateşgücü kazan, {1}; {2}'
+gain {0} Temporary Spirit: '{0} Geçici Ruh kazan'
+gain {0} blue mana: '[mana:{0}U] kazan'
+gain {0} green mana: '[mana:{0}G] kazan'
+gain {0} red mana: '[mana:{0}R] kazan'
+gain {0} |{1}|: '{0} |{1}| kazan'
+hand: el
+heal {0} life: '{0} can iyileştir'
+level {0} Wolf Form, {1}, draw 1 card: Kurt Formu (seviye {0}), {1}, 1 kart çek
+level {0} Wolf Form, {1}, {2}, draw 1 card: Kurt Formu (seviye {0}), {1}, {2}, 1 kart çek
+'level {0} Wolf Form, {1}; supplies exhausted this round: no mana or card draw.': 'Kurt Formu (seviye {0}), {1}; bu raunt erzak bitti: mana veya kart çekme yok.'
+lose {0} life: '{0} can kaybet'
+'no': hayır
+no life change: can değişimi yok
+none: yok
+transformations this turn: bu turdaki dönüşümler
+'yes': evet
+'{0} (current level)': '{0} (mevcut seviye)'
+'{0} + Wolf Form level': '{0} + Kurt Formu seviyesi'
+'{0} + {1} (current level) = {2}': '{0} + {1} (mevcut seviye) = {2}'
+'{0} base Barrier': '{0} taban Bariyer'
+'{0} base Block': '{0} taban Blok'
+'{0} damage{1}': '{0} hasar{1}'
+'{0} level {1}/{2}; permanent {3}/3': '{0} seviye {1}/{2}; kalıcı {3}/3'
+'{0}: |{1}|, level {2}: {3}': '{0}: |{1}|, seviye {2}: {3}'
+? '|Moonshift| {0}
+
+  '
+: '|Ay Kayışı| {0}
+
+  '
+? '|{0}| (level {1})
+
+  {2}'
+: '|{0}| (seviye {1})
+
+  {2}'
+“Hit me with it again.”: “Bana tekrar vur.”
+? “Pfft, peace and justice, really? Done! I'll put the mallet away—the echo is all yours. Just don't tear down the bamboo forest with it!”
+: “Püf, barış ve adalet ha? Tamam! Tokmağı kaldırıyorum — yankı senindir. Bambu ormanını yıkma yeter!”
+“Swing away! For peace and justice in Gensokyo!”: “Vur gitsin! Gensokyo'da barış ve adalet için!”
+“This hit is going to sting real bad. Are you sure?”: “Bu vuruş gerçekten çok acıtacak. Emin misin?”

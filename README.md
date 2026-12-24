@@ -3,9 +3,9 @@
 [Touhou: Lost Branch of Legend (东方光耀夜)](https://store.steampowered.com/app/1140150/) 可玩角色模组——添加来自《东方辉针城》的竹林狼女 **今泉影狼（Imaizumi Kagerou）**。
 
 - **Steam 创意工坊 / Steam Workshop**: [https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255](https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255)
-- **当前版本 / Current Version**: `1.0.2`
+- **当前版本 / Current Version**: `1.0.3`
 - **适配环境 / Target Game**: LBoL `1.8.1` + Entity Sideloader `1.3.0`（可选兼容 `LBOLMP` 联机）
-- **支持语言 / Languages**: 简体中文 (`zh-Hans`) · 繁體中文 (`zh-Hant`) · English (`en`) · 日本語 (`ja`) · 한국어 (`ko`)
+- **支持语言 / Languages**: 16 种语言（简体中文 · 繁體中文 · English · 日本語 · 한국어 · Русский · Español · Français · Deutsch · Português · Polski · Tiếng Việt · Italiano · Türkçe · Українська · Magyar）
 
 ---
 
@@ -22,6 +22,8 @@ Under **Settings → Gameplay → Kagerou auto-play & exile speed**, choose Norm
   - **B 机 · 月下群猎**　两红两蓝一黑。派遣红色狼影进攻，蓝色狼影留场防反。自然转月只移动月相，主动进入满月可狼化并获得彩色法力。每相可刻入一种月刻，《重月镜》可再增加一槽。
   - **Type A** builds Wildness for burst turns. **Type B** commands shadow wolves and inscribes the eight lunar phases. Send red wolves to attack and keep blue wolves ready to counter.
   - **升级到 1.0.0**　旧 B 机月相等级移除，不转换为月刻。建议先备份存档。联机双方使用相同版本。工坊版与独立试玩版使用相同 GUID，只启用其一。
+  - **1.0.3 十六语扩展与平衡修复**　新增 11 种语言支持（累计 16 语），修复《无边月影》B 机满月奖励，调整狼毛/休息一下/织毛衣/我的伙伴与卡池费用。
+  - [1.0.3 中文说明](docs/1.0.3.zh-CN.md) · [1.0.3 English release notes](docs/1.0.3.en.md)
   - **1.0.2 月下反扑**　B 机新增四张能力牌与独立卡绘。其他角色获得影狼的初始展品后也能使用野性或月相。
   - [1.0.2 更新说明](docs/1.0.2.zh-CN.md)
   - **1.0.1 月刻回响**　月刻·牙、月刻·归、月刻·明升级后获得回响。切换月相后，可用复制品将月刻刻入另一个月相。
@@ -46,7 +48,7 @@ Under **Settings → Gameplay → Kagerou auto-play & exile speed**, choose Norm
 ├── modinfo.json                # 模组元数据与版本更新日志
 ├── icon.png                    # 工坊与游戏内模组图标
 ├── Source/                     # 角色、卡牌、机制、事件、Boss 与演出源码
-├── Localization/               # 五语本地化 YAML（zh-Hans / zh-Hant / en / ja / ko）
+├── Localization/               # 16 语本地化 YAML（原五语 + 11 种扩展语种）
 ├── Assets/                     # 精简验证后的正式美术与音效资源
 ├── Integration/MP/             # 可选 LBOLMP 联机兼容桥接工程
 ├── 设计/                        # 卡牌规格表（approved-cards.json）与文案/卡绘规范
@@ -71,9 +73,9 @@ dotnet build Integration/MP/KagerouMpCompat.csproj -c Release `
   -p:WorkshopDir="C:\Program Files (x86)\Steam\steamapps\workshop\content\1140150"
 ```
 
-仓库内的 Assets 已使用与 1.0.2 实测包相同的精简资源，可以直接构建。卡绘源文件和审图用的图片不随仓库分发。
+仓库内的 Assets 已使用与 1.0.3 实测包相同的精简资源，可以直接构建。卡绘源文件和审图用的图片不随仓库分发。
 
-### 卡表与五语预检 / Preflight Checks
+### 卡表与多语预检 / Preflight Checks
 
 ```bash
 python Tools/generate_card_catalog.py --check

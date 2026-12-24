@@ -47,7 +47,7 @@ namespace KagerouPrototype {
   static readonly FieldInfo ScriptName=typeof(DialogRunner).GetField("_name",BindingFlags.Instance|BindingFlags.NonPublic);
   static string CompanionsLine(){
    int threshold=BattleRules.InitialWild(true);
-   return Wolf055Text.Pick(
+   return Wolf055Text.PickFormat(
     $"和同伴同行，影狼也多了几分理智。野性狼化的初始阈值提高到 {threshold} 点。\n她也无法深度专注了，进入 8 级月相时不再获得额外回合。",
     $"和同伴同行，影狼也多了幾分理智。野性狼化的初始閾值提高到 {threshold} 點。\n她也無法深度專注了，進入 8 級月相時不再獲得額外回合。",
     $"With her companions beside her, Kagerou keeps a cooler head. The Wildness threshold for her first transformation rises to {threshold}.\nShe can no longer focus deeply enough for a level 8 moon phase to grant an extra turn.",

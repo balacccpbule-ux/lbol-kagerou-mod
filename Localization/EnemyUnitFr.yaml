@@ -1,0 +1,30 @@
+KgKagerouMirror:
+  Name: Kagerou Imaizumi (Miroir)
+  Move:
+  - Griffes lunaires
+  - Garde de bambou
+  - Transformation de pleine lune
+  - Bond
+  Title: Louve-garou reflétée
+KgImaizumiKagerou:
+  Name: Kagerou Imaizumi
+  Title: Habitante de la forêt de bambous sous la pleine lune
+  Move:
+  - Coup de griffe
+  - Garde de bambou
+  - Hurlement de pleine lune
+  - Bond
+KgMalletChampion:
+  Name: Kagerou Imaizumi (Frénésie du Maillet)
+  Title: Écho déchaîné de la pleine lune
+  Move:
+  - Assaut de griffes
+  - Garde lupine
+  - Hurlement de pleine lune
+  - Déferlante du Maillet
+KgGrassrootsWitness:
+  Name: Sekibanki et Wakasagihime
+  Title: Réseau de youkai populaires
+KgWriggleWitness:
+  Name: Wriggle Nightbug
+  Title: Lumière frétillant dans l'ombre

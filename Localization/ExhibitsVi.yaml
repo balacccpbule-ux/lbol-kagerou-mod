@@ -1,0 +1,76 @@
+KgWolfBlood:
+  Name: Huyết Mạch Sói
+  Description: 'Thêm {BaseMana} vào nền mana. Một số lá độc quyền của |Kagerou| được thêm vào kho bài.
+
+    Dùng Dã Tính để biến hình.
+
+    Nhận Hỏa Lực Tạm Thời đầu lượt và Né Tránh khi hạ gục kẻ địch.
+
+    Đầu lượt: 1 Hỏa Lực Tạm Thời. Hạ kẻ địch: 1 Né Tránh.'
+  FlavorText: Dịu dàng từ trí tuệ; nanh vuốt giữ cho dị biến.
+  GuestDescription: 'Thêm {BaseMana} vào nền mana và một số lá của |Kagerou Imaizumi| vào kho bài.
+
+    Đầu lượt bạn, nhận 1 Hỏa Lực Tạm Thời. Nhận 1 Né Tránh khi có kẻ địch chết.
+
+    Biến hình ở mức 10 Dã Tính. Mỗi lần biến hình tăng ngưỡng thêm 2.'
+KgMoonMantle:
+  Name: Áo Choàng Săn Đuổi
+  Description: 'Thêm {BaseMana} vào nền mana.
+
+    Bắt đầu với 2 sói. Triệu hồi lại 1 mỗi lượt.
+
+    Chỉ đổi pha chủ động. Trăng Non gọi sói, Trăng Thượng Huyền tăng Uy Lực, Trăng Tròn cho <sprite="ManaSprite" name="P"> và biến hình, Trăng Hạ Huyền cho Né Tránh.
+
+    Các pha khác kết hợp hiệu ứng nhỏ hơn của cả hai bên.
+
+    Nhận 2 Linh Lực ở lần biến hình đầu mỗi trận.
+
+    Sau lần biến hình đầu mỗi trận, bạn có thể gắn |Hô Ứng| cho 1 lá trên tay trong trận đó.'
+  FlavorText: Trăng tròn rồi khuyết; bóng trúc đều hay.
+  GuestDescription: 'Thêm {BaseMana} vào nền mana và một số lá của |Kagerou Imaizumi| vào kho bài.
+
+    Sau khi đánh 1 lá Phòng Thủ Cơ Bản, tiến 1 pha và nhận thưởng.
+
+    Chuyển pha tự nhiên không cho thưởng.'
+KgWolfFumo:
+  Name: Fumo Sói
+  Description: Sau khi hiệu ứng khác hồi máu cho bạn, hồi {Value1} sinh lực.
+  FlavorText: Gâu! Gâu!
+KgYuukaFumo:
+  Name: Fumo Yuuka Kazami
+  Description: 'Đầu trận, thêm 1 Yuuka Kazami nâng cấp có |Hư Vô| vào tay.
+
+    Chi phí tạm thời là <sprite="ManaSprite" name="2">.
+
+    Khi còn Yuuka triệu hồi trên tay, đầu lượt rút thêm 1 lá rồi thêm tối đa 3 |Hoa Giữa Hạ| (giới hạn bởi chỗ trống trên tay).
+
+    Lá rút thêm bị |Trục Xuất| và thay bằng Hoa khi cô ấy còn lại.
+
+    Hoa có |Hư Vô| và tự động đánh khi vào tay.
+
+    Mỗi bông cho {FlowerMana}, tối đa 3 lần mỗi lượt của bạn.
+
+    Cuối xử lý đầu lượt, mỗi Yuuka triệu hồi mất 2 Gắn Kết và rời đi ở mức 0.'
+  FlavorText: “Biển hoa”
+KgMalletEcho:
+  Name: Tiếng Vọng Của Vồ
+  Description: Đầu mỗi trận, nhận {Value1} |Hỏa Lực|, {Value1} |Linh Lực|, {Value2} |Hỏa Lực Tạm Thời| và {Value2} |Linh Lực Tạm Thời|.
+KgEndlessDarkness:
+  Name: Bóng Tối Vô Tận
+  Description: 'Khi nhặt, gỡ mọi lá Phòng Thủ khỏi bộ bài; nhận 10 sinh lực tối đa mỗi lá bị gỡ.
+
+    Đầu mỗi trận, nhận 10 |Hỏa Lực|, mất 10 |Linh Lực|, và tự động đánh 3 lá Kỹ Năng Hiếm ngẫu nhiên của Kagerou với chi phí tạm 0.
+
+    Đầu mỗi lượt, mất 10+n sinh lực và 5+n sinh lực tối đa (n = số lượt hiện tại).
+
+    Mỗi khi tự tay hạ gục kẻ địch, hồi 10 sinh lực và nhận 10 sinh lực tối đa.'
+  FlavorText: Tôi nhất định sẽ tìm thấy bạn.
+KgKogasaCharm:
+  Name: Bùa Kỷ Niệm Hù Dọa
+  Description: Đầu mỗi lượt của bạn, ngẫu nhiên |Nâng Cấp| {Value1} lá trên tay.
+  FlavorText: Đến cả người sói còn giật mình — quá thành công!
+KgMoonMirror:
+  Name: Gương Song Nguyệt
+  Description: 'Mỗi pha trăng thêm 1 ô khắc ấn.
+
+    Song Nguyệt giờ có thể xuất hiện.'

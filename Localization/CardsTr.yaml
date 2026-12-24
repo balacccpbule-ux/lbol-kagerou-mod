@@ -1,0 +1,1584 @@
+KgI01:
+  Name: Atılma
+  Description: '{Damage} hasar ver.'
+  UpgradedDescription: '{Damage} hasar ver.'
+KgI02:
+  Name: Siper Al
+  Description: '{Block} |Blok| kazan.'
+  UpgradedDescription: '{Block} |Blok| kazan.'
+KgI03:
+  Name: Birlikte Av
+  Description: '{Damage} hasar ver.'
+  UpgradedDescription: '{Damage} hasar ver.'
+KgI04:
+  Name: Sürü Çağrısı
+  Description: '1 kurt çağır.
+
+    |Ay Dönüşü|.'
+  UpgradedDescription: '1 kurt çağır.
+
+    |Ay Dönüşü|.'
+KgI05:
+  Name: Pençe Bile
+  Description: '2 |Geçici Ateşgücü| kazan.
+
+    1 kart çek.'
+  UpgradedDescription: '3 |Geçici Ateşgücü| kazan.
+
+    1 Saldırı kartı çek.'
+KgI06:
+  Name: Ay Nöbeti
+  Description: '|Ay Kayışı| 1.
+
+    {Block} |Blok| kazan.'
+  UpgradedDescription: '|Ay Kayışı| 1.
+
+    {Block} |Blok| kazan.'
+KgI07:
+  Name: Kan Tadı
+  Description: '1 can kaybet.
+
+    2 kart çek.'
+  UpgradedDescription: '2 kez 1 can kaybet.
+
+    3 kart çek.'
+KgC01:
+  Name: Çapraz Pençeler
+  Description: '{TextValue1} kez {Damage} hasar ver.
+
+    Hiçbir vuruş can hasarı vermezse hedefe 1 |Savunmasız| uygula.'
+  UpgradedDescription: '{TextValue1} kez {Damage} hasar ver.
+
+    Hiçbir vuruş can hasarı vermezse hedefe 1 |Savunmasız| uygula.'
+KgC02:
+  Name: Savurma
+  Description: Tüm düşmanlara {Damage} hasar ver.
+  UpgradedDescription: Tüm düşmanlara {Damage} hasar ver. |Ruh| bu hasarı artırır.
+KgC03:
+  Name: Kurt Dişi "Kana Susamış Kurt Dişi"
+  Description: '{BloodFangStrikes} kez {Damage} hasar ver.
+
+    Bu savaşta tetiklenen her |Kurt Formu| 1 vuruş ekler.
+
+    Bir vuruş düşmana can kaybettirdiğinde {RecoveryPerHit} can yenile.
+
+    Bu oynayış en az {TextValue1} can yenilerse {TextValue2} Saldırı çek. Bunlar |Geçici Bedel| {FreeMana} olur ve |Sürgün| kazanır.'
+  UpgradedDescription: '{BloodFangStrikes} kez {Damage} hasar ver.
+
+    Bu savaşta tetiklenen her |Kurt Formu| 1 vuruş ekler.
+
+    Bir vuruş düşmana can kaybettirdiğinde {RecoveryPerHit} can yenile.
+
+    Bu oynayış en az {TextValue1} can yenilerse {TextValue2} Saldırı çek. Bunlar |Geçici Bedel| {FreeMana} olur ve |Sürgün| kazanır.'
+KgC04:
+  Name: Sirius "Yüksek Hızlı Atılma"
+  Description: '{Hits} kez {Damage} hasar ver.
+
+    Vuruşlardan biri hedefe can kaybettirirse {TextValue1} |Sıyrılma| kazan. Aksi halde {Shield} |Bariyer| kazan.'
+  UpgradedDescription: '{Hits} kez {Damage} hasar ver.
+
+    Vuruşlardan biri hedefe can kaybettirirse {TextValue1} |Sıyrılma| kazan. Aksi halde {Shield} |Bariyer| kazan.'
+KgC05:
+  Name: Kükreme "Tuhaf Kükreme"
+  Description: 'Tüm düşmanlara {TextValue1} tur |Zayıf| ve {RoarPowerReduction} |Geçici Azalan Ateşgücü| uygula.
+
+    Azalma bu turdaki dönüşüm sayına eşittir.'
+  UpgradedDescription: 'Tüm düşmanlara {TextValue1} tur |Zayıf| ve {RoarPowerReduction} |Geçici Azalan Ateşgücü| uygula.
+
+    Azalma bu turdaki dönüşüm sayına eşittir.'
+  NonbattleDescription: 'Tüm düşmanlara {TextValue1} tur |Zayıf| uygula.
+
+    Tüm düşmanlara bu turdaki dönüşüm sayın kadar |Geçici Azalan Ateşgücü| uygula.'
+  UpgradedNonbattleDescription: 'Tüm düşmanlara {TextValue1} tur |Zayıf| uygula.
+
+    Tüm düşmanlara bu turdaki dönüşüm sayın kadar |Geçici Azalan Ateşgücü| uygula.'
+KgC06:
+  Name: Dönüşüm "Yıldız Diş"
+  Description: '{Hits} kez {Damage} hasar ver.
+
+    Tüm |Ateşgücü| ve |Geçici Ateşgücü| değerini kaybet.'
+  UpgradedDescription: '{Hits} kez {Damage} hasar ver.
+
+    |Ateşgücü| her vuruşta iki kat etkilidir.
+
+    Tüm |Ateşgücü| ve |Geçici Ateşgücü| değerini kaybet.'
+KgC07:
+  Name: Çömelerek Savunma
+  Description: '{Block} |Blok| kazan.'
+  UpgradedDescription: '{Block} |Blok| kazan.'
+KgC08:
+  Name: Yaprak Peçesi
+  Description: '{Block} |Blok| ve {TextValue1} |Sıyrılma| kazan.'
+  UpgradedDescription: '{Block} |Blok| ve {TextValue1} |Sıyrılma| kazan.'
+KgC09:
+  Name: Ay Muhafızı
+  Description: 'Seç: kal, {TextValue1} |Sıyrılma| kazan ve 1 kart çek; ya da |Ay Kayışı| 1.
+
+    {Block} |Blok| kazan.'
+  UpgradedDescription: 'Seç: kal, {TextValue1} |Sıyrılma| kazan ve 1 kart çek; ya da |Ay Kayışı| 1.
+
+    {Block} |Blok| kazan.'
+KgC10:
+  Name: Dikenli Sığınak
+  Description: '{ThornLifeCost} can kaybet.
+
+    {Block} |Blok| kazan.
+
+    {ThornFirepower} |Geçici Ateşgücü| kazan.'
+  UpgradedDescription: '{ThornLifeCost} can kaybet.
+
+    {Block} |Blok| kazan.
+
+    {ThornFirepower} |Geçici Ateşgücü| kazan.'
+KgC11:
+  Name: Önceden Planla
+  Description: '{Block} |Blok| kazan.
+
+    |Kurt Formu| içindeyken bunun yerine {Shield} |Bariyer| kazan.'
+  UpgradedDescription: '{Block} |Blok| kazan.
+
+    |Kurt Formu| içindeyken bunun yerine {Shield} |Bariyer| kazan.'
+KgC12:
+  Name: Neye Bakıyorsun?
+  Description: '{TextValue1} |Geçici Ateşgücü| kazan.
+
+    Çekme destesi, atılanlar ve elden en fazla {TextValue2} |Kurt Kürkü| kartını |Sürgün| et.
+
+    En az biri |Sürgün| edilirse {TextValue3} |Sıyrılma| kazan ve 1 kart çek.'
+  UpgradedDescription: '{TextValue1} |Geçici Ateşgücü| kazan.
+
+    Çekme destesi, atılanlar ve elden en fazla {TextValue2} |Kurt Kürkü| kartını |Sürgün| et.
+
+    En az biri |Sürgün| edilirse {TextValue3} |Sıyrılma| kazan ve 1 kart çek.'
+KgC13:
+  Name: Rüzgarı Dinle
+  Description: '|Kehanet| 3.
+
+    1 kart çek.'
+  UpgradedDescription: '|Kehanet| 5.
+
+    1 kart çek.'
+KgC14:
+  Name: Ay Banyosu
+  Description: '|Ay Kayışı| {TextValue1}.
+
+    {TextValue2} kart çek.'
+  UpgradedDescription: '|Ay Kayışı| {TextValue1}.
+
+    {TextValue2} kart çek.'
+KgC15:
+  Name: Yan Adım
+  Description: '{TextValue1} |Sıyrılma| kazan.
+
+    {TextValue2} kart çek.'
+  UpgradedDescription: '{TextValue1} |Sıyrılma| kazan.
+
+    {TextValue2} kart çek.'
+KgC16:
+  Name: Bak, Ay!
+  Description: '|Ay Kayışı| 1.
+
+    1 kart çek.'
+  UpgradedDescription: '|Ay Kayışı| 2.
+
+    2 kart çek.'
+KgC17:
+  Name: Kurdun Yolu
+  Description: '|Kurt Formu|na her girdiğinde 1 ek |Ateşgücü| kazan.'
+  UpgradedDescription: '|Kurt Formu|na her girdiğinde 1 ek |Ateşgücü| kazan.'
+KgC18:
+  Name: Yoldaşlarım
+  Description: '{Block} |Blok| kazan.
+
+    Çekme destesi, atılanlar ve eldeki çağrılmamış tüm Takım Arkadaşı kartlarını oyna.
+
+    Bu bölgelerde zaten çağrılmış olanlar {CompanionSupportGain} Birlik kazanır ve ele gelir.
+
+    Turunun başında rastgele {TextValue1} |Ruh| veya {TextValue1} |Ateşgücü| kazan.
+
+    Turunun sonunda elinde |Sakla| durumundaki her farklı Takım Arkadaşı için {TextValue2} |Blok| kazan (en fazla {TextValue3} tür). |Ruh| her birine uygulanır.'
+  UpgradedDescription: '{Block} |Blok| kazan.
+
+    Çekme destesi, atılanlar ve eldeki çağrılmamış tüm Takım Arkadaşı kartlarını oyna.
+
+    Bu bölgelerde zaten çağrılmış olanlar {CompanionSupportGain} Birlik kazanır ve ele gelir.
+
+    Turunun başında rastgele {TextValue1} |Ruh| veya {TextValue1} |Ateşgücü| kazan.
+
+    Turunun sonunda elinde |Sakla| durumundaki her farklı Takım Arkadaşı için {TextValue2} |Blok| kazan (en fazla {TextValue3} tür). |Ruh| ve |Ateşgücü| her birine uygulanır.'
+KgU01:
+  Name: Zırh Yırtan Pençeler
+  Description: 'Hedefteki tüm |Blok| ve |Bariyer| değerini kaldır.
+
+    {Hits} kez {Damage} hasar ver.'
+  UpgradedDescription: 'Hedefteki tüm |Blok| ve |Bariyer| değerini kaldır.
+
+    {Hits} kez {Damage} hasar ver.'
+KgU02:
+  Name: Yarayı Yeniden Aç
+  Description: '2 kez {Damage} hasar ver.
+
+    {SelfName} can hasarı verirse 1 |Savunmasız| ve |Zayıf| uygula.'
+  UpgradedDescription: '2 kez {Damage} hasar ver.
+
+    {SelfName} can hasarı verirse 2 |Savunmasız| ve |Zayıf| uygula.'
+KgU03:
+  Name: Uçan Takip
+  Description: Ele {TextValue1} |Uçan Kafa| ekle.
+  UpgradedDescription: Ele {TextValue1} |Uçan Kafa| ekle.
+KgU04:
+  Name: Rüzgar Bıçağı
+  Description: 'Her düşmana {Damage} hasar ver.
+
+    {TextValue1} |Sıyrılma| kazan.'
+  UpgradedDescription: 'Her düşmana {Damage} hasar ver.
+
+    {TextValue1} |Sıyrılma| kazan.'
+KgU05:
+  Name: Kurt İşareti "Yıldız Halkası Atılışı"
+  Description: '|Ay Kayışı| {TextValue1} veya {TextValue2} seç.
+
+    {TextValue3} kez {Damage} hasar ver.'
+  UpgradedDescription: '|Ay Kayışı| {TextValue1}, {TextValue2} veya {TextValue3} seç.
+
+    {TextValue4} kez {Damage} hasar ver.'
+KgU06:
+  Name: Sandevasion
+  Description: '{GrazeGain} |Sıyrılma| kazan.
+
+    {GrazeStrikePreview} hasar ver.
+
+    Her |Sıyrılma| {DamagePerGraze} hasar ekler.'
+  UpgradedDescription: '{GrazeGain} |Sıyrılma| kazan.
+
+    {GrazeStrikePreview} hasar ver.
+
+    Her |Sıyrılma| {DamagePerGraze} hasar ekler.'
+  NonbattleDescription: '{GrazeGain} |Sıyrılma| kazan.
+
+    {ConfigDamage} taban hasar ve o an sahip olduğun her |Sıyrılma| için {DamagePerGraze} hasar ver.'
+  UpgradedNonbattleDescription: '{GrazeGain} |Sıyrılma| kazan.
+
+    {ConfigDamage} taban hasar ve o an sahip olduğun her |Sıyrılma| için {DamagePerGraze} hasar ver.'
+KgU07:
+  Name: Canavar Dişi
+  Description: '{TextValue1} can kaybet.
+
+    {Damage} hasar ver.
+
+    {TextValue2} |Ateşgücü| kazan.'
+  UpgradedDescription: '{TextValue1} can kaybet.
+
+    {Damage} hasar ver.
+
+    {TextValue2} |Ateşgücü| kazan.'
+KgU08:
+  Name: Fırsat Kolla
+  Description: '{Damage} hasar ver.
+
+    {ReflectionAmount} |Refleksiyon| kazan.'
+  UpgradedDescription: '{Damage} hasar ver.
+
+    {ReflectionAmount} |Refleksiyon| kazan.'
+KgU09:
+  Name: Gece Devriyesi
+  Description: '{Block} |Blok| ve 2 |Canlanma| kazan.'
+  UpgradedDescription: '{Block} |Blok| ve 3 |Canlanma| kazan.'
+KgU10:
+  Name: Koruyucu Ateşböcekleri
+  Description: '{Block} |Blok| ve {Shield} |Bariyer| kazan.
+
+    Elinde çağrılmış bir Takım Arkadaşı varsa {OpeningCounterAmount} |Açılış Karşılığı| kazan.'
+  UpgradedDescription: '{Block} |Blok| ve {Shield} |Bariyer| kazan.
+
+    Elinde çağrılmış bir Takım Arkadaşı varsa {OpeningCounterAmount} |Açılış Karşılığı| kazan.'
+KgU11:
+  Name: İçgüdüsel Savunma
+  Description: '{Block} |Blok| kazan.
+
+    |Kurt Formu| içindeyken {Shield} |Bariyer| kazan.'
+  UpgradedDescription: '{Block} |Blok| kazan.
+
+    |Kurt Formu| içindeyken {Shield} |Bariyer| kazan.'
+KgU12:
+  Name: Ayın Doğuşunu Beklerken
+  Description: '|Ay Kayışı| {TextValue1}.
+
+    {TextValue2} kadar |Ruh Biriktir|.
+
+    {Block} |Blok| kazan.'
+  UpgradedDescription: '|Ay Kayışı| {TextValue1}.
+
+    {TextValue2} kadar |Ruh Biriktir|.
+
+    {Block} |Blok| kazan.'
+KgU13:
+  Name: Dal Direnişi
+  Description: '{Block} |Blok| kazan.
+
+    {TextValue1} |Açılış Karşılığı| kazan.'
+  UpgradedDescription: '{Block} |Blok| kazan.
+
+    {TextValue1} |Açılış Karşılığı| kazan.'
+KgU14:
+  Name: Kan Çağıran Uluma
+  Description: '{TextValue2} ayrı seferde {TextValue1} can kaybet.
+
+    {TextValue3} |Geçici Ateşgücü| kazan.
+
+    {TextValue4} kart çek.'
+  UpgradedDescription: '{TextValue2} ayrı seferde {TextValue1} can kaybet.
+
+    {TextValue3} |Geçici Ateşgücü| kazan.
+
+    {TextValue4} kart çek.'
+KgU15:
+  Name: Yenlerde Ay Işığı
+  Description: '{TextValue1} |Geçici Ruh| kazan.
+
+    |Ay Kayışı| {TextValue2}.'
+  UpgradedDescription: '{TextValue1} |Geçici Ruh| kazan.
+
+    |Ay Kayışı| {TextValue2}.'
+KgU16:
+  Name: Ay İzleme
+  Description: 1 kart çek.
+  UpgradedDescription: 1 kart çek.
+KgU17:
+  Name: Sonraya Sakla
+  Description: '{TextValue1} kart çek.
+
+    Elindeki X bedelli olmayan başka bir karta |Sakla| verebilirsin.
+
+    Gelecek tur ilk normal oynayışı {OneAnyMana} daha az tutar.'
+  UpgradedDescription: '{TextValue1} kart çek.
+
+    Elindeki X bedelli olmayan başka bir karta |Sakla| verebilirsin.
+
+    Gelecek tur ilk normal oynayışı {OneAnyMana} daha az tutar.'
+KgU18:
+  Name: Ayını Seç
+  Description: '|Ay Kayışı| 1 veya 2 seç.
+
+    |Ay Kayışı| 1 seçmek [mana:1U] iade eder.
+
+    Seçilen mesafe kadar Geçici Ruh kazan.'
+  UpgradedDescription: '|Ay Kayışı| 1, 2 veya 3 seç.
+
+    |Ay Kayışı| 1 seçmek [mana:1U] iade eder.
+
+    Seçilen mesafe kadar Geçici Ruh kazan.'
+KgU19:
+  Name: Yaprakları Silkele
+  Description: '2 |Canlanma| kazan.
+
+    1 kart çek.'
+  UpgradedDescription: '3 |Canlanma| kazan.
+
+    1 kart çek.'
+KgU20:
+  Name: Sakin Nefes
+  Description: 3 kart çek, ardından elinden 2 kartı |Sürgün| et.
+  UpgradedDescription: 4 kart çek, ardından elinden en fazla 2 kartı |Sürgün| et.
+KgU21:
+  Name: Mehtap Molası
+  Description: '[mana:2R] ve [mana:2U] kazan.
+
+    |Limit Aşımı| 1.'
+  UpgradedDescription: '[mana:3R] ve [mana:3U] kazan.
+
+    |Limit Aşımı| 2.'
+KgU22:
+  Name: Değil mi?
+  Description: 'Her tur |Kurt Formu|na girdiğinde 1 |Ruh| kazan.
+
+    Tur başı çekiminden sonra elinden en fazla 1 Durum kartını |Sürgün| et.'
+  UpgradedDescription: 'Her tur |Kurt Formu|na girdiğinde 2 |Ruh| kazan.
+
+    Tur başı çekiminden sonra elinden en fazla 2 Durum kartını |Sürgün| et.'
+KgU23:
+  Name: Geçen Gölgenin Nefesi
+  Description: Her rauntta |Sıyrılma| ile kaçındığın ilk {TextValue1} düşman saldırısı için sonraki turunun başında {TextValue2} |Geçici Ruh| kazan.
+  UpgradedDescription: Her rauntta |Sıyrılma| ile kaçındığın ilk {TextValue1} düşman saldırısı için sonraki turunun başında {TextValue2} |Geçici Ruh| kazan.
+KgU24:
+  Name: Ay Günlüğü
+  Description: 'Her tur manuel |Ay Kayışı| ödülü aldığın ilk seferde 1 kart çek.
+
+    |Ay Kayışı| 1.'
+  UpgradedDescription: 'Her tur manuel |Ay Kayışı| ödülü aldığın ilk seferde 1 kart çek.
+
+    |Ay Kayışı| 1.'
+KgU25:
+  Name: Kan Coşuyor
+  Description: Can kaybettiğin ilk seferde 1 |Vahşet| kazan. Her turunun başında sıfırlanır.
+  UpgradedDescription: Can kaybettiğin ilk seferde 2 |Vahşet| kazan. Her turunun başında sıfırlanır.
+KgU26:
+  Name: Ormanda Dinlenme
+  Description: '|Kurt Formu| her sona erdiğinde 5 |Bariyer| ve 1 |Sıyrılma| kazan.'
+  UpgradedDescription: '|Kurt Formu| her sona erdiğinde 8 |Bariyer| ve 1 |Sıyrılma| kazan.'
+KgU27:
+  Name: Sekibanki
+  Description: '{FriendS}{TextValue1} kez {Damage} hasar ver.
+
+    {FriendP}Turunun sonunda: Rastgele bir düşmana {PassiveDamage} hasar ver.'
+  ExtraDescription1: '{FriendA}En düşük canlı düşmana {ActiveDamage} hasar ver.'
+  ExtraDescription3: '{FriendU}En düşük canlı düşmana {TextValue1} kez {UltimateDamage} hasar ver. {TextValue2} kart çek.'
+  UpgradedDescription: '{FriendS}{TextValue1} kez {Damage} hasar ver.
+
+    {FriendP}Turunun sonunda: Rastgele bir düşmana {PassiveDamage} hasar ver.'
+  UpgradedExtraDescription1: '{FriendA}En düşük canlı düşmana {ActiveDamage} hasar ver.'
+  UpgradedExtraDescription3: '{FriendU}En düşük canlı düşmana {TextValue1} kez {UltimateDamage} hasar ver. {TextValue2} kart çek.'
+  ExtraDescription2: '{FriendA2}Her düşmana {SecondActiveDamage} hasar ver. 1 tur |Savunmasız| uygula.'
+  UpgradedExtraDescription2: '{FriendA2}Her düşmana {SecondActiveDamage} hasar ver. 1 tur |Savunmasız| uygula.'
+KgU28:
+  Name: Wakasagihime
+  Description: '{FriendS}{SummonShield} |Bariyer| kazan.
+
+    {FriendP}Turunun sonunda: {PassiveShield} |Bariyer| kazan.'
+  ExtraDescription1: '{FriendA}{ActiveBlock} |Blok| ve {TextValue4} |Sıyrılma| kazan.'
+  ExtraDescription3: '{FriendU}{UltimateShield} |Bariyer| kazan. {TextValue6} |Canlanma| kazan.'
+  UpgradedDescription: '{FriendS}{SummonShield} |Bariyer| kazan.
+
+    {FriendP}Turunun sonunda: {PassiveShield} |Bariyer| kazan.'
+  UpgradedExtraDescription1: '{FriendA}{ActiveBlock} |Blok| ve {TextValue4} |Sıyrılma| kazan.'
+  UpgradedExtraDescription3: '{FriendU}{UltimateShield} |Bariyer| kazan. {TextValue6} |Canlanma| kazan.'
+  ExtraDescription2: '{FriendA2}{SecondActiveSpirit} |Geçici Ruh| kazan. |Ay Dönüşü|.'
+  UpgradedExtraDescription2: '{FriendA2}{SecondActiveSpirit} |Geçici Ruh| kazan. |Ay Dönüşü|.'
+KgR01:
+  Name: Diş İşareti "Ay Işığı Kurt Dişleri"
+  Description: 'İki kez {Damage} hasar ver.
+
+    Kurt Formunda her vuruş, bu savaştaki en yoğun turundaki her dönüşüm için 6 hasar kazanır.'
+  UpgradedDescription: 'İki kez {Damage} hasar ver.
+
+    Kurt Formunda her vuruş, bu savaştaki en yoğun turundaki her dönüşüm için 8 hasar kazanır.'
+KgR02:
+  Name: Karpuz Çekirdeği Yaylımı!
+  Description: Her biri rastgele bir düşmanı hedef alan {TextValue1} kez {Damage} hasar ver.
+  UpgradedDescription: Her biri rastgele bir düşmanı hedef alan {TextValue1} kez {Damage} hasar ver.
+KgR03:
+  Name: Kuşatmayı Yar
+  Description: 'Hedeften en fazla 20 |Blok| ve 20 |Bariyer| kaldır.
+
+    Kaldırılan toplam kadar hasar ver.
+
+    1 |Sıyrılma| kazan.'
+  UpgradedDescription: 'Hedeften en fazla 30 |Blok| ve 30 |Bariyer| kaldır.
+
+    Kaldırılan toplam kadar hasar ver.
+
+    2 |Sıyrılma| kazan.'
+KgR04:
+  Name: Ay Batımı, Şafak
+  Description: 'Puan başına hasarı {TextValue1} artırmak için tüm |Kullanılabilir Geçici Ruh| değerini harca.
+
+    Her düşmana {Damage} hasar ver.
+
+    |İsabetli|. |Sürgün|.'
+  UpgradedDescription: 'Puan başına hasarı {TextValue1} artırmak için tüm |Kullanılabilir Geçici Ruh| değerini harca.
+
+    Her düşmana {Damage} hasar ver.
+
+    |İsabetli|. |Sürgün|.'
+KgR05:
+  Name: Bambuda Kaybolmuş
+  Description: '{TextValue1} |Sıyrılma| ve {Shield} |Bariyer| kazan.'
+  UpgradedDescription: '{TextValue1} |Sıyrılma| ve {Shield} |Bariyer| kazan.'
+KgR06:
+  Name: Mehtap Mabedi
+  Description: '{Block} |Blok| ve {Shield} |Bariyer| kazan.
+
+    |Ay Kayışı| {TextValue3}.'
+  UpgradedDescription: '{Block} |Blok| ve {Shield} |Bariyer| kazan.
+
+    |Ay Kayışı| {TextValue3}.'
+KgR07:
+  Name: Kükreme "Dolunay Uluması"
+  Description: '|Dolunay| evresine gir.
+
+    Zaten |Dolunay| içindeysen yeniden tetikle.
+
+    {TextValue1} manuel |Ay Kayışı| sayılır.'
+  UpgradedDescription: '|Dolunay| evresine gir.
+
+    Zaten |Dolunay| içindeysen yeniden tetikle.
+
+    {TextValue1} manuel |Ay Kayışı| sayılır.'
+KgR08:
+  Name: Ayı Nakşet
+  Description: Mevcut evreye kalıcı olarak |Diş|, |Yuva| veya |Işık| nakşet.
+  UpgradedDescription: Mevcut evreye kalıcı olarak |Diş|, |Yuva| veya |Işık| nakşet.
+KgR09:
+  Name: Ay Gölgesi Ustalığı
+  Description: 'Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
+
+    |Ay Dönüşü|.'
+  UpgradedDescription: 'Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
+
+    |Ay Dönüşü|.'
+KgR10:
+  Name: Bambu Arasında Bir Nefes
+  Description: '{TextValue1} kadar |Ruh Biriktir|.
+
+    {Block} |Blok| kazan.'
+  UpgradedDescription: '{TextValue1} kadar |Ruh Biriktir|.
+
+    {Block} |Blok| kazan.'
+KgR11:
+  Name: Ayla Nefes Almak
+  Description: Her turunun başında, ilk {TextValue1} farklı ay evresine manuel girdiğinde {TextValue2} |Geçici Ruh| kazan.
+  UpgradedDescription: Her turunun başında, ilk {TextValue1} farklı ay evresine manuel girdiğinde {TextValue2} |Geçici Ruh| kazan.
+KgR12:
+  Name: Rüzgarla Gitti
+  Description: '|Kurt Formu|na gir.
+
+    Bu savaştaki tüm dönüşümlerinin (bu dahil) temel bonus toplamı kadar |Geçici Ateşgücü| kazan.
+
+    |Ruh| etkisinden bağımsız olarak aynı miktarda |Blok| kazan.'
+  UpgradedDescription: '|Kurt Formu|na gir.
+
+    Bu savaştaki tüm dönüşümlerinin (bu dahil) temel bonus toplamı kadar |Geçici Ateşgücü| kazan.
+
+    |Ruh| etkisinden bağımsız olarak aynı miktarda |Blok| kazan.'
+KgR13:
+  Name: Kaynayan Canavar Kanı
+  Description: '|Kurt Formu|na her girdiğinde ek {TextValue1} |Geçici Ateşgücü| ve <sprite="ManaSprite" name="R"> kazan, ardından {TextValue3} kart çek.'
+  UpgradedDescription: '|Kurt Formu|na her girdiğinde ek {TextValue1} |Geçici Ateşgücü| ve <sprite="ManaSprite" name="P"> kazan, ardından {TextValue3} kart çek.'
+KgR14:
+  Name: Derin Ay İzi
+  Description: 'Her tur, sonraki evrenin temel ödülünü tekrarlamak için bir |Karşıt Evreler| çifti tamamla.
+
+    Her çift için tur başına bir kez.'
+  UpgradedDescription: 'Her tur, sonraki evrenin temel ödülünü tekrarlamak için bir |Karşıt Evreler| çifti tamamla.
+
+    Her çift için tur başına bir kez.'
+KgR15:
+  Name: Ay Asla Batmaz
+  Description: 1 kart çek.
+  UpgradedDescription: 1 kart çek.
+KgR16:
+  Name: Bambunun Ötesindeki Ay
+  Description: Her rauntta bir düşman saldırısından |Sıyrılma| ile kaçındığın ilk 2 seferde [mana:1G] ve 2 |Canlanma| kazan.
+  UpgradedDescription: Her rauntta bir düşman saldırısından |Sıyrılma| ile kaçındığın ilk 3 seferde [mana:1G] ve 2 |Canlanma| kazan.
+KgR17:
+  Name: Ölçülülükte Cesaret
+  Description: '{TextValue1} |Bariyer| kazan.
+
+    Turunun sonunda bu tur Saldırı kartı oynamadıysan, sonraki tur ilk {TextValue2} Saldırı kartını bir kez daha oyna.'
+  UpgradedDescription: '{TextValue1} |Bariyer| kazan.
+
+    Turunun sonunda bu tur Saldırı kartı oynamadıysan, sonraki tur ilk {TextValue2} Saldırı kartını bir kez daha oyna.'
+KgT01:
+  Name: Uçan Kafa
+  Description: '{Damage} hasar ver.'
+  UpgradedDescription: '{Damage} hasar ver.'
+KgC19:
+  Name: Bakım
+  Description: Çekme destesi, atılanlar ve elden en fazla {TextValue1} |Kurt Kürkü| kartını |Sürgün| et.
+  UpgradedDescription: Çekme destesi, atılanlar ve elden en fazla {TextValue1} |Kurt Kürkü| kartını |Sürgün| et.
+KgC20:
+  Name: Elbiseleri Silkele
+  Description: '{Block} |Blok| kazan.
+
+    Çekme destesi, atılanlar ve elden en fazla {TextValue1} |Kurt Kürkü| kartını |Sürgün| et.'
+  UpgradedDescription: '{Block} |Blok| kazan.
+
+    Çekme destesi, atılanlar ve elden en fazla {TextValue1} |Kurt Kürkü| kartını |Sürgün| et.'
+KgU29:
+  Name: Kürkü Düzelt
+  Description: '|Sürgün| edilen her {TextValue1} |Kurt Kürkü| için {TextValue2} |Blok| kazan.'
+  UpgradedDescription: '|Sürgün| edilen her {TextValue1} |Kurt Kürkü| için {TextValue2} |Blok| kazan.'
+KgU30:
+  Name: Önceden Planla
+  Description: 'Atılanlardan X bedelli olmayan 1 kartı çekme destesinin üstüne koy.
+
+    Bir sonraki normal oynayışı {PreparedMana} tutar.'
+  UpgradedDescription: 'Atılanlardan X bedelli olmayan 1 kartı çekme destesinin üstüne koy.
+
+    Bir sonraki normal oynayışı {PreparedMana} tutar.'
+KgR18:
+  Name: Yuuka Kazami
+  Description: '{FriendS}Sürgün dahil bu savaştan ve destenden tüm |Kurt Kürkü| kartlarını kalıcı olarak kaldır.
+
+    El, çekme destesi ve atılanlardaki tüm Durum ve Talihsizlik kartlarını |Sürgün| et.
+
+    Savaştan en az {FurRewardThreshold} |Kurt Kürkü| kaldırıldıysa {FurRewardMana} kazan ve eline |{FlowerMemoryName}| ekle. |Eterik| kazanır ve geçici olarak {FreeMana} tutar.
+
+    Çağrıldıktan sonra bu kartı atılanlara taşı.
+
+    {FriendP}Turunun sonunda: {OneGreenMana} kazan ve {PassiveDraw} kart çek. Elinden {PassiveExileCount} Durum kartını |Sürgün| et.'
+  ExtraDescription1: '{FriendA}Eline |Büyü Topu| ekle.
+
+    Geçici olarak {FreeMana} tutar.'
+  ExtraDescription3: '{FriendU}Rastgele bir düşmanı zorla yok et.'
+  UpgradedDescription: '{FriendS}Sürgün dahil bu savaştan ve destenden tüm |Kurt Kürkü| kartlarını kalıcı olarak kaldır.
+
+    El, çekme destesi ve atılanlardaki tüm Durum ve Talihsizlik kartlarını |Sürgün| et.
+
+    Savaştan en az {FurRewardThreshold} |Kurt Kürkü| kaldırıldıysa {FurRewardMana} kazan ve eline |{FlowerMemoryName}| ekle. |Eterik| kazanır ve geçici olarak {FreeMana} tutar.
+
+    Çağrıldıktan sonra bu kartı atılanlara taşı.
+
+    {FriendP}Turunun sonunda: {OneGreenMana} kazan ve {PassiveDraw} kart çek. Elinden {PassiveExileCount} Durum kartını |Sürgün| et.'
+  UpgradedExtraDescription1: '{FriendA}Eline |Büyü Topu+| ekle.
+
+    Geçici olarak {FreeMana} tutar.'
+  UpgradedExtraDescription3: '{FriendU}Rastgele bir düşmanı zorla yok et.'
+KgR19:
+  Name: '"Kürk" Kazak Ör'
+  Description: 'Çekme destesi, atılanlar ve eldeki tüm |Kurt Kürkü| kartlarını |Sürgün| et.
+
+    Ele bir |Kürk Manto| ekle.
+
+    Nadirliği |Sürgün| edilen sayıya bağlıdır: Sıradan için {TextValue1}, Sıradışı için {TextValue2}, Nadir için {TextValue3}.
+
+    |Kurt Kürkü| olmadan oynanılamaz.
+
+    {FurAvailability}'
+  UpgradedDescription: 'Çekme destesi, atılanlar ve eldeki tüm |Kurt Kürkü| kartlarını |Sürgün| et.
+
+    Ele yükseltilmiş bir |Kürk Manto| ekle.
+
+    Nadirliği |Sürgün| edilen sayıya bağlıdır: Sıradan için {TextValue1}, Sıradışı için {TextValue2}, Nadir için {TextValue3}.
+
+    |Kurt Kürkü| olmadan oynanılamaz.
+
+    {FurAvailability}'
+KgR20:
+  Name: Közleri Yeniden Yak
+  Description: 'Sürgünde {SelfName} dışındaki en fazla 1 kartı seç. Rastgele hedeflerle oyna.
+
+    Uygun kart yoksa {TextValue1} kart çek.'
+  UpgradedDescription: 'Sürgünde {SelfName} dışındaki en fazla 1 kartı seç. Rastgele hedeflerle oyna.
+
+    Uygun kart yoksa {TextValue1} kart çek.'
+KgR21:
+  Name: Yapraklardan Çıra
+  Description: Her tur bir kartı |Sürgün| ettiğin ilk {TextValue1} seferde [mana:{TextValue2}R] kazan.
+  UpgradedDescription: Her tur bir kartı |Sürgün| ettiğin ilk {TextValue1} seferde [mana:{TextValue2}R] kazan.
+KgT02:
+  Name: Kürk Manto
+  Description: '{Block} |Blok| ve {Shield} |Bariyer| kazan.'
+  UpgradedDescription: '{Block} |Blok| ve {Shield} |Bariyer| kazan.'
+KgT03:
+  Name: Kürk Manto
+  Description: '{Block} |Blok| ve {Shield} |Bariyer| kazan.'
+  UpgradedDescription: '{Block} |Blok| ve {Shield} |Bariyer| kazan.'
+KgT04:
+  Name: Kürk Manto
+  Description: '{Block} |Blok| ve {Shield} |Bariyer| kazan.'
+  UpgradedDescription: '{Block} |Blok| ve {Shield} |Bariyer| kazan.'
+KgT05:
+  Name: Kurt Kürkü
+  Description: '{FurPowerAmount} <sprite="Point" name="Power"> kazan.
+
+    Ele geldiğinde otomatik oynanır.'
+  UpgradedDescription: '{FurPowerAmount} <sprite="Point" name="Power"> kazan.
+
+    Ele geldiğinde otomatik oynanır.'
+KgR22:
+  Name: Bilimsel Bakım
+  Description: 'Her turun başında {TextValue1} |Canlanma| kazan.
+
+    Bu etkiyi hemen bir kez tetikle.
+
+    |Sürgün| edilen her {TextValue2} kartta 1 kart çek.'
+  UpgradedDescription: 'Her turun başında {TextValue1} |Canlanma| kazan.
+
+    Bu etkiyi hemen bir kez tetikle.
+
+    |Sürgün| edilen her {TextValue2} kartta 1 kart çek.'
+KgU31:
+  Name: Evreler Boyunca Av
+  Description: '{Damage} hasar ver.
+
+    Bu tur ve geçen tur girdiğin her farklı evre için hasarı {MoonDamageFactor} artır.
+
+    Yeni Ay veya Dolunayda saldırı duruşundaki tüm kurtları en düşük canlı düşmana gönder.'
+  UpgradedDescription: '{Damage} hasar ver.
+
+    Bu tur ve geçen tur girdiğin her farklı evre için hasarı {MoonDamageFactor} artır.
+
+    Yeni Ay veya Dolunayda saldırı duruşundaki tüm kurtları en düşük canlı düşmana gönder.'
+KgR23:
+  Name: Doğaya Dönüş
+  Description: 'Çekme ve atılan destelerinden toplam {TextValue1} rastgele kartı |Sürgün| et.
+
+    Sonra {TextValue2} kez {Damage} hasar ver.
+
+    |Sürgün| yığınındaki her {TextValue3} kart için {TextValue4} ek hasar ver.
+
+    Bu kart |sürgün edilemez|.'
+  UpgradedDescription: 'Çekme ve atılan destelerinden toplam {TextValue1} rastgele kartı |Sürgün| et.
+
+    Sonra {TextValue2} kez {Damage} hasar ver.
+
+    |Sürgün| yığınındaki her {TextValue3} kart için {TextValue4} ek hasar ver.
+
+    Bu kart |sürgün edilemez|.'
+KgC21:
+  Name: Kurt Fırçası
+  Description: '{Damage} hasar ver.
+
+    {SelfName} bir düşmanı yendiğinde {SelfName} hasarını kalıcı olarak {TextValue1} artır.'
+  UpgradedDescription: '{Damage} hasar ver.
+
+    {SelfName} bir düşmanı yendiğinde {SelfName} hasarını kalıcı olarak {TextValue1} artır.'
+KgR24:
+  Name: Gölgelerde Ayı Kovalamak
+  Description: 'Bir ay evresine her girdiğinde {TextValue1} |Geçici Ateşgücü| kazan.
+
+    Manuel |Ay Kayışı| sonrasında {TextValue2} daha |Ay Kayışı|.
+
+    |Ay Kayışı| 1.'
+  UpgradedDescription: 'Bir ay evresine her girdiğinde {TextValue1} |Geçici Ateşgücü| kazan.
+
+    Manuel |Ay Kayışı| sonrasında {TextValue2} daha |Ay Kayışı|.
+
+    |Ay Kayışı| 1.'
+KgR25:
+  Name: Üçgen Diş
+  Description: 'Şimdi ve her turunun başında |Kurt Formu|na gir.
+
+    |Vahşet| kazancı ikiye katlanır; dönüşümlerin tetiklenme sınırı yoktur.
+
+    Yeni kazanılan |Kurt Kürkü| kartlarını hemen |Sürgün| et ve kart başına 1 |Geçici Ateşgücü| kazan.
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> kazan ve 2 kart çek.
+
+    Çözümlendikten sonra |Vahşet| eşiğini {InitialWildThreshold} değerine sıfırla.
+
+    Bu tur dahil ikinci turunun sonunda kendine azami canının %{ExpiryDamagePercent} kadarı |İsabetli| hasar ver.'
+  UpgradedDescription: 'Şimdi ve her turunun başında |Kurt Formu|na gir.
+
+    |Vahşet| kazancı ikiye katlanır; dönüşümlerin tetiklenme sınırı yoktur.
+
+    Yeni kazanılan |Kurt Kürkü| kartlarını hemen |Sürgün| et ve kart başına 1 |Geçici Ateşgücü| kazan.
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> kazan ve 2 kart çek.
+
+    Çözümlendikten sonra |Vahşet| eşiğini {InitialWildThreshold} değerine sıfırla.
+
+    Bu tur dahil üçüncü turunun sonunda kendine azami canının %{ExpiryDamagePercent} kadarı |İsabetli| hasar ver.'
+KgR26:
+  Name: Sınırsız Ay Gölgesi
+  Description: 'Her turunun başında |Dolunay| evresine gir.
+
+    Bu savaşta tüm |Kurt Kürkü| kartları 0 bedellidir.
+
+    Bir |Kurt Kürkü| her oynadığında 1 |Ruh| kazan.'
+  UpgradedDescription: 'Her turunun başında |Dolunay| evresine gir.
+
+    Bu savaşta tüm |Kurt Kürkü| kartları 0 bedellidir.
+
+    Bir |Kurt Kürkü| her oynadığında 1 |Ruh| kazan.'
+KgR27:
+  Name: Kusursuz Soğukkanlılık
+  Description: '|Kurt Formu|na girdiğinde eline bunun yerine |Nefes Al (Bariyer)| ekle.'
+  UpgradedDescription: '|Kurt Formu|na girdiğinde eline bunun yerine |Nefes Al (Bariyer)| ekle.'
+KgC22:
+  Name: Berrak Ay Pençesi
+  Description: 'Her düşmana {Damage} hasar ver.
+
+    Hasar ayrıca |Ruh| bonusunun iki katını alır.'
+  UpgradedDescription: 'Her düşmana {Damage} hasar ver.
+
+    Hasar ayrıca |Ruh| bonusunun iki katını alır.'
+KgC23:
+  Name: Ödünç Işık Pençesi
+  Description: '{Damage} hasar ver. |Ruh| bu hasarı artırır.
+
+    Bu tur |İlk Dördün| veya |Dolunay| geçtiysen {TextValue1} |Geçici Ruh| kazan.'
+  UpgradedDescription: '{Damage} hasar ver. |Ruh| bu hasarı artırır.
+
+    Bu tur |İlk Dördün| veya |Dolunay| geçtiysen {TextValue1} |Geçici Ruh| kazan.'
+KgC24:
+  Name: Nefes Toplama Adımı
+  Description: 'Tüm |Kullanılabilir Geçici Ruh| değerini harca.
+
+    {TextValue1} |Sıyrılma| ve harcanan her {TextValue2} için {TextValue1} ek kazan.'
+  UpgradedDescription: 'Tüm |Kullanılabilir Geçici Ruh| değerini harca.
+
+    {TextValue1} |Sıyrılma| ve harcanan her {TextValue2} için {TextValue1} ek kazan.'
+KgC25:
+  Name: Mehtaba Yan Adım
+  Description: '{Damage} hasar ver.
+
+    |Ay Kayışı| {TextValue1}.'
+  UpgradedDescription: '{Damage} hasar ver.
+
+    |Ay Kayışı| {TextValue1}.'
+KgU32:
+  Name: Ay ve Gölge Birlikte
+  Description: '|Ay Kayışı| 1.
+
+    Mevcut kurtlar {TextValue2} Güç kazanır.'
+  UpgradedDescription: '|Ay Kayışı| 1.
+
+    Mevcut kurtlar {TextValue2} Güç kazanır.'
+KgU33:
+  Name: Ay Kıran Darbe
+  Description: 'Puan başına hasarı {TextValue1} artırmak için tüm |Geçici Ruh| değerini harca.
+
+    {Damage} hasar ver.'
+  UpgradedDescription: 'Puan başına hasarı {TextValue1} artırmak için tüm |Geçici Ruh| değerini harca.
+
+    {Damage} hasar ver.'
+KgR28:
+  Name: Ayın İki Yüzü
+  Description: '|Kullanılabilir Geçici Ateşgücü| ve |Kullanılabilir Geçici Ruh| değerlerini takas et.'
+  UpgradedDescription: '|Kullanılabilir Geçici Ateşgücü| ve |Kullanılabilir Geçici Ruh| değerlerini takas et.'
+KgChoice0:
+  Name: Yeni Ay
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: Büyüyen Hilal
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: İlk Dördün
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: Şişkin Büyüyen
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: Dolunay
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: Şişkin Küçülen
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: Son Dördün
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: Küçülen Hilal
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: Bir evre ilerle
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: İki evre ilerle
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: Üç evre ilerle
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: Hiçbir şey ödeme
+  Description: Para ödeme.
+KgChoice12:
+  Name: 30 Para Öde
+  Description: '{TextValue1} para öde.'
+KgChoice13:
+  Name: Ödemeyi Durdur
+  Description: Ödemeyi durdur.
+KgChoice14:
+  Name: 1 Renksiz Mana Öde
+  Description: '[mana:{TextValue1}C] öde.'
+KgChoice15:
+  Name: 1 Beyaz Mana Öde
+  Description: '[mana:{TextValue1}W] öde.'
+KgChoice16:
+  Name: 1 Mavi Mana Öde
+  Description: '[mana:{TextValue1}U] öde.'
+KgChoice17:
+  Name: 1 Siyah Mana Öde
+  Description: '[mana:{TextValue1}B] öde.'
+KgChoice18:
+  Name: 1 Kırmızı Mana Öde
+  Description: '[mana:{TextValue1}R] öde.'
+KgChoice19:
+  Name: 1 Yeşil Mana Öde
+  Description: '[mana:{TextValue1}G] öde.'
+KgChoice20:
+  Name: 1 Felsefe Manası Öde
+  Description: '[mana:{TextValue1}P] öde.'
+KgChoice21:
+  Name: Onayla
+  Description: Onayla.
+KgChoice22:
+  Name: Bir Tutam Koku
+  Description: '{TextValue1} |Ateşgücü| ve [mana:{TextValue2}G] kazan.
+
+    {TextValue2} kart çek.
+
+    Bu tur dahil {TextValue3} tur sürer.
+
+    Süre dolduğunda kazanmadıysan ödünç alınan |Ateşgücü| ile {TextValue4} can kaybedersin ve bu tur {TextValue5} |Geçici Azalan Ateşgücü| ile {TextValue5} |Geçici Azalan Ruh| alırsın.
+
+    Bu can kaybı ölümcül olabilir.'
+KgChoice23:
+  Name: Tam Çiçek Açmış Çiçekler
+  Description: '{TextValue1} |Ateşgücü| ve [mana:{TextValue2}G] kazan.
+
+    {TextValue2} kart çek.
+
+    Bu tur dahil {TextValue3} tur sürer.
+
+    Süre dolduğunda kazanmadıysan ödünç alınan |Ateşgücü| ile {TextValue4} can kaybedersin ve bu tur {TextValue5} |Geçici Azalan Ateşgücü| ile {TextValue5} |Geçici Azalan Ruh| alırsın.
+
+    Bu can kaybı ölümcül olabilir.'
+KgChoice24:
+  Name: Bir Tutam Koku
+  Description: '{TextValue1} |Ateşgücü| ve [mana:{TextValue2}G] kazan.
+
+    {TextValue2} kart çek.
+
+    Bu tur dahil {TextValue3} tur sürer.
+
+    Süre dolduğunda kazanmadıysan ödünç alınan |Ateşgücü| ile {TextValue4} can kaybedersin ve bu tur {TextValue5} |Geçici Azalan Ateşgücü| ile {TextValue5} |Geçici Azalan Ruh| alırsın.
+
+    Bu can kaybı ölümcül olabilir.'
+KgChoice25:
+  Name: Tam Çiçek Açmış Çiçekler
+  Description: '{TextValue1} |Ateşgücü| ve [mana:{TextValue2}G] kazan.
+
+    {TextValue2} kart çek.
+
+    Bu tur dahil {TextValue3} tur sürer.
+
+    Süre dolduğunda kazanmadıysan ödünç alınan |Ateşgücü| ile {TextValue4} can kaybedersin ve bu tur {TextValue5} |Geçici Azalan Ateşgücü| ile {TextValue5} |Geçici Azalan Ruh| alırsın.
+
+    Bu can kaybı ölümcül olabilir.'
+KgChoice26:
+  Name: 0 Biriktir
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: 1 Biriktir
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: 2 Biriktir
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: 3 Biriktir
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: 4 Biriktir
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: 5 Biriktir
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: Kal
+  Description: 'Mevcut ay evresinde kal.
+
+    {StayGraze} |Sıyrılma| kazan. 1 kart çek.'
+KgChoice33:
+  Name: 0 Harca
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: 1 Harca
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: 2 Harca
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: 3 Harca
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: 4 Harca
+  Description: '{SpiritOption}'
+KgC26:
+  Name: Sürüklenen Adım
+  Description: '<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R"> kazan.
+
+    1 |Sıyrılma| kazan.'
+  UpgradedDescription: '<sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R"> kazan.
+
+    1 |Sıyrılma| kazan.'
+KgC27:
+  Name: Bambu Üzerinde Ay Doğuşu
+  Description: '[mana:2U] kazan.
+
+    1 kart çek.'
+  UpgradedDescription: '[mana:2U] kazan.
+
+    2 kart çek.'
+KgC28:
+  Name: Küllerden
+  Description: '|Sürgün| yığınından 1 kartı eline döndür.
+
+    Yoksa 1 kart çek.
+
+    Kullanıldıktan sonra bu kartı savaştan kaldır.'
+  UpgradedDescription: '|Sürgün| yığınından 1 kartı eline döndür.
+
+    Yoksa 1 kart çek.
+
+    Kullanıldıktan sonra bu kartı savaştan kaldır.'
+KgU34:
+  Name: Ay Nakışı
+  Description: Seçtiğin bir evreye kalıcı olarak |Işık| nakşet.
+  UpgradedDescription: Seçtiğin bir evreye kalıcı olarak |Işık| nakşet.
+KgU35:
+  Name: Bir Gecelik Yanıt
+  Description: '|Sürgün| yığınından en fazla 2 kartı çekme destesinin üstüne koy.
+
+    1 kart çek.
+
+    Kullanıldıktan sonra bu kartı savaştan kaldır.'
+  UpgradedDescription: '|Sürgün| yığınından en fazla 2 kartı çekme destesinin üstüne koy.
+
+    1 kart çek.
+
+    Kullanıldıktan sonra bu kartı savaştan kaldır.'
+KgT06:
+  Name: Büyü Topu
+  Description: 'Her düşmana {Damage} hasar ver.
+
+    |Ateşgücü| bu kartı {PowerMultiplier} kez etkiler.'
+  UpgradedDescription: 'Her düşmana {Damage} hasar ver.
+
+    |Ateşgücü| bu kartı {PowerMultiplier} kez etkiler.'
+KgFumoSummerFlower:
+  Name: Yaz Ortası Çiçekleri
+  Description: 'Eline geldiğinde rastgele bir düşmana otomatik oynanır.
+
+    {Damage} hasar ver.
+
+    Bu savaşta tüm Yaz Ortası Çiçeklerinin hasarını {Value1} artır.
+
+    [mana:1G] kazan.
+
+    Tüm Yaz Ortası Çiçekleri kendi turu başına [mana:3G] sınırını paylaşır.'
+  UpgradedDescription: 'Eline geldiğinde rastgele bir düşmana otomatik oynanır.
+
+    {Damage} hasar ver.
+
+    Bu savaşta tüm Yaz Ortası Çiçeklerinin hasarını {Value1} artır.
+
+    [mana:1G] kazan.
+
+    Tüm Yaz Ortası Çiçekleri kendi turu başına [mana:3G] sınırını paylaşır.'
+KgU36:
+  Name: Hadi, Hadi, Hadi!
+  Description: 'Elinde veya atılanlarda çağrılmış bir Takım Arkadaşı seç. Atılanlardaysa ele geri getir.
+
+    Elindeki başka bir çağrılmış Takım Arkadaşından en fazla {TransferCap} |Birlik| aktarabilirsin.'
+  UpgradedDescription: 'Elinde veya atılanlarda çağrılmış bir Takım Arkadaşı seç. Atılanlardaysa ele geri getir.
+
+    Elindeki başka bir çağrılmış Takım Arkadaşından en fazla {TransferCap} |Birlik| aktarabilirsin.'
+KgU37:
+  Name: Hey Dostum!
+  Description: Çekme destesinden bir Takım Arkadaşı kartı seçip eline al.
+  UpgradedDescription: 'Çekme destesinden bir Takım Arkadaşı kartı seçip eline al.
+
+    |Sakla| kazanır.'
+KgU38:
+  Name: Sen-YO!
+  Description: '|Seç|: Bu tur oynanan sonraki Saldırı kartı iki kez oynanır;
+
+    veya bu tur oynanan sonraki Savunma kartı iki kez oynanır.'
+  UpgradedDescription: '|Seç|: Sonraki Saldırı kartı iki kez oynanır;
+
+    veya sonraki Savunma kartı iki kez oynanır.'
+  ExtraDescription1: Bu tur oynanan sonraki Saldırı kartı iki kez oynanır.
+  ExtraDescription2: Bu tur oynanan sonraki Savunma kartı iki kez oynanır.
+  UpgradedExtraDescription1: Sonraki Saldırı kartı iki kez oynanır.
+  UpgradedExtraDescription2: Sonraki Savunma kartı iki kez oynanır.
+KgR29:
+  Name: Kazınmış İçgüdü
+  Description: Destende başka bir kart seç. Kalıcı olarak |Çağrı| kazanır.
+  UpgradedDescription: 'Destende başka bir kart seç. Kalıcı olarak |Çağrı| kazanır.
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> kazan.'
+KgU39:
+  Name: Tanıdık Bir Çağrı
+  Description: Elindeki başka bir kart bu savaşta |Çağrı| kazanır.
+  UpgradedDescription: Elindeki başka bir kart bu savaşta |Çağrı| kazanır.
+KgU40:
+  Name: Çağrıya Yanıt Ver
+  Description: '{Block} Blok kazan.
+
+    Elindeki başka bir kart bu savaşta |Çağrı| kazanır.'
+  UpgradedDescription: '{Block} Blok kazan.
+
+    Elindeki başka bir kart bu savaşta |Çağrı| kazanır.'
+KgU41:
+  Name: Mantıklı Bir Kurt Kadın
+  Description: '|Kurt Formu| 2 turun boyunca sürer ve |Kurt Kürkü| üretmez.
+
+    Dönüşüm halindeyken |Vahşet| eşiğine ulaşamaz. Etkin bir Nadir Kurt Formu yeteneği bu kısıtı kaldırır.'
+  UpgradedDescription: '|Kurt Formu| 2 turun boyunca sürer ve |Kurt Kürkü| üretmez.
+
+    Dönüşüm halindeyken |Vahşet| eşiğine ulaşamaz. Etkin bir Nadir Kurt Formu yeteneği bu kısıtı kaldırır.'
+KgR30:
+  Name: Dönen Vahşet
+  Description: 'Çekim adımı dışında çekildiğinde geçici olarak {FreeMana} tutar.
+
+    |Kurt Formu|na her girdiğinde ek {ReturnMana} kazan.'
+  UpgradedDescription: 'Çekim adımı dışında çekildiğinde geçici olarak {FreeMana} tutar.
+
+    |Kurt Formu|na her girdiğinde ek {ReturnMana} kazan.
+
+    Şimdi |Kurt Formu|na gir.'
+KgU42:
+  Name: İçteki Canavar
+  Description: '|Vahşet| her kazandığında ek {TextValue1} |Vahşet| kazan.'
+  UpgradedDescription: '|Vahşet| her kazandığında ek {TextValue1} |Vahşet| kazan.'
+KgU43:
+  Name: Açığı Yakala
+  Description: 'Her 5 |Ay Kayışı| sonrasında çekme destesinden rastgele bir Saldırıyı eline al.
+
+    İki kez |Ay Kayışı| 1.'
+  UpgradedDescription: 'Her 3 |Ay Kayışı| sonrasında çekme destesinden rastgele bir Saldırıyı eline al.
+
+    İki kez |Ay Kayışı| 1.'
+KgC29:
+  Name: Yeşil Dal Koruması
+  Description: '{Block} Blok kazan.
+
+    Bu tur en az iki kez |Ay Kayışı| yaptıysan 1 |Tılsım| kazan.'
+  UpgradedDescription: '{Block} Blok kazan.
+
+    Bu tur en az iki kez |Ay Kayışı| yaptıysan 1 |Tılsım| kazan.'
+KgU44:
+  Name: Mehtaplı Dönüş
+  Description: '{Damage} hasar ver.
+
+    Bu tur en az iki kez |Ay Kayışı| yaptıysan |Ruh| bu hasarı artırır.
+
+    |Ruh| ile artan, bu turki |Ay Kayışı| sayının {BarrierPerShift} katı kadar |Bariyer| kazan.'
+  UpgradedDescription: '{Damage} hasar ver.
+
+    Bu tur en az iki kez |Ay Kayışı| yaptıysan |Ruh| bu hasarı artırır.
+
+    |Ruh| ile artan, bu turki |Ay Kayışı| sayının {BarrierPerShift} katı kadar |Bariyer| kazan.'
+KgC30:
+  Name: Mehtap Koşusu
+  Description: 'İki kez |Ay Kayışı| 1.
+
+    Uzakta olan tüm kurtları geri çağır.'
+  UpgradedDescription: 'İki kez |Ay Kayışı| 1.
+
+    Uzakta olan tüm kurtları geri çağır.'
+KgU45:
+  Name: Aya Doğru İvme
+  Description: Turunda oynanan ilk 1 Saldırıdan sonra |Ay Kayışı| 1.
+  UpgradedDescription: Turunda oynanan ilk 2 Saldırıdan her birinden sonra |Ay Kayışı| 1.
+KgU46:
+  Name: Kendini Tut
+  Description: 'Bu tur |Vahşet| bir sonraki kez eşiğe ulaştığında dönüşmek yerine eline |Tutamıyorum!| ekle.
+
+    {Value1} |Vahşet| kazan.'
+  UpgradedDescription: 'Bu tur |Vahşet| bir sonraki kez eşiğe ulaştığında dönüşmek yerine eline |Tutamıyorum!| ekle.
+
+    {Value1} |Vahşet| kazan.'
+KgT07:
+  Name: Tutamıyorum!
+  Description: Hemen |Kurt Formu|na gir.
+  UpgradedDescription: Hemen |Kurt Formu|na gir.
+KgU47:
+  Name: Kurt Kılı İğnesi
+  Description: '{Damage} hasar ver.
+
+    Bu savaşta tüm {SelfName} kartlarının hasarını {Value1} artır.
+
+    Çekme destesine bir {SelfName} |Kopya| karıştır.
+
+    |Kurt Kürkü| oynadıktan sonra atılanlardan bir {SelfName} kartını rastgele bir düşmana oyna.'
+  UpgradedDescription: '{Damage} hasar ver.
+
+    Bu savaşta tüm {SelfName} kartlarının hasarını {Value1} artır.
+
+    Çekme destesine bir {SelfName} |Kopya| karıştır.
+
+    |Kurt Kürkü| oynadıktan sonra rastgele bir düşmana bir {SelfName} oyna. Önce eldeki yükseltilmiş kopyayı, yoksa atılanlardan birini oyna.'
+KgT08:
+  Name: Destek Çağır
+  Description: Eline yükseltilmiş bir |Sekibanki| ve yükseltilmiş bir |Wakasagihime| ekle. Geçici olarak {Mana} tutarlar.
+  UpgradedDescription: Eline yükseltilmiş bir |Sekibanki| ve yükseltilmiş bir |Wakasagihime| ekle. Geçici olarak {Mana} tutarlar.
+KgU48:
+  Name: Sefer Günlüğü
+  Description: 'Turunun başında elindeyse {Value1} can kazan.
+
+    Bu koşuda gerçekten yenilenen canın %{Value2} kadarı olan {JournalMaxHp} azami can kazan.
+
+    İyileşme savaşlar arasında korunur; Yarıklarda dinlenme ve savaş dışı iyileşmeleri içerir.'
+  UpgradedDescription: 'Turunun başında elindeyse {Value1} can kazan.
+
+    Bu koşuda gerçekten yenilenen canın %{Value2} kadarı olan {JournalMaxHp} azami can kazan.
+
+    İyileşme savaşlar arasında korunur; Yarıklarda dinlenme ve savaş dışı iyileşmeleri içerir.'
+  NonbattleDescription: 'Turunun başında elindeyse {Value1} can kazan.
+
+    Bu koşuda gerçekten yenilenen canın %{Value2} kadarı azami can kazan.
+
+    İyileşme savaşlar arasında korunur; Yarıklarda dinlenme ve savaş dışı iyileşmeleri içerir.'
+  UpgradedNonbattleDescription: 'Turunun başında elindeyse {Value1} can kazan.
+
+    Bu koşuda gerçekten yenilenen canın %{Value2} kadarı azami can kazan.
+
+    İyileşme savaşlar arasında korunur; Yarıklarda dinlenme ve savaş dışı iyileşmeleri içerir.'
+KgU49:
+  Name: İşin Bitti
+  Description: '|Kurt Formu|na her dönüşümden sonra manuel oynadığın ilk Saldırı |İsabetli| olur.
+
+    Çözümlendikten sonra saldırdığı her düşmana {Value1} |Savunmasız| uygula.'
+  UpgradedDescription: '|Kurt Formu|na her dönüşümden sonra manuel oynadığın ilk Saldırı |İsabetli| olur.
+
+    Çözümlendikten sonra saldırdığı her düşmana {Value1} |Savunmasız| uygula.'
+KgU50:
+  Name: Aya Geri Bak
+  Description: '{Damage} hasar ver.'
+  UpgradedDescription: '{Damage} hasar ver.'
+  NonbattleDescription: 'Bir sonraki veya önceki |Ay Evresi|ne gir. Aktif evre yoksa rastgele birine gir.
+
+    {Damage} hasar ver.'
+  UpgradedNonbattleDescription: 'Bir sonraki veya önceki |Ay Evresi|ne gir. Aktif evre yoksa rastgele birine gir.
+
+    {Damage} hasar ver.'
+  ExtraDescription1: Aktif evre yok. Rastgele bir evreye gir.
+  ExtraDescription2: '|{ForwardMoon}| evresine ilerle veya |{BackwardMoon}| evresine geri çekil.'
+KgT09:
+  Name: Nefes Al
+  Description: '{Block} |Blok| kazan.
+
+    {Value1} |Geçici Azalan Ateşgücü| ve {Value2} |Geçici Ruh| kazan.'
+  UpgradedDescription: '{Block} |Blok| kazan.
+
+    {Value1} |Geçici Azalan Ateşgücü| ve {Value2} |Geçici Ruh| kazan.'
+KgU51:
+  Name: Dayan
+  Description: Bu savaşın geri kalanında tüm |Nefes Al| kopyaları |yükseltilmiş| olur.
+  UpgradedDescription: Bu savaşın geri kalanında tüm |Nefes Al| kopyaları |yükseltilmiş| olur.
+KgT10:
+  Name: Nefes Al (Bariyer)
+  Description: '{Shield} |Bariyer| kazan.
+
+    {Value1} |Geçici Azalan Ateşgücü| ve {Value2} |Geçici Ruh| kazan.'
+  UpgradedDescription: '{Shield} |Bariyer| kazan.
+
+    {Value1} |Geçici Azalan Ateşgücü| ve {Value2} |Geçici Ruh| kazan.'
+KgBossFur:
+  Name: Kurt Kürkü
+  Description: '{Value1} <sprite="Point" name="Power"> kazan.'
+KgU52:
+  Name: Mystia Lorelei
+  Description: '{FriendS}6 <sprite="Point" name="Power"> kazan.
+
+    {FriendP}Saldırı niyetindeki rastgele bir düşmana {PassiveDown} |Geçici Azalan Ateşgücü| uygula.'
+  UpgradedDescription: '{FriendS}6 <sprite="Point" name="Power"> kazan.
+
+    {FriendP}Saldırı niyetindeki rastgele bir düşmana {PassiveDown} |Geçici Azalan Ateşgücü| uygula.'
+  ExtraDescription1: '{FriendA}{ActivePower} <sprite="Point" name="Power"> kazan.'
+  UpgradedExtraDescription1: '{FriendA}{ActivePower} <sprite="Point" name="Power"> kazan.'
+  ExtraDescription3: '{FriendU}4 can iyileştir ve {UltimatePower} <sprite="Point" name="Power"> kazan.'
+  UpgradedExtraDescription3: '{FriendU}4 can iyileştir ve {UltimatePower} <sprite="Point" name="Power"> kazan.'
+KgU53:
+  Name: Kogasa Tatara
+  Description: '{FriendS}Hedefe 1 tur |Zayıf| uygula.
+
+    {FriendP}Elindeki rastgele bir karta |Yükseltme| uygula.'
+  UpgradedDescription: '{FriendS}Hedefe 1 tur |Zayıf| uygula.
+
+    {FriendP}Tur başında elindeki rastgele bir karta |Yükseltme| uygula.'
+  ExtraDescription1: '{FriendA}Elinde |Yükseltme| yapılacak bir kart seç. Böyle yükseltilirse rastgele bir düşmana {ActiveVulnerable} tur |Savunmasız| uygula.'
+  UpgradedExtraDescription1: '{FriendA}Elinde |Yükseltme| yapılacak bir kart seç. Böyle yükseltilirse rastgele bir düşmana {ActiveVulnerable} tur |Savunmasız| uygula.'
+  ExtraDescription3: '{FriendU}Elindeki diğer tüm kartlara |Yükseltme| uygula. Her düşmana 1 tur |Zayıf| uygula.'
+  UpgradedExtraDescription3: '{FriendU}Elindeki diğer tüm kartlara |Yükseltme| uygula. Her düşmana 1 tur |Zayıf| uygula.'
+KgU54:
+  Name: Rumia
+  Description: '{FriendS}2 can kaybet ve 1 |Sıyrılma| kazan.
+
+    {FriendP}Bu tur can kaybettiysen en düşük canlı düşmana {PassiveDamage} hasar ver.'
+  UpgradedDescription: '{FriendS}2 can kaybet ve 1 |Sıyrılma| kazan.
+
+    {FriendP}Bu tur can kaybettiysen en düşük canlı düşmana {PassiveDamage} hasar ver.'
+  ExtraDescription1: '{FriendA}2 can kaybet ve hedefe {ActiveDamage} hasar ver.'
+  UpgradedExtraDescription1: '{FriendA}2 can kaybet ve hedefe {ActiveDamage} hasar ver.'
+  ExtraDescription2: '{FriendA2}Her düşmana {SecondActiveDamage} hasar ver. Bu tur kaybedilen her can hasarı 1 artırır.'
+  UpgradedExtraDescription2: '{FriendA2}Her düşmana {SecondActiveDamage} hasar ver. Bu ve geçen tur kaybedilen her can hasarı 2 artırır.'
+  ExtraDescription3: '{FriendU}Bu tur tüm saldırıların |Can Çalma| özelliğine sahiptir.'
+  UpgradedExtraDescription3: '{FriendU}Bu tur tüm saldırıların |Can Çalma| özelliğine sahiptir.'
+KgU55:
+  Name: Medicine Melancholy
+  Description: '{FriendS}Hedefe 3 |Zehir| uygula.
+
+    {FriendP}Savaştaki tüm birimlere 2 |Zehir| uygula.'
+  UpgradedDescription: '{FriendS}Hedefe 3 |Zehir| uygula.
+
+    {FriendP}Savaştaki tüm birimlere 2 |Zehir| uygula; ayrıca her düşmana 1 ek |Zehir|.'
+  ExtraDescription1: '{FriendA}Kendine 5 |Zehir| uygula. Sonraki turunun başında mevcut |Zehir| değerin kadar |Ateşgücü| kazan.'
+  UpgradedExtraDescription1: '{FriendA}Kendine 5 |Zehir| uygula ve 5 can iyileştir. Sonraki turunun başında mevcut |Zehir| değerin kadar |Ateşgücü| kazan.'
+  ExtraDescription3: '{FriendU}Tüm |Zehir| değerini her düşmana eşit aktar, her düşmanın |Zehir| etkisini hemen bir kez tetikle ve verilen hasarın %100 kadarı can iyileştir.'
+  UpgradedExtraDescription3: '{FriendU}Tüm |Zehir| değerini her düşmana eşit aktar, her düşmanın |Zehir| etkisini hemen bir kez tetikle ve verilen hasarın %200 kadarı can iyileştir.'
+KgU56:
+  Name: Wriggle Nightbug
+  Description: '{FriendS}|Kehanet| 2.
+
+    {FriendP}Bu tur bir |Ayırtma| kartı teslim edildiyse |Kehanet| 2.'
+  UpgradedDescription: '{FriendS}|Kehanet| 2.
+
+    {FriendP}Bu tur bir |Ayırtma| kartı teslim edildiyse |Kehanet| 2.'
+  ExtraDescription1: '{FriendA}Bir Saldırı, Savunma veya Beceri kartına |Ayırtma| ver. Sonraki turunun başında çekme destesinden o türde rastgele bir kartı eline ekle; yoksa 1 çek.'
+  UpgradedExtraDescription1: '{FriendA}Bir Saldırı, Savunma veya Beceri kartına |Ayırtma| ver. Sonraki turunun başında çekme destesinden o türde rastgele bir kartı eline ekle; yoksa 1 çek.'
+  ExtraDescription3: '{FriendU}Çekme destesinden en fazla 2 kart seçip eline ekle. Sonraki tur başında |Kehanet| 3.'
+  UpgradedExtraDescription3: '{FriendU}Çekme destesinden en fazla 2 kart seçip eline ekle. Sonraki tur başında |Kehanet| 3.'
+KgInsectAttack:
+  Name: Saldırı
+  Description: Siparişler bir sonraki turunun başında teslim edilir.
+KgInsectDefense:
+  Name: Savunma
+  Description: Siparişler bir sonraki turunun başında teslim edilir.
+KgInsectSkill:
+  Name: Beceri
+  Description: Siparişler bir sonraki turunun başında teslim edilir.
+KgU57:
+  Name: Solan Ay
+  Description: 1 kart çek.
+  UpgradedDescription: 1 kart çek.
+KgU58:
+  Name: Parlak Mehtap
+  Description: 1 kart çek.
+  UpgradedDescription: 1 kart çek.
+KgR31:
+  Name: Ödünç Sahne
+  Description: Kagerou'nun Nadir Becerileri veya 4 çapraz mod Nadir Becerisinden rastgele 3 karttan 1'ini seçip eline ekle. Geçici olarak 0 tutar; |Sürgün| ve |Eterik| kazanır.
+  UpgradedDescription: Kagerou'nun Nadir Becerileri veya 4 çapraz mod Nadir Becerisinden rastgele 5 karttan 1'ini seçip eline ekle. Geçici olarak 0 tutar; |Sürgün| ve |Eterik| kazanır.
+KgL01:
+  Name: 'Rüzgar Bakiresi: Esintiye Binmek'
+  Description: 1 |Sıyrılma| ve <sprite="ManaSprite" name="G"> kazan. 1 kart çek.
+  UpgradedDescription: 2 |Sıyrılma| ve <sprite="ManaSprite" name="G"> kazan. 1 kart çek.
+KgL02:
+  Name: 'Amanojaku: Ters Ay'
+  Description: '|Ay Dönüşü|. Tüm düşmanlara 1 |Savunmasız| uygula.'
+  UpgradedDescription: '|Ay Dönüşü|. Tüm düşmanlara 2 |Savunmasız| uygula.'
+KgL03:
+  Name: Mehtaplı Ticaret
+  Description: 50 Altın öde. Eline eklemek için rastgele 3 Nadir karttan 1'ini seç; bedeli 0 olur ve |Yok Olma| kazanır.
+  UpgradedDescription: 25 Altın öde. Eline eklemek için rastgele 5 Nadir karttan 1'ini seç; bedeli 0 olur ve |Yok Olma| kazanır.
+KgL04:
+  Name: 'Göksel: Gelgit Yatıştıran Kilit Taşı'
+  Description: '{Shield} |Bariyer| kazan. Tüm düşmanlara 2 |Geçici Azalan Ateşgücü| uygula.'
+KgT11:
+  Name: Izgara Balık
+  Description: ''
+  FlavorText: Bunu gerçekten yemezsin... değil mi?
+KgT12:
+  Name: Yakitori
+  Description: ''
+  FlavorText: Bunu gerçekten yemezsin... değil mi?
+KgU59:
+  Name: Yorgun Değilim!
+  Description: Bu savaşın geri kalanında tüm |Nefes Al| kopyalarını otomatik olarak |Sürgün| et.
+  UpgradedDescription: Bu savaşın geri kalanında tüm |Nefes Al| kopyalarını otomatik olarak |Sürgün| et.
+KgDispatchChoice:
+  Name: Gölge Kurt
+  Description: Güç {Might}
+KgH01:
+  Name: Yalnız Kurt
+  Description: 'Yalnızca en güçlü kurdu tut. Sınır 1. Mevcut ve taban Gücüne 10 ekle. Sonraki Güç kazançlarını ve Ateşgücünden gelen Güç bonusunu ikiye katla.
+
+    Aktif olarak Dolunaya gir.'
+  UpgradedDescription: 'Yalnızca en güçlü kurdu tut. Sınır 1. Mevcut ve taban Gücüne 10 ekle. Sonraki Güç kazançlarını ve Ateşgücünden gelen Güç bonusunu ikiye katla.
+
+    Aktif olarak Dolunaya gir.'
+KgH02:
+  Name: Sürü Lideri
+  Description: En güçlü kurt 2 Güç kazanır. Önce en güçlüsünü gönder.
+  UpgradedDescription: En güçlü kurt 2 Güç kazanır. Önce en güçlüsünü gönder.
+KgH03:
+  Name: Sadık Tazı
+  Description: 'Her tur dönen ilk kurt Gücünü korur.
+
+    |Ay Dönüşü|.'
+  UpgradedDescription: 'Her tur dönen ilk kurt Gücünü korur.
+
+    |Ay Dönüşü|.'
+KgH04:
+  Name: Takviye
+  Description: 'Tur başında 1 ek kurt geri çağır.
+
+    1 kurt geri çağır.'
+  UpgradedDescription: 'Tur başında 1 ek kurt geri çağır.
+
+    1 kurt geri çağır.'
+KgH05:
+  Name: Yankılanan Ulumalar
+  Description: Bir kurt gönderildiğinde burada kalan tüm kurtlar 1 Güç kazanır.
+  UpgradedDescription: Bir kurt gönderildiğinde burada kalan tüm kurtlar 1 Güç kazanır.
+KgH06:
+  Name: Favori Yok
+  Description: Tur sonunda en zayıf kurt 3 Güç kazanır.
+  UpgradedDescription: Tur sonunda en zayıf kurt 3 Güç kazanır.
+KgH07:
+  Name: Mehtap Adımları
+  Description: 'Her tur ilk başarılı Sıyrılmada 1 kurt geri çağır.
+
+    |Ay Dönüşü|.'
+  UpgradedDescription: 'Her tur ilk başarılı Sıyrılmada 1 kurt geri çağır.
+
+    |Ay Dönüşü|.'
+KgH08:
+  Name: Bir Açık
+  Description: Başarılı Sıyrılmada en zayıf kurt 2 Güç kazanır.
+  UpgradedDescription: Başarılı Sıyrılmada en zayıf kurt 2 Güç kazanır.
+KgH09:
+  Name: Kaybolan Sürü
+  Description: 'Her tur son kurdunu gönderdiğin ilk seferde 1 Sıyrılma kazan.
+
+    En düşük canlı düşmana 1 kurt gönder.'
+  UpgradedDescription: 'Her tur son kurdunu gönderdiğin ilk seferde 1 Sıyrılma kazan.
+
+    En düşük canlı düşmana 1 kurt gönder.'
+KgH10:
+  Name: Gözde
+  Description: Tur sonunda en güçlü kurt 2 Güç kazanır.
+  UpgradedDescription: Tur sonunda en güçlü kurt 2 Güç kazanır.
+KgH11:
+  Name: Kuşatılmış
+  Description: 'Isırıklar mevcut diğer her kurt başına 2 ek hasar verir.
+
+    En düşük canlı düşmana 1 kurt gönder.'
+  UpgradedDescription: 'Isırıklar mevcut diğer her kurt başına 2 ek hasar verir.
+
+    En düşük canlı düşmana 1 kurt gönder.'
+KgH12:
+  Name: Aynı Adımda
+  Description: 'Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
+
+    |Ay Dönüşü|.'
+  UpgradedDescription: 'Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
+
+    |Ay Dönüşü|.'
+KgH13:
+  Name: Ayak Uydur
+  Description: 'Dönen kurtlar 2 Güç kazanır.
+
+    1 kurt geri çağır.'
+  UpgradedDescription: 'Dönen kurtlar 2 Güç kazanır.
+
+    1 kurt geri çağır.'
+KgH14:
+  Name: Diş Nakşı
+  Description: Mevcut evreye kalıcı olarak |Diş| nakşet.
+  UpgradedDescription: Mevcut evreye kalıcı olarak |Diş| nakşet.
+KgH15:
+  Name: Yuva Nakşı
+  Description: Mevcut evreye kalıcı olarak |Yuva| nakşet.
+  UpgradedDescription: Mevcut evreye kalıcı olarak |Yuva| nakşet.
+KgH16:
+  Name: Işık Nakşı
+  Description: Mevcut evreye kalıcı olarak |Işık| nakşet.
+  UpgradedDescription: Mevcut evreye kalıcı olarak |Işık| nakşet.
+KgH17:
+  Name: Dur!
+  Description: '{Damage} hasar ver.
+
+    Bir kurt gönderilirse 2 Geçici Azalan Ateşgücü uygula.'
+  UpgradedDescription: '{Damage} hasar ver.
+
+    Bir kurt gönderilirse 2 Geçici Azalan Ateşgücü uygula.'
+KgH18:
+  Name: Beni Koru!
+  Description: '{Block} Blok kazanmak için saldırı duruşundaki 1 kurdu geri çek.'
+  UpgradedDescription: '{Block} Blok kazanmak için saldırı duruşundaki 1 kurdu geri çek.'
+KgH19:
+  Name: Gölgelere
+  Description: 1 Sıyrılma kazanmak için saldırı duruşundaki 1 kurdu geri çek.
+  UpgradedDescription: 1 Sıyrılma kazanmak için saldırı duruşundaki 1 kurdu geri çek.
+KgH20:
+  Name: Kuşat
+  Description: '{Damage} hasar ver.
+
+    Saldırı duruşundaki tüm kurtları hedefe gönder.'
+  UpgradedDescription: '{Damage} hasar ver.
+
+    Saldırı duruşundaki tüm kurtları hedefe gönder.'
+KgH21:
+  Name: Mikro Ustası
+  Description: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
+  UpgradedDescription: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
+KgH22:
+  Name: Büyüyen Sürü
+  Description: 'Taban kurt sınırını 4 yap ve 1 tane çağır.
+
+    Yalnız Kurt ile etkisizdir.'
+  UpgradedDescription: 'Taban kurt sınırını 4 yap ve 1 tane çağır.
+
+    Yalnız Kurt ile etkisizdir.'
+KgH23:
+  Name: Öldürücü Darbe
+  Description: 'Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.
+
+    Aktif olarak Dolunaya gir.'
+  UpgradedDescription: 'Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.
+
+    Aktif olarak Dolunaya gir.'
+KgH24:
+  Name: Sırada İlk
+  Description: Tüm kurtlar mevcutken kurt sınırında yapılan her fazla çağrı, en düşük canlı düşmana 1 kurt gönderir.
+  UpgradedDescription: Tüm kurtlar mevcutken kurt sınırında yapılan her fazla çağrı, en düşük canlı düşmana 1 kurt gönderir.
+KgH25:
+  Name: Gölgende
+  Description: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
+  UpgradedDescription: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
+KgH26:
+  Name: Nöbet Tut
+  Description: 'Sıradaki kurt 2 Güç kazanır ve |Karşılık| duruşuna geçer.
+
+    Mevcut tüm kurtlar |Karşılık| duruşundaysa bunun yerine 1 tanesini saldırıya hazırla.'
+  UpgradedDescription: 'Sıradaki kurt 2 Güç kazanır ve |Karşılık| duruşuna geçer.
+
+    Mevcut tüm kurtlar |Karşılık| duruşundaysa bunun yerine 1 tanesini saldırıya hazırla.'
+KgH27:
+  Name: Gece Nöbeti
+  Description: En fazla 2 saldıran kurdu |Karşılık| duruşuna al.
+  UpgradedDescription: En fazla 2 saldıran kurdu |Karşılık| duruşuna al.
+KgH28:
+  Name: Dişe Diş
+  Description: '|Karşılık| 3 daha fazla hasar verir.'
+  UpgradedDescription: '|Karşılık| 3 daha fazla hasar verir.'
+KgH29:
+  Name: Nöbet Değişimi
+  Description: Her tur ilk |Karşılık| sonrasında 1 kurt geri çağır.
+  UpgradedDescription: Her tur ilk |Karşılık| sonrasında 1 kurt geri çağır.
+KgH30:
+  Name: Tetikte Muhafız
+  Description: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
+  UpgradedDescription: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
+KgH31:
+  Name: İkiz Mehtap
+  Description: Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde 1 |Sıyrılma| kazan ve 1 kart çek.
+  UpgradedDescription: Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde 1 |Sıyrılma| kazan ve 1 kart çek.
+KgH32:
+  Name: Çağrıya Yanıt Ver
+  Description: Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.
+  UpgradedDescription: Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.
+KgH33:
+  Name: Ardıl Görüntü
+  Description: Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.
+  UpgradedDescription: Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.
+KgH34:
+  Name: Mehtap Toplanışı
+  Description: Bu tur kurt sınırını 1 artır (en fazla 5). 1 kurt çağır.
+  UpgradedDescription: Bu tur kurt sınırını 1 artır (en fazla 5). 1 kurt çağır.
+KgH35:
+  Name: Parçalayan Isırıklar
+  Description: Hedefi 2 kez ısırması için 1 kurt gönder.
+  UpgradedDescription: Hedefi 3 kez ısırması için 1 kurt gönder.
+KgH36:
+  Name: Pençe Emri
+  Description: Destede bir Saldırıya kalıcı olarak |Sevk| ver.
+  UpgradedDescription: 'Destede bir Saldırıya kalıcı olarak |Sevk| ver.
+
+    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> kazan.'
+KgH37:
+  Name: Ayın Karanlık Yüzü
+  Description: Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.
+  UpgradedDescription: Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.
+KgH38:
+  Name: Roller Değişsin
+  Description: 'Sıradaki kurt |Karşılık| duruşuna geçer.
+
+    Her |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır.'
+  UpgradedDescription: 'Sıradaki kurt |Karşılık| duruşuna geçer.
+
+    Her |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır.'
+KgH39:
+  Name: Sürü Misillemesi
+  Description: Bir |Karşılık| sonrasında saldırı duruşundaki her kurt saldırgana bir kez daha saldırır.
+  UpgradedDescription: Bir |Karşılık| sonrasında saldırı duruşundaki her kurt saldırgana bir kez daha saldırır.
+KgH40:
+  Name: Fırsat Kolla
+  Description: Turunun sonunda, sonraki tur göndereceğin ilk kurt saldırı duruşundaki her kurt başına 1 ek ısırık kazanır.
+  UpgradedDescription: Turunun sonunda, sonraki tur göndereceğin ilk kurt saldırı duruşundaki her kurt başına 1 ek ısırık kazanır.

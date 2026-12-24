@@ -1,0 +1,630 @@
+KgWild:
+  Name: Dzikość
+  Description: 'Zyskaj 1 Dzikości, gdy wróg traci życie od obrażeń; zyskaj 2, gdy ty tracisz życie.
+
+    Na progu zużyj całą Dzikość i przemień się.
+
+    Próg zaczyna się od {InitialWildThreshold} i rośnie o {WildThresholdStep} po każdej prawdziwej przemianie.
+
+    {WildLimit}
+
+    Resetuj licznik aktywacji na początku tury.
+
+    {Detail}'
+  Brief: 'Zyskaj 1 Dzikości, gdy wróg traci życie od obrażeń; zyskaj 2, gdy ty tracisz życie.
+
+    Na progu zużyj całą Dzikość i przemień się.
+
+    Próg zaczyna się od {InitialWildThreshold} i rośnie o {WildThresholdStep} po każdej prawdziwej przemianie.
+
+    {WildLimit}
+
+    Resetuj licznik aktywacji na początku tury.'
+KgWolf:
+  Name: Wilcza forma
+  Description: 'Przemień się, aby zyskać Tymczasową Moc i zapasy, wyleczyć się i stworzyć Wilcze futro.
+
+    Tymczasowa Moc: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Dodaj 2 |{RestCardName}| do ręki.
+
+    Zyskaj <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> i dobierz 1 kartę.
+
+    {WolfDetail}'
+  Brief: 'Przemień się, aby zyskać Tymczasową Moc i zapasy, wyleczyć się i stworzyć Wilcze futro.
+
+    Tymczasowa Moc: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Dodaj 2 |{RestCardName}| do ręki.
+
+    Zyskaj <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> i dobierz 1 kartę.'
+KgFatigue:
+  Name: Zmęczenie
+  Description: Ta mechanika została usunięta.
+  Brief: Ta mechanika została usunięta.
+KgPendingFatigue:
+  Name: Znużenie
+  Description: Ta mechanika została usunięta.
+  Brief: Ta mechanika została usunięta.
+KgCounter:
+  Name: Kontra otwarcia
+  Description: Do początku następnej tury, gdy atak wroga nie odbierze życia, zadaj {Level} obrażeń od ataku jego źródłu, zwiększonych przez obecne |Uduchowienie|.
+  Brief: Do następnej tury, gdy atak wroga nie zada ci obrażeń życiu, zadaj temu wrogowi obrażenia równe twojej Kontrze otwarcia, zwiększone przez |Uduchowienie|.
+KgInvigorated:
+  Name: Pokrzepienie
+  Description: Ilekroć wygnasz Wilcze futro, zużyj 1 Pokrzepienie, aby zyskać <sprite="ManaSprite" name="C">. Nie zwiększa obrażeń.
+  Brief: Ilekroć wygnasz Wilcze futro, zużyj 1 Pokrzepienie, aby zyskać <sprite="ManaSprite" name="C">. Nie zwiększa obrażeń.
+KgPhase0:
+  Name: Nów
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: Sierp przybywający
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: Pierwsza kwadra
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: Księżyc przybywający
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: Pełnia
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: Księżyc ubywający
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: Ostatnia kwadra
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: Sierp ubywający
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityR27:
+  Name: Idealne opanowanie
+  Description: Gdy wchodzisz w |Wilcza forma|, zamiast tego dodaj |Złap oddech (Bariera)| do ręki.
+  Brief: Gdy wchodzisz w |Wilcza forma|, zamiast tego dodaj |Złap oddech (Bariera)| do ręki.
+KgAbilityC17:
+  Name: Droga wilka
+  Description: Ilekroć wchodzisz w |Wilcza forma|, zyskaj dodatkowo {Level} |Moc|.
+  Brief: Ilekroć wchodzisz w |Wilcza forma|, zyskaj dodatkowo {Level} |Moc|.
+KgAbilityC18:
+  Name: Moje towarzyszki
+  Description: '{CompanionGrowthDetail}
+
+    Na końcu tury zyskaj {Level} |Blok| za każdy różny typ Sojusznika skutecznie z |Przetrzymaj| w ręce, zwiększone przez obecne |Uduchowienie|; po ulepszeniu także przez |Moc|. Maksymalnie trzy typy na turę; Sojusznicy o tej samej nazwie liczą się raz. Wiele kopii sumuje bazowy |Blok|.
+
+    Dotychczas policzono: {RetainedCount}/3.'
+  Brief: 'Na początku tury każda kopia daje 2 Uduchowienia lub 2 Mocy z równym prawdopodobieństwem.
+
+    Na końcu tury do trzech różnych przetrzymanych w ręce Sojuszników daje Blok, zwiększoną przez Uduchowienie i (po ulepszeniu) Moc. Kopie sumują bazowy Blok. Sojusznicy o tej samej nazwie liczą się raz.'
+KgAbilityU22:
+  Name: Prawda?
+  Description: 'Co turę, gdy wchodzisz w |Wilcza forma|, zyskaj {Level} |Uduchowienie|.
+
+    Po dobraniu na początku tury |Wygnaj| do {Level} kart Statusu z ręki.'
+  Brief: 'Co turę, gdy wchodzisz w |Wilcza forma|, zyskaj 1 |Uduchowienie|.
+
+    Po dobraniu na początku tury |Wygnaj| do 1 karty Statusu z ręki.'
+KgAbilityU23:
+  Name: Oddech mijającego cienia
+  Description: Udane Uniki przygotowują Tymczasowe Uduchowienie na następną turę.
+  Brief: Każda kopia zapisuje 2 Tymczasowego Uduchowienia za każdy z pierwszych 2 ataków unikniętych w rundzie (3 po ulepszeniu). Odbierz na początku następnej tury. Kopie liczą się osobno; ataki Celne lub nieuniknięte nie uruchamiają tego.
+KgAbilityU24:
+  Name: Dziennik księżycowy
+  Description: Po pierwszej skutecznej ręcznej |Zmiana fazy| w każdej turze dobierz {Level} kart.
+  Brief: Po pierwszej skutecznej ręcznej |Zmiana fazy| w każdej turze dobierz {Level} kart.
+KgAbilityU25:
+  Name: Krew wre
+  Description: Pierwszy raz, gdy tracisz życie, zyskaj {Level} |Dzikość|. Resetuje się na początku każdej tury.
+  Brief: Zyskuj dodatkową |Dzikość| przy pierwszej utracie życia. Resetuje się na początku każdej tury.
+KgAbilityU26:
+  Name: Odpoczynek w lesie
+  Description: 'Ilekroć kończy się |Wilcza forma|, zyskaj 5 |Bariera| i 1 |Unik|; ulepszona: 8 |Bariera| i 1 |Unik|. Wiele kopii sumuje się.'
+  Brief: 'Ilekroć kończy się |Wilcza forma|, zyskaj 5 |Bariera| i 1 |Unik|; ulepszona: 8 |Bariera| i 1 |Unik|. Wiele kopii sumuje się.'
+KgAbilityR13:
+  Name: Wrząca krew bestii
+  Description: Każda |Wilcza forma| daje {FuryBonus} dodatkowej |Tymczasowa Moc| i {FuryMana}; dobierz {FuryDraw} karty.
+  Brief: Każda |Wilcza forma| dobiera 1 dodatkową kartę na Wrzącą krew bestii. Zwykła kopia daje [mana:1R] i 1 |Tymczasowa Moc|; ulepszona [mana:1P] i 2 |Tymczasowa Moc|.
+KgAbilityR14:
+  Name: Głębokie piętno księżyca
+  Description: 'Ukończ parę przeciwnych faz w tej turze, aby powtórzyć bazową nagrodę drugiej fazy. Ukończenie w Pełni ponownie uruchamia Wilczą formę.
+
+    Każda para: raz na turę, powtarza nagrody {Level} razy. Premie poziomów 6–8 nie powtarzają się.
+
+    {PairDetail}'
+  Brief: 'Ukończ parę przeciwnych faz w tej turze, aby powtórzyć bazową nagrodę drugiej fazy. Ukończenie w Pełni ponownie uruchamia Wilczą formę.
+
+    Każda kopia zdolności powtarza nagrody raz. Każdą parę można ukończyć raz na turę; premie poziomów 6–8 nie powtarzają się.'
+KgRelativeMoonRule:
+  Name: Przeciwne fazy
+  Description: 'Dwie fazy oddalone o pół cyklu. Pary liczą fazy faktycznie odwiedzone w tej turze, także przed zagraniem Zdolności.
+
+    4 kroki różnicy: Nów / Pełnia, Sierp przybywający / Księżyc ubywający, Pierwsza kwadra / Ostatnia kwadra, Księżyc przybywający / Sierp ubywający.
+
+    Każdą parę można ukończyć raz na turę.'
+  Brief: 'Dwie fazy oddalone o pół cyklu. Pary liczą fazy faktycznie odwiedzone w tej turze, także przed zagraniem Zdolności.
+
+    4 kroki różnicy: Nów / Pełnia, Sierp przybywający / Księżyc ubywający, Pierwsza kwadra / Ostatnia kwadra, Księżyc przybywający / Sierp ubywający.
+
+    Każdą parę można ukończyć raz na turę.'
+KgAbilityR16:
+  Name: Księżyc za bambusem
+  Description: Przez pierwsze {Level} razy w rundzie, gdy unikniesz wrogiego ataku przez |Unik|, zyskaj [mana:1G] i 2 |Pokrzepienie|.
+  Brief: Przez pierwsze {Level} razy w rundzie, gdy unikniesz wrogiego ataku przez |Unik|, zyskaj [mana:1G] i 2 |Pokrzepienie|.
+KgAbilityR17:
+  Name: Odwaga w powściągliwości
+  Description: 'Na końcu tury, jeśli w tej rundzie nie zagrano kart Ataku, przygotuj pierwsze {Level} karty Ataku w następnej turze do jednego dodatkowego zagrania.
+
+    Ataki automatyczne też się liczą. Dodatkowe zagrania nie zużywają kolejnego ładunku. Ataki powtórzone przez inny efekt nie są powtarzane ani liczone.
+
+    Wiele kopii sumuje ładunki; trwają tylko przez następną turę.
+
+    {RestDetail}'
+  Brief: 'Po turze bez ataków przygotuj pierwsze 2 karty Ataku w następnej turze do jednego dodatkowego zagrania (3 po ulepszeniu).
+
+    Ataki automatyczne też się liczą. Dodatkowe zagrania nie zużywają kolejnego ładunku. Ataki powtórzone przez inny efekt nie są powtarzane ani liczone.
+
+    Wiele kopii sumuje ładunki; trwają tylko przez następną turę.'
+KgAbilityR22:
+  Name: Naukowa pielęgnacja
+  Description: 'Na początku tury zyskaj {Level} |Pokrzepienie|.
+
+    Każda kopia dobiera 1 kartę za każde 4 wygnane karty, liczone osobno między turami.'
+  Brief: 'Zyskaj 3/5 |Pokrzepienie| teraz i na początku każdej tury.
+
+    Ilekroć 4 karty zostaną wygnane, dobierz 1 kartę.'
+KgAbilityR21:
+  Name: Liście na podpałkę
+  Description: Przez pierwsze {Level} razy w turze, gdy wygnasz kartę, zyskaj [mana:1R].
+  Brief: 'Przez pierwsze 2 razy w turze, gdy wygnasz kartę, zyskaj [mana:1R] (3 razy po ulepszeniu).
+
+    Karty wygnane przed zagraniem tej Zdolności też się liczą.'
+KgAbilityR24:
+  Name: Goniąc księżyc w cieniach
+  Description: 'Wejście w fazę daje Tymczasową Moc; ręczna Zmiana fazy dodaje pościg. Powtórzone nagrody nie są nowymi wejściami.
+
+    Każde wejście: {Level} Tymczasowej Mocy. Dodatkowa Zmiana fazy: {ChaseSteps}.
+
+    Kopie kumulują tylko Tymczasową Moc.'
+  Brief: 'Wejście w fazę daje Tymczasową Moc; ręczna Zmiana fazy dodaje pościg. Powtórzone nagrody nie są nowymi wejściami.
+
+    Zwykła: 2 Tymczasowej Mocy za wejście i dodatkowa Zmiana fazy 1. Ulepszona: 3 Tymczasowej Mocy i dodatkowa Zmiana fazy 1.
+
+    Kopie kumulują tylko Tymczasową Moc.'
+KgAbilityU29:
+  Name: Wygładzić futro
+  Description: Za każde 1 wygnane |Wilcze futro| zyskaj {Level} |Blok|.
+  Brief: Za każde 1 wygnane |Wilcze futro| zyskaj {Level} |Blok|.
+KgAbilityR25:
+  Name: Trójkątny kieł
+  Description: 'Wejdź w |Wilcza forma| na początku każdej swojej tury.
+
+    Podwaja zysk |Dzikość|; przemiany nie mają limitu.
+
+    Natychmiast |Wygnaj| nowo zdobyte |Wilcze futro| i zyskaj 1 |Tymczasowa Moc| za kartę.
+
+    Pozostało {Level} twoich tur. Po wygaśnięciu zadaj sobie |Celny| obrażenia równe {ExpiryDamagePercent}% maksymalnego życia.'
+  Brief: 'Wejdź w |Wilcza forma| na początku każdej swojej tury.
+
+    Podwaja zysk |Dzikość|; przemiany nie mają limitu.
+
+    Natychmiast |Wygnaj| nowo zdobyte |Wilcze futro| i zyskaj 1 |Tymczasowa Moc| za kartę.
+
+    Pozostało {Level} twoich tur. Po wygaśnięciu zadaj sobie |Celny| obrażenia równe {ExpiryDamagePercent}% maksymalnego życia.'
+KgFlowerDebt:
+  Name: Pakt Bogini Kwiatów
+  Description: 'Pożyczona moc trwa jeszcze {FlowerTurns} tury.
+
+    Jeśli nie wygrasz po upływie czasu, strać pożyczoną |Moc| i uzgodnione życie, a na tę turę otrzymaj 6 |Tymczasowa Utrata Mocy| i 6 |Tymczasowa Utrata Uduchowienia|.
+
+    Ta utrata życia może być śmiertelna.'
+  Brief: 'Pożyczona moc trwa jeszcze {FlowerTurns} tury.
+
+    Jeśli nie wygrasz po upływie czasu, strać pożyczoną |Moc| i uzgodnione życie, a na tę turę otrzymaj 6 |Tymczasowa Utrata Mocy| i 6 |Tymczasowa Utrata Uduchowienia|.
+
+    Ta utrata życia może być śmiertelna.'
+KgMoonMemory:
+  Name: Mistrzostwo cienia księżyca
+  Description: Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
+  Brief: Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
+KgMoonShiftRule:
+  Name: Zmiana fazy
+  Description: '{ManualMoonForecast}
+
+    Przesuń się o wybrany dystans i odbierz tylko nagrodę celu. Bez fazy wybiera losową fazę początkową.'
+  Brief: '{ManualMoonForecast}
+
+    Przesuń się o wybrany dystans i odbierz tylko nagrodę celu. Bez fazy wybiera losową fazę początkową.'
+KgAbilityR26:
+  Name: Bezgraniczny cień księżyca
+  Description: 'Na początku każdej swojej tury wejdź w |Pełnia|.
+
+    Wszystkie |Wilcze futro| kosztują 0 w tej walce.
+
+    Ilekroć zagrasz |Wilcze futro|, zyskaj 1 |Uduchowienie|.'
+  Brief: 'Na początku każdej swojej tury wejdź w |Pełnia|.
+
+    Wszystkie |Wilcze futro| kosztują 0 w tej walce.
+
+    Ilekroć zagrasz |Wilcze futro|, zyskaj 1 |Uduchowienie|.'
+KgBankedSpirit:
+  Name: Zmagazynuj Uduchowienie
+  Description: Zyskaj {Level} Tymczasowego Uduchowienia na początku następnej tury.
+  Brief: Wybierz do podanej ilości dostępnego Tymczasowego Uduchowienia, aby je teraz usunąć i odzyskać w następnej turze po Zmęczeniu i naturalnej nagrodzie księżyca. Możesz zmagazynować zero. Karta liczy Blok po zmagazynowaniu. Magazynowanie nie uruchamia Gonienia księżyca. Czyszczone po walce.
+KgSpiritSpendRule:
+  Name: Konwersja tymczasowych atrybutów
+  Description: 'Dostępne atrybuty tymczasowe to mniejsza z wartości: dodatni status tymczasowy lub obecny łączny atrybut (minimum 0).'
+  Brief: Wydaje tylko dostępny dodatni atrybut tymczasowy; stałe atrybuty i ujemne statusy pozostają bez zmian. Nadmiar poniżej progu konwersji też jest wydawany. Obrażenia zależą od faktycznie zapłaconej kwoty; wiele celów płaci raz, powtórne zagrania płacą ponownie. Zamiana wymienia dostępną Tymczasową Moc i Tymczasowe Uduchowienie bez kopiowania.
+KgPreparedRule:
+  Name: Przygotowanie
+  Description: Zasady przetrzymywania i przygotowania kosztu.
+  Brief: 'Na później: przetrzymaj inną kartę bez kosztu X. Jeśli przetrwa do następnej tury, jej pierwsze zwykłe zagranie kosztuje [mana:1A] mniej. Zniżka nie kumuluje się na tej samej karcie i znika na końcu tury. Plan z wyprzedzeniem: połóż kartę bez kosztu X z odrzucenia na wierzchu dobierania; jej następne zwykłe zagranie kosztuje [mana:1A] (0 po ulepszeniu), potem przywraca koszt. Automatyczne zagrania nie zużywają tych zniżek.'
+KgFriendRule:
+  Name: Pościg Sekibanki
+  Description: Przed każdym ciosem wybiera wroga z najmniejszym aktualnym życiem.
+  Brief: Przed każdym ciosem wybiera wroga z najmniejszym aktualnym życiem.
+KgFurRule:
+  Name: Automatyczne Wilcze futro
+  Description: 'Automatycznie opłaca swój koszt i zagrywa się po trafieniu do ręki.
+
+    Wilcze futro z przemiany ma |Dopełnij|.
+
+    Zagranie daje 1 <sprite="Point" name="Power">; bezpośrednie wygnanie nie daje nic.'
+  Brief: 'Wilcze futro automatycznie płaci 1 manę, zagrywa się i zostaje wygnane. Gdy brak many, czeka i wznawia po jej uzyskaniu. Wygnanie innym efektem nie płaci tego kosztu.
+
+    Wilcze futro z przemiany ma |Dopełnij|.
+
+    Zagranie daje 1 <sprite="Point" name="Power">; bezpośrednie wygnanie nie daje nic.'
+KgAbilityR11:
+  Name: Oddychając z księżycem
+  Description: Zyskuj Tymczasowe Uduchowienie za ręczne wchodzenie do różnych faz księżyca w turze.
+  Brief: Każda kopia daje 1 Tymczasowego Uduchowienia za każdy z pierwszych 2 różnych ręcznych celów na turę (3 po ulepszeniu). Naturalne wejścia, pominięte fazy i powtórzone nagrody nie liczą się. Kopie liczą się osobno i resetują na początku następnej tury.
+KgDelayedManaLoss:
+  Name: Wysysanie many
+  Description: Na początku następnej tury losowo strać {Level} many.
+  Brief: Losowo strać {Level} many na początku następnej tury.
+KgMoonPhaseRule:
+  Name: Fazy księżyca
+  Brief: '{HuntPhaseRule}'
+  Description: '{HuntPhaseRule}'
+KgRabbitHunt:
+  Name: Pogoń za królikiem
+  Description: Po zaatakowaniu wroga-królika powtórz atak raz w ten sam cel.
+  Brief: Po zaatakowaniu wroga-królika powtórz atak raz w ten sam cel.
+KgMoonflipRule:
+  Name: Zwrot księżyca
+  Description: '{MoonflipForecast}
+
+    Wejdź w przeciwną fazę i odbierz jej nagrody. Bez fazy wejdź w losową.
+
+    Liczy się jako 1 ręczna Zmiana fazy; pośrednie fazy nie są odwiedzane.'
+  Brief: '{MoonflipForecast}
+
+    Wejdź w przeciwną fazę i odbierz jej nagrody. Bez fazy wejdź w losową.
+
+    Liczy się jako 1 ręczna Zmiana fazy; pośrednie fazy nie są odwiedzane.'
+KgSenYoAttackTurn:
+  Name: Sen-YO! — Atak (Ta tura)
+  Description: 'Zagrywaj karty Ataku ponownie bez dodatkowej many.
+
+    Pozostało {Level} użyć. Wygasa na końcu obecnej tury.'
+  Brief: Zagrywaj karty Ataku ponownie bez dodatkowej many. Tylko w tej turze.
+KgSenYoAttackHold:
+  Name: Sen-YO! — Atak
+  Description: 'Zagrywaj karty Ataku ponownie bez dodatkowej many.
+
+    Pozostało {Level} użyć. Utrzymuje się między turami w tej walce.'
+  Brief: Zagrywaj karty Ataku ponownie bez dodatkowej many. Ładunki przechodzą między turami.
+KgSenYoDefenseTurn:
+  Name: Sen-YO! — Obrona (Ta tura)
+  Description: 'Zagrywaj karty Obrony ponownie bez dodatkowej many.
+
+    Pozostało {Level} użyć. Wygasa na końcu obecnej tury.'
+  Brief: Zagrywaj karty Obrony ponownie bez dodatkowej many. Tylko w tej turze.
+KgSenYoDefenseHold:
+  Name: Sen-YO! — Obrona
+  Description: 'Zagrywaj karty Obrony ponownie bez dodatkowej many.
+
+    Pozostało {Level} użyć. Utrzymuje się między turami w tej walce.'
+  Brief: Zagrywaj karty Obrony ponownie bez dodatkowej many. Ładunki przechodzą między turami.
+KgSummonRule:
+  Name: Wezwanie
+  Description: Ilekroć się przemieniasz, przenieś tę kartę ze stosu dobierania lub odrzucania do ręki. Sama z siebie nie przyzywa wilka.
+  Brief: Ilekroć się przemieniasz, przenieś tę kartę ze stosu dobierania lub odrzucania do ręki. Sama z siebie nie przyzywa wilka.
+KgAbilityU41:
+  Name: Rozsądna wilkołaczyca
+  Description: '|Wilcza forma| trwa 2 twoje tury i nie tworzy |Wilcze futro|.
+
+    Podczas przemiany |Dzikość| nie może osiągnąć progu. Aktywna rzadka zdolność Wilczej formy znosi to ograniczenie.'
+  Brief: '|Wilcza forma| trwa 2 twoje tury i nie tworzy |Wilcze futro|.
+
+    Podczas przemiany |Dzikość| nie może osiągnąć progu. Aktywna rzadka zdolność Wilczej formy znosi to ograniczenie.'
+KgAbilityR30:
+  Name: Powracająca dzikość
+  Description: Ilekroć wchodzisz w Wilczą formę, zyskaj dodatkowo <sprite="ManaSprite" name="P">×{Level}.
+  Brief: Ilekroć wchodzisz w Wilczą formę, zyskaj dodatkowo <sprite="ManaSprite" name="P">.
+KgAbilityU42:
+  Name: Bestia w środku
+  Description: Ilekroć zyskujesz Dzikość, zyskaj dodatkowo {Level} Dzikości.
+  Brief: Ilekroć zyskujesz Dzikość, zyskaj dodatkowo 1 Dzikości.
+KgAbilityU43:
+  Name: Wykorzystać lukę
+  Description: 'Co 5 Zmian fazy (3 po ulepszeniu) weź losowy Atak ze stosu dobierania do ręki. Postęp przechodzi między turami; każda kopia liczy się osobno.
+
+    {ProgressDetail}'
+  Brief: Co 5 Zmian fazy (3 po ulepszeniu) weź losowy Atak ze stosu dobierania do ręki. Postęp przechodzi między turami; każda kopia liczy się osobno.
+KgAbilityU45:
+  Name: Księżycowy impet
+  Description: 'Po każdym z pierwszych 1 (2 po ulepszeniu) Ataków zagranych w turze: Zmiana fazy 1. Każda kopia liczy się osobno.
+
+    {ProgressDetail}'
+  Brief: 'Po każdym z pierwszych 1 (2 po ulepszeniu) Ataków zagranych w turze: Zmiana fazy 1. Każda kopia liczy się osobno.'
+KgHoldingBack:
+  Name: Powstrzymać się
+  Description: 'Następny próg |Dzikość| w tej turze daje |Nie wytrzymam!|. Przy pełnej ręce trafia do odrzucenia.
+
+    Zużywa to jeden wyzwalacz Dzikości. Rozstrzygnij |Wilcza forma| po zagraniu karty.'
+  Brief: Następny próg |Dzikość| w tej turze daje |Nie wytrzymam!|. Przy pełnej ręce trafia do odrzucenia.
+KgExileImmunityRule:
+  Name: Nie można wygnać
+  Description: Tej karty nie można umieścić na stosie |Wygnaj|.
+  Brief: Tej karty nie można umieścić na stosie |Wygnaj|.
+KgAbilityU49:
+  Name: Po tobie
+  Brief: 'Po każdej przemianie w |Wilcza forma| następny ręcznie zagrany Atak jest |Celny|.
+
+    Po rozstrzygnięciu nałóż {Level} |Wrażliwy| na każdego zaatakowanego wroga.'
+  Description: 'Po każdej przemianie w |Wilcza forma| następny ręcznie zagrany Atak jest |Celny|.
+
+    Po rozstrzygnięciu nałóż {Level} |Wrażliwy| na każdego zaatakowanego wroga.
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: Wytrzymać
+  Description: Do końca tej walki wszystkie kopie |Złap oddech| są |ulepszone|.
+  Brief: Do końca tej walki wszystkie kopie |Złap oddech| są |ulepszone|.
+KgBossHunt:
+  Name: Łowy pod bambusowym księżycem
+  Description: '{Form} · Dzikość {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    W ludzkiej formie zyskaj 2 Dzikości za każdy cios odbierający życie i 2 po każdym ruchu. Na progu przygotuj przemianę. Powrót do ludzkiej formy po postawie wilka.
+
+    Każdy ruch przesuwa księżyc o jedną fazę. Wejście w Pełnię w ludzkiej formie daje 4 dodatkowej Dzikości. Wejście w Nów daje 4 Bloku.'
+  Brief: Boss przemienia się na progu Dzikości. Jej ruchy przesuwają księżyc.
+KgInsectNotice:
+  Name: Owadzie zawiadomienie
+  Description: 'Zamówienia są dostarczane na początku następnej tury.
+
+    {Orders}'
+  Brief: Zamówienia są dostarczane na początku następnej tury.
+KgAbilityU59:
+  Name: Nie jestem zmęczona!
+  Description: Do końca tej walki automatycznie |Wygnaj| wszystkie kopie |Złap oddech|.
+  Brief: Do końca tej walki automatycznie |Wygnaj| wszystkie kopie |Złap oddech|.
+KgLifesteal:
+  Name: Kradzież życia
+  Description: Ilekroć twój atak zada niezablokowane obrażenia życiu w tej turze (bez Bloku i Bariery), wylecz tyle samo życia.
+  Brief: Ataki leczą życie równe faktycznym obrażeniom zadanym życiu (bez Bloku i Bariery).
+KgMedicineVenomPower:
+  Name: Przypływ jadu
+  Description: Na początku następnej tury (przed zadziałaniem |Trucizna|) zyskaj |Moc| równą obecnej |Trucizna| × {Level}.
+  Brief: Na początku następnej tury przed zadziałaniem |Trucizna| zyskaj |Moc| równą obecnej |Trucizna|.
+KgReserveRule:
+  Name: Rezerwacja
+  Description: Wybierz Atak, Obronę lub Umiejętność. Na początku następnej tury przenieś losową kartę tego typu ze stosu dobierania do ręki; dobierz 1, jeśli brak.
+  Brief: Wybierz Atak, Obronę lub Umiejętność do dostarczenia ze stosu dobierania na początku następnej tury (lub dobierz 1, jeśli brak).
+KgMalletChampionStatus:
+  Name: Echo przeszłej siebie
+  Description: 'Archetyp: {Archetype} ({MechanismState})
+
+    Gra twoją ostatnią zwycięską talią Echa Młota Kagerou przeciw Seiji (Dobieranie {DrawCount} · Ręka {HandCount} · Odrzucanie {DiscardCount} · Wygnanie {ExileCount}).
+
+    Faza 1 skaluje 4/5/6 many (4–5 zagrań) i daje +2 Mocy co 2 tury. Przy ≤50% HP uruchamia się Przeciążenie Krwawego Księżyca: usuwa osłabienia, daje 30 Bloku i 20 Bariery, potem 7 many, 6 zagrań i +2 Mocy co turę.
+
+    Kagerou zyskuje 1 Tymczasowej Mocy za każde otrzymane Wilcze futro. Zagranie lub wygnanie karty kasuje 1 punkt (raz na kartę).'
+  Brief: Gra twoją ostatnią zwycięską talią Echa Młota, budzi Przeciążenie Krwawego Księżyca przy połowie HP i zapowiada dokładne sekwencje kart.
+KgHuntingPack:
+  Name: Wilk cienia
+  Brief: 'Wysyłać można tylko wilki w postawie ataku. Gryzą za swoją Siłę i odchodzą.
+
+    Moc zwiększa Siłę każdego wilka.
+
+    Odwołaj 1 co turę z bazową Siłą. Złoto oznacza następnego wilka.'
+  Description: 'Tutaj {Waiting}/{PackSize} · Limit {PackCap} · Dostępne {AvailableWolves}
+
+    Wysyłać można tylko wilki w postawie ataku. Gryzą za swoją Siłę i odchodzą.
+
+    Moc zwiększa Siłę każdego wilka.
+
+    Odwołaj 1 co turę z bazową Siłą. Złoto oznacza następnego wilka.
+
+    |Kontra| Nie można wysłać. Gdy atak wroga ma odebrać życie, blokuje do wysokości Siły wilka, zadaje jego Siłę napastnikowi i odchodzi.'
+KgWolfGuardRule:
+  Name: Kontra
+  Brief: Nie można wysłać. Gdy atak wroga ma odebrać życie, blokuje do wysokości Siły wilka, zadaje jego Siłę napastnikowi i odchodzi.
+  Description: Nie można wysłać. Gdy atak wroga ma odebrać życie, blokuje do wysokości Siły wilka, zadaje jego Siłę napastnikowi i odchodzi.
+KgInscription:
+  Name: Inskrypcja
+  Brief: Każda faza mieści 1 znak (lub 2 z Lustrem bliźniaczego księżyca). Najstarszy znak jest zastępowany po zapełnieniu.
+  Description: Każda faza mieści 1 znak (lub 2 z Lustrem bliźniaczego księżyca). Najstarszy znak jest zastępowany po zapełnieniu.
+KgAbilityR09:
+  Name: Mistrzostwo księżyca
+  Brief: Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
+  Description: Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
+KgAbilityH01:
+  Name: Samotny wilk
+  Brief: Limit wilków 1. Bazowa Siła +10. Podwaja zyski Siły i premię Siły z Mocy.
+  Description: Limit wilków 1. Bazowa Siła +10. Podwaja zyski Siły i premię Siły z Mocy.
+KgAbilityH02:
+  Name: Przewodnik stada
+  Brief: Najpierw wysyłaj wilka z najwyższą Siłą.
+  Description: Najpierw wysyłaj wilka z najwyższą Siłą.
+KgAbilityH03:
+  Name: Wierny pies
+  Brief: Pierwszy wilk wracający co turę zachowuje Siłę.
+  Description: Pierwszy wilk wracający co turę zachowuje Siłę.
+KgAbilityH04:
+  Name: Posiłki
+  Brief: Odwołaj 1 dodatkowego wilka na początku tury.
+  Description: Odwołaj 1 dodatkowego wilka na początku tury.
+KgAbilityH05:
+  Name: Fala wycia
+  Brief: Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 1 Siły.
+  Description: Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 1 Siły.
+KgAbilityH06:
+  Name: Bez ulubieńców
+  Brief: Na końcu tury najsłabszy wilk zyskuje 3 Siły.
+  Description: Na końcu tury najsłabszy wilk zyskuje 3 Siły.
+KgAbilityH07:
+  Name: Księżycowe kroki
+  Brief: Odwołaj wilka przy pierwszym udanym Uniku w turze.
+  Description: Odwołaj wilka przy pierwszym udanym Uniku w turze.
+KgAbilityH08:
+  Name: Luka
+  Brief: Przy udanym Uniku najsłabszy wilk zyskuje 2 Siły.
+  Description: Przy udanym Uniku najsłabszy wilk zyskuje 2 Siły.
+KgAbilityH09:
+  Name: Znikająca wataha
+  Brief: Zyskaj 1 Unik za pierwszym razem w turze, gdy wysyłasz ostatniego wilka.
+  Description: Zyskaj 1 Unik za pierwszym razem w turze, gdy wysyłasz ostatniego wilka.
+KgAbilityH10:
+  Name: Ulubieniec
+  Brief: Na końcu tury najsilniejszy wilk zyskuje {MightBonus} Siły.
+  Description: Na końcu tury najsilniejszy wilk zyskuje {MightBonus} Siły.
+KgAbilityH11:
+  Name: Okrążony
+  Brief: Ugryzienia zadają 2 dodatkowe obrażenia za każdego innego obecnego wilka.
+  Description: Ugryzienia zadają 2 dodatkowe obrażenia za każdego innego obecnego wilka.
+KgAbilityH12:
+  Name: Równym krokiem
+  Brief: Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.
+  Description: Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.
+KgAbilityH13:
+  Name: Dotrzymać kroku
+  Brief: Wracające wilki zyskują 2 Siły.
+  Description: Wracające wilki zyskują 2 Siły.
+KgAbilityH21:
+  Name: Mistrz mikro
+  Brief: Gdy karta zagrana z ręki wysyła lub wycofuje 1 wilka, wybierz którego.
+  Description: Gdy karta zagrana z ręki wysyła lub wycofuje 1 wilka, wybierz którego.
+KgAbilityH22:
+  Name: Rosnąca wataha
+  Brief: Limit wilków 4. Nieaktywne z Samotnym wilkiem.
+  Description: Limit wilków 4. Nieaktywne z Samotnym wilkiem.
+KgAbilityH23:
+  Name: Zabójczy cios
+  Brief: Pierwszy wilk wysłany z co najmniej 10 Siły w turze gryzie raz dodatkowo.
+  Description: Pierwszy wilk wysłany z co najmniej 10 Siły w turze gryzie raz dodatkowo.
+KgAbilityH24:
+  Name: Pierwszy w kolejce
+  Brief: Przy pełnym limicie z wszystkimi wilkami każde nadmiarowe wezwanie wysyła 1 wilka na wroga z najmniejszym życiem.
+  Description: Przy pełnym limicie z wszystkimi wilkami każde nadmiarowe wezwanie wysyła 1 wilka na wroga z najmniejszym życiem.
+KgAbilityH25:
+  Name: W twoim cieniu
+  Brief: Raz na turę, gdy Atak niewysyłający wilków trafi, następny wilk wykonuje dodatkowy atak równy swojej Sile i zostaje.
+  Description: Raz na turę, gdy Atak niewysyłający wilków trafi, następny wilk wykonuje dodatkowy atak równy swojej Sile i zostaje.
+KgAbilityH28:
+  Name: Kieł za kieł
+  Brief: '|Kontra| zadaje 3 więcej obrażeń.'
+  Description: '|Kontra| zadaje 3 więcej obrażeń.'
+KgAbilityH29:
+  Name: Zmiana warty
+  Brief: Odwołaj 1 wilka po pierwszej |Kontra| w każdej turze.
+  Description: Odwołaj 1 wilka po pierwszej |Kontra| w każdej turze.
+KgAbilityH30:
+  Name: Czujna straż
+  Brief: Po pierwszej karcie Obrony zagranej w każdej turze następny wilk przyjmuje postawę |Kontra|.
+  Description: Po pierwszej karcie Obrony zagranej w każdej turze następny wilk przyjmuje postawę |Kontra|.
+KgAbilityH31:
+  Name: Podwójny blask księżyca
+  Brief: Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj {Level} |Unik| i dobierz {Level} kartę.
+  Description: Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj {Level} |Unik| i dobierz {Level} kartę.
+KgAbilityH32:
+  Name: Odpowiedzieć na zew
+  Brief: Po pierwszej karcie z |Wezwanie| zagranej w turze wezwij 1 wilka.
+  Description: Po pierwszej karcie z |Wezwanie| zagranej w turze wezwij 1 wilka.
+KgMarkFang:
+  Name: Kieł
+  Brief: Przy aktywnym wejściu najsłabszy wilk zyskuje 2 Siły.
+  Description: Przy aktywnym wejściu najsłabszy wilk zyskuje 2 Siły.
+KgMarkHome:
+  Name: Dom
+  Brief: Przy aktywnym wejściu odwołaj 1 wilka. Jeśli wszystkie są obecne, najsilniejszy zyskuje 1 Siły.
+  Description: Przy aktywnym wejściu odwołaj 1 wilka. Jeśli wszystkie są obecne, najsilniejszy zyskuje 1 Siły.
+KgMarkLight:
+  Name: Światło
+  Brief: Przy aktywnym wejściu dobierz 1 dodatkową kartę.
+  Description: Przy aktywnym wejściu dobierz 1 dodatkową kartę.
+KgAbilityH33:
+  Name: Powidok
+  Brief: Pierwszy wysłany wilk w turze zostawia sobowtóra |Kontra| o tej samej Sile. Nie zajmuje miejsca i znika na początku następnej tury.
+  Description: Pierwszy wysłany wilk w turze zostawia sobowtóra |Kontra| o tej samej Sile. Nie zajmuje miejsca i znika na początku następnej tury.
+KgDispatchRule:
+  Name: Wysyłka
+  Brief: Ilekroć ta karta atakuje wroga, wyślij 1 wilka w postawie ataku na tego wroga.
+  Description: Ilekroć ta karta atakuje wroga, wyślij 1 wilka w postawie ataku na tego wroga.
+KgAbilityH37:
+  Name: Ciemna strona księżyca
+  Brief: Po pierwszej aktywnej Zmianie fazy w turze wywołaj też bazowy efekt przeciwnej fazy.
+  Description: Po pierwszej aktywnej Zmianie fazy w turze wywołaj też bazowy efekt przeciwnej fazy.
+KgAbilityH38:
+  Name: Odwrócić losy
+  Brief: Po każdej |Kontra| wszystkie wilki zyskują 2 Siły w tej walce.
+  Description: Po każdej |Kontra| wszystkie wilki zyskują 2 Siły w tej walce.
+KgAbilityH39:
+  Name: Odwet watahy
+  Brief: Po |Kontra| każdy wilk w postawie ataku wykonuje dodatkowy cios w napastnika.
+  Description: Po |Kontra| każdy wilk w postawie ataku wykonuje dodatkowy cios w napastnika.
+KgAbilityH40:
+  Name: Czekając na moment
+  Brief: Na końcu tury pierwszy wysłany w następnej turze wilk zyskuje 1 dodatkowe ugryzienie za każdego wilka w postawie ataku.
+  Description: Na końcu tury pierwszy wysłany w następnej turze wilk zyskuje 1 dodatkowe ugryzienie za każdego wilka w postawie ataku.

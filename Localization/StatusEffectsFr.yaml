@@ -1,0 +1,630 @@
+KgWild:
+  Name: Sauvagerie
+  Description: 'Gagnez 1 de Sauvagerie quand un ennemi perd des PV par des dégâts ; gagnez-en 2 quand vous perdez des PV.
+
+    Au seuil, consommez toute la Sauvagerie et transformez-vous.
+
+    Le seuil commence à {InitialWildThreshold} et augmente de {WildThresholdStep} après chaque transformation réelle.
+
+    {WildLimit}
+
+    Réinitialisez le compteur au début de votre tour.
+
+    {Detail}'
+  Brief: 'Gagnez 1 de Sauvagerie quand un ennemi perd des PV par des dégâts ; gagnez-en 2 quand vous perdez des PV.
+
+    Au seuil, consommez toute la Sauvagerie et transformez-vous.
+
+    Le seuil commence à {InitialWildThreshold} et augmente de {WildThresholdStep} après chaque transformation réelle.
+
+    {WildLimit}
+
+    Réinitialisez le compteur au début de votre tour.'
+KgWolf:
+  Name: Forme de loup
+  Description: 'Transformez-vous pour gagner de la Puissance Temporaire et des provisions, vous soigner et générer de la Fourrure de loup.
+
+    Puissance Temporaire : 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Ajoutez 2 |{RestCardName}| en main.
+
+    Gagnez <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> et piochez 1 carte.
+
+    {WolfDetail}'
+  Brief: 'Transformez-vous pour gagner de la Puissance Temporaire et des provisions, vous soigner et générer de la Fourrure de loup.
+
+    Puissance Temporaire : 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Ajoutez 2 |{RestCardName}| en main.
+
+    Gagnez <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> et piochez 1 carte.'
+KgFatigue:
+  Name: Fatigue
+  Description: Cette mécanique a été retirée.
+  Brief: Cette mécanique a été retirée.
+KgPendingFatigue:
+  Name: Épuisement
+  Description: Cette mécanique a été retirée.
+  Brief: Cette mécanique a été retirée.
+KgCounter:
+  Name: Contre d'ouverture
+  Description: Jusqu'au début de votre prochain tour, quand une attaque ennemie ne cause aucune perte de PV, inflige {Level} points de dégâts d'attaque à son attaquant, affectés par votre |Esprit| actuel.
+  Brief: Jusqu'à votre prochain tour, quand une attaque ennemie ne vous cause aucun dégât aux PV, inflige à cet ennemi des dégâts égaux à votre Contre d'ouverture, augmentés par |Esprit|.
+KgInvigorated:
+  Name: Revigoration
+  Description: Chaque fois que vous envoyez une Fourrure de loup en Exil, consommez 1 de Revigoration pour gagner <sprite="ManaSprite" name="C">. N'augmente pas les dégâts.
+  Brief: Chaque fois que vous envoyez une Fourrure de loup en Exil, consommez 1 de Revigoration pour gagner <sprite="ManaSprite" name="C">. N'augmente pas les dégâts.
+KgPhase0:
+  Name: Nouvelle lune
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: Premier croissant
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: Premier quartier
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: Gibbeuse croissante
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: Pleine lune
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: Gibbeuse décroissante
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: Dernier quartier
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: Dernier croissant
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityR27:
+  Name: Sang-froid parfait
+  Description: Lorsque vous entrez en |Forme de loup|, ajoutez |Reprendre son souffle (Barrière)| en main à la place.
+  Brief: Lorsque vous entrez en |Forme de loup|, ajoutez |Reprendre son souffle (Barrière)| en main à la place.
+KgAbilityC17:
+  Name: La voie du loup
+  Description: Chaque fois que vous entrez en |Forme de loup|, gagnez {Level} de |Puissance| supplémentaire.
+  Brief: Chaque fois que vous entrez en |Forme de loup|, gagnez {Level} de |Puissance| supplémentaire.
+KgAbilityC18:
+  Name: Mes compagnes
+  Description: '{CompanionGrowthDetail}
+
+    À la fin du tour, gagnez {Level} de |Bouclier| par type distinct d''Alliée correctement en |Retenue| en main, affecté par votre |Esprit| actuel ; si améliorée, aussi par votre |Puissance|. Trois types maximum par tour ; les Alliées homonymes comptent une fois. Plusieurs copies additionnent leur |Bouclier| de base.
+
+    Comptées jusqu''ici : {RetainedCount}/3.'
+  Brief: 'Au début de votre tour, chaque copie donne 2 d''Esprit ou 2 de Puissance à parts égales.
+
+    À la fin du tour, jusqu''à trois Alliées distinctes retenues en main donnent chacune du Bouclier, augmentée par Esprit et, si améliorée, Puissance. Les copies additionnent leur Bouclier de base. Les Alliées homonymes comptent une fois.'
+KgAbilityU22:
+  Name: N'est-ce pas ?
+  Description: 'À chaque tour, lorsque vous entrez en |Forme de loup|, gagnez {Level} d''|Esprit|.
+
+    Après votre pioche de début de tour, envoyez en |Exil| jusqu''à {Level} cartes d''État de votre main.'
+  Brief: 'À chaque tour, lorsque vous entrez en |Forme de loup|, gagnez 1 d''|Esprit|.
+
+    Après la pioche de début de tour, envoyez en |Exil| jusqu''à 1 carte d''État de votre main.'
+KgAbilityU23:
+  Name: Souffle d'une ombre passagère
+  Description: Les Esquives réussies préparent de l'Esprit Temporaire pour votre prochain tour.
+  Brief: Chaque copie enregistre 2 d'Esprit Temporaire pour chacune des 2 premières attaques ennemies esquivées par manche (ou 3 si améliorée). Recevez-le au début du tour suivant. Les copies comptent séparément ; les attaques Précises ou non esquivées ne comptent pas.
+KgAbilityU24:
+  Name: Journal lunaire
+  Description: Après le premier |Glissement lunaire| manuel effectif de chacun de vos tours, piochez {Level} cartes.
+  Brief: Après le premier |Glissement lunaire| manuel effectif de chacun de vos tours, piochez {Level} cartes.
+KgAbilityU25:
+  Name: Le sang s'emballe
+  Description: La première fois que vous perdez des PV, gagnez {Level} de |Sauvagerie|. Se réinitialise au début de chacun de vos tours.
+  Brief: Gagnez de la |Sauvagerie| supplémentaire la première fois que vous perdez des PV. Se réinitialise au début de chacun de vos tours.
+KgAbilityU26:
+  Name: Repos dans les bois
+  Description: Chaque fois que |Forme de loup| prend fin, gagnez 5 de |Barrière| et 1 d'|Esquive| ; améliorée, 8 de |Barrière| et 1 d'|Esquive|. Plusieurs copies se cumulent.
+  Brief: Chaque fois que |Forme de loup| prend fin, gagnez 5 de |Barrière| et 1 d'|Esquive| ; améliorée, 8 de |Barrière| et 1 d'|Esquive|. Plusieurs copies se cumulent.
+KgAbilityR13:
+  Name: Sang bestial bouillonnant
+  Description: Chaque |Forme de loup| octroie {FuryBonus} de |Puissance Temporaire| supplémentaire et {FuryMana} ; piochez {FuryDraw} cartes.
+  Brief: Chaque |Forme de loup| fait piocher 1 carte supplémentaire par Sang bestial bouillonnant. Une copie normale donne [mana:1R] et 1 de |Puissance Temporaire| ; améliorée, [mana:1P] et 2 de |Puissance Temporaire|.
+KgAbilityR14:
+  Name: Empreinte lunaire profonde
+  Description: 'Complétez une paire de phases opposées ce tour pour répéter la récompense de base de la seconde phase. La compléter en Pleine lune déclenche à nouveau Forme de loup.
+
+    Chaque paire : une fois par tour, répète les récompenses {Level} fois. Les bonus des niveaux 6–8 ne sont pas répétés.
+
+    {PairDetail}'
+  Brief: 'Complétez une paire de phases opposées ce tour pour répéter la récompense de base de la seconde phase. La compléter en Pleine lune déclenche à nouveau Forme de loup.
+
+    Chaque copie répète les récompenses une fois. Chaque paire ne peut être complétée qu''une fois par tour ; les bonus des niveaux 6–8 ne sont pas répétés.'
+KgRelativeMoonRule:
+  Name: Phases opposées
+  Description: 'Deux phases séparées d''un demi-cycle. Les paires comptent les phases réellement entrées ce tour, y compris avant de jouer la Capacité.
+
+    À 4 pas d''écart : Nouvelle lune / Pleine lune, Premier croissant / Gibbeuse décroissante, Premier quartier / Dernier quartier, Gibbeuse croissante / Dernier croissant.
+
+    Chaque paire peut être complétée une fois par tour.'
+  Brief: 'Deux phases séparées d''un demi-cycle. Les paires comptent les phases réellement entrées ce tour, y compris avant de jouer la Capacité.
+
+    À 4 pas d''écart : Nouvelle lune / Pleine lune, Premier croissant / Gibbeuse décroissante, Premier quartier / Dernier quartier, Gibbeuse croissante / Dernier croissant.
+
+    Chaque paire peut être complétée une fois par tour.'
+KgAbilityR16:
+  Name: Lune au-delà des bambous
+  Description: Les {Level} premières fois par manche que vous esquivez une attaque ennemie avec |Esquive|, gagnez [mana:1G] et 2 de |Revigoration|.
+  Brief: Les {Level} premières fois par manche que vous esquivez une attaque ennemie avec |Esquive|, gagnez [mana:1G] et 2 de |Revigoration|.
+KgAbilityR17:
+  Name: Courage dans la retenue
+  Description: 'À la fin de votre tour, si aucune carte d''Attaque n''a été jouée cette manche, préparez-vous à jouer chacune des {Level} premières cartes d''Attaque du prochain tour une fois de plus.
+
+    Les attaques automatiques comptent aussi. Les lancers bonus ne consomment pas d''autre charge. Les attaques déjà répétées par un autre effet ne sont ni répétées ni comptées.
+
+    Plusieurs copies additionnent leurs charges ; elles ne durent que le tour suivant.
+
+    {RestDetail}'
+  Brief: 'Après un tour sans attaque, préparez-vous à jouer les 2 premières cartes d''Attaque du prochain tour une fois de plus (3 si améliorée).
+
+    Les attaques automatiques comptent aussi. Les lancers bonus ne consomment pas d''autre charge. Les attaques déjà répétées par un autre effet ne sont ni répétées ni comptées.
+
+    Plusieurs copies additionnent leurs charges ; elles ne durent que le tour suivant.'
+KgAbilityR22:
+  Name: Toilettage scientifique
+  Description: 'Au début de votre tour, gagnez {Level} de |Revigoration|.
+
+    Chaque copie fait piocher 1 carte toutes les 4 cartes envoyées en |Exil|, comptées séparément d''un tour à l''autre.'
+  Brief: 'Gagnez 3/5 de |Revigoration| maintenant et au début de chacun de vos tours.
+
+    Toutes les 4 cartes envoyées en |Exil|, piochez 1 carte.'
+KgAbilityR21:
+  Name: Feuilles en petit bois
+  Description: Les {Level} premières fois par tour que vous envoyez une carte en |Exil|, gagnez [mana:1R].
+  Brief: 'Les 2 premières fois par tour que vous envoyez une carte en |Exil|, gagnez [mana:1R] (3 fois si améliorée).
+
+    Les cartes envoyées en |Exil| avant de jouer cette Capacité comptent aussi.'
+KgAbilityR24:
+  Name: Poursuivre la lune dans l'ombre
+  Description: 'Entrer dans une phase donne de la Puissance Temporaire ; un Glissement lunaire manuel ajoute une poursuite. Les récompenses répétées ne comptent pas comme de nouvelles entrées.
+
+    Chaque entrée : {Level} de Puissance Temporaire. Glissement supplémentaire : {ChaseSteps}.
+
+    Les copies ne cumulent que leur Puissance Temporaire.'
+  Brief: 'Entrer dans une phase donne de la Puissance Temporaire ; un Glissement lunaire manuel ajoute une poursuite. Les récompenses répétées ne comptent pas comme de nouvelles entrées.
+
+    Normal : 2 de Puissance Temporaire par entrée et Glissement supplémentaire 1. Améliorée : 3 de Puissance Temporaire et Glissement supplémentaire 1.
+
+    Les copies ne cumulent que leur Puissance Temporaire.'
+KgAbilityU29:
+  Name: Lisser la fourrure
+  Description: Pour chaque 1 |Fourrure de loup| envoyée en |Exil|, gagnez {Level} de |Bouclier|.
+  Brief: Pour chaque 1 |Fourrure de loup| envoyée en |Exil|, gagnez {Level} de |Bouclier|.
+KgAbilityR25:
+  Name: Croc triangulaire
+  Description: 'Entrez en |Forme de loup| au début de chacun de vos tours.
+
+    Double le gain de |Sauvagerie| ; les transformations n''ont plus de limite.
+
+    Envoyez immédiatement en |Exil| toute nouvelle |Fourrure de loup| et gagnez 1 de |Puissance Temporaire| par carte.
+
+    Il reste {Level} de vos tours. À expiration, infligez-vous des dégâts |Précis| égaux à {ExpiryDamagePercent}% de vos PV max.'
+  Brief: 'Entrez en |Forme de loup| au début de chacun de vos tours.
+
+    Double le gain de |Sauvagerie| ; les transformations n''ont plus de limite.
+
+    Envoyez immédiatement en |Exil| toute nouvelle |Fourrure de loup| et gagnez 1 de |Puissance Temporaire| par carte.
+
+    Il reste {Level} de vos tours. À expiration, infligez-vous des dégâts |Précis| égaux à {ExpiryDamagePercent}% de vos PV max.'
+KgFlowerDebt:
+  Name: Pacte de la déesse des fleurs
+  Description: 'La puissance empruntée dure encore {FlowerTurns} tours.
+
+    Si vous n''avez pas gagné à la fin du délai, perdez la |Puissance| empruntée et les PV convenus, et subissez 6 de |Diminution Temporaire de Puissance| et 6 de |Diminution Temporaire de l''Esprit| pour le tour.
+
+    Cette perte de PV peut être mortelle.'
+  Brief: 'La puissance empruntée dure encore {FlowerTurns} tours.
+
+    Si vous n''avez pas gagné à la fin du délai, perdez la |Puissance| empruntée et les PV convenus, et subissez 6 de |Diminution Temporaire de Puissance| et 6 de |Diminution Temporaire de l''Esprit| pour le tour.
+
+    Cette perte de PV peut être mortelle.'
+KgMoonMemory:
+  Name: Maîtrise de l'ombre lunaire
+  Description: Lors d'une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
+  Brief: Lors d'une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
+KgMoonShiftRule:
+  Name: Glissement lunaire
+  Description: '{ManualMoonForecast}
+
+    Avancez de la distance choisie et ne recevez que la récompense d''arrivée. Sans phase, choisit une phase initiale aléatoire.'
+  Brief: '{ManualMoonForecast}
+
+    Avancez de la distance choisie et ne recevez que la récompense d''arrivée. Sans phase, choisit une phase initiale aléatoire.'
+KgAbilityR26:
+  Name: Ombre lunaire sans limites
+  Description: 'Au début de chacun de vos tours, entrez en |Pleine lune|.
+
+    Toute |Fourrure de loup| coûte 0 ce combat.
+
+    Chaque fois que vous jouez une |Fourrure de loup|, gagnez 1 d''|Esprit|.'
+  Brief: 'Au début de chacun de vos tours, entrez en |Pleine lune|.
+
+    Toute |Fourrure de loup| coûte 0 ce combat.
+
+    Chaque fois que vous jouez une |Fourrure de loup|, gagnez 1 d''|Esprit|.'
+KgBankedSpirit:
+  Name: Stocker l'Esprit
+  Description: Gagnez {Level} d'Esprit Temporaire au début de votre prochain tour.
+  Brief: Choisissez jusqu'au montant indiqué d'Esprit Temporaire disponible à retirer maintenant et récupérer au prochain tour, après Fatigue et la récompense lunaire naturelle. Vous pouvez stocker zéro. Cette carte calcule le Bouclier après stockage. Le stockage ne déclenche pas Poursuivre la lune. Effacé après le combat.
+KgSpiritSpendRule:
+  Name: Conversion d'attributs temporaires
+  Description: Les attributs temporaires disponibles sont le minimum entre le statut temporaire positif et l'attribut total actuel (plancher à 0).
+  Brief: Dépense uniquement l'attribut temporaire positif disponible, en laissant les attributs permanents et statuts négatifs intacts. Les points excédentaires sous un seuil de conversion sont aussi dépensés. Les dégâts utilisent le montant réellement payé ; plusieurs cibles paient une fois, les lancers répétés paient à nouveau. L'échange permute Puissance Temporaire et Esprit Temporaire disponibles sans copier aucune valeur.
+KgPreparedRule:
+  Name: Préparation
+  Description: Règles de retenue et de préparation du coût.
+  Brief: 'Garder pour plus tard : retient une autre carte sans coût X. Si retenue jusqu''au tour suivant, son premier lancement normal coûte [mana:1A] de moins. Cette réduction ne se cumule pas sur la même carte et expire en fin de tour. Anticiper : place une carte sans coût X de la défausse sur la pioche ; son prochain lancement normal coûte [mana:1A] (0 si améliorée), puis rétablit son coût. Les lancers automatiques ne consomment pas ces réductions.'
+KgFriendRule:
+  Name: Poursuite de Sekibanki
+  Description: Avant chaque coup, cible l'ennemi ayant le moins de PV actuels.
+  Brief: Avant chaque coup, cible l'ennemi ayant le moins de PV actuels.
+KgFurRule:
+  Name: Fourrure de loup automatique
+  Description: 'Paie automatiquement son coût et se joue en arrivant en main.
+
+    La Fourrure de loup générée par transformation a |Renfloue|.
+
+    La jouer octroie 1 <sprite="Point" name="Power"> ; l''exiler directement ne donne rien.'
+  Brief: 'La Fourrure de loup paie automatiquement 1 mana, se joue et est exilée. Sans mana disponible, elle attend et reprend dès qu''un mana est obtenu. L''exiler par un autre effet ne paie pas ce coût.
+
+    La Fourrure de loup générée par transformation a |Renfloue|.
+
+    La jouer octroie 1 <sprite="Point" name="Power"> ; l''exiler directement ne donne rien.'
+KgAbilityR11:
+  Name: Respirer avec la lune
+  Description: Gagnez de l'Esprit Temporaire en entrant manuellement dans des phases lunaires distinctes chaque tour.
+  Brief: Chaque copie donne 1 d'Esprit Temporaire pour chacune des 2 premières destinations manuelles distinctes par tour (ou 3 si améliorée). Les entrées naturelles, phases sautées et récompenses répétées ne comptent pas. Les copies sont suivies séparément et réinitialisées au début du tour suivant.
+KgDelayedManaLoss:
+  Name: Drain de mana
+  Description: Au début de votre prochain tour, perdez aléatoirement {Level} mana.
+  Brief: Perdez aléatoirement {Level} mana au début de votre prochain tour.
+KgMoonPhaseRule:
+  Name: Phases lunaires
+  Brief: '{HuntPhaseRule}'
+  Description: '{HuntPhaseRule}'
+KgRabbitHunt:
+  Name: Poursuite du lapin
+  Description: Après avoir attaqué un ennemi lapin, répète l'attaque une fois sur la même cible.
+  Brief: Après avoir attaqué un ennemi lapin, répète l'attaque une fois sur la même cible.
+KgMoonflipRule:
+  Name: Bascule lunaire
+  Description: '{MoonflipForecast}
+
+    Entrez dans la phase opposée et recevez ses récompenses. Sans phase, entrez dans une phase aléatoire.
+
+    Compte comme 1 Glissement lunaire manuel ; aucune phase intermédiaire n''est traversée.'
+  Brief: '{MoonflipForecast}
+
+    Entrez dans la phase opposée et recevez ses récompenses. Sans phase, entrez dans une phase aléatoire.
+
+    Compte comme 1 Glissement lunaire manuel ; aucune phase intermédiaire n''est traversée.'
+KgSenYoAttackTurn:
+  Name: Sen-YO ! — Attaque (Ce tour)
+  Description: 'Rejouez les cartes d''Attaque sans payer de mana supplémentaire.
+
+    {Level} utilisations restantes. Expire à la fin du tour actuel.'
+  Brief: Rejouez les cartes d'Attaque sans payer de mana supplémentaire. Ce tour uniquement.
+KgSenYoAttackHold:
+  Name: Sen-YO ! — Attaque
+  Description: 'Rejouez les cartes d''Attaque sans payer de mana supplémentaire.
+
+    {Level} utilisations restantes. Persiste entre les tours pour ce combat.'
+  Brief: Rejouez les cartes d'Attaque sans payer de mana supplémentaire. Les charges persistent entre les tours.
+KgSenYoDefenseTurn:
+  Name: Sen-YO ! — Défense (Ce tour)
+  Description: 'Rejouez les cartes de Défense sans payer de mana supplémentaire.
+
+    {Level} utilisations restantes. Expire à la fin du tour actuel.'
+  Brief: Rejouez les cartes de Défense sans payer de mana supplémentaire. Ce tour uniquement.
+KgSenYoDefenseHold:
+  Name: Sen-YO ! — Défense
+  Description: 'Rejouez les cartes de Défense sans payer de mana supplémentaire.
+
+    {Level} utilisations restantes. Persiste entre les tours pour ce combat.'
+  Brief: Rejouez les cartes de Défense sans payer de mana supplémentaire. Les charges persistent entre les tours.
+KgSummonRule:
+  Name: Appel
+  Description: Chaque fois que vous vous transformez, déplacez cette carte de la pioche ou de la défausse vers votre main. N'invoque pas de loup en soi.
+  Brief: Chaque fois que vous vous transformez, déplacez cette carte de la pioche ou de la défausse vers votre main. N'invoque pas de loup en soi.
+KgAbilityU41:
+  Name: Une louve-garou rationnelle
+  Description: '|Forme de loup| dure 2 de vos tours et ne génère pas de |Fourrure de loup|.
+
+    En transformation, |Sauvagerie| ne peut pas atteindre son seuil. Une capacité rare de Forme de loup active lève cette restriction.'
+  Brief: '|Forme de loup| dure 2 de vos tours et ne génère pas de |Fourrure de loup|.
+
+    En transformation, |Sauvagerie| ne peut pas atteindre son seuil. Une capacité rare de Forme de loup active lève cette restriction.'
+KgAbilityR30:
+  Name: Sauvagerie de retour
+  Description: Chaque fois que vous entrez en Forme de loup, gagnez <sprite="ManaSprite" name="P">×{Level} supplémentaire.
+  Brief: Chaque fois que vous entrez en Forme de loup, gagnez <sprite="ManaSprite" name="P"> supplémentaire.
+KgAbilityU42:
+  Name: La bête intérieure
+  Description: Chaque fois que vous gagnez de la Sauvagerie, gagnez {Level} de Sauvagerie supplémentaire.
+  Brief: Chaque fois que vous gagnez de la Sauvagerie, gagnez 1 de Sauvagerie supplémentaire.
+KgAbilityU43:
+  Name: Saisir l'ouverture
+  Description: 'Tous les 5 Glissements lunaires (3 si améliorée), placez une Attaque aléatoire de la pioche en main. La progression est conservée entre les tours ; chaque copie compte séparément.
+
+    {ProgressDetail}'
+  Brief: Tous les 5 Glissements lunaires (3 si améliorée), placez une Attaque aléatoire de la pioche en main. La progression est conservée entre les tours ; chaque copie compte séparément.
+KgAbilityU45:
+  Name: Élan lunaire
+  Description: 'Après chacune des 1 (2 si améliorée) premières Attaques jouées à votre tour, Glissement lunaire 1. Chaque copie compte séparément.
+
+    {ProgressDetail}'
+  Brief: Après chacune des 1 (2 si améliorée) premières Attaques jouées à votre tour, Glissement lunaire 1. Chaque copie compte séparément.
+KgHoldingBack:
+  Name: Se retenir
+  Description: 'Le prochain seuil de |Sauvagerie| ce tour octroie |Je n''en peux plus !|. Si votre main est pleine, elle va en défausse.
+
+    Consomme un déclenchement de Sauvagerie. Résolvez |Forme de loup| en jouant la carte.'
+  Brief: Le prochain seuil de |Sauvagerie| ce tour octroie |Je n'en peux plus !|. Si votre main est pleine, elle va en défausse.
+KgExileImmunityRule:
+  Name: Ne peut pas être exilée
+  Description: Cette carte ne peut pas être placée en pile d'|Exil|.
+  Brief: Cette carte ne peut pas être placée en pile d'|Exil|.
+KgAbilityU49:
+  Name: Tu es finie
+  Brief: 'Après chaque transformation en |Forme de loup|, la prochaine Attaque jouée manuellement est |Précise|.
+
+    Après résolution, applique {Level} |Vulnérable| à chaque ennemi attaqué.'
+  Description: 'Après chaque transformation en |Forme de loup|, la prochaine Attaque jouée manuellement est |Précise|.
+
+    Après résolution, applique {Level} |Vulnérable| à chaque ennemi attaqué.
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: Tenir bon
+  Description: Pour le reste du combat, toutes les copies de |Reprendre son souffle| sont |améliorées|.
+  Brief: Pour le reste du combat, toutes les copies de |Reprendre son souffle| sont |améliorées|.
+KgBossHunt:
+  Name: Chasse sous la lune de bambou
+  Description: '{Form} · Sauvagerie {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    En forme humaine, gagnez 2 de Sauvagerie par coup coûtant des PV et 2 après chaque action. Au seuil, préparez la transformation. Retour à la forme humaine après la posture de loup.
+
+    Chaque action fait avancer la lune d''une phase. Entrer en Pleine lune en forme humaine octroie 4 de Sauvagerie extra. Entrer en Nouvelle lune octroie 4 de Bouclier.'
+  Brief: La boss se transforme à son seuil de Sauvagerie. Ses actions font avancer la lune.
+KgInsectNotice:
+  Name: Avis d'insecte
+  Description: 'Les commandes sont livrées au début de votre prochain tour.
+
+    {Orders}'
+  Brief: Les commandes sont livrées au début de votre prochain tour.
+KgAbilityU59:
+  Name: Je ne suis pas fatiguée !
+  Description: Pour le reste du combat, envoyez automatiquement en |Exil| toutes les copies de |Reprendre son souffle|.
+  Brief: Pour le reste du combat, envoyez automatiquement en |Exil| toutes les copies de |Reprendre son souffle|.
+KgLifesteal:
+  Name: Vol de vie
+  Description: Chaque fois que votre attaque inflige des dégâts non bloqués aux PV ce tour (hors Bouclier et Barrière), soigne ce montant en PV.
+  Brief: Les attaques soignent des PV égaux aux dégâts réels infligés aux PV (hors Bouclier et Barrière).
+KgMedicineVenomPower:
+  Name: Poussée venimeuse
+  Description: Au début du prochain tour (avant le déclenchement de |Poison|), gagnez une |Puissance| égale à votre |Poison| actuel × {Level}.
+  Brief: Au début du prochain tour avant le déclenchement de |Poison|, gagnez une |Puissance| égale à votre |Poison| actuel.
+KgReserveRule:
+  Name: Réserve
+  Description: Choisissez Attaque, Défense ou Compétence. Au début du prochain tour, déplacez une carte aléatoire de ce type de la pioche vers votre main ; piochez 1 s'il n'y en a aucune.
+  Brief: Choisissez Attaque, Défense ou Compétence à livrer depuis la pioche au début du prochain tour (ou piochez 1 s'il n'y en a aucune).
+KgMalletChampionStatus:
+  Name: Écho de votre passé
+  Description: 'Archétype : {Archetype} ({MechanismState})
+
+    Joue avec votre dernier deck Écho du Maillet de Kagerou victorieux contre Seija (Pioche {DrawCount} · Main {HandCount} · Défausse {DiscardCount} · Exil {ExileCount}).
+
+    La Phase 1 passe de 4/5/6 mana (4–5 cartes) et gagne +2 Puissance tous les 2 tours. À ≤50% PV, Surcharge de Lune de Sang s''active : purge les malus, donne 30 Bouclier et 20 Barrière, puis 7 mana, 6 cartes et +2 Puissance chaque tour.
+
+    Kagerou gagne 1 Puissance Temporaire par Fourrure de loup reçue. Jouer ou exiler cette carte annule 1 point, une fois par carte.'
+  Brief: Joue votre dernier deck victorieux Écho du Maillet, éveille Surcharge de Lune de Sang à mi-PV et télégraphie ses séquences exactes.
+KgHuntingPack:
+  Name: Loup d'ombre
+  Brief: 'Seuls les loups en posture d''attaque peuvent être envoyés. Ils mordent selon leur Vigueur puis repartent.
+
+    La Puissance augmente la Vigueur de chaque loup.
+
+    Rappelez-en 1 chaque tour à Vigueur de base. L''or désigne le loup suivant.'
+  Description: 'Ici {Waiting}/{PackSize} · Limite {PackCap} · Disponibles {AvailableWolves}
+
+    Seuls les loups en posture d''attaque peuvent être envoyés. Ils mordent selon leur Vigueur puis repartent.
+
+    La Puissance augmente la Vigueur de chaque loup.
+
+    Rappelez-en 1 chaque tour à Vigueur de base. L''or désigne le loup suivant.
+
+    |Contre| Ne peut pas être envoyé. Lorsqu''une attaque ennemie devrait coûter des PV, bloque jusqu''à la Vigueur du loup, inflige sa Vigueur à l''attaquant puis repart.'
+KgWolfGuardRule:
+  Name: Contre
+  Brief: Ne peut pas être envoyé. Lorsqu'une attaque ennemie devrait coûter des PV, bloque jusqu'à la Vigueur du loup, inflige sa Vigueur à l'attaquant puis repart.
+  Description: Ne peut pas être envoyé. Lorsqu'une attaque ennemie devrait coûter des PV, bloque jusqu'à la Vigueur du loup, inflige sa Vigueur à l'attaquant puis repart.
+KgInscription:
+  Name: Inscription
+  Brief: Chaque phase contient 1 marque, ou 2 avec le Miroir des lunes jumelles. La plus ancienne est remplacée lorsque c'est plein.
+  Description: Chaque phase contient 1 marque, ou 2 avec le Miroir des lunes jumelles. La plus ancienne est remplacée lorsque c'est plein.
+KgAbilityR09:
+  Name: Maîtrise lunaire
+  Brief: Lors d'une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
+  Description: Lors d'une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
+KgAbilityH01:
+  Name: Loup solitaire
+  Brief: Limite de loups 1. Vigueur de base +10. Double les gains de Vigueur et le bonus de Vigueur de la Puissance.
+  Description: Limite de loups 1. Vigueur de base +10. Double les gains de Vigueur et le bonus de Vigueur de la Puissance.
+KgAbilityH02:
+  Name: Chef de meute
+  Brief: Envoyez en premier le loup ayant la plus forte Vigueur.
+  Description: Envoyez en premier le loup ayant la plus forte Vigueur.
+KgAbilityH03:
+  Name: Chien fidèle
+  Brief: Le premier loup à revenir chaque tour conserve sa Vigueur.
+  Description: Le premier loup à revenir chaque tour conserve sa Vigueur.
+KgAbilityH04:
+  Name: Renforts
+  Brief: Rappelez 1 loup supplémentaire au début du tour.
+  Description: Rappelez 1 loup supplémentaire au début du tour.
+KgAbilityH05:
+  Name: Hurlements en chaîne
+  Brief: Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 1 de Vigueur.
+  Description: Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 1 de Vigueur.
+KgAbilityH06:
+  Name: Pas de favoris
+  Brief: À la fin du tour, le loup le plus faible gagne 3 de Vigueur.
+  Description: À la fin du tour, le loup le plus faible gagne 3 de Vigueur.
+KgAbilityH07:
+  Name: Pas au clair de lune
+  Brief: Rappelez un loup lors de la première Esquive réussie de chaque tour.
+  Description: Rappelez un loup lors de la première Esquive réussie de chaque tour.
+KgAbilityH08:
+  Name: Une ouverture
+  Brief: Lors d'une Esquive réussie, le loup le plus faible gagne 2 de Vigueur.
+  Description: Lors d'une Esquive réussie, le loup le plus faible gagne 2 de Vigueur.
+KgAbilityH09:
+  Name: Meute évanescente
+  Brief: Gagnez 1 d'Esquive la première fois chaque tour que vous envoyez votre dernier loup.
+  Description: Gagnez 1 d'Esquive la première fois chaque tour que vous envoyez votre dernier loup.
+KgAbilityH10:
+  Name: Favori
+  Brief: À la fin du tour, le loup le plus fort gagne {MightBonus} de Vigueur.
+  Description: À la fin du tour, le loup le plus fort gagne {MightBonus} de Vigueur.
+KgAbilityH11:
+  Name: Encerclé
+  Brief: Les morsures infligent 2 dégâts supplémentaires par autre loup présent.
+  Description: Les morsures infligent 2 dégâts supplémentaires par autre loup présent.
+KgAbilityH12:
+  Name: Au pas
+  Brief: Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
+  Description: Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
+KgAbilityH13:
+  Name: Suivre la cadence
+  Brief: Les loups de retour gagnent 2 de Vigueur.
+  Description: Les loups de retour gagnent 2 de Vigueur.
+KgAbilityH21:
+  Name: Maître du micro
+  Brief: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
+  Description: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
+KgAbilityH22:
+  Name: Meute grandissante
+  Brief: Limite de loups 4. Inactif avec Loup solitaire.
+  Description: Limite de loups 4. Inactif avec Loup solitaire.
+KgAbilityH23:
+  Name: Coup fatal
+  Brief: Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.
+  Description: Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.
+KgAbilityH24:
+  Name: Premier de la file
+  Brief: Au plafond de loups avec tous les loups présents, chaque appel excédentaire envoie 1 loup sur l'ennemi ayant le moins de PV.
+  Description: Au plafond de loups avec tous les loups présents, chaque appel excédentaire envoie 1 loup sur l'ennemi ayant le moins de PV.
+KgAbilityH25:
+  Name: Dans ton ombre
+  Brief: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
+  Description: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
+KgAbilityH28:
+  Name: Croc pour croc
+  Brief: '|Contre| inflige 3 points de dégâts supplémentaires.'
+  Description: '|Contre| inflige 3 points de dégâts supplémentaires.'
+KgAbilityH29:
+  Name: Relève de la garde
+  Brief: Rappelez 1 loup après le premier |Contre| de chaque tour.
+  Description: Rappelez 1 loup après le premier |Contre| de chaque tour.
+KgAbilityH30:
+  Name: Garde attentive
+  Brief: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
+  Description: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
+KgAbilityH31:
+  Name: Double clair de lune
+  Brief: La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez {Level} d'|Esquive| et piochez {Level} carte.
+  Description: La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez {Level} d'|Esquive| et piochez {Level} carte.
+KgAbilityH32:
+  Name: Répondre à l'appel
+  Brief: Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.
+  Description: Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.
+KgMarkFang:
+  Name: Croc
+  Brief: En entrée active, le loup le plus faible gagne 2 de Vigueur.
+  Description: En entrée active, le loup le plus faible gagne 2 de Vigueur.
+KgMarkHome:
+  Name: Foyer
+  Brief: En entrée active, rappelez 1 loup. Si tous sont présents, le plus fort gagne 1 de Vigueur à la place.
+  Description: En entrée active, rappelez 1 loup. Si tous sont présents, le plus fort gagne 1 de Vigueur à la place.
+KgMarkLight:
+  Name: Lumière
+  Brief: En entrée active, piochez 1 carte supplémentaire.
+  Description: En entrée active, piochez 1 carte supplémentaire.
+KgAbilityH33:
+  Name: Image rémanente
+  Brief: Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.
+  Description: Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.
+KgDispatchRule:
+  Name: Envoi
+  Brief: Chaque fois que cette carte attaque un ennemi, envoyez 1 loup en posture d'attaque sur cet ennemi.
+  Description: Chaque fois que cette carte attaque un ennemi, envoyez 1 loup en posture d'attaque sur cet ennemi.
+KgAbilityH37:
+  Name: Face cachée de la lune
+  Brief: Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.
+  Description: Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.
+KgAbilityH38:
+  Name: Renverser la situation
+  Brief: Après chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat.
+  Description: Après chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat.
+KgAbilityH39:
+  Name: Représailles de la meute
+  Brief: Après un |Contre|, chaque loup en posture d'attaque enchaîne une fois contre l'attaquant.
+  Description: Après un |Contre|, chaque loup en posture d'attaque enchaîne une fois contre l'attaquant.
+KgAbilityH40:
+  Name: Attendre son heure
+  Brief: À la fin de votre tour, le premier loup envoyé au prochain tour gagne 1 morsure supplémentaire par loup en posture d'attaque.
+  Description: À la fin de votre tour, le premier loup envoyé au prochain tour gagne 1 morsure supplémentaire par loup en posture d'attaque.

@@ -1,0 +1,30 @@
+KgKagerouMirror:
+  Name: Kagerou Imaizumi (Spiegel)
+  Move:
+  - Mondlicht-Klauen
+  - Bambuswache
+  - Vollmond-Verwandlung
+  - Sprungangriff
+  Title: Gespiegelte Werwölfin
+KgImaizumiKagerou:
+  Name: Kagerou Imaizumi
+  Title: Bambuswaldbewohnerin unter dem Vollmond
+  Move:
+  - Klauenhieb
+  - Bambuswache
+  - Vollmondheulen
+  - Sprungangriff
+KgMalletChampion:
+  Name: Kagerou Imaizumi (Schlegel-Raserei)
+  Title: Entfesseltes Echo des Vollmonds
+  Move:
+  - Klauensturm
+  - Wolfswache
+  - Vollmondgeheul
+  - Schlegel-Woge
+KgGrassrootsWitness:
+  Name: Sekibanki und Wakasagihime
+  Title: Basis-Youkai-Netzwerk
+KgWriggleWitness:
+  Name: Wriggle Nightbug
+  Title: Licht, das im Dunkeln kriecht

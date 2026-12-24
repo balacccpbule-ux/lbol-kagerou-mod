@@ -1,0 +1,11 @@
+line:kg.wriggle.intro: Eine Salve streift Kagerous Ohren. Als sie über den Bach springt, erhellen Glühwürmchen die Weggabelung vor ihr.
+line:kg.wriggle.meet: '|{0}|  „Duck dich, Kagerou! ...Puh, gerade rechtzeitig. Suchst du den Juwelenzweig von Hourai? Die Feen dort vorn haben gerade Schichtwechsel!“'
+line:kg.wriggle.opt.invite: '[Verbünden] Erhalte |{0}|.'
+line:kg.wriggle.opt.rest: '[Wache halten] Heile 15 LP. Erhalte 15 <sprite="Point" name="Power">.'
+line:kg.wriggle.invite.ask: „Hilf mir, Wriggle! Halte nach einer Lücke Ausschau und schick ein Glühwürmchen zurück. Dann stürmen wir zusammen!“
+line:kg.wriggle.invite.reply: '|{0}|  „Schon losgeschickt! Zwei Blitze rechts. Ich ziehe ihr Feuer auf mich. Folge den Lichtern!“'
+line:kg.wriggle.aside: '|{0}|  „Sekibanki, schick einen Kopf über den Bambus als Wegweiser! ...Nur einen! Du verwirrst die Glühwürmchen!“'
+line:kg.wriggle.invite.cheer: „Verstanden! Drei, zwei... Hey, warte! Wir haben gesagt zusammen!“
+line:kg.wriggle.invite.done: Die Lichter flitzen durch das Sperrfeuer. |{0}| schließt sich der Gruppe an.
+line:kg.wriggle.rest.reply: '|{0}|  „Hol hinter dem Felsen Luft. Ich halte Wache! Los, wenn die Lichter ausgehen. Dann kehren sie dir den Rücken zu.“'
+line:kg.wriggle.rest.done: Die Lichter erlöschen. Kagerou sprintet am Ufer entlang. Heile 15 LP und erhalte 15 <sprite="Point" name="Power">.

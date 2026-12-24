@@ -176,7 +176,7 @@ KgC18:
 
     At the start of your turn, randomly gain {TextValue1} |Spirit| or {TextValue1} |Firepower|.
 
-    At the end of your turn, gain {TextValue2} |Barrier| per distinct |Retained| Teammate, up to {TextValue3} types. |Spirit| applies to each.'
+    At the end of your turn, gain {TextValue2} |Block| per distinct |Retained| Teammate in hand, up to {TextValue3} types. |Spirit| applies to each.'
   UpgradedDescription: 'Gain {Block} |Block|.
 
     Play all unsummoned Teammate cards in the draw pile, discard pile and hand.
@@ -185,7 +185,7 @@ KgC18:
 
     At the start of your turn, randomly gain {TextValue1} |Spirit| or {TextValue1} |Firepower|.
 
-    At the end of your turn, gain {TextValue2} |Barrier| per distinct |Retained| Teammate, up to {TextValue3} types. |Spirit| and |Firepower| apply to each.'
+    At the end of your turn, gain {TextValue2} |Block| per distinct |Retained| Teammate in hand, up to {TextValue3} types. |Spirit| and |Firepower| apply to each.'
 KgU01:
   Name: Armor-Rending Claws
   Description: |-
@@ -533,8 +533,8 @@ KgR15:
   UpgradedDescription: "Draw 1 card."
 KgR16:
   Name: Moon Beyond the Bamboo
-  Description: The first 2 times each round you |Graze| an enemy attack, gain 1 green mana and gain 2 |Invigoration|.
-  UpgradedDescription: The first 3 times each round you |Graze| an enemy attack, gain 1 green mana and gain 2 |Invigoration|.
+  Description: The first 2 times each round you |Graze| an enemy attack, gain 1 green mana and 2 |Invigoration|.
+  UpgradedDescription: The first 3 times each round you |Graze| an enemy attack, gain 1 green mana and 2 |Invigoration|.
 KgR17:
   Name: Courage in Restraint
   Description: 'Gain {TextValue1} |Barrier|.

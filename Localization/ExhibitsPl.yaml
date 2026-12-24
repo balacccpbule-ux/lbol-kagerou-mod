@@ -1,0 +1,76 @@
+KgWolfBlood:
+  Name: Wilczy rodowód
+  Description: 'Dodaje {BaseMana} do bazy many. Część unikalnych kart |Kagerou| trafia do puli.
+
+    Używaj Dzikości do przemiany.
+
+    Zyskuj Tymczasową Moc na początku tury oraz Unik po pokonaniu wroga.
+
+    Początek tury: 1 Tymczasowa Moc. Pokonanie wroga: 1 Unik.'
+  FlavorText: Łagodność płynąca z mądrości; kły zachowane na incydenty.
+  GuestDescription: 'Dodaje {BaseMana} do bazy many oraz część kart |Kagerou Imaizumi| do puli.
+
+    Na początku tury zyskaj 1 Tymczasową Moc. Zyskaj 1 Unik, gdy wróg ginie.
+
+    Przemiana przy 10 Dzikości. Każda przemiana podnosi próg o 2.'
+KgMoonMantle:
+  Name: Płaszcz łowów
+  Description: 'Dodaje {BaseMana} do bazy many.
+
+    Zacznij z 2 wilkami. Odwołuj 1 co turę.
+
+    Tylko aktywne zmiany. Nów wzywa wilki, Pierwsza kwadra podnosi Siłę, Pełnia daje <sprite="ManaSprite" name="P"> i przemienia cię, Ostatnia kwadra daje Unik.
+
+    Pozostałe fazy łączą słabsze efekty obu stron.
+
+    Zyskaj 2 Uduchowienia przy pierwszej przemianie w walce.
+
+    Po pierwszej przemianie w walce możesz dać |Wezwanie| 1 karcie w ręce na tę walkę.'
+  FlavorText: Księżyc przybywa i ubywa; cienie bambusa to wiedzą.
+  GuestDescription: 'Dodaje {BaseMana} do bazy many oraz część kart |Kagerou Imaizumi| do puli.
+
+    Po zagraniu Podstawowej karty Obrony przesuń o 1 fazę i odbierz jej nagrody.
+
+    Naturalne zmiany nie dają nagród.'
+KgWolfFumo:
+  Name: Fumo wilka
+  Description: Gdy inny efekt cię wyleczy, wylecz {Value1} życia.
+  FlavorText: Hau! Hau!
+KgYuukaFumo:
+  Name: Fumo Yuuki Kazami
+  Description: 'Na początku walki dodaj ulepszoną Yuukę Kazami z |Eteryczna| do ręki.
+
+    Jej tymczasowy koszt to <sprite="ManaSprite" name="2">.
+
+    Gdy przyzwana Yuuka jest w ręce, dobierz 1 dodatkową kartę na początku tury, a potem dodaj do 3 |Kwiaty środka lata|, ograniczone miejscem w ręce.
+
+    Dodatkowo dobrane karty trafiają na |Wygnaj| i są zastępowane Kwiatami, póki ona zostaje.
+
+    Kwiaty mają |Eteryczna| i zagrywają się same po trafieniu do ręki.
+
+    Każdy daje {FlowerMana}, najwyżej 3 razy na własną turę łącznie.
+
+    Na końcu przetwarzania początku tury każda przyzwana Yuuka traci 2 Jedności i znika przy 0.'
+  FlavorText: „Morze kwiatów”
+KgMalletEcho:
+  Name: Echo Młota
+  Description: Na początku każdej walki zyskaj {Value1} |Moc|, {Value1} |Uduchowienie|, {Value2} |Tymczasowa Moc| i {Value2} |Tymczasowe Uduchowienie|.
+KgEndlessDarkness:
+  Name: Nieskończona ciemność
+  Description: 'Po podniesieniu usuń wszystkie karty Obrony z talii; zyskaj 10 maks. życia za każdą usuniętą kartę.
+
+    Na początku każdej walki zyskaj 10 |Moc|, strać 10 |Uduchowienie| i automatycznie zagraj 3 losowe Rzadkie karty Umiejętności Kagerou o tymczasowym koszcie 0.
+
+    Na początku każdej tury strać 10+n życia i 5+n maks. życia (n = numer tury).
+
+    Ilekroć osobiście pokonasz wroga, wylecz 10 życia i zyskaj 10 maks. życia.'
+  FlavorText: Na pewno cię znajdę.
+KgKogasaCharm:
+  Name: Talizman na pamiątkę strachu
+  Description: Na początku każdej tury losowo zastosuj |Ulepszenie| do {Value1} kart w ręce.
+  FlavorText: Nawet wilkołaczyca podskoczyła z wrażenia — pełny sukces!
+KgMoonMirror:
+  Name: Lustro bliźniaczego księżyca
+  Description: 'Każda faza księżyca zyskuje 1 dodatkowe miejsce na inskrypcję.
+
+    Podwójny blask księżyca może się teraz pojawiać.'

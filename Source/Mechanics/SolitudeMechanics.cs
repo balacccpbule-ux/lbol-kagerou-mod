@@ -67,7 +67,7 @@ namespace KagerouPrototype {
   private IEnumerable<BattleAction> CompanionShield049(Card card){
    int per=Ability("C18");
    if(Retentions.Retained(card.Id,false,card.CardType==CardType.Friend,per))
-    yield return new CastBlockShieldAction(this,0,Math.Max(0,per+TotalSpirit+(CompanionFire?TotalFirepower:0)),BlockShieldType.Direct);
+    yield return new CastBlockShieldAction(this,Math.Max(0,per+TotalSpirit+(CompanionFire?TotalFirepower:0)),0,BlockShieldType.Direct);
   }
   private IEnumerable<BattleAction> SummonedRetained049(UnitEventArgs e){
    // Native EndPlayerTurn skips RetainAction for summoned teammates. Count

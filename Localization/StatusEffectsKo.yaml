@@ -30,7 +30,7 @@ KgWolf:
 
     {WolfFurAmount}
 
-    이번 턴에 늑대화한 횟수만큼 |{RestCardName}|을 손에 추가합니다.
+    |{RestCardName}|을 2장 손에 추가합니다.
 
     <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">를 얻고 카드를 1장 뽑습니다.
 
@@ -43,7 +43,7 @@ KgWolf:
 
     {WolfFurAmount}
 
-    이번 턴에 늑대화한 횟수만큼 |{RestCardName}|을 손에 추가합니다.
+    |{RestCardName}|을 2장 손에 추가합니다.
 
     <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">를 얻고 카드를 1장 뽑습니다.'
 KgFatigue:
@@ -60,8 +60,8 @@ KgCounter:
   Brief: 다음 내 턴까지 적의 공격이 자신의 체력에 피해를 주지 못하면, 그 적에게 틈새 반격 수치만큼 공격 피해를 줍니다. |영력|이 피해를 증가시킵니다.
 KgInvigorated:
   Name: 활기
-  Description: 늑대 털을 1장 소멸시킬 때마다 고양을 1 소모하여 <sprite="ManaSprite" name="C">를 얻습니다.
-  Brief: 늑대 털을 1장 소멸시킬 때마다 고양을 1 소모하여 <sprite="ManaSprite" name="C">를 얻습니다.
+  Description: 늑대 털을 1장 소멸시킬 때마다 활기를 1 소모하여 <sprite="ManaSprite" name="C">를 얻습니다. 피해량은 증가하지 않습니다.
+  Brief: 늑대 털을 1장 소멸시킬 때마다 활기를 1 소모하여 <sprite="ManaSprite" name="C">를 얻습니다. 피해량은 증가하지 않습니다.
 KgPhase0:
   Name: 신월
   Description: '{PhaseRewardText}
@@ -138,12 +138,12 @@ KgAbilityC18:
   Name: 나의 친구들
   Description: '{CompanionGrowthDetail}
 
-    턴 종료 시 실제로 |보존|한 동료의 종류마다 |보호막|을 {Level} 얻으며, 각각 현재 |영력|의 영향을 받습니다. 강화 시에는 |화력|도 적용됩니다. 턴마다 최대 3종류까지, 같은 이름의 동료는 한 번만 셉니다. 여러 장의 능력이 있으면 기본 보호막을 합산합니다.
+    턴 종료 시 손패에 실제로 |보존|한 동료의 종류마다 |방어|를 {Level} 얻으며, 각각 현재 |영력|의 영향을 받습니다. 강화 시에는 |화력|도 적용됩니다. 턴마다 최대 3종류까지, 같은 이름의 동료는 한 번만 셉니다. 여러 장의 능력이 있으면 기본 방어를 합산합니다.
 
     현재 계산된 종류: {RetainedCount}/3.'
   Brief: '내 턴 시작 시 각 능력은 같은 확률로 영력 또는 화력을 2 줍니다.
 
-    턴 종료 시 보존한 동료를 최대 3종류까지 세어 각각 보호막을 얻습니다. 영력의 영향을 받으며 강화 시에는 화력도 적용됩니다. 능력의 기본 보호막은 합산하며, 같은 이름의 동료는 한 번만 셉니다.'
+    턴 종료 시 손패에 보존한 동료를 최대 3종류까지 세어 각각 방어를 얻습니다. 영력의 영향을 받으며 강화 시에는 화력도 적용됩니다. 능력의 기본 방어는 합산하며, 같은 이름의 동료는 한 번만 셉니다.'
 KgAbilityU22:
   Name: 맞지?
   Description: '매 턴 |늑대화|할 때마다 |영력|을 {Level} 얻습니다.
@@ -368,8 +368,8 @@ KgSenYoDefenseHold:
   Brief: 추가 마나를 지불하지 않고 방어 카드를 다시 사용합니다. 횟수는 턴을 넘어 유지됩니다.
 KgSummonRule:
   Name: 호응
-  Description: 늑대화할 때마다 이 카드를 뽑을 카드 더미나 버린 카드 더미에서 손패로 옮깁니다.
-  Brief: 늑대화할 때마다 이 카드를 뽑을 카드 더미나 버린 카드 더미에서 손패로 옮깁니다.
+  Description: 늑대화할 때마다 이 카드를 뽑을 카드 더미나 버린 카드 더미에서 손패로 옮깁니다. 자체적으로 늑대를 소환하지 않습니다.
+  Brief: 늑대화할 때마다 이 카드를 뽑을 카드 더미나 버린 카드 더미에서 손패로 옮깁니다. 자체적으로 늑대를 소환하지 않습니다.
 KgAbilityU41:
   Name: 이성적인 늑대 여자
   Description: '|늑대화|가 자신의 턴 2회 동안 지속되며 |늑대 털|을 생성하지 않습니다.

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using LBoL.Base;
 using LBoL.Core;
 using LBoL.Core.Battle;
 using LBoL.Core.Battle.BattleActions;
@@ -20,6 +21,7 @@ namespace KagerouPrototype {
   public string CardId{get;set;}
  }
  public static class KgSummonImprints {
+  public static bool Eligible(Card card)=>card!=null&&!card.IsPlayTwiceToken&&card.CardType!=CardType.Status&&card.CardType!=CardType.Misfortune&&!card.IsForbidden&&!(card is KgRestCard)&&!KgReworkCard.IsFur(card);
   public static bool Has(Card card)=>card!=null&&card.HasCustomKeyword(nameof(KgSummonRule));
   public static bool Permanent(Card card)=>card?.GetCustomKeyword(nameof(KgSummonRule)) is KgSummonKeyword mark&&mark.Permanent;
   public static void Grant(Card card,bool permanent){card.AddCustomKeyword(new KgSummonKeyword(permanent));card.NotifyChanged();}
@@ -39,7 +41,7 @@ namespace KagerouPrototype {
  public sealed partial class KgImaizumiKagerou {
   internal IEnumerable<BattleAction> OfferSummon(){
    if(!MoonMode||Pack==null||!IsAlive||Battle.BattleShouldEnd)yield break;
-   var options=Battle.HandZone.Where(c=>!c.IsPlayTwiceToken&&!KgSummonImprints.Has(c)).ToArray();
+   var options=Battle.HandZone.Where(c=>KgSummonImprints.Eligible(c)&&!KgSummonImprints.Has(c)).ToArray();
    if(options.Length==0)yield break;
    var choice=new LBoL.Core.Battle.Interactions.SelectCardInteraction(0,1,options){
      Source=this,Description=Wolf055Text.Pick("可选择1张手牌赋予召唤","可選擇1張手牌賦予召喚","Give up to 1 card in hand Call","手札を1枚まで選んで呼応を与える","손패 1장까지 선택해 호응 부여")

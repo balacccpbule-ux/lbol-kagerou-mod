@@ -1,0 +1,11 @@
+line:kg.wriggle.intro: Một loạt đạn sượt qua tai Kagerou. Khi cô phóng qua suối, đom đóm soi sáng ngã rẽ phía trước.
+line:kg.wriggle.meet: '|{0}|  “Cúi xuống, Kagerou! ...Phù, kịp rồi. Cô đang tìm Cành Ngọc Bồng Lai à? Đám tiên phía trước vừa đổi ca gác đấy!”'
+line:kg.wriggle.opt.invite: '[Hợp tác] Nhận |{0}|.'
+line:kg.wriggle.opt.rest: '[Canh gác] Hồi 15 sinh lực. Nhận 15 <sprite="Point" name="Power">.'
+line:kg.wriggle.invite.ask: “Giúp tôi nhé, Wriggle! Do thám sơ hở rồi gửi 1 con đom đóm lại. Rồi tụi mình cùng xông lên!”
+line:kg.wriggle.invite.reply: '|{0}|  “Gửi rồi đây! Hai ánh chớp bên phải. Tôi sẽ hút hỏa lực chúng. Cứ đi theo ánh đèn nhé!”'
+line:kg.wriggle.aside: '|{0}|  “Sekibanki, đưa 1 cái đầu lên trên ngọn trúc dẫn đường nhé! ...Một cái thôi! Cô làm rối đàn đom đóm đấy!”'
+line:kg.wriggle.invite.cheer: “Rõ! Ba, hai... Này khoan đã! Nói đi cùng nhau cơ mà!”
+line:kg.wriggle.invite.done: Ánh sáng lao qua màn đạn. |{0}| gia nhập nhóm.
+line:kg.wriggle.rest.reply: '|{0}|  “Lấy hơi sau tảng đá đó đi. Tôi canh cho! Chạy khi ánh sáng tắt nhé. Chúng sẽ quay lưng lại.”'
+line:kg.wriggle.rest.done: Ánh sáng tắt. Kagerou chạy vụt dọc bờ suối. Hồi 15 sinh lực và nhận 15 <sprite="Point" name="Power">.

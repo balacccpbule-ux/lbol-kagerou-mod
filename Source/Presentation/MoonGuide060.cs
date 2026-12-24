@@ -6,8 +6,8 @@ namespace KagerouPrototype {
    int n=MoonBenefits.LunarStat(level),permanent=MoonBenefits.PermanentStatAmount(level);
    string name=fire?Wolf055Text.Pick("暂得火力","暫得火力","Temporary Firepower","臨時火力","일시 화력"):Wolf055Text.Pick("暂得灵力","暫得靈力","Temporary Spirit","臨時霊力","일시 영력");
    string normal=fire?Wolf055Text.Pick("火力","火力","Firepower","火力","화력"):Wolf055Text.Pick("灵力","靈力","Spirit","霊力","영력");
-   string text=Wolf055Text.Pick($"获得{n}点|{name}|",$"獲得{n}點|{name}|",$"gain {n} |{name}|",$"|{name}|{n}を得る",$"|{name}| {n} 획득");
-   if(permanent>0)text+=Wolf055Text.Pick($"和{permanent}点|{normal}|",$"和{permanent}點|{normal}|",$" and {permanent} |{normal}|",$"、|{normal}|{permanent}を得る",$", |{normal}| {permanent} 획득");
+   string text=Wolf055Text.PickFormat($"获得{n}点|{name}|",$"獲得{n}點|{name}|",$"gain {n} |{name}|",$"|{name}|{n}を得る",$"|{name}| {n} 획득");
+   if(permanent>0)text+=Wolf055Text.PickFormat($"和{permanent}点|{normal}|",$"和{permanent}點|{normal}|",$" and {permanent} |{normal}|",$"、|{normal}|{permanent}を得る",$", |{normal}| {permanent} 획득");
    // Arguments are substituted after the base localized template is decorated.
    // Decorate this dynamic fragment itself so keyword bars never reach the UI.
    return LBoL.Core.StringDecorator.Decorate(text);
@@ -26,7 +26,7 @@ namespace KagerouPrototype {
    var lines=Enumerable.Range(1,8).Select(level=>{
     string basic=phase==4?FullMoonLabel(level,moonMode):KgVisibleState.PhaseReward(phase,level-1);
     string extra=level==6?" + "+KgManaIcons.One(LBoL.Base.ManaColor.Philosophy):level==7?Wolf055Text.Pick("，1回合天衣无缝","，1回合天衣無縫",", 1 turn of Flawless","、天衣無縫1ターン",", 천의무봉 1턴"):level==8&&allowsLunarExtraTurn?Wolf055Text.Pick("，1个额外回合","，1個額外回合",", 1 extra turn","、追加ターン1回",", 추가 턴 1회"):"";
-    string label=Wolf055Text.Pick($"{level}级",$"{level}級",$"Lv {level}",$"Lv {level}",$"{level}레벨");
+    string label=Wolf055Text.PickFormat($"{level}级",$"{level}級",$"Lv {level}",$"Lv {level}",$"{level}레벨");
     var row=label+Wolf055Text.Pick("：","：",": ","：",": ")+basic+extra;return level==currentLevel?"<color=#F3D378>▶</color> "+row:row;
    });
 

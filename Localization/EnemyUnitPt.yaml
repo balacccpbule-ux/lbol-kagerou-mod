@@ -1,0 +1,30 @@
+KgKagerouMirror:
+  Name: Kagerou Imaizumi (Espelho)
+  Move:
+  - Garras lunares
+  - Guarda de bambu
+  - Transformação da lua cheia
+  - Salto
+  Title: Lobisomem espelhada
+KgImaizumiKagerou:
+  Name: Kagerou Imaizumi
+  Title: Moradora da floresta de bambu sob a lua cheia
+  Move:
+  - Golpe de garra
+  - Guarda de bambu
+  - Uivo da lua cheia
+  - Salto
+KgMalletChampion:
+  Name: Kagerou Imaizumi (Frenesi do Malho)
+  Title: Eco liberto da lua cheia
+  Move:
+  - Avanço de garras
+  - Guarda lupina
+  - Uivo da lua cheia
+  - Onda do Malho
+KgGrassrootsWitness:
+  Name: Sekibanki e Wakasagihime
+  Title: Rede youkai popular
+KgWriggleWitness:
+  Name: Wriggle Nightbug
+  Title: Luz rastejando na escuridão

@@ -7,7 +7,7 @@ namespace KagerouPrototype {
   public int D,UD,H=1,UH=1,B,UB,S,US;
   static readonly Dictionary<string,CardNumbers> values=new Dictionary<string,CardNumbers>();
   static CardNumbers(){
-   Damage("U50",7,10);Damage("I01",10,14);Damage("I03",6,9);Damage("H17",4,4);Damage("H20",6,6);Block("H18",8,8);Damage("C01",5,7,2);Damage("C02",8,8);Damage("C03",1,1,3,4);Damage("C04",5,7,2);Damage("C06",1,1,5);
+   Damage("U50",7,10);Damage("I01",10,14);Damage("I03",6,9);Damage("H17",4,4);Damage("H20",6,6);Block("H18",12,12);Damage("C01",5,7,2);Damage("C02",8,8);Damage("C03",1,1,3,4);Damage("C04",5,7,2);Damage("C06",1,1,5);
    Damage("C21",10,15);Damage("U01",7,7,2);Damage("U02",5,7,2);Damage("U04",12,16);Damage("U05",8,10,2);Damage("U06",1,1);Damage("U07",8,12);Damage("U31",8,10);
    Damage("R01",6,8,2);Damage("R02",1,1);Damage("R03",0,0);Damage("R04",10,14);Damage("R23",5,5,2,3);
    Damage("C22",6,8);Damage("C23",7,10);Damage("C25",6,9);Damage("U33",8,11);Block("R10",5,8);
@@ -58,11 +58,11 @@ namespace KagerouPrototype {
     ConfigAccess.Set(c,"GunName","MasterSpark");
     ConfigAccess.Set(c,"GunNameBurst","MasterSpark");
    }
-
+   
    ConfigAccess.Set(c,"TargetType",target);ConfigAccess.Set(c,"IsPooled",!d.InitialOnly&&!d.Archived);ConfigAccess.Set(c,"FindInBattle",!d.InitialOnly&&!d.Archived);
    ConfigAccess.Set(c,"HideMesuem",d.Archived);ConfigAccess.Set(c,"DebugLevel",0);ConfigAccess.Set(c,"Unfinished",false);
    var colors=new List<ManaColor>();if(d.Cost.Contains("R"))colors.Add(ManaColor.Red);if(d.Cost.Contains("U"))colors.Add(ManaColor.Blue);if(d.Cost.Contains("G"))colors.Add(ManaColor.Green);if(d.Cost.Contains("W"))colors.Add(ManaColor.White);if(d.Cost.Contains("B"))colors.Add(ManaColor.Black);
-
+   
    if(Slot=="C19"){colors.Clear();colors.Add(ManaColor.Green);}
    ConfigAccess.Set(c,"Colors",colors);ConfigAccess.Set(c,"Cost",Mana(d.Cost));ConfigAccess.Set(c,"UpgradedCost",Mana(d.UpgradeCost));
    if(Slot=="R25"||Slot=="U22")ConfigAccess.Set(c,"Illustrator","叁月夜");
@@ -119,7 +119,7 @@ namespace KagerouPrototype {
    if(d.Text.Contains("转月"))effects.Add("KgMoonShiftRule");
    var phaseNames=new[]{"新月","蛾眉月","上弦月","盈凸月","满月","亏凸月","下弦月","残月"};
    for(int i=0;i<8;i++)if(d.Text.Contains(phaseNames[i]))effects.Add("KgPhase"+i);
-
+   
    if(Slot.StartsWith("H")||Slot=="R08"||Slot=="R09"||Slot=="U34"){
     if(!KgEtchCard.IsMark(Slot))effects.Add("KgHuntingPack");
     if(Slot=="H26"||Slot=="H27"||Slot=="H28"||Slot=="H29"||Slot=="H30"||Slot=="H33"||Slot=="H38"||Slot=="H39")effects.Add("KgWolfGuardRule");

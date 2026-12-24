@@ -120,7 +120,7 @@ namespace KagerouPrototype
                     yield return new InteractionAction(interaction);
                     var selected=interaction.SelectedCard;
                     if(selected==null) yield break;
-                    selected.SetTurnCost(ManaGroup.Empty);selected.IsExile=true;selected.IsEthereal=true;
+                    if(!selected.IsXCost)selected.SetTurnCost(ManaGroup.Empty);selected.IsExile=true;selected.IsEthereal=true;
                     yield return new AddCardsToHandAction(selected);
                     break;
                 case "KgL01":
@@ -154,7 +154,7 @@ namespace KagerouPrototype
                     yield return new InteractionAction(pick);
                     var chosen = pick.SelectedCard;
                     if(chosen == null) yield break;
-                    chosen.SetBaseCost(ManaGroup.Empty);
+                    if(!chosen.IsXCost)chosen.SetBaseCost(ManaGroup.Empty);
                     chosen.SetKeyword(Keyword.Disposable, true);
                     yield return new AddCardsToHandAction(chosen);
                     break;

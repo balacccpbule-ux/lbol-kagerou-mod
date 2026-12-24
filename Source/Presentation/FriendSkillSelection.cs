@@ -5,11 +5,10 @@ using LBoL.Core.Battle.Interactions;
 using HarmonyLib;
 namespace KagerouPrototype {
  public static class KgFriendText {
-  public static string Four(string zh,string en,string ja,string hant){switch(Localization.CurrentLocale){case Locale.Ko:return KgLocale.Text(zh,en);case Locale.En:return en;case Locale.Ja:return ja;case Locale.ZhHant:return hant;default:return zh;}}
+  public static string Four(string zh,string en,string ja,string hant){switch(Localization.CurrentLocale){case Locale.ZhHans:return zh;case Locale.En:return en;case Locale.Ja:return ja;case Locale.ZhHant:return hant;default:return KgLocale.Text(zh,en);}}
   public static string FourFormat(System.FormattableString zh,System.FormattableString en,System.FormattableString ja,System.FormattableString hant){
-   if(Localization.CurrentLocale==Locale.Ko)return KgLocale.Format(zh,en);
    var culture=System.Globalization.CultureInfo.InvariantCulture;
-   return Four(zh.ToString(culture),en.ToString(culture),ja.ToString(culture),hant.ToString(culture));
+   switch(Localization.CurrentLocale){case Locale.ZhHans:return zh.ToString(culture);case Locale.En:return en.ToString(culture);case Locale.Ja:return ja.ToString(culture);case Locale.ZhHant:return hant.ToString(culture);default:return KgLocale.Format(zh,en);}
   }
  }
  public abstract partial class KgFriendCard {

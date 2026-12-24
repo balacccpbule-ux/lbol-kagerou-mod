@@ -172,7 +172,7 @@ namespace KagerouPrototype
                     int loss = LossFor(GameMaster.Instance?.CurrentGameRun?.Player);
                     string zhNote = loss > 0 ? $"（{loss}）" : "";
                     string enNote = loss > 0 ? $" ({loss})" : "";
-                    text=Wolf055Text.Pick(
+                    text=Wolf055Text.PickFormat(
                         $"【借槌力】失去67%{zhNote}生命上限，获得「万宝槌的余力」",
                         $"【借槌力】失去67%{zhNote}生命上限，獲得「萬寶槌的餘力」",
                         $"[Borrow] Lose 67%{enNote} max life. Gain Mallet's Echo.",

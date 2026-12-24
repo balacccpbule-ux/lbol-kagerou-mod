@@ -1,0 +1,51 @@
+line:kg.rinnosuke.notice: “Oh, ci sono strumenti per la cura del pelo dal mondo esterno sullo scaffale d'angolo... Diamo un'occhiata prima di parlare col negoziante?”
+line:kg.rinnosuke.option: '[Acquista] Paga {0} <sprite="Point" name="Gold"> per |{1}|+ o |{2}|+. Cura {3} vita.'
+line:kg.rinnosuke.leave: '[Vai al bancone]'
+line:kg.rinnosuke.ask: “Negoziante, quel rullo bianco sullo scaffale e la spazzola di legno accanto... sono davvero strumenti dal mondo esterno?”
+line:kg.rinnosuke.explain: “Proprio così. Una spazzola antistatica e un rullo levapelucchi — molto adatti a una cliente con pelo folto che tende ad annodarsi.”
+line:kg.rinnosuke.pick: “Mmm... se Kourindou garantisce, ne prendo uno! Le dispiace se prendo una tazza di tè caldo mentre sono qui?”
+line:kg.rinnosuke.bye: “Ecco. Nessuno dei due contiene argento, quindi siete al sicuro. Ora, avete qualche vecchia curiosità da vendere?”
+line:kg.kogasa.option: '[Eek!] Ottieni {0}.'
+line:kg.kogasa.yelp: “Gah—!? Da dove sei sbucata?! Mi sono quasi volate via le orecchie...”
+line:kg.kogasa.delight: “Whoa! Ho davvero spaventato una licantropa! Evviva~! Prendi questo piccolo ciondolo che ho forgiato io come ricordo!”
+line:kg.kogasa.blush: “Ehm, stavo solo reggendo il gioco! ...Però questo ciondolo è davvero carino.”
+line:kg.kogasa.boast: “Hehe! Ora sai quanto sono davvero spaventosa!”
+line:kg.kogasa.helpless: “Con te non si può proprio vincere...”
+line:kg.kogasa.walk: (Le due proseguono a braccetto.)
+line:kg.invite.mystia.opening: Le monete tintinnano nella cassa. Mystia tiene il tempo battendo uno spiedino su una ciotola. Kyouko Kasodani saluta dalla collina e Choujuu Gigaku attacca una melodia!
+line:kg.invite.mystia.verse: “Ultimo spiedino, bollente! Chi vuole l'ultimo, chi li vuole tutti? ♪”
+line:kg.invite.mystia.echo: 'Kyouko risponde cantando: “Chi li vuole tutti? ♪”'
+line:kg.invite.mystia.hum: “Li prendo tutti io! ♪ ...Eh? Ma sono già piena!”
+line:kg.invite.mystia.invite: “Kagerou, le tue orecchie vanno a tempo! Ci serve una voce bassa per il coro. Vieni a cantare con noi!”
+line:kg.invite.mystia.option: '[Canta insieme] Ottieni |{0}|.'
+line:kg.invite.mystia.decline: '[Magari la prossima volta]'
+line:kg.invite.mystia.hurry: “Un'altra strofa e ordino il bis! Devo recuperare il Ramo di Gioielli di Hourai. Alla prossima!”
+line:kg.invite.mystia.farewell: “Allora questa è per te. Buon viaggio! ♪”
+line:kg.invite.mystia.goodbye: “Buon viaggio! ♪” L'eco di Kyouko segue Kagerou per le due colline successive.
+line:kg.invite.mystia.ask: “Solo un ritornello! Devo recuperare il Ramo di Gioielli di Hourai, e quelle fate bloccano di nuovo la strada…”
+line:kg.invite.mystia.reply: “Senti? Battono le mani a tempo! Kyouko, quando entra Kagerou, manda la sua voce a est!”
+line:kg.invite.mystia.whisper: “Allora sgusciamo via a ovest”, sussurra Kagerou. Kyouko si copre la bocca. “Meglio non fare l'eco di quella parte!”
+line:kg.invite.mystia.aside.solo: Mystia batte la ciotola due volte. Al terzo battito punta lo spiedino verso Kagerou.
+line:kg.invite.mystia.aside.lights: Rumia immerge il palco nell'oscurità. Le tre lucciole di Wriggle si accendono una a una, proprio sotto il naso di Kagerou.
+line:kg.invite.mystia.aside.duet: Wakasagihime canticchia dall'acqua. Tre teste di Sekibanki rispondono insieme. “Quelle tre non ero io!” protesta Kyouko.
+line:kg.invite.mystia.aside.wriggle: Al segnale di Wriggle, le lucciole lampeggiano a tempo con lo spiedino. Kagerou guarda la più luminosa. Stavolta niente entrata in anticipo!
+line:kg.invite.mystia.aside.rumia: Rumia spegne le luci. Kagerou rizza le orecchie per il tempo. “Si fa cosììì?” fluttua dal buio.
+line:kg.invite.mystia.aside.sekibanki: Le teste di Sekibanki spuntano dietro il sipario una dopo l'altra. “Avevo chiesto UNA sola voce bassa!” esclama Mystia.
+line:kg.invite.mystia.aside.wakasa: Wakasagihime batte la superficie del ruscello. Le orecchie di Kagerou fremono a tempo.
+line:kg.invite.mystia.aside.kogasa: Kogasa apre l'ombrello di scatto. Kagerou squittisce una nota acuta. Kyouko la imita alla perfezione, sospiro incluso.
+line:kg.invite.mystia.aside.medicine: Medicine scuote due campanelli, poi li copre tra le mani. Un attimo di silenzio, solo per Kagerou.
+line:kg.invite.mystia.aside.yuuka: 'I girasoli vicino a Yuuka si girano all''unisono verso il palco. Kagerou sussurra: “Devo firmare autografi per tutta quella fila?”'
+line:kg.invite.mystia.cheer: “Auuuuuu! ♪”
+line:kg.invite.mystia.applause: 'L''ululato rotola lungo la cresta orientale. Le fate inseguono l''eco mentre la folla alla bancarella grida: “Bis!”'
+line:kg.invite.mystia.join: “Hai svegliato tutta la folla! Kyouko, tieni d'occhio la bancarella. Aiuto Kagerou a recuperare quel ramo. Bis al nostro ritorno!”
+line:kg.invite.mystia.sendoff: “Tocca a me cantare la voce principale quando tornate!” grida Kyouko. Ridendo, le due scivolano tra i bambù sul sentiero ovest.
+line:kg.invite.rumia.option: '[Riparati] Ottieni |{0}|.'
+line:kg.invite.rumia.ask: “Rumia, puoi nascondere quel tratto di strada? Voglio passare proprio sotto il loro naso.”
+line:kg.invite.rumia.reply: “Davverooo? Vengo anch'io. ...Dammi la mano, va bene? L'ultimo albero era duro.”
+line:kg.invite.rumia.aside: “Kogasa, spingi l'ombrello in avanti. Eh? Quell'albero ha appena detto ‘ahi’?”
+line:kg.invite.rumia.cheer: “Guido io. La mano, Rumia. Quella è la mia coda!”
+line:kg.invite.medicine.option: '[Cogli il vento] Ottieni |{0}|.'
+line:kg.invite.medicine.ask: “Sono proprio dietro di noi! Medicine, puoi far fare loro una piccola deviazione?”
+line:kg.invite.medicine.reply: “Senti, Su-san? Solo un soffio sottovento. Kagerou, resta al mio fianco, d'accordo?”
+line:kg.invite.medicine.aside: “Wakasagihime è nel ruscello? Via dall'acqua, Su-san. Bloccheremo l'altro sentiero.”
+line:kg.invite.medicine.cheer: “Etciù! ...Il vento è girato! Presto, di qui!”

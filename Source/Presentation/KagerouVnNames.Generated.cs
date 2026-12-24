@@ -7,7 +7,7 @@ namespace KagerouPrototype { internal static class KagerouVnNames {
  case Locale.En:return "Kagerou Imaizumi";
  case Locale.Ja:return "今泉影狼";
  case Locale.Ko:return "이마이즈미 카게로";
- default:return "Kagerou Imaizumi";
+ default:return KgLocale.Text("今泉影狼","Kagerou Imaizumi");
 }}}
  internal static string Short {get {switch(Localization.CurrentLocale){
  case Locale.ZhHans:return "影狼";
@@ -15,6 +15,6 @@ namespace KagerouPrototype { internal static class KagerouVnNames {
  case Locale.En:return "Kagerou";
  case Locale.Ja:return "影狼";
  case Locale.Ko:return "카게로";
- default:return "Kagerou";
+ default:return KgLocale.Text("影狼","Kagerou");
 }}}
 }}

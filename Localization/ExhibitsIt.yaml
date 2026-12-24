@@ -1,0 +1,76 @@
+KgWolfBlood:
+  Name: Stirpe del lupo
+  Description: 'Aggiunge {BaseMana} alla base di mana. Alcune carte esclusive di |Kagerou| vengono aggiunte al pool.
+
+    Usa Ferocia per trasformarti.
+
+    Ottieni Potenza Temporanea all''inizio del turno e Schivata sconfiggendo un nemico.
+
+    Inizio turno: 1 Potenza Temporanea. Nemico sconfitto: 1 Schivata.'
+  FlavorText: Gentilezza nata dalla saggezza; zanne riservate agli incidenti.
+  GuestDescription: 'Aggiunge {BaseMana} alla base di mana e alcune carte di |Kagerou Imaizumi| al pool.
+
+    All''inizio del turno, ottieni 1 Potenza Temporanea. Ottieni 1 Schivata quando un nemico muore.
+
+    Trasformati a 10 Ferocia. Ogni trasformazione alza la soglia di 2.'
+KgMoonMantle:
+  Name: Mantello della caccia
+  Description: 'Aggiunge {BaseMana} alla base di mana.
+
+    Inizi con 2 lupi. Richiamane 1 ogni turno.
+
+    Solo cambi attivi. Luna nuova chiama lupi, Primo quarto alza Forza, Luna piena dona <sprite="ManaSprite" name="P"> e trasforma, Ultimo quarto dona Schivata.
+
+    Le altre fasi combinano effetti più deboli di entrambi i lati.
+
+    Ottieni 2 Spirito alla prima trasformazione per combattimento.
+
+    Dopo la prima trasformazione per combattimento, puoi dare |Richiamo| a 1 carta in mano per questo combattimento.'
+  FlavorText: La luna cresce e cala; le ombre del bambù lo sanno.
+  GuestDescription: 'Aggiunge {BaseMana} alla base di mana e alcune carte di |Kagerou Imaizumi| al pool.
+
+    Dopo aver giocato una carta Difesa Basica, avanza di 1 fase e ottieni le sue ricompense.
+
+    I cambi naturali non danno ricompense.'
+KgWolfFumo:
+  Name: Fumo lupa
+  Description: Dopo che un altro effetto ti cura, cura {Value1} vita.
+  FlavorText: Bau! Bau!
+KgYuukaFumo:
+  Name: Fumo di Yuuka Kazami
+  Description: 'A inizio battaglia, aggiungi una Yuuka Kazami migliorata con |Eterea| alla mano.
+
+    Il suo costo temporaneo è <sprite="ManaSprite" name="2">.
+
+    Mentre una Yuuka evocata è in mano, pesca 1 carta extra a inizio turno, poi aggiungi fino a 3 |Fiori di mezza estate|, limitato dallo spazio in mano.
+
+    Le carte pescate in più vanno in |Esilia| e sono sostituite da Fiori finché resta.
+
+    I Fiori hanno |Eterea| e si giocano automaticamente entrando in mano.
+
+    Ciascuno dona {FlowerMana}, al massimo 3 volte per turno proprio in totale.
+
+    A fine elaborazione inizio turno, ogni Yuuka evocata perde 2 Unità e se ne va a 0.'
+  FlavorText: “Mare di fiori”
+KgMalletEcho:
+  Name: Eco del Martello
+  Description: All'inizio di ogni combattimento, ottieni {Value1} |Potenza|, {Value1} |Spirito|, {Value2} |Potenza Temporanea| e {Value2} |Spirito Temporaneo|.
+KgEndlessDarkness:
+  Name: Oscurità infinita
+  Description: 'Alla raccolta, rimuovi tutte le carte Difesa dal mazzo; ottieni 10 vita massima per ogni carta rimossa.
+
+    All''inizio di ogni combattimento, ottieni 10 |Potenza|, perdi 10 |Spirito| e gioca automaticamente 3 Abilità Rare casuali di Kagerou con costo temporaneo 0.
+
+    All''inizio di ogni turno, perdi 10+n vita e 5+n vita massima (n = turno attuale).
+
+    Ogni volta che sconfiggi personalmente un nemico, cura 10 vita e ottieni 10 vita massima.'
+  FlavorText: Ti troverò sicuramente.
+KgKogasaCharm:
+  Name: Ciondolo ricordo di spavento
+  Description: All'inizio di ogni tuo turno, applica casualmente |Migliora| a {Value1} carte in mano.
+  FlavorText: Persino una licantropa è saltata per lo spavento — grande successo!
+KgMoonMirror:
+  Name: Specchio della luna gemella
+  Description: 'Ogni fase lunare ottiene 1 slot iscrizione extra.
+
+    Doppio chiaro di luna ora può apparire.'

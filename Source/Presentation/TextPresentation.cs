@@ -84,7 +84,7 @@ namespace KagerouPrototype {
    var time=Library.CreateStatusEffect("TimeIsLimited");
    string visible=KgTextStyle.Plain(__instance.Description)+"\n"+
     string.Join("\n",words.Select(word=>KgTextStyle.Plain(word.Description)));
-   if(visible.IndexOf(time.Name,StringComparison.OrdinalIgnoreCase)>=0)words.Add(time);
+   if(!string.IsNullOrEmpty(time.Name)&&visible.IndexOf(time.Name,StringComparison.OrdinalIgnoreCase)>=0)words.Add(time);
    __result=words;
   }
  }

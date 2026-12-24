@@ -1,0 +1,11 @@
+line:kg.wriggle.intro: Una ráfaga roza las orejas de Kagerou. Al saltar sobre el arroyo, unas luciérnagas iluminan la bifurcación delante.
+line:kg.wriggle.meet: '|{0}|  “¡Agáchate, Kagerou! ...Uf, justo a tiempo. ¿Vas tras la Rama de Joyas de Hourai? ¡Las hadas de ahí delante acaban de cambiar de turno!”'
+line:kg.wriggle.opt.invite: '[Hacer equipo] Obtén |{0}|.'
+line:kg.wriggle.opt.rest: '[Hacer guardia] Cura 15 de vida. Obtén 15 <sprite="Point" name="Power">.'
+line:kg.wriggle.invite.ask: “¡Échame una mano, Wriggle! Busca una apertura y mándame una luciérnaga. ¡Luego cargamos juntas!”
+line:kg.wriggle.invite.reply: '|{0}|  “¡Ya las envié! Dos destellos a la derecha. Yo atraeré su fuego. ¡Sigue las luces!”'
+line:kg.wriggle.aside: '|{0}|  “Sekibanki, ¡manda una cabeza sobre el bambú para guiarnos! ...¡Solo una! ¡Estás confundiendo a las luciérnagas!”'
+line:kg.wriggle.invite.cheer: “¡Entendido! Tres, dos... ¡Oye, espera! ¡Dijimos juntas!”
+line:kg.wriggle.invite.done: Las luces zigzaguean entre la lluvia de proyectiles. |{0}| se une al grupo.
+line:kg.wriggle.rest.reply: '|{0}|  “Recupera el aliento tras esa roca. ¡Yo vigilo! Muévete cuando se apaguen las luces. Te darán la espalda.”'
+line:kg.wriggle.rest.done: Las luces se apagan. Kagerou corre por la orilla. Cura 15 de vida y obtén 15 <sprite="Point" name="Power">.

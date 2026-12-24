@@ -1,0 +1,11 @@
+line:kg.wriggle.intro: Una raffica sfiora le orecchie di Kagerou. Mentre salta il ruscello, delle lucciole illuminano il bivio davanti.
+line:kg.wriggle.meet: '|{0}|  “Abbassati, Kagerou! ...Uf, appena in tempo. Cerchi il Ramo di Gioielli di Hourai? Le fate lì davanti hanno appena cambiato turno!”'
+line:kg.wriggle.opt.invite: '[Fai squadra] Ottieni |{0}|.'
+line:kg.wriggle.opt.rest: '[Fai la guardia] Cura 15 vita. Ottieni 15 <sprite="Point" name="Power">.'
+line:kg.wriggle.invite.ask: “Dammi una mano, Wriggle! Cerca un varco e manda una lucciola indietro. Poi carichiamo insieme!”
+line:kg.wriggle.invite.reply: '|{0}|  “Già mandate! Due lampi a destra. Attiro io il loro fuoco. Segui le luci!”'
+line:kg.wriggle.aside: '|{0}|  “Sekibanki, manda una testa sopra il bambù a guidarci! ...Una sola! Stai confondendo le lucciole!”'
+line:kg.wriggle.invite.cheer: “Ricevuto! Tre, due... Ehi, aspetta! Avevamo detto insieme!”
+line:kg.wriggle.invite.done: Le luci saettano tra la pioggia di colpi. |{0}| si unisce al gruppo.
+line:kg.wriggle.rest.reply: '|{0}|  “Riprendi fiato dietro quella roccia. Faccio la guardia io! Muoviti quando si spengono le luci. Ti daranno le spalle.”'
+line:kg.wriggle.rest.done: Le luci si spengono. Kagerou corre lungo la riva. Cura 15 vita e ottieni 15 <sprite="Point" name="Power">.

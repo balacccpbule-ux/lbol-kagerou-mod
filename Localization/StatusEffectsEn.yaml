@@ -30,7 +30,7 @@ KgWolf:
 
     {WolfFurAmount}
 
-    Add a |{RestCardName}| to your hand for each time you have transformed this turn.
+    Add 2 |{RestCardName}| to your hand.
 
     Gain <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> and draw 1 card.
 
@@ -43,7 +43,7 @@ KgWolf:
 
     {WolfFurAmount}
 
-    Add a |{RestCardName}| to your hand for each time you have transformed this turn.
+    Add 2 |{RestCardName}| to your hand.
 
     Gain <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> and draw 1 card.'
 KgFatigue:
@@ -60,8 +60,8 @@ KgCounter:
   Brief: Until your next turn, when an enemy attack deals no life damage to you, deal damage to that enemy equal to your Opening Counter, increased by |Spirit|.
 KgInvigorated:
   Name: Invigoration
-  Description: Whenever you Exile a Wolf Fur, consume 1 Invigoration to gain <sprite="ManaSprite" name="C">.
-  Brief: Whenever you Exile a Wolf Fur, consume 1 Invigoration to gain <sprite="ManaSprite" name="C">.
+  Description: Whenever you Exile a Wolf Fur, consume 1 Invigoration to gain <sprite="ManaSprite" name="C">. Does not increase damage.
+  Brief: Whenever you Exile a Wolf Fur, consume 1 Invigoration to gain <sprite="ManaSprite" name="C">. Does not increase damage.
 KgPhase0:
   Name: New Moon
   Description: '{PhaseRewardText}
@@ -138,12 +138,12 @@ KgAbilityC18:
   Name: My Companions
   Description: '{CompanionGrowthDetail}
 
-    At the end of the turn, gain {Level} |Barrier| for each different type of Teammate successfully |Retained|, affected by current |Spirit|; when upgraded, also affected by |Firepower|. Count at most three types per turn; same-name teammates count once. Multiple copies add their base |Barrier| together.
+    At the end of the turn, gain {Level} |Block| for each different type of Teammate successfully |Retained| in hand, affected by current |Spirit|; when upgraded, also affected by |Firepower|. Count at most three types per turn; same-name teammates count once. Multiple copies add their base |Block| together.
 
     Counted so far: {RetainedCount}/3.'
   Brief: 'At the start of your turn, each copy grants 2 Spirit or 2 Firepower with equal probability.
 
-    At turn end, up to three distinct retained Teammates each grant Barrier, increased by Spirit and, when upgraded, Firepower. Copies add their base Barrier. Same-name Teammates count once.'
+    At turn end, up to three distinct retained Teammates in hand each grant Block, increased by Spirit and, when upgraded, Firepower. Copies add their base Block. Same-name Teammates count once.'
 KgAbilityU22:
   Name: Right?
   Description: 'Every turn, whenever you enter |Wolf Form|, gain {Level} |Spirit|.
@@ -368,8 +368,8 @@ KgSenYoDefenseHold:
   Brief: Play Defense cards again without paying additional mana. Charges persist between turns.
 KgSummonRule:
   Name: Call
-  Description: Whenever you transform, move this card from the draw or discard pile to your hand.
-  Brief: Whenever you transform, move this card from the draw or discard pile to your hand.
+  Description: Whenever you transform, move this card from the draw or discard pile to your hand. Does not summon a wolf by itself.
+  Brief: Whenever you transform, move this card from the draw or discard pile to your hand. Does not summon a wolf by itself.
 KgAbilityU41:
   Name: A Rational Werewolf
   Description: '|Wolf Form| lasts for 2 of your turns and generates no |Wolf Fur|.

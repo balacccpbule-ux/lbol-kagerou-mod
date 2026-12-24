@@ -1,0 +1,630 @@
+KgWild:
+  Name: Ferocia
+  Description: 'Ottieni 1 Ferocia quando un nemico perde vita per danni; ottienine 2 quando perdi vita.
+
+    Alla soglia, consuma tutta la Ferocia e trasformati.
+
+    La soglia parte da {InitialWildThreshold} e sale di {WildThresholdStep} dopo ogni vera trasformazione.
+
+    {WildLimit}
+
+    Azzera il contatore all''inizio del tuo turno.
+
+    {Detail}'
+  Brief: 'Ottieni 1 Ferocia quando un nemico perde vita per danni; ottienine 2 quando perdi vita.
+
+    Alla soglia, consuma tutta la Ferocia e trasformati.
+
+    La soglia parte da {InitialWildThreshold} e sale di {WildThresholdStep} dopo ogni vera trasformazione.
+
+    {WildLimit}
+
+    Azzera il contatore all''inizio del tuo turno.'
+KgWolf:
+  Name: Forma di lupo
+  Description: 'Trasformati per ottenere Potenza Temporanea e provviste, curarti e generare Pelo di lupo.
+
+    Potenza Temporanea: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Aggiungi 2 |{RestCardName}| in mano.
+
+    Ottieni <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> e pesca 1 carta.
+
+    {WolfDetail}'
+  Brief: 'Trasformati per ottenere Potenza Temporanea e provviste, curarti e generare Pelo di lupo.
+
+    Potenza Temporanea: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Aggiungi 2 |{RestCardName}| in mano.
+
+    Ottieni <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> e pesca 1 carta.'
+KgFatigue:
+  Name: Affaticamento
+  Description: Questa meccanica è stata rimossa.
+  Brief: Questa meccanica è stata rimossa.
+KgPendingFatigue:
+  Name: Stanchezza
+  Description: Questa meccanica è stata rimossa.
+  Brief: Questa meccanica è stata rimossa.
+KgCounter:
+  Name: Contrattacco d'apertura
+  Description: Fino all'inizio del prossimo turno, quando un attacco nemico non causa perdita di vita, infligge {Level} danni da attacco alla fonte, influenzati dallo |Spirito| attuale.
+  Brief: Fino al prossimo turno, quando un attacco nemico non ti causa danni alla vita, infligge a quel nemico danni pari al tuo Contrattacco d'apertura, aumentati da |Spirito|.
+KgInvigorated:
+  Name: Vigore
+  Description: Ogni volta che metti in Esilia un Pelo di lupo, consuma 1 Vigore per ottenere <sprite="ManaSprite" name="C">. Non aumenta i danni.
+  Brief: Ogni volta che metti in Esilia un Pelo di lupo, consuma 1 Vigore per ottenere <sprite="ManaSprite" name="C">. Non aumenta i danni.
+KgPhase0:
+  Name: Luna nuova
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: Luna crescente
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: Primo quarto
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: Gibbosa crescente
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: Luna piena
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: Gibbosa calante
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: Ultimo quarto
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: Luna calante
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityR27:
+  Name: Compostezza perfetta
+  Description: Quando entri in |Forma di lupo|, aggiungi invece |Prendere fiato (Barriera)| alla mano.
+  Brief: Quando entri in |Forma di lupo|, aggiungi invece |Prendere fiato (Barriera)| alla mano.
+KgAbilityC17:
+  Name: La via del lupo
+  Description: Ogni volta che entri in |Forma di lupo|, ottieni {Level} |Potenza| aggiuntiva.
+  Brief: Ogni volta che entri in |Forma di lupo|, ottieni {Level} |Potenza| aggiuntiva.
+KgAbilityC18:
+  Name: Le mie compagne
+  Description: '{CompanionGrowthDetail}
+
+    A fine turno, ottieni {Level} |Scudo| per ogni tipo distinto di Alleato con |Conserva| in mano, influenzato dallo |Spirito| attuale; migliorata, anche dalla |Potenza|. Massimo tre tipi per turno; Alleati omonimi contano una volta. Più copie sommano lo |Scudo| base.
+
+    Contati finora: {RetainedCount}/3.'
+  Brief: 'All''inizio del turno, ogni copia dona 2 Spirito o 2 Potenza con pari probabilità.
+
+    A fine turno, fino a tre Alleati distinti conservati in mano donano Scudo, aumentata da Spirito e (migliorata) Potenza. Le copie sommano lo Scudo base. Alleati omonimi contano una volta.'
+KgAbilityU22:
+  Name: Vero?
+  Description: 'Ogni turno, quando entri in |Forma di lupo|, ottieni {Level} |Spirito|.
+
+    Dopo la pescata iniziale, |Esilia| fino a {Level} carte Stato dalla mano.'
+  Brief: 'Ogni turno, quando entri in |Forma di lupo|, ottieni 1 |Spirito|.
+
+    Dopo la pescata di inizio turno, |Esilia| fino a 1 carta Stato dalla mano.'
+KgAbilityU23:
+  Name: Respiro di un'ombra di passaggio
+  Description: Le Schivate riuscite preparano Spirito Temporaneo per il prossimo turno.
+  Brief: Ogni copia registra 2 Spirito Temporaneo per ciascuno dei primi 2 attacchi nemici schivati per round (3 se migliorata). Ricevilo all'inizio del prossimo turno. Le copie contano separatamente; attacchi Preciso o non schivati non lo attivano.
+KgAbilityU24:
+  Name: Diario lunare
+  Description: Dopo il primo |Cambio lunare| manuale efficace di ogni turno, pesca {Level} carte.
+  Brief: Dopo il primo |Cambio lunare| manuale efficace di ogni turno, pesca {Level} carte.
+KgAbilityU25:
+  Name: Il sangue impazza
+  Description: La prima volta che perdi vita, ottieni {Level} |Ferocia|. Si azzera all'inizio di ogni tuo turno.
+  Brief: Ottieni |Ferocia| extra la prima volta che perdi vita. Si azzera all'inizio di ogni tuo turno.
+KgAbilityU26:
+  Name: Riposo nel bosco
+  Description: Ogni volta che |Forma di lupo| finisce, ottieni 5 |Barriera| e 1 |Schivata|; migliorata, 8 |Barriera| e 1 |Schivata|. Più copie si sommano.
+  Brief: Ogni volta che |Forma di lupo| finisce, ottieni 5 |Barriera| e 1 |Schivata|; migliorata, 8 |Barriera| e 1 |Schivata|. Più copie si sommano.
+KgAbilityR13:
+  Name: Sangue bestiale bollente
+  Description: Ogni |Forma di lupo| dona {FuryBonus} |Potenza Temporanea| extra e {FuryMana}; pesca {FuryDraw} carte.
+  Brief: Ogni |Forma di lupo| pesca 1 carta extra per Sangue bestiale bollente. Una copia normale dona [mana:1R] e 1 |Potenza Temporanea|; migliorata, [mana:1P] e 2 |Potenza Temporanea|.
+KgAbilityR14:
+  Name: Impronta lunare profonda
+  Description: 'Completa una coppia di fasi opposte questo turno per ripetere la ricompensa base della seconda fase. Completarla a Luna piena attiva di nuovo Forma di lupo.
+
+    Ogni coppia: una volta per turno proprio, ripete le ricompense {Level} volte. I bonus dei livelli 6–8 non si ripetono.
+
+    {PairDetail}'
+  Brief: 'Completa una coppia di fasi opposte questo turno per ripetere la ricompensa base della seconda fase. Completarla a Luna piena attiva di nuovo Forma di lupo.
+
+    Ogni copia dell''abilità ripete le ricompense una volta. Ogni coppia si completa una volta per turno; i bonus dei livelli 6–8 non si ripetono.'
+KgRelativeMoonRule:
+  Name: Fasi opposte
+  Description: 'Due fasi a mezzo ciclo di distanza. Le coppie contano le fasi effettivamente entrate questo turno, anche prima dell''Abilità.
+
+    A 4 passi: Luna nuova / Luna piena, Luna crescente / Gibbosa calante, Primo quarto / Ultimo quarto, Gibbosa crescente / Luna calante.
+
+    Ogni coppia si completa una volta per turno proprio.'
+  Brief: 'Due fasi a mezzo ciclo di distanza. Le coppie contano le fasi effettivamente entrate questo turno, anche prima dell''Abilità.
+
+    A 4 passi: Luna nuova / Luna piena, Luna crescente / Gibbosa calante, Primo quarto / Ultimo quarto, Gibbosa crescente / Luna calante.
+
+    Ogni coppia si completa una volta per turno proprio.'
+KgAbilityR16:
+  Name: Luna oltre il bambù
+  Description: Le prime {Level} volte per round che schivi un attacco nemico con |Schivata|, ottieni [mana:1G] e 2 |Vigore|.
+  Brief: Le prime {Level} volte per round che schivi un attacco nemico con |Schivata|, ottieni [mana:1G] e 2 |Vigore|.
+KgAbilityR17:
+  Name: Coraggio nella moderazione
+  Description: 'A fine turno, se non sono stati usati Attacchi in questo round, preparati a giocare le prime {Level} carte Attacco del prossimo turno una volta in più.
+
+    Contano anche gli attacchi automatici. Le giocate extra non consumano un''altra carica. Gli attacchi già ripetuti da altri effetti non si ripetono né contano.
+
+    Più copie sommano le cariche; durano solo il turno successivo.
+
+    {RestDetail}'
+  Brief: 'Dopo un turno senza attacchi, preparati a giocare le prime 2 carte Attacco del prossimo turno una volta in più (3 se migliorata).
+
+    Contano anche gli attacchi automatici. Le giocate extra non consumano un''altra carica. Gli attacchi già ripetuti da altri effetti non si ripetono né contano.
+
+    Più copie sommano le cariche; durano solo il turno successivo.'
+KgAbilityR22:
+  Name: Toelettatura scientifica
+  Description: 'All''inizio del turno, ottieni {Level} |Vigore|.
+
+    Ogni copia pesca 1 carta ogni 4 carte messe in |Esilia|, contate separatamente tra i turni.'
+  Brief: 'Ottieni 3/5 |Vigore| ora e all''inizio di ogni turno.
+
+    Ogni volta che 4 carte vanno in |Esilia|, pesca 1 carta.'
+KgAbilityR21:
+  Name: Foglie come legna
+  Description: Le prime {Level} volte per turno che mandi una carta in |Esilia|, ottieni [mana:1R].
+  Brief: 'Le prime 2 volte per turno che mandi una carta in |Esilia|, ottieni [mana:1R] (3 volte se migliorata).
+
+    Contano anche le carte messe in |Esilia| prima di questa Abilità.'
+KgAbilityR24:
+  Name: Inseguire la luna tra le ombre
+  Description: 'Entrare in una fase dona Potenza Temporanea; un Cambio lunare manuale aggiunge un inseguimento. Le ricompense ripetute non sono nuovi ingressi.
+
+    Ogni ingresso: {Level} Potenza Temporanea. Cambio lunare aggiuntivo: {ChaseSteps}.
+
+    Le copie accumulano solo la Potenza Temporanea.'
+  Brief: 'Entrare in una fase dona Potenza Temporanea; un Cambio lunare manuale aggiunge un inseguimento. Le ricompense ripetute non sono nuovi ingressi.
+
+    Normale: 2 Potenza Temporanea per ingresso e Cambio lunare aggiuntivo 1. Migliorata: 3 Potenza Temporanea e Cambio lunare aggiuntivo 1.
+
+    Le copie accumulano solo la Potenza Temporanea.'
+KgAbilityU29:
+  Name: Lisciare il pelo
+  Description: Per ogni 1 |Pelo di lupo| messo in |Esilia|, ottieni {Level} |Scudo|.
+  Brief: Per ogni 1 |Pelo di lupo| messo in |Esilia|, ottieni {Level} |Scudo|.
+KgAbilityR25:
+  Name: Zanna triangolare
+  Description: 'Entra in |Forma di lupo| all''inizio di ogni turno.
+
+    Raddoppia la |Ferocia| ottenuta; le trasformazioni non hanno limite.
+
+    Manda subito in |Esilia| ogni nuovo |Pelo di lupo| e ottieni 1 |Potenza Temporanea| per carta.
+
+    Restano {Level} turni. Alla scadenza, autoinfliggiti danni |Preciso| pari al {ExpiryDamagePercent}% della vita massima.'
+  Brief: 'Entra in |Forma di lupo| all''inizio di ogni turno.
+
+    Raddoppia la |Ferocia| ottenuta; le trasformazioni non hanno limite.
+
+    Manda subito in |Esilia| ogni nuovo |Pelo di lupo| e ottieni 1 |Potenza Temporanea| per carta.
+
+    Restano {Level} turni. Alla scadenza, autoinfliggiti danni |Preciso| pari al {ExpiryDamagePercent}% della vita massima.'
+KgFlowerDebt:
+  Name: Patto della Dea dei Fiori
+  Description: 'Il potere prestato dura altri {FlowerTurns} turni.
+
+    Se non hai vinto allo scadere, perdi la |Potenza| presa in prestito e la vita concordata, e ottieni 6 |Diminuzione Temporanea di Potenza| e 6 |Diminuzione Temporanea dello Spirito| per il turno.
+
+    Questa perdita di vita può essere letale.'
+  Brief: 'Il potere prestato dura altri {FlowerTurns} turni.
+
+    Se non hai vinto allo scadere, perdi la |Potenza| presa in prestito e la vita concordata, e ottieni 6 |Diminuzione Temporanea di Potenza| e 6 |Diminuzione Temporanea dello Spirito| per il turno.
+
+    Questa perdita di vita può essere letale.'
+KgMoonMemory:
+  Name: Maestria dell'ombra lunare
+  Description: All'ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
+  Brief: All'ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
+KgMoonShiftRule:
+  Name: Cambio lunare
+  Description: '{ManualMoonForecast}
+
+    Avanza della distanza scelta e ottieni solo la ricompensa della meta. Senza fase, imposta una fase iniziale casuale.'
+  Brief: '{ManualMoonForecast}
+
+    Avanza della distanza scelta e ottieni solo la ricompensa della meta. Senza fase, imposta una fase iniziale casuale.'
+KgAbilityR26:
+  Name: Ombra lunare sconfinata
+  Description: 'All''inizio di ogni tuo turno, entra in |Luna piena|.
+
+    Tutto il |Pelo di lupo| costa 0 in questo combattimento.
+
+    Ogni volta che giochi un |Pelo di lupo|, ottieni 1 |Spirito|.'
+  Brief: 'All''inizio di ogni tuo turno, entra in |Luna piena|.
+
+    Tutto il |Pelo di lupo| costa 0 in questo combattimento.
+
+    Ogni volta che giochi un |Pelo di lupo|, ottieni 1 |Spirito|.'
+KgBankedSpirit:
+  Name: Accumula Spirito
+  Description: Ottieni {Level} Spirito Temporaneo all'inizio del prossimo turno.
+  Brief: Scegli fino alla quantità indicata di Spirito Temporaneo disponibile da rimuovere ora e riottenere nel prossimo turno dopo Affaticamento e la ricompensa lunare naturale. Puoi accumularne zero. Questa carta calcola Scudo dopo l'accumulo. Accumulare non attiva Inseguire la luna. Azzerato dopo il combattimento.
+KgSpiritSpendRule:
+  Name: Conversione attributi temporanei
+  Description: Gli attributi temporanei disponibili sono il minore tra lo stato temporaneo positivo e l'attributo totale attuale, minimo 0.
+  Brief: Spendi solo l'attributo temporaneo positivo disponibile, lasciando intatti gli attributi permanenti e gli stati negativi. I punti residui sotto una soglia vengono comunque spesi. Il danno usa l'importo effettivamente pagato; bersagli multipli pagano una volta, giocate ripetute pagano di nuovo. Scambiare permuta Potenza Temporanea e Spirito Temporaneo disponibili senza copiare valori.
+KgPreparedRule:
+  Name: Preparazione
+  Description: Regole di conservazione e preparazione del costo.
+  Brief: 'Tenere per dopo: conserva un''altra carta senza costo X. Se mantenuta fino al prossimo turno, il suo primo utilizzo normale costa [mana:1A] in meno. Lo sconto non si accumula sulla stessa carta e scade a fine turno. Pianificare in anticipo: metti una carta senza costo X dagli scarti in cima al mazzo; il suo prossimo utilizzo normale costa [mana:1A] (0 se migliorata) e poi ripristina il costo. Le giocate automatiche non consumano questi sconti.'
+KgFriendRule:
+  Name: Inseguimento di Sekibanki
+  Description: Prima di ogni colpo, mira al nemico con la vita attuale più bassa.
+  Brief: Prima di ogni colpo, mira al nemico con la vita attuale più bassa.
+KgFurRule:
+  Name: Pelo di lupo automatico
+  Description: 'Paga automaticamente il suo costo e si gioca entrando in mano.
+
+    Il Pelo di lupo generato trasformandosi ha |Rifornire|.
+
+    Giocarlo dona 1 <sprite="Point" name="Power">; esiliarlo direttamente no.'
+  Brief: 'Il Pelo di lupo paga automaticamente 1 mana, si gioca e viene esiliato. Senza mana attende e riprende appena ne ottieni. Esiliarlo con un altro effetto non paga questo costo.
+
+    Il Pelo di lupo generato trasformandosi ha |Rifornire|.
+
+    Giocarlo dona 1 <sprite="Point" name="Power">; esiliarlo direttamente no.'
+KgAbilityR11:
+  Name: Respirare con la luna
+  Description: Ottieni Spirito Temporaneo entrando manualmente in fasi lunari distinte ogni turno.
+  Brief: Ogni copia dona 1 Spirito Temporaneo per ciascuna delle prime 2 destinazioni manuali distinte per turno (3 se migliorata). Ingressi naturali, fasi saltate e ricompense ripetute non contano. Le copie sono tracciate separatamente e si azzerano a inizio del prossimo turno.
+KgDelayedManaLoss:
+  Name: Risucchio mana
+  Description: All'inizio del prossimo turno, perdi casualmente {Level} mana.
+  Brief: Perdi casualmente {Level} mana all'inizio del prossimo turno.
+KgMoonPhaseRule:
+  Name: Fasi lunari
+  Brief: '{HuntPhaseRule}'
+  Description: '{HuntPhaseRule}'
+KgRabbitHunt:
+  Name: Inseguimento del coniglio
+  Description: Dopo aver attaccato un nemico coniglio, ripeti l'attacco una volta sullo stesso bersaglio.
+  Brief: Dopo aver attaccato un nemico coniglio, ripeti l'attacco una volta sullo stesso bersaglio.
+KgMoonflipRule:
+  Name: Ribaltamento lunare
+  Description: '{MoonflipForecast}
+
+    Entra nella fase opposta e ottieni le sue ricompense. Senza fase, entrane in una casuale.
+
+    Conta come 1 Cambio lunare manuale; le fasi intermedie non sono attraversate.'
+  Brief: '{MoonflipForecast}
+
+    Entra nella fase opposta e ottieni le sue ricompense. Senza fase, entrane in una casuale.
+
+    Conta come 1 Cambio lunare manuale; le fasi intermedie non sono attraversate.'
+KgSenYoAttackTurn:
+  Name: Sen-YO! — Attacco (Questo turno)
+  Description: 'Rigioca le carte Attacco senza pagare mana aggiuntivo.
+
+    {Level} usi rimasti. Scade a fine turno.'
+  Brief: Rigioca le carte Attacco senza pagare mana aggiuntivo. Solo questo turno.
+KgSenYoAttackHold:
+  Name: Sen-YO! — Attacco
+  Description: 'Rigioca le carte Attacco senza pagare mana aggiuntivo.
+
+    {Level} usi rimasti. Persiste tra i turni in questo combattimento.'
+  Brief: Rigioca le carte Attacco senza pagare mana aggiuntivo. Le cariche persistono tra i turni.
+KgSenYoDefenseTurn:
+  Name: Sen-YO! — Difesa (Questo turno)
+  Description: 'Rigioca le carte Difesa senza pagare mana aggiuntivo.
+
+    {Level} usi rimasti. Scade a fine turno.'
+  Brief: Rigioca le carte Difesa senza pagare mana aggiuntivo. Solo questo turno.
+KgSenYoDefenseHold:
+  Name: Sen-YO! — Difesa
+  Description: 'Rigioca le carte Difesa senza pagare mana aggiuntivo.
+
+    {Level} usi rimasti. Persiste tra i turni in questo combattimento.'
+  Brief: Rigioca le carte Difesa senza pagare mana aggiuntivo. Le cariche persistono tra i turni.
+KgSummonRule:
+  Name: Richiamo
+  Description: Ogni volta che ti trasformi, sposta questa carta dal mazzo di pesca o dagli scarti alla mano. Non evoca un lupo di per sé.
+  Brief: Ogni volta che ti trasformi, sposta questa carta dal mazzo di pesca o dagli scarti alla mano. Non evoca un lupo di per sé.
+KgAbilityU41:
+  Name: Una licantropa razionale
+  Description: '|Forma di lupo| dura 2 dei tuoi turni e non genera |Pelo di lupo|.
+
+    Mentre sei trasformata, |Ferocia| non può raggiungere la soglia. Un''abilità rara di Forma di lupo attiva annulla questo limite.'
+  Brief: '|Forma di lupo| dura 2 dei tuoi turni e non genera |Pelo di lupo|.
+
+    Mentre sei trasformata, |Ferocia| non può raggiungere la soglia. Un''abilità rara di Forma di lupo attiva annulla questo limite.'
+KgAbilityR30:
+  Name: Ferocia di ritorno
+  Description: Ogni volta che entri in Forma di lupo, ottieni <sprite="ManaSprite" name="P">×{Level} aggiuntivo.
+  Brief: Ogni volta che entri in Forma di lupo, ottieni <sprite="ManaSprite" name="P"> aggiuntivo.
+KgAbilityU42:
+  Name: La bestia interiore
+  Description: Ogni volta che ottieni Ferocia, ottieni {Level} Ferocia aggiuntiva.
+  Brief: Ogni volta che ottieni Ferocia, ottieni 1 Ferocia aggiuntiva.
+KgAbilityU43:
+  Name: Cogliere l'apertura
+  Description: 'Ogni 5 Cambi lunari (3 se migliorata), metti un Attacco casuale dal mazzo di pesca in mano. I progressi restano tra i turni; ogni copia conta separatamente.
+
+    {ProgressDetail}'
+  Brief: Ogni 5 Cambi lunari (3 se migliorata), metti un Attacco casuale dal mazzo di pesca in mano. I progressi restano tra i turni; ogni copia conta separatamente.
+KgAbilityU45:
+  Name: Slancio lunare
+  Description: 'Dopo ciascuno dei primi 1 (2 se migliorata) Attacchi giocati nel turno, Cambio lunare 1. Ogni copia conta separatamente.
+
+    {ProgressDetail}'
+  Brief: Dopo ciascuno dei primi 1 (2 se migliorata) Attacchi giocati nel turno, Cambio lunare 1. Ogni copia conta separatamente.
+KgHoldingBack:
+  Name: Trattenersi
+  Description: 'La prossima soglia di |Ferocia| questo turno dona |Non riesco a trattenermi!|. Se la mano è piena, va negli scarti.
+
+    Consuma un''attivazione di Ferocia. Risolvi |Forma di lupo| quando giochi la carta.'
+  Brief: La prossima soglia di |Ferocia| questo turno dona |Non riesco a trattenermi!|. Se la mano è piena, va negli scarti.
+KgExileImmunityRule:
+  Name: Non esiliabile
+  Description: Questa carta non può essere messa nella pila |Esilia|.
+  Brief: Questa carta non può essere messa nella pila |Esilia|.
+KgAbilityU49:
+  Name: Sei finita
+  Brief: 'Dopo ogni trasformazione in |Forma di lupo|, il prossimo Attacco giocato manualmente è |Preciso|.
+
+    Dopo la risoluzione, applica {Level} |Vulnerabile| a ogni nemico attaccato.'
+  Description: 'Dopo ogni trasformazione in |Forma di lupo|, il prossimo Attacco giocato manualmente è |Preciso|.
+
+    Dopo la risoluzione, applica {Level} |Vulnerabile| a ogni nemico attaccato.
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: Resistere
+  Description: Per il resto del combattimento, tutte le copie di |Prendere fiato| sono |migliorate|.
+  Brief: Per il resto del combattimento, tutte le copie di |Prendere fiato| sono |migliorate|.
+KgBossHunt:
+  Name: Caccia sotto la luna di bambù
+  Description: '{Form} · Ferocia {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    In forma umana, ottieni 2 Ferocia per ogni colpo che costa vita e 2 dopo ogni mossa. Alla soglia, preparati a trasformarti. Torna in forma umana dopo la postura del lupo.
+
+    Ogni mossa avanza la luna di una fase. Entrare in Luna piena in forma umana dona 4 Ferocia extra. Entrare in Luna nuova dona 4 Scudo.'
+  Brief: Il boss si trasforma alla soglia di Ferocia. Le sue mosse fanno avanzare la luna.
+KgInsectNotice:
+  Name: Avviso d'insetto
+  Description: 'Gli ordini arrivano all''inizio del tuo prossimo turno.
+
+    {Orders}'
+  Brief: Gli ordini arrivano all'inizio del tuo prossimo turno.
+KgAbilityU59:
+  Name: Non sono stanca!
+  Description: Per il resto di questo combattimento, metti automaticamente in |Esilia| tutte le copie di |Prendere fiato|.
+  Brief: Per il resto di questo combattimento, metti automaticamente in |Esilia| tutte le copie di |Prendere fiato|.
+KgLifesteal:
+  Name: Rubavita
+  Description: Ogni volta che un tuo attacco infligge danni non bloccati alla vita questo turno (esclusi Scudo e Barriera), cura altrettanta vita.
+  Brief: Gli attacchi curano vita pari ai danni reali inflitti alla vita (esclusi Scudo e Barriera).
+KgMedicineVenomPower:
+  Name: Ondata venefica
+  Description: All'inizio del prossimo turno (prima che si attivi |Veleno|), ottieni |Potenza| pari al tuo |Veleno| attuale × {Level}.
+  Brief: All'inizio del prossimo turno prima che si attivi |Veleno|, ottieni |Potenza| pari al tuo |Veleno| attuale.
+KgReserveRule:
+  Name: Prenota
+  Description: Scegli Attacco, Difesa o Abilità. All'inizio del prossimo turno, sposta una carta casuale di quel tipo dal mazzo di pesca alla mano; pesca 1 se non esiste.
+  Brief: Scegli Attacco, Difesa o Abilità da consegnare dal mazzo di pesca all'inizio del prossimo turno (o pesca 1 se non esiste).
+KgMalletChampionStatus:
+  Name: Eco del tuo passato
+  Description: 'Archetipo: {Archetype} ({MechanismState})
+
+    Gioca il tuo ultimo mazzo vincente Eco del Martello di Kagerou che ha sconfitto Seija (Pesca {DrawCount} · Mano {HandCount} · Scarti {DiscardCount} · Esilio {ExileCount}).
+
+    La Fase 1 scala 4/5/6 mana (4–5 giocate) e guadagna +2 Potenza ogni 2 turni. A ≤50% HP si attiva Sovraccarico Luna di Sangue: rimuove malus, dona 30 Scudo & 20 Barriera, poi 7 mana, 6 giocate e +2 Potenza ogni turno.
+
+    Kagerou ottiene 1 Potenza Temporanea per ogni Pelo di lupo ricevuto. Giocare o esiliare quella carta annulla 1 punto, una volta per carta.'
+  Brief: Gioca il tuo ultimo mazzo vincente Eco del Martello, risveglia Sovraccarico Luna di Sangue a metà vita e segnala sequenze esatte di carte.
+KgHuntingPack:
+  Name: Lupo d'ombra
+  Brief: 'Solo i lupi in posizione d''attacco possono essere inviati. Mordono per la loro Forza e se ne vanno.
+
+    Potenza aumenta la Forza di ogni lupo.
+
+    Richiamane 1 ogni turno a Forza base. L''oro indica il prossimo lupo.'
+  Description: 'Qui {Waiting}/{PackSize} · Limite {PackCap} · Disponibili {AvailableWolves}
+
+    Solo i lupi in posizione d''attacco possono essere inviati. Mordono per la loro Forza e se ne vanno.
+
+    Potenza aumenta la Forza di ogni lupo.
+
+    Richiamane 1 ogni turno a Forza base. L''oro indica il prossimo lupo.
+
+    |Contrattacco| Non può essere inviato. Quando un attacco nemico farebbe perdere vita, blocca fino alla Forza del lupo, infligge la sua Forza all''attaccante e se ne va.'
+KgWolfGuardRule:
+  Name: Contrattacco
+  Brief: Non può essere inviato. Quando un attacco nemico farebbe perdere vita, blocca fino alla Forza del lupo, infligge la sua Forza all'attaccante e se ne va.
+  Description: Non può essere inviato. Quando un attacco nemico farebbe perdere vita, blocca fino alla Forza del lupo, infligge la sua Forza all'attaccante e se ne va.
+KgInscription:
+  Name: Iscrizione
+  Brief: Ogni fase contiene 1 marchio, o 2 con lo Specchio della luna gemella. Il più vecchio viene sostituito quando è pieno.
+  Description: Ogni fase contiene 1 marchio, o 2 con lo Specchio della luna gemella. Il più vecchio viene sostituito quando è pieno.
+KgAbilityR09:
+  Name: Maestria lunare
+  Brief: All'ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
+  Description: All'ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
+KgAbilityH01:
+  Name: Lupo solitario
+  Brief: Limite lupi 1. Forza base +10. Raddoppia i guadagni di Forza e il bonus di Forza da Potenza.
+  Description: Limite lupi 1. Forza base +10. Raddoppia i guadagni di Forza e il bonus di Forza da Potenza.
+KgAbilityH02:
+  Name: Capobranco
+  Brief: Invia prima il lupo con la Forza più alta.
+  Description: Invia prima il lupo con la Forza più alta.
+KgAbilityH03:
+  Name: Segugio fedele
+  Brief: Il primo lupo che rientra ogni turno mantiene la Forza.
+  Description: Il primo lupo che rientra ogni turno mantiene la Forza.
+KgAbilityH04:
+  Name: Rinforzi
+  Brief: Richiama 1 lupo extra all'inizio del turno.
+  Description: Richiama 1 lupo extra all'inizio del turno.
+KgAbilityH05:
+  Name: Ululati a catena
+  Brief: Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 1 Forza.
+  Description: Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 1 Forza.
+KgAbilityH06:
+  Name: Nessun preferito
+  Brief: A fine turno, il lupo più debole ottiene 3 Forza.
+  Description: A fine turno, il lupo più debole ottiene 3 Forza.
+KgAbilityH07:
+  Name: Passi al chiaro di luna
+  Brief: Richiama un lupo alla prima Schivata riuscita ogni turno.
+  Description: Richiama un lupo alla prima Schivata riuscita ogni turno.
+KgAbilityH08:
+  Name: Un'apertura
+  Brief: Con una Schivata riuscita, il lupo più debole ottiene 2 Forza.
+  Description: Con una Schivata riuscita, il lupo più debole ottiene 2 Forza.
+KgAbilityH09:
+  Name: Branco svanente
+  Brief: Ottieni 1 Schivata la prima volta ogni turno che invii l'ultimo lupo.
+  Description: Ottieni 1 Schivata la prima volta ogni turno che invii l'ultimo lupo.
+KgAbilityH10:
+  Name: Preferito
+  Brief: A fine turno, il lupo più forte ottiene {MightBonus} Forza.
+  Description: A fine turno, il lupo più forte ottiene {MightBonus} Forza.
+KgAbilityH11:
+  Name: Circondato
+  Brief: I morsi infliggono 2 danni extra per ogni altro lupo presente.
+  Description: I morsi infliggono 2 danni extra per ogni altro lupo presente.
+KgAbilityH12:
+  Name: Al passo
+  Brief: Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.
+  Description: Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.
+KgAbilityH13:
+  Name: Tenere il passo
+  Brief: I lupi che rientrano ottengono 2 Forza.
+  Description: I lupi che rientrano ottengono 2 Forza.
+KgAbilityH21:
+  Name: Maestro del micro
+  Brief: Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.
+  Description: Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.
+KgAbilityH22:
+  Name: Branco crescente
+  Brief: Limite lupi 4. Inattivo con Lupo solitario.
+  Description: Limite lupi 4. Inattivo con Lupo solitario.
+KgAbilityH23:
+  Name: Colpo mortale
+  Brief: Il primo lupo inviato con almeno 10 Forza ogni turno morde una volta in più.
+  Description: Il primo lupo inviato con almeno 10 Forza ogni turno morde una volta in più.
+KgAbilityH24:
+  Name: Primo della fila
+  Brief: Al limite lupi con tutti presenti, ogni chiamata in eccesso invia 1 lupo al nemico con meno vita.
+  Description: Al limite lupi con tutti presenti, ogni chiamata in eccesso invia 1 lupo al nemico con meno vita.
+KgAbilityH25:
+  Name: Nella tua ombra
+  Brief: Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.
+  Description: Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.
+KgAbilityH28:
+  Name: Zanna per zanna
+  Brief: '|Contrattacco| infligge 3 danni in più.'
+  Description: '|Contrattacco| infligge 3 danni in più.'
+KgAbilityH29:
+  Name: Cambio della guardia
+  Brief: Richiama 1 lupo dopo il primo |Contrattacco| di ogni turno.
+  Description: Richiama 1 lupo dopo il primo |Contrattacco| di ogni turno.
+KgAbilityH30:
+  Name: Guardia vigile
+  Brief: Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.
+  Description: Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.
+KgAbilityH31:
+  Name: Doppio chiaro di luna
+  Brief: La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni {Level} |Schivata| e pesca {Level} carta.
+  Description: La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni {Level} |Schivata| e pesca {Level} carta.
+KgAbilityH32:
+  Name: Rispondere al richiamo
+  Brief: Dopo la prima carta con |Richiamo| giocata ogni turno, chiama 1 lupo.
+  Description: Dopo la prima carta con |Richiamo| giocata ogni turno, chiama 1 lupo.
+KgMarkFang:
+  Name: Zanna
+  Brief: All'ingresso attivo, il lupo con meno Forza ottiene 2 Forza.
+  Description: All'ingresso attivo, il lupo con meno Forza ottiene 2 Forza.
+KgMarkHome:
+  Name: Casa
+  Brief: All'ingresso attivo, richiama 1 lupo. Se sono tutti presenti, il più forte ottiene 1 Forza.
+  Description: All'ingresso attivo, richiama 1 lupo. Se sono tutti presenti, il più forte ottiene 1 Forza.
+KgMarkLight:
+  Name: Luce
+  Brief: All'ingresso attivo, pesca 1 carta extra.
+  Description: All'ingresso attivo, pesca 1 carta extra.
+KgAbilityH33:
+  Name: Immagine residua
+  Brief: Il primo lupo inviato ogni turno lascia un sosia in |Contrattacco| con la stessa Forza. Non occupa slot e svanisce all'inizio del prossimo turno.
+  Description: Il primo lupo inviato ogni turno lascia un sosia in |Contrattacco| con la stessa Forza. Non occupa slot e svanisce all'inizio del prossimo turno.
+KgDispatchRule:
+  Name: Invio
+  Brief: Ogni volta che questa carta attacca un nemico, invia 1 lupo in posizione d'attacco contro quel nemico.
+  Description: Ogni volta che questa carta attacca un nemico, invia 1 lupo in posizione d'attacco contro quel nemico.
+KgAbilityH37:
+  Name: Lato oscuro della luna
+  Brief: Dopo il primo Cambio lunare attivo di ogni turno, attiva anche l'effetto base della fase opposta.
+  Description: Dopo il primo Cambio lunare attivo di ogni turno, attiva anche l'effetto base della fase opposta.
+KgAbilityH38:
+  Name: Ribaltare la situazione
+  Brief: Dopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento.
+  Description: Dopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento.
+KgAbilityH39:
+  Name: Rappresaglia del branco
+  Brief: Dopo un |Contrattacco|, ogni lupo in posizione d'attacco colpisce una volta in più l'attaccante.
+  Description: Dopo un |Contrattacco|, ogni lupo in posizione d'attacco colpisce una volta in più l'attaccante.
+KgAbilityH40:
+  Name: Attendere il momento
+  Brief: A fine turno, il primo lupo inviato nel prossimo turno ottiene 1 morso extra per ogni lupo in posizione d'attacco.
+  Description: A fine turno, il primo lupo inviato nel prossimo turno ottiene 1 morso extra per ogni lupo in posizione d'attacco.

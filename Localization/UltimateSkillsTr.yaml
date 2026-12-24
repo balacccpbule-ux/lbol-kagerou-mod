@@ -1,0 +1,20 @@
+KgScarletHowl:
+  Title: Kurt İşareti
+  Content: Ay Altında Kızıl Uluma
+  Description: '|Kurt Formu|na gir.
+
+    3 kez {Damage} hasar ver.
+
+    |İsabetli|.'
+KgSilentMoon:
+  Title: Ay İşareti
+  Content: Mehtap Avı
+  Description: '1 kurt çağır.
+
+    Uzakta olan tüm kurtları geri çağır.
+
+    Aktif olarak Dolunaya gir.
+
+    Saldırı duruşundaki tüm kurtları gönder. İlki tüm düşmanları ısırır. Diğerleri en düşük canlı düşmanı ısırır.
+
+    Bu sefer her ısırık 7 ek hasar verir.'

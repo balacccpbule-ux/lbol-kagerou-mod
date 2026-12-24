@@ -1,0 +1,51 @@
+line:kg.rinnosuke.notice: « Oh, il y a des outils de toilettage du monde extérieur sur l'étagère du coin... On jette un œil avant de parler au marchand ? »
+line:kg.rinnosuke.option: '[Acheter] Payez {0} <sprite="Point" name="Gold"> pour |{1}|+ ou |{2}|+. Soigne {3} PV.'
+line:kg.rinnosuke.leave: '[Aller au comptoir]'
+line:kg.rinnosuke.ask: « Marchand, ce rouleau blanc sur l'étagère et la brosse en bois à côté... ce sont vraiment des outils de toilettage du monde extérieur ? »
+line:kg.rinnosuke.explain: « En effet. Une brosse à poils antistatiques et un rouleau adhésif — tout indiqués pour une cliente à fourrure épaisse sujette aux nœuds. »
+line:kg.rinnosuke.pick: « Hmm... si Kourindou s'en porte garant, j'en prends un ! Ça ne vous dérange pas que j'emprunte une tasse de thé chaud en attendant ? »
+line:kg.rinnosuke.bye: « Voilà. Aucun des deux ne contient d'argent, vous ne risquez rien. Maintenant, auriez-vous quelques vieilles curiosités à vendre ? »
+line:kg.kogasa.option: '[Hii !] Gagnez {0}.'
+line:kg.kogasa.yelp: « Gah— !? D'où sors-tu ?! Mes oreilles ont failli s'envoler... »
+line:kg.kogasa.delight: « Ouah ! J'ai vraiment fait peur à une louve-garou ! Youpi ! Prends ce petit porte-bonheur que j'ai forgé moi-même en souvenir ! »
+line:kg.kogasa.blush: « Hum, je faisais juste semblant ! ...Mais ce petit porte-bonheur a l'air plutôt sympa, en fait. »
+line:kg.kogasa.boast: « Héhé ! Maintenant tu sais à quel point je suis terrifiante ! »
+line:kg.kogasa.helpless: « Impossible de gagner contre toi... »
+line:kg.kogasa.walk: (Les deux reprennent leur route bras dessus bras dessous.)
+line:kg.invite.mystia.opening: Les pièces tintent dans la caisse. Mystia bat la mesure en tapant un bol avec une brochette. Kyouko Kasodani fait signe depuis la colline et Choujuu Gigaku lance un air !
+line:kg.invite.mystia.verse: « Une dernière brochette bien chaude ! Qui veut la dernière, qui veut le lot ? ♪ »
+line:kg.invite.mystia.echo: 'Kyouko répond en chantant : « Qui veut le lot ? ♪ »'
+line:kg.invite.mystia.hum: « Je prends le lot ! ♪ ...Hein ? Mais j'ai déjà trop mangé ! »
+line:kg.invite.mystia.invite: « Kagerou, tes oreilles suivent le rythme ! Il nous faut une voix grave pour le chœur. Viens chanter avec nous ! »
+line:kg.invite.mystia.option: '[Chanter ensemble] Gagnez |{0}|.'
+line:kg.invite.mystia.decline: '[Peut-être la prochaine fois]'
+line:kg.invite.mystia.hurry: « Un couplet de plus et je commande une deuxième tournée ! Je dois récupérer la Branche de Joyaux d'Hourai. La prochaine fois ! »
+line:kg.invite.mystia.farewell: « Alors celle-ci est pour toi. Bon voyage ! ♪ »
+line:kg.invite.mystia.goodbye: « Bon voyage ! ♪ » L'écho de Kyouko suit Kagerou par-delà les deux collines suivantes.
+line:kg.invite.mystia.ask: « Juste un refrain ! Je dois récupérer la Branche de Joyaux d'Hourai, et ces fées bloquent encore le chemin… »
+line:kg.invite.mystia.reply: « Tu entends ? Elles applaudissent en rythme ! Kyouko, quand Kagerou entre, renvoie sa voix vers l'est ! »
+line:kg.invite.mystia.whisper: « Alors nous filerons vers l'ouest », chuchote Kagerou. Kyouko se couvre la bouche. « Je ferais mieux de ne pas faire l'écho de ça ! »
+line:kg.invite.mystia.aside.solo: Mystia tape deux fois sur le bol. Au troisième temps, elle pointe la brochette vers Kagerou.
+line:kg.invite.mystia.aside.lights: Rumia plonge la scène dans le noir. Les trois lucioles de Wriggle s'allument une à une, juste sous le nez de Kagerou.
+line:kg.invite.mystia.aside.duet: Wakasagihime fredonne depuis l'eau. Trois têtes de Sekibanki répondent en chœur. « Ces trois-là n'étaient pas moi ! », proteste Kyouko.
+line:kg.invite.mystia.aside.wriggle: Au signal de Wriggle, les lucioles clignotent au rythme de la brochette. Kagerou surveille la plus brillante. Pas d'entrée en avance cette fois !
+line:kg.invite.mystia.aside.rumia: Rumia éteint les lumières. Kagerou dresse l'oreille pour suivre le rythme. « C'est comme çaaa ? » flotte depuis l'obscurité.
+line:kg.invite.mystia.aside.sekibanki: Les têtes de Sekibanki apparaissent une par une derrière le rideau. « J'avais demandé UNE seule voix grave ! », s'écrie Mystia.
+line:kg.invite.mystia.aside.wakasa: Wakasagihime tapote la surface du ruisseau. Les oreilles de Kagerou frémissent en rythme.
+line:kg.invite.mystia.aside.kogasa: Kogasa ouvre son parapluie d'un coup sec. Kagerou pousse une note aiguë. Kyouko la reproduit parfaitement, hoquet compris.
+line:kg.invite.mystia.aside.medicine: Medicine secoue deux clochettes, puis les étouffe entre ses mains. Un temps de silence, rien que pour Kagerou.
+line:kg.invite.mystia.aside.yuuka: 'Les tournesols près de Yuuka se tournent vers la scène à l''unisson. Kagerou chuchote : « Je dois signer des autographes pour toute la rangée ? »'
+line:kg.invite.mystia.cheer: « Aouuuuu ! ♪ »
+line:kg.invite.mystia.applause: 'Le hurlement roule sur la crête orientale. Les fées courent après l''écho tandis que la foule au stand scande : « Encore ! »'
+line:kg.invite.mystia.join: « Tu as réveillé toute la foule ! Kyouko, garde le stand. Je vais aider Kagerou à récupérer cette branche. Rappel à notre retour ! »
+line:kg.invite.mystia.sendoff: « À mon tour de mener le chant à votre retour ! » lance Kyouko. En riant, elles se glissent entre les bambous par le sentier ouest.
+line:kg.invite.rumia.option: '[Se mettre à couvert] Gagnez |{0}|.'
+line:kg.invite.rumia.ask: « Rumia, tu peux cacher cette portion de route ? Je veux filer juste sous leur nez. »
+line:kg.invite.rumia.reply: « Ah ouiii ? Je viens aussi. ...Tiens-moi la main, d'accord ? Le dernier arbre était dur. »
+line:kg.invite.rumia.aside: « Kogasa, tends ton parapluie devant. Hein ? Cet arbre vient de dire « aïe » ? »
+line:kg.invite.rumia.cheer: « Je passe devant. Ma main, Rumia. Ça, c'est ma queue ! »
+line:kg.invite.medicine.option: '[Prendre le vent] Gagnez |{0}|.'
+line:kg.invite.medicine.ask: « Elles sont juste derrière nous ! Medicine, peux-tu leur faire faire un petit détour ? »
+line:kg.invite.medicine.reply: « Tu entends, Su-san ? Juste un soupçon sous le vent. Kagerou, reste près de moi, d'accord ? »
+line:kg.invite.medicine.aside: « Wakasagihime est dans le ruisseau ? Éloigne-toi de l'eau, Su-san. On bloquera l'autre chemin. »
+line:kg.invite.medicine.cheer: « Atchoum ! ...Le vent a tourné ! Vite, par ici ! »

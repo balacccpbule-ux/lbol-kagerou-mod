@@ -1,0 +1,76 @@
+KgWolfBlood:
+  Name: Farkasvérvonal
+  Description: 'Hozzáadja a(z) {BaseMana}-t a manaalaphoz. |Kagerou| néhány exkluzív lapja bekerül a kártyakészletbe.
+
+    Használd a Vadasságot az átalakuláshoz.
+
+    Kör elején Ideiglenes Tűzerőt, ellenség legyőzésekor Kitérést kapsz.
+
+    Kör eleje: 1 Ideiglenes Tűzerő. Ellenség legyőzése: 1 Kitérés.'
+  FlavorText: Bölcsességből fakadó szelídség; incidensekre tartogatott agyarak.
+  GuestDescription: 'Hozzáadja a(z) {BaseMana}-t a manaalaphoz és |Kagerou Imaizumi| néhány lapját a kártyakészletbe.
+
+    Köröd elején szerezz 1 Ideiglenes Tűzerőt. Szerezz 1 Kitérést, ha egy ellenség meghal.
+
+    10 Vadasságnál alakulj át. Minden átalakulás 2-vel növeli a küszöböt.'
+KgMoonMantle:
+  Name: Vadászköpeny
+  Description: 'Hozzáadja a(z) {BaseMana}-t a manaalaphoz.
+
+    2 farkassal kezdesz. Minden körben hívj vissza 1-et.
+
+    Csak aktív váltások. Az Újhold farkasokat hív, az Első negyed Erőt növel, a Telihold <sprite="ManaSprite" name="P"> ad és átalakít, az Utolsó negyed Kitérést ad.
+
+    A többi fázis mindkét oldal gyengébb hatásait ötvözi.
+
+    Szerezz 2 Lelket az első átalakuláskor harconként.
+
+    Harconként az első átalakulásod után |Hívás|-t adhatsz 1 kézben lévő lapnak arra a harcra.'
+  FlavorText: A hold nő és fogy; a bambuszárnyak tudják.
+  GuestDescription: 'Hozzáadja a(z) {BaseMana}-t a manaalaphoz és |Kagerou Imaizumi| néhány lapját a kártyakészletbe.
+
+    Egyszerű Védekező lap kijátszása után lépj 1 fázist előre és kapd meg a jutalmait.
+
+    A természetes váltások nem adnak jutalmat.'
+KgWolfFumo:
+  Name: Farkas Fumo
+  Description: Miután egy másik hatás gyógyított, gyógyíts {Value1} életet.
+  FlavorText: Vau! Vau!
+KgYuukaFumo:
+  Name: Yuuka Kazami Fumo
+  Description: 'Harc elején adj egy fejlesztett Yuuka Kazamit |Éteri|-vel a kezedbe.
+
+    Ideiglenes költsége <sprite="ManaSprite" name="2">.
+
+    Amíg egy megidézett Yuuka a kezedben van, kör elején húzz 1 extra lapot, majd adj legfeljebb 3 |Nyárközepi virágok|-at (kézhelyig).
+
+    Az extra húzott lapok |Száműz|-be kerülnek és Virágokkal helyettesítődnek, amíg ő marad.
+
+    A Virágok |Éteri|-sek és kézbe kerülve maguktól kijátszódnak.
+
+    Mindegyik {FlowerMana}-t ad, összesen legfeljebb 3-szor saját körönként.
+
+    A kör eleji feldolgozás végén minden megidézett Yuuka 2 Egységet veszít és 0-nál távozik.'
+  FlavorText: „Virágok tengere”
+KgMalletEcho:
+  Name: A Kalapács visszhangja
+  Description: Minden harc elején szerezz {Value1} |Tűzerő|-t, {Value1} |Lélek|-et, {Value2} |Ideiglenes Tűzerő|-t és {Value2} |Ideiglenes Lélek|-et.
+KgEndlessDarkness:
+  Name: Végtelen sötétség
+  Description: 'Felvételkor távolíts el minden Védekező lapot a paklidból; minden eltávolított lapért szerezz 10 maximális életet.
+
+    Minden harc elején szerezz 10 |Tűzerő|-t, veszíts 10 |Lélek|-et, és automatikusan játssz ki 3 véletlenszerű Ritka Kagerou Képesség lapot 0 ideiglenes költséggel.
+
+    Minden köröd elején veszíts 10+n életet és 5+n maximális életet (n = aktuális körszám).
+
+    Amikor személyesen győzöl le egy ellenséget, gyógyíts 10 életet és szerezz 10 maximális életet.'
+  FlavorText: Biztosan megtalállak.
+KgKogasaCharm:
+  Name: Ijesztő emlék-talizmán
+  Description: Minden köröd elején véletlenszerűen alkalmazz |Fejlesztés|-t {Value1} kézben lévő lapodra.
+  FlavorText: Még egy farkasnő is megijedt tőle — teljes siker!
+KgMoonMirror:
+  Name: Ikerhold tükör
+  Description: 'Minden holdfázis 1 extra felirathelyet kap.
+
+    Mostantól megjelenhet az Ikertelihold.'

@@ -63,6 +63,6 @@ namespace KagerouPrototype {
    {Locale.Ja,new[]{"またあんた……まったく。","何、前にやられたのじゃ足りなかった？","今回は、しっかり準備してきたわ。","今度こそ楽しませてよね。","狼を甘く見ないで——","挑戦者は、あんたの方よ!!!","強化済みの影狼のレアカードを1枚選び、手札に加える。その後、最初の手札を引く。"}},
    {Locale.Ko,new[]{"또 너야……이 녀석.","뭐야, 지난번에 당한 걸로는 부족했어?","이번엔 충분히 준비해 왔어.","이번에는 날 즐겁게 해 주길 바라.","늑대를 얕보지 마——","도전자는 바로 너야!!!","강화된 카게로 희귀 카드 1장을 골라 손패에 넣은 뒤 시작 손패를 뽑습니다."}}
   };
-  internal static string Line(int index)=>(Lines.TryGetValue(Localization.CurrentLocale,out var rows)?rows:Lines[Locale.En])[index];
+  internal static string Line(int index)=>Lines.TryGetValue(Localization.CurrentLocale,out var rows)?rows[index]:KgLocale.Text(Lines[Locale.ZhHans][index],Lines[Locale.En][index]);
  }
 }

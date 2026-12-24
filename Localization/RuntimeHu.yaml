@@ -1,0 +1,482 @@
+? '
+
+  Additional entry after Moonshift {0}:'
+: '
+
+  További belépés Holdváltás {0} után:'
+? '
+
+  Additional entry from Chasing the Moon:'
+: '
+
+  További belépés Holdüldözésből:'
+? '
+
+  Chasing the Moon: additional Moonshift {0}.'
+: '
+
+  Holdüldözés: további Holdváltás {0}.'
+? '
+
+  Completed: '
+: '
+
+  Teljesítve: '
+? '
+
+  Does not include future random moon growth from Moonlit Mantle.'
+: '
+
+  Nem tartalmazza a Holdköpeny jövőbeli véletlenszerű holdnövekedését.'
+? '
+
+  Includes high-level entry rewards; excludes Deep Lunar Imprint and other Ability bonuses'
+: '
+
+  Tartalmazza a magas szintű belépési jutalmakat; kizárja a Mély holdlenyomatot és más Képesség bónuszokat'
+? '
+
+  Mantle combat growth +{0}: effective +{1}'
+: '
+
+  Köpeny harci növekedés +{0}: tényleges +{1}'
+? '
+
+  Memories base +{0}: effective +{1}'
+: '
+
+  Emlék alap +{0}: tényleges +{1}'
+? '
+
+  No active phase: random destination; gain entry rewards once.'
+: '
+
+  Nincs aktív fázis: véletlenszerű célpont; belépési jutalom egyszer.'
+? '
+
+  Refund 1 blue mana'
+: '
+
+  [mana:1U] visszatérítése'
+? '
+
+  Temporary +{0}: effective +{1}'
+: '
+
+  Ideiglenes +{0}: tényleges +{1}'
+? '
+
+  {0} No phase: establish or sustain a phase before natural entry'
+: '
+
+  {0} Nincs fázis: állíts be vagy tarts fenn egy fázist a természetes belépés előtt'
+? '
+
+  {0} Unknown: random initial phase; distance determines destination.'
+: '
+
+  {0} Ismeretlen: véletlenszerű kezdőfázis; a távolság dönti el a célpontot.'
+? '
+
+  {0} |{1}| level {2}: {3}'
+: '
+
+  {0} |{1}| szint {2}: {3}'
+' (Imprint: base reward ×{0} extra)': ' (Lenyomat: alapjutalom ×{0} extra)'
+' (Mantle {0}': ' (Köpeny {0}'
+' (extra turn already claimed this round; not granted again)': ' (extra forduló ebben a körben már kiváltva; nem adódik újra)'
+' (in progress)': ' (folyamatban)'
+' (total cap {0})': ' (teljes korlát {0})'
+' / ': ' / '
+' Each actual entry additionally grants {0} Temporary Firepower.': ' Minden valódi belépés további {0} Ideiglenes Tűzerőt ad.'
+' Ends at |{0}| level {1}. ': ' Vége: |{0}| szint {1}. '
+' Next: {0}.': ' Következő: {0}.'
+' and {0} |{1}|': ' és {0} |{1}|'
+' {0} times': ' {0} alkalommal'
+'"Hehe..."': '"Hehe..."'
+'"Hey, you two—if you smash the console now, what are you going to play tomorrow night?"': „Hé, ti ketten — ha most összetöritek a konzolt, mivel fogtok játszani holnap este?”
+'"Hey—! Wipe that drool off before you say stuff like that!!"': „Hé—! Töröld le a nyálad, mielőtt ilyeneket mondasz!!”
+'"Hmph, who cares about coming back tomorrow anyway!"': „Hmm, kit érdekel, hogy holnap visszajöjjünk!”
+'"Just try laying a finger on it! ...I''ll come get it myself tomorrow night—don''t you dare slip up!"': „Csak merj egy ujjal is hozzáérni! ...Holnap este magam jövök érte — ne merj elszúrni semmit!”
+'"Oh? Then I''ll just go ahead and wipe that clear save of yours, shall I?"': „Ó? Akkor én csak simán törlöm azt a végigjátszott mentésedet, jó?”
+'"Sorry to worry you. Take this charm as my thanks."': „Ne haragudj, hogy aggasztottalak. Vedd el ezt a talizmánt hálám jeléül.”
+'"Splendid—I''ll be waiting with freshly washed hands, then."': „Remek — akkor frissen mosott kézzel fogok várni.”
+'"Take mine too. Ahem... Don''t go telling everyone about this."': „Vedd el az enyémet is. Khmm... Ne add tovább mindenkinek.”
+'"Tewi, you''re so cute..."': „Tewi, olyan aranyos vagy...”
+'"Whoa—! Ow... She left a pitfall on the way out? And where did this fur come from?"': „Hűha—! Au... Csapdát hagyott kifelé menet? És honnan jött ez a szőr?”
+): )
+', ': ', '
+', +{0} Temporary Firepower': ', +{0} Ideiglenes Tűzerő'
+', 1 extra turn': ', 1 extra forduló'
+', 1 extra turn (once per round; resets after the entire enemy phase)': ', 1 extra forduló (körönként egyszer; a teljes ellenséges fázis után visszaáll)'
+', 1 turn of Flawless': ', 1 kör Hibátlan'
+', gain ': ', szerezz '
+', gain 1 extra turn (once per round) and |Time Is Limited|': ', szerezz 1 extra fordulót (körönként egyszer) és |Időkorlát|-ot'
+', gain 1 extra turn (once per round); gain |Time Is Limited| when the extra turn starts': ', szerezz 1 extra fordulót (körönként egyszer); szerezz |Időkorlát|-ot az extra forduló elején'
+', gain 1 extra turn (once per round); gain |Time Limit| when the extra turn starts': ', szerezz 1 extra fordulót (körönként egyszer); szerezz |Időkorlát|-ot az extra forduló elején'
+', gain 1 rainbow mana': ', szerezz [mana:1P]'
+', gain 1 turn of |Flawless|': ', szerezz 1 kör |Hibátlan|-t'
+', gain {0} Firepower': ', szerezz {0} Tűzerőt'
+', gain {0} flat Barrier': ', szerezz {0} fix Védőfalat'
+', temporary level bonus {0}': ', ideiglenes szintbónusz {0}'
+', then advance {0} more': ', majd lépj tovább {0}-gyel'
+.: .
+20 base Barrier: 20 alap Védőfal
+20 base Block: 20 alap Blokkolás
+50% chance to gain {0} |Block|; 50% chance to gain {1} |Barrier|.: 50% esély {0} |Blokkolás|-ra; 50% esély {1} |Védőfal|-ra.
+50% chance to gain |Block|; 50% chance to gain |Barrier|. The amount is (5 + 5 × {0})% of maximum life.: 50% esély |Blokkolás|-ra; 50% esély |Védőfal|-ra. A mennyiség a maximális élet (5 + 5 × {0})%-a.
+50% for {0} Block, 50% for {1} Barrier: 50% {0} Blokkolás, 50% {1} Védőfal
+': ': ': '
+; clears at your next turn start: ; következő köröd elején törlődik
+; effective bonus +{0}: ; tényleges bónusz +{0}
+; extra 2 Philosopher's mana: ; extra [mana:2P]
+'; lost to cap: {0}': '; korlát miatt elveszett: {0}'
+'A Rational Werewolf: transforming generates no Wolf Fur.': 'Ésszerű farkasnő: az átalakulás nem hoz létre Farkasszőrt.'
+'A Rational Werewolf: while in Wolf Form, Wildness is capped at 1 below its threshold.': 'Ésszerű farkasnő: Farkasalakban a Vadasság 1-gyel a küszöbe alatt marad.'
+Achieve a Perfect Victory as Kagerou.: Érj el Tökéletes Győzelmet Kagerouval.
+Achieve a Perfect Victory on Lunatic as Kagerou.: Érj el Tökéletes Győzelmet Lunatic nehézségen Kagerouval.
+Add 2 |Wolf Fur| with |Replenish| to the discard pile.: Adj 2 |Farkasszőr|-t |Újratölt|-tel a dobópakliba.
+Add {0} |Wolf Fur| to the discard pile.: Adj {0} |Farkasszőr|-t a dobópakliba.
+Add {0} |Wolf Fur| with |Replenish| to the discard pile.: Adj {0} |Farkasszőr|-t |Újratölt|-tel a dobópakliba.
+'Additional chase {0}; ': 'További üldözés {0}; '
+Advance one phase: Előrelépés egy fázissal
+Advance or go back one phase and gain its reward. Without an active phase, enter a random one.: Lépj egy fázist előre vagy hátra és kapd meg a jutalmát. Aktív fázis nélkül lépj egy véletlenszerűbe.
+After entry: Belépés után
+Afterimage: Utókép
+All enemies: Minden ellenség
+All phases are at their permanent level cap: Minden fázis elérte a tartós szintkorlátot
+All wolves gain {0} current and base Might this battle.: Minden farkas {0} jelenlegi és alap Erőt kap ebben a harcban.
+Already active or incompatible: Már aktív vagy összeegyeztethetetlen
+Always gain {0} |Barrier|.: Mindig szerezz {0} |Védőfal|-at.
+Always gain |Barrier| equal to (5 + 5 × {0})% of maximum life.: Mindig szerezz a maximális élet (5 + 5 × {0})%-ával egyenlő |Védőfal|-at.
+At the start of your turn, each copy grants 1 Spirit or Firepower with equal probability.: Köröd elején minden példány egyenlő eséllyel 1 Lelket vagy Tűzerőt ad.
+At the start of your turn, each copy grants 2 Spirit or Firepower with equal probability.: Köröd elején minden példány egyenlő eséllyel 2 Lelket vagy Tűzerőt ad.
+At this level, also gain {0} |Firepower| and {1} |Weariness|.: Ezen a szinten szerezz továbbá {0} |Tűzerő|-t és {1} |Kimerültség|-et.
+At this level, gain {0} |Weariness|.: Ezen a szinten szerezz {0} |Kimerültség|-et.
+At turn start, randomly gain 1 Spirit or Firepower, repeated {0} times.: Kör elején véletlenszerűen 1 Lélek vagy Tűzerő, {0}-szer ismételve.
+At turn start, randomly gain 2 Spirit or Firepower, repeated {0} times.: Kör elején véletlenszerűen 2 Lélek vagy Tűzerő, {0}-szer ismételve.
+Attack stance: Támadóállás
+? 'Attacked this round: {0}
+
+  Extra plays left: {1}; prepared for next turn: {2}'
+: 'Támadások ebben a körben: {0}
+
+  Maradék extra kijátszás: {1}; következő körre előkészítve: {2}'
+Auto: Auto
+? 'Bank {0} Spirit.
+
+  Spirit: {1} → {2}.
+
+  Gain {3} Temporary Spirit next turn.'
+: '{0} Lélek félretétele.
+
+  Lélek: {1} → {2}.
+
+  Szerezz {3} Ideiglenes Lelket a következő körben.'
+Barrier: Védőfal
+Base Might +{0}: Alap Erő +{0}
+? 'Base rewards · FP = Firepower
+
+  Lines = opposites'
+: 'Alapjutalmak · FP = Tűzerő
+
+  Vonalak = ellentétesek'
+Being fluffy... is such a hassle.: Puhának lenni... akkora macera.
+Block: Blokkolás
+Call {0} {1}: Hívj {0} {1}-t
+Call {0} {1}. At capacity, recall absent wolves instead.: Hívj {0} {1}-t. Teljes kapacitásnál inkább hívd vissza a távol lévő farkasokat.
+Can follow up once for {0} this turn.: Ebben a körben egyszer utánaüthet {0}-ért.
+Cannot be sent. Prevent up to {0} unblocked attack damage and leave. Deal {1} to the attacker if still alive.: Nem küldhető. Legfeljebb {0} blokkolatlan támadási sebzést akadályoz meg és távozik. {1}-t okoz a támadónak, ha még él.
+Cannot inscribe this mark here: Ezt a jelet ide nem lehet bevésni
+Cannot raise the wolf limit: A farkaskorlát nem növelhető
+'Charges: {0}; next entry consumes {1}': 'Töltetek: {0}; következő belépés {1}-t fogyaszt'
+Chase {0}: Üldözés {0}
+Choose 1 Rare card to add to hand (0 cost, Vanish): Válassz 1 Ritka lapot a kezedbe (0 költség, Eltűnés)
+Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): Válassz 1 lapot (Kagerou Ritka Képességeiből vagy 4 cross-mod Ritka Képességből)
+Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Válassz 1 fejlesztett Ritka Kagerou lapot a kezedbe a kezdőkéz húzása előtt.
+Choose a Teammate to receive support.: Válassz egy Szövetségest a támogatás fogadására.
+Choose a card in hand to Upgrade: Válassz egy lapot a kezedből fejlesztésre
+Choose how much Unity to transfer.: Válaszd ki, mennyi Egységet adsz át.
+Choose the teammate giving Unity.: Válaszd az Egységet adó Szövetségest.
+Choose the teammate receiving Unity.: Válaszd az Egységet fogadó Szövetségest.
+Clipboard unavailable: Vágólap nem elérhető
+'Co-op: level 8 grants only the phase’s base reward.': 'Ko-op: a 8. szint csak a fázis alapjutalmát adja.'
+Counter stance: Ellentámadás állás
+Current: Jelenlegi
+'Current phase: ': 'Jelenlegi fázis: '
+'Current phase: |{0}| (level {1})': 'Jelenlegi fázis: |{0}| (szint {1})'
+Dawn in the Bamboo Forest: Hajnal a bambuszerdőben
+Deal {0}.: Okoz {0}-t.
+Defeat Kagerou Imaizumi as the Act 1 boss.: Győzd le Kagerou Imaizumit az 1. felvonás főellenfeleként.
+Destination depends on the initial phase.: A célpont a kezdőfázistól függ.
+Dispatch: Küldés
+Don't look down on a wolf—: Ne becsülj alá egy farkast—
+'Draw ': 'Húzz '
+Draw 1: Húzz 1-et
+During Triangle Fang, double Wildness gain; Wildness transformations have no trigger limit.: Háromszögfog alatt dupla Vadasság-nyereség; a Vadasság-átalakulásoknak nincs korlátja.
+'During Triangle Fang: double Wildness gain, no per-round trigger limit.': 'Háromszögfog alatt: dupla Vadasság-nyereség, nincs körönkénti korlát.'
+Enter all eight moon phases in one combat as Kagerou.: Lépj be mind a nyolc holdfázisba egy harcon belül Kagerouval.
+Enter |{0}|: 'Lépj be: |{0}|'
+'Enter |{0}|, then chase {1} to ': 'Lépj be: |{0}|, majd üldözz {1}-t ide: '
+Entry {0}: Belépés {0}
+Every transformation grants supplies, with no per-round limit.: Minden átalakulás készletet ad, körönkénti korlát nélkül.
+Extra turn +: Extra forduló +
+'Extra turn: used': 'Extra forduló: elhasználva'
+Fang +2: Fog +2
+Fang · Low +2: Fog · Alacsony +2
+Firepower: Tűzerő
+First: Első
+First Quarter: Első negyed
+'Flawless ': 'Hibátlan '
+From level 4, also gain 2 |Firepower| and |Weariness| equal to your level.: A 4. szinttől szerezz továbbá 2 |Tűzerő|-t és szinteddel egyenlő |Kimerültség|-et.
+From level 4, gain |Weariness| equal to your level.: A 4. szinttől szerezz szinteddel egyenlő |Kimerültség|-et.
+Full Moon: Telihold
+Gain {0} Graze: Szerezz {0} Kitérést
+Gain {0} Graze.: Szerezz {0} Kitérést.
+Gain {0} Temporary Firepower.: Szerezz {0} Ideiglenes Tűzerőt.
+Gain {0} |Barrier|.: Szerezz {0} |Védőfal|-at.
+Gain {0} |Block|.: Szerezz {0} |Blokkolás|-t.
+Gain {Value1} |Temporary Firepower|.: Szerezz {Value1} |Ideiglenes Tűzerő|-t.
+Give up to 1 card in hand Call: Adj Hívást legfeljebb 1 kézben lévő lapnak
+Go back one phase: Visszalépés egy fázissal
+Graze: Kitérés
+'Graze ': 'Kitérés '
+HP: HP
+Heal 3 life each time. Excess healing becomes Barrier.: Minden alkalommal 3 életet gyógyít. A felesleg Védőfallá válik.
+Heal {0} life. Excess healing becomes |Barrier|.: Gyógyíts {0} életet. A felesleg |Védőfal|-lá válik.
+Healing decreases from 5 to −1 with each transformation; negative values cause life loss.: A gyógyulás 5-ről −1-re csökken minden átalakulással; a negatív értékek életvesztést okoznak.
+Hehe, I'll definitely find you.: Hehe, biztosan megtalállak.
+Home: Otthon
+Home by Moonlight: Otthon a holdfényben
+Home · Recall 1: Otthon · Hívj vissza 1-et
+Home · Recall 1 wolf. If all are present, the strongest gains {0} Might.: Otthon · Hívj vissza 1 farkast. Ha mind jelen van, a legerősebb {0} Erőt kap.
+Honestly, was scaring me that fun...? Don't pull a prank like that on me again!: Őszintén, ennyire jó móka volt megijeszteni...? Ne játssz velem többé ilyet!
+Howl at the Moon: Üvölts a holdra
+Human: Ember
+I hope you'll keep me entertained this time.: Remélem, ezúttal sikerül szórakoztatnod.
+I want to, I want to stay with you forever...: Akarok... örökre veled akarok maradni...
+'If no further transformation occurs: ': 'Ha nem történik további átalakulás: '
+'Illustrator: ': 'Illusztrátor: '
+Independent previews of Moonshift 1 / 2 (destination rewards only): 'Független előnézetek: Holdváltás 1 / 2 (csak céljutalmak)'
+Kagerou: Kagerou
+Kagerou Imaizumi: Kagerou Imaizumi
+Kagerou feels thoroughly refreshed.: Kagerou teljesen felfrissültnek érzi magát.
+Last Quarter: Utolsó negyed
+Levels 1–3 generate no |Wolf Fur|. From level 4, add 4 |Wolf Fur| with |Replenish| to the discard pile.: Az 1–3. szint nem hoz létre |Farkasszőr|-t. A 4. szinttől adj 4 |Farkasszőr|-t |Újratölt|-tel a dobópakliba.
+Levels 1–3 generate no |Wolf Fur|. From level 4, add half your level in |Wolf Fur| to the discard pile, rounded up.: Az 1–3. szint nem hoz létre |Farkasszőr|-t. A 4. szinttől adj szinted felének (felfelé kerekítve) megfelelő |Farkasszőr|-t a dobópakliba.
+Levels 1–3 heal 3 life; level 4 and above heal 1. Excess healing becomes |Barrier|.: Az 1–3. szint 3 életet gyógyít; a 4. szint és feljebb 1-et. A felesleg |Védőfal|-lá válik.
+Light · Draw 1: Fény · Húzz 1-et
+'Lv ': 'Sz. '
+'Lv 8 extra turn: once per round; Time Limit when it begins': 'Sz. 8 extra forduló: körönként egyszer; Időkorlát kezdéskor'
+Lv {0}: Sz. {0}
+? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
+
+  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
+: 'A holdfázisok sorban követik egymást. Minden belépés a célpont szintje szerinti jutalmat ad. Alapszint 1; korlát 8.
+
+  Újhold → Növekvő sarló → Első negyed → Növekvő hold → Telihold → Fogyó hold → Utolsó negyed → Fogyó sarló.'
+Moon rewards: Holdjutalmak
+Moonflip: Holdfordulat
+Moonflip preview (enter the opposite phase directly): Holdfordulat előnézet (közvetlenül az ellentétes fázisba lép)
+Moonshift 1: Holdváltás 1
+Moonshift {0}: Holdváltás {0}
+'Moonshift:': 'Holdváltás:'
+New Moon: Újhold
+Next: Következő
+'Next follow-up: Wolfhair Needle{0} ({1}).': 'Következő extra támadás: Farkasszőr tű{0} ({1}).'
+Next two turn starts (assuming no further cards played): Következő két körkezdés (további lapkijátszás nélkül)
+? 'Night of the Blood Moon.
+
+  Gain 210 <sprite="Point" name="Power">. Double all further <sprite="Point" name="Power"> gains this run.
+
+  Normal enemies favor attacks. At the start of combat, all units gain 1, 2, or 4 Firepower in Acts 1, 2, and 3 respectively.'
+: 'A Vérhold éjszakája.
+
+  Szerezz 210 <sprite="Point" name="Power">-t. Duplázd meg az összes további <sprite="Point" name="Power">-nyereséget ebben a menetben.
+
+  A normál ellenségek a támadásokat részesítik előnyben. Harc elején minden egység 1, 2, illetve 4 Tűzerőt kap az 1., 2. és 3. felvonásban.'
+Night of the Full Moon.: A Telihold éjszakája.
+No Attack can gain Dispatch: Egyetlen Támadás sem kaphat Küldést
+No active moon phase: Nincs aktív holdfázis
+No active phase. Enter a random phase and gain its reward.: Nincs aktív fázis. Lépj egy véletlenszerű fázisba és kapd meg a jutalmát.
+No follow-up ready.: Nincs kész extra támadás.
+No other card can receive a permanent imprint: Másik lap nem kaphat tartós lenyomatot
+No other hand card can receive an imprint: Másik kézbeli lap nem kaphat lenyomatot
+No passive effect: Nincs passzív hatás
+No phase, no reward: Nincs fázis, nincs jutalom
+No summoned Teammate in your hand or discard pile.: Nincs megidézett Szövetséges a kézben vagy a dobópakliban.
+No teammate in the draw pile.: Nincs Szövetséges a húzópakliban.
+No turn recorded yet: Még nincs rögzített kör
+No wolf available: Nincs elérhető farkas
+Not in combat: Harcon kívül
+? 'Only active shifts trigger the destination and its mark.
+
+  New calls wolves, First Quarter raises Might, Full grants 1 rainbow mana and transforms you, Last Quarter grants Graze. Other phases combine weaker effects from both sides.'
+: 'Csak az aktív váltások aktiválják a célt és a jelét.
+
+  Újhold farkasokat hív, Első negyed Erőt növel, Telihold [mana:1P] ad és átalakít, Utolsó negyed Kitérést ad. A többi fázis mindkét oldal gyengébb hatásait ötvözi.'
+Permanent level {0}/3 (max).: Tartós szint {0}/3 (max).
+'Permanent level: {0} → {1} (max 3).': 'Tartós szint: {0} → {1} (max 3).'
+Permanently raise by 1 level, up to 3.: Tartósan növeld 1 szinttel, legfeljebb 3-ig.
+Play: Játék
+Present · {0}/{1}: Jelen · {0}/{1}
+'Progress: {0}.': 'Haladás: {0}.'
+Rainbow mana: Szivárvány mana
+Random first phase, rewards unknown: Véletlenszerű első fázis, ismeretlen jutalmak
+Random initial phase: Véletlenszerű kezdőfázis
+Random initial phase; distance determines destination. Enter and gain rewards only once, at the destination: Véletlenszerű kezdőfázis; a távolság dönti el a célt. Belépés és jutalom csak egyszer, a célnál
+Random phase; rewards unknown: Véletlenszerű fázis; ismeretlen jutalmak
+Ready: Kész
+Refund 1 blue mana: '[mana:1U] visszatérítése'
+Requires a non-X-cost card in the discard pile: Nem X költségű lap kell a dobópakliba
+Requires an active moon phase: Aktív holdfázis szükséges
+Requires at least 1 Wolf Fur in the draw pile, discard pile or hand: Legalább 1 Farkasszőr kell a húzó-, dobópakliban vagy kézben
+Requires two summoned teammates with transferable Unity.: Két megidézett Szövetséges kell átadható Egységgel.
+Rewards by level for this phase: Szint szerinti jutalmak ehhez a fázishoz
+Scry 3: Jósol 3
+Second: Második
+'Seen this round: ': 'Ebben a körben látott: '
+? 'So scary...
+
+  Humans are so scary...'
+: 'Olyan ijesztő...
+
+  Az emberek olyan ijesztőek...'
+? 'Spend {0} Temporary Spirit.
+
+  Spirit: {1} → {2}.
+
+  Base damage: {3}.'
+: '{0} Ideiglenes Lélek elköltése.
+
+  Lélek: {1} → {2}.
+
+  Alapsebzés: {3}.'
+Spirit: Lélek
+Take a Breather: Szusszanás
+Take a Breather (Barrier): Szusszanás (Védőfal)
+Temp FP: Id. Tűzerő
+Temp Spirit: Id. Lélek
+Temp. FP: Id. Tűzerő
+Temp. FP +{0}: Id. Tűzerő +{0}
+Temp. Spirit: Id. Lélek
+Temporary Firepower: Ideiglenes Tűzerő
+Temporary Spirit: Ideiglenes Lélek
+Tewi flees into the bamboo.: Tewi elmenekül a bambuszba.
+The Whole Lunar Cycle: A teljes holdciklus
+'This choice: Moonshift {0} (destination only)': 'Ez a választás: Holdváltás {0} (csak cél)'
+This level generates no |Wolf Fur|.: Ez a szint nem hoz létre |Farkasszőr|-t.
+This level grants no base |Firepower| or |Weariness|.: Ez a szint nem ad alap |Tűzerő|-t vagy |Kimerültség|-et.
+This level grants no |Weariness|.: Ez a szint nem ad |Kimerültség|-et.
+This time, I've come prepared.: Ezúttal felkészülten jöttem.
+Three Howls in One Night: Három üvöltés egy éjszaka
+Total Firepower: Teljes Tűzerő
+Transfer {0} Unity.: '{0} Egység átadása.'
+Transform: Átalakulás
+Transform and gain {0}.: Alakulj át és szerezz {0}-t.
+Transform three times in one turn as Kagerou.: Alakulj át háromszor egy körben Kagerouval.
+? 'Transformations this turn: {0}; highest single-turn count this combat: {1}.
+
+  Lasts for {2} more of your turns.'
+: 'Átalakulások ebben a körben: {0}; legmagasabb egykörös érték e harcban: {1}.
+
+  Még {2} körödig tart.'
+Triggers at most once per round.: Körönként legfeljebb egyszer aktiválódik.
+Triggers at most once per round; afterwards, accumulate up to 1 below the next threshold.: Körönként legfeljebb egyszer aktiválódik; utána a következő küszöb alatt 1-ig halmozódik.
+'True · ': 'Igaz · '
+Turn: Kör
+Turn copied: Másolt kör
+'Turns remaining: {0}; Weariness: {1}': 'Hátralévő körök: {0}; Kimerültség: {1}'
+Uses no slot. Fades at the start of your next turn.: Nem foglal helyet. Következő köröd elején elhalványul.
+Waiting for Wolf Form: Várakozás Farkasalakra
+Waning Crescent: Fogyó sarló
+Waning Gibbous: Fogyó hold
+Waxing Crescent: Növekvő sarló
+Waxing Gibbous: Növekvő hold
+Werewolf of the Bamboo Forest: A bambuszerdő farkasnője
+What did you do!?: Mit tettél!?
+What, didn't get enough of a beating last time?: Mi van, nem volt elég a legutóbbi verés?
+Where are you...!: Hol vagy...!
+Wildness triggers Wolf Form at most twice between the starts of your turns, then caps at 1 below its threshold.: A Vadasság legfeljebb kétszer aktiválja a Farkasalakot két körkezdésed között, majd 1-gyel a küszöb alatt megáll.
+Wildness triggers Wolf Form at most twice per round.: A Vadasság körönként legfeljebb kétszer aktiválja a Farkasalakot.
+Wildness triggers Wolf Form at most twice per round; afterwards, accumulate up to 1 below the next threshold.: A Vadasság körönként legfeljebb kétszer aktiválja a Farkasalakot; utána 1-gyel a küszöb alatt megáll.
+? 'Wildness {0}/{1}; next Wolf Form level {2}
+
+  Manual Moonshifts this round: {3}; Weariness: {4}'
+: 'Vadasság {0}/{1}; következő Farkasalak szint {2}
+
+  Kézi Holdváltások ebben a körben: {3}; Kimerültség: {4}'
+'Wildness: {0}/{1}.': 'Vadasság: {0}/{1}.'
+Win a run as Kagerou.: Nyerj egy menetet Kagerouval.
+? 'With her companions beside her, Kagerou keeps a cooler head. The Wildness threshold for her first transformation rises to {0}.
+
+  She can no longer focus deeply enough for a level 8 moon phase to grant an extra turn.'
+: 'Társaival az oldalán Kagerou megőrzi hidegvérét. Az első átalakulás Vadasság-küszöbe {0}-re emelkedik.
+
+  Már nem tud elég mélyen koncentrálni ahhoz, hogy egy 8. szintű holdfázis extra fordulót adjon.'
+Wolf: Farkas
+Wolf Form: Farkasalak
+Wolf Form level: Farkasalak szint
+'Wolf Form: 3 Temporary Firepower, heal 3 life, gain {0}, gain {1}, draw 1 card.': 'Farkasalak: 3 Ideiglenes Tűzerő, gyógyíts 3 életet, szerezz {0}-t, szerezz {1}-t, húzz 1 lapot.'
+'Wolf Fur available: {0}.': 'Elérhető Farkasszőr: {0}.'
+'Wolf supplies claimed this round: {0}/{1}; reset after all enemies finish acting.': 'Ebben a körben felvett farkaskészlet: {0}/{1}; minden ellenség cselekvése után visszaáll.'
+Wolf · Might {0}: Farkas · Erő {0}
+You again... Of all people.: Már megint te... Mind közül pont te.
+You're back...: Visszatértél...
+You're the challenger here!!!: Itt te vagy a kihívó!!!
+'[Borrow] Lose 67%{0} max life. Gain Mallet''s Echo.': '[Kölcsönzés] Veszíts 67%{0} maximális életet. Szerezd meg a Kalapács visszhangját.'
+'[Make Peace] Gain 100 <sprite="Point" name="Power">.': '[Békülés] Szerezz 100 <sprite="Point" name="Power">-t.'
+'[Scare] Frighten Tewi away. Gain 1 |Wolf Fur|.': '[Ijesztgetés] Ijeszd el Tewit. Szerezz 1 |Farkasszőr|-t.'
+always gain {0} Barrier: mindig szerezz {0} Védőfalat
+discard pile: dobópakli
+draw {0} cards: húzz {0} lapot
+enter Wolf Form (level {0}), {1}, draw 1 card: lépj Farkasalakba (szint {0}), {1}, húzz 1 lapot
+enter Wolf Form once, {0}: lépj egyszer Farkasalakba, {0}
+'gain ': 'szerezz '
+gain {0} Graze: szerezz {0} Kitérést
+gain {0} Temporary Firepower: szerezz {0} Ideiglenes Tűzerőt
+gain {0} Temporary Firepower, heal {1} (excess becomes Barrier); {2}: szerezz {0} Ideiglenes Tűzerőt, gyógyíts {1}-t (a felesleg Védőfal lesz); {2}
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier), and always gain {2}% of maximum life as Barrier: szerezz {0} Ideiglenes Tűzerőt, gyógyíts {1} életet (a felesleg Védőfal lesz), és mindig szerezz a maximális élet {2}%-át Védőfalként
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier); roll Block or Barrier equally at {2}% max life: szerezz {0} Ideiglenes Tűzerőt, gyógyíts {1} életet (a felesleg Védőfal lesz); válassz Blokkolást vagy Védőfalat egyenlő eséllyel a maximális élet {2}%-ában
+gain {0} Temporary Firepower, {1}; {2}: szerezz {0} Ideiglenes Tűzerőt, {1}; {2}
+gain {0} Temporary Spirit: szerezz {0} Ideiglenes Lelket
+gain {0} blue mana: szerezz [mana:{0}U]-t
+gain {0} green mana: szerezz [mana:{0}G]-t
+gain {0} red mana: szerezz [mana:{0}R]-t
+gain {0} |{1}|: szerezz {0} |{1}|-t
+hand: kéz
+heal {0} life: gyógyíts {0} életet
+level {0} Wolf Form, {1}, draw 1 card: Farkasalak (szint {0}), {1}, húzz 1 lapot
+level {0} Wolf Form, {1}, {2}, draw 1 card: Farkasalak (szint {0}), {1}, {2}, húzz 1 lapot
+'level {0} Wolf Form, {1}; supplies exhausted this round: no mana or card draw.': 'Farkasalak (szint {0}), {1}; a készlet ebben a körben kimerült: nincs mana vagy laphúzás.'
+lose {0} life: veszíts {0} életet
+'no': nem
+no life change: nincs életváltozás
+none: nincs
+transformations this turn: átalakulás ebben a körben
+'yes': igen
+'{0} (current level)': '{0} (jelenlegi szint)'
+'{0} + Wolf Form level': '{0} + Farkasalak szint'
+'{0} + {1} (current level) = {2}': '{0} + {1} (jelenlegi szint) = {2}'
+'{0} base Barrier': '{0} alap Védőfal'
+'{0} base Block': '{0} alap Blokkolás'
+'{0} damage{1}': '{0} sebzés{1}'
+'{0} level {1}/{2}; permanent {3}/3': '{0} szint {1}/{2}; tartós {3}/3'
+'{0}: |{1}|, level {2}: {3}': '{0}: |{1}|, szint {2}: {3}'
+? '|Moonshift| {0}
+
+  '
+: '|Holdváltás| {0}
+
+  '
+? '|{0}| (level {1})
+
+  {2}'
+: '|{0}| (szint {1})
+
+  {2}'
+“Hit me with it again.”: „Üss meg még egyszer.”
+? “Pfft, peace and justice, really? Done! I'll put the mallet away—the echo is all yours. Just don't tear down the bamboo forest with it!”
+: „Pff, béke és igazság, komolyan? Áll az alku! Elteszem a kalapácsot — a visszhang a tiéd. Csak ne döntsd le vele a bambuszerdőt!”
+“Swing away! For peace and justice in Gensokyo!”: „Üss csak! Gensokyo békéjéért és igazságáért!”
+“This hit is going to sting real bad. Are you sure?”: „Ez az ütés nagyon fog fájni. Biztos vagy benne?”

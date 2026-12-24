@@ -30,7 +30,7 @@ KgWolf:
 
     {WolfFurAmount}
 
-    このターンに狼化した回数分の|{RestCardName}|を手札に加える。
+    |{RestCardName}|を2枚手札に加える。
 
     <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">を得て、カードを1枚引く。
 
@@ -43,7 +43,7 @@ KgWolf:
 
     {WolfFurAmount}
 
-    このターンに狼化した回数分の|{RestCardName}|を手札に加える。
+    |{RestCardName}|を2枚手札に加える。
 
     <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U">を得て、カードを1枚引く。'
 KgFatigue:
@@ -60,8 +60,8 @@ KgCounter:
   Brief: 次の自分のターン開始まで、敵の攻撃1回でライフを失わなければ、その敵にこの効果のレベルに等しい反撃ダメージを与える。|霊力|の補正を受ける。
 KgInvigorated:
   Name: 奮起
-  Description: 狼の毛を1枚廃棄するたび、鼓舞1を消費して<sprite="ManaSprite" name="C">を得る。
-  Brief: 狼の毛を1枚廃棄するたび、鼓舞1を消費して<sprite="ManaSprite" name="C">を得る。
+  Description: 狼の毛を1枚廃棄するたび、奮起1を消費して<sprite="ManaSprite" name="C">を得る。ダメージは上がらない。
+  Brief: 狼の毛を1枚廃棄するたび、奮起1を消費して<sprite="ManaSprite" name="C">を得る。ダメージは上がらない。
 KgPhase0:
   Name: 新月
   Description: '{PhaseRewardText}
@@ -134,16 +134,16 @@ KgAbilityC18:
   Name: 私の仲間
   Description: '{CompanionGrowthDetail}
 
-    ターン終了時、|保留|したパートナー1種類につき、現在の|霊力|の補正を受ける|バリア|{Level}を得る。アップグレード後は|火力|の補正も受ける。
+    ターン終了時、手札に|保留|したパートナー1種類につき、現在の|霊力|の補正を受ける|ブロック|{Level}を得る。アップグレード後は|火力|の補正も受ける。
 
     毎ターン最大3種類。同名のパートナーは1種類として数える。
 
-    複数の能力の基礎バリア値は加算する。
+    複数の能力の基礎ブロック値は加算する。
 
     現在の種類数：{RetainedCount}／3。'
   Brief: '自分のターン開始時、能力1枚につき等確率で霊力2か火力2を得る。
 
-    ターン終了時、保留したパートナー最大3種類からバリアを得る。霊力の補正を受け、アップグレード後は火力も適用する。複数の能力の基礎値は加算し、同名のパートナーは1種類と数える。'
+    ターン終了時、手札に保留したパートナー最大3種類からブロックを得る。霊力の補正を受け、アップグレード後は火力も適用する。複数の能力の基礎値は加算し、同名のパートナーは1種類と数える。'
 KgAbilityU22:
   Name: そうでしょう？
   Description: '各ターン、|狼化|するたびに|霊力|{Level}を得る。
@@ -380,8 +380,8 @@ KgSenYoDefenseHold:
   Brief: 防御カードを追加のマナを払わずにもう一度使用する。回数はターンをまたいで維持する。
 KgSummonRule:
   Name: 呼応
-  Description: 狼化するたび、このカードを山札か捨て札から手札に移す。
-  Brief: 狼化するたび、このカードを山札か捨て札から手札に移す。
+  Description: 狼化するたび、このカードを山札か捨て札から手札に移す。これ自体は狼影を召喚しない。
+  Brief: 狼化するたび、このカードを山札か捨て札から手札に移す。これ自体は狼影を召喚しない。
 KgAbilityU41:
   Name: 理性ある狼女
   Description: '|狼化|は自分の2ターン持続し、|狼の毛|を生成しない。

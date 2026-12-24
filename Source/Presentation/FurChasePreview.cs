@@ -32,12 +32,13 @@ namespace KagerouPrototype
             {
                 bool hand=location==NeedleLocation.UpgradedHand;
                 string plus=location==NeedleLocation.Discard?"":"+";
-                line=Wolf055Text.Pick(
-                    $"下一根追击：{(hand?"手牌":"弃牌堆")}《狼毫针{plus}》。",
-                    $"下一根追擊：{(hand?"手牌":"棄牌堆")}《狼毫針{plus}》。",
-                    $"Next follow-up: Wolfhair Needle{plus} ({(hand?"hand":"discard pile")}).",
-                    $"次の追撃：{(hand?"手札":"捨て札")}の「狼毛針{plus}」。",
-                    $"다음 추격: {(hand?"손패":"버린 카드 더미")}의 늑대털 바늘{plus}.");
+                string zone=hand?Wolf055Text.Pick("手牌","手牌","hand","手札","손패"):Wolf055Text.Pick("弃牌堆","棄牌堆","discard pile","捨て札","버린 카드 더미");
+                line=Wolf055Text.PickFormat(
+                    $"下一根追击：{zone}《狼毫针{plus}》。",
+                    $"下一根追擊：{zone}《狼毫針{plus}》。",
+                    $"Next follow-up: Wolfhair Needle{plus} ({zone}).",
+                    $"次の追撃：{zone}の「狼毛針{plus}」。",
+                    $"다음 추격: {zone}의 늑대털 바늘{plus}.");
             }
             __result=string.IsNullOrEmpty(__result)?line:line+"\n"+__result;
         }

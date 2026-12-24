@@ -1,0 +1,76 @@
+KgWolfBlood:
+  Name: Lignée du loup
+  Description: 'Ajoute {BaseMana} à la base de mana. Quelques cartes exclusives de |Kagerou| sont ajoutées à la réserve.
+
+    Utilisez Sauvagerie pour vous transformer.
+
+    Gagnez de la Puissance Temporaire au début de votre tour et de l''Esquive après avoir vaincu un ennemi.
+
+    Début de tour : 1 Puissance Temporaire. Ennemi vaincu : 1 Esquive.'
+  FlavorText: Douceur née de la sagesse ; crocs réservés aux incidents.
+  GuestDescription: 'Ajoute {BaseMana} à la base de mana et quelques cartes de |Kagerou Imaizumi| à la réserve.
+
+    Au début de votre tour, gagnez 1 Puissance Temporaire. Gagnez 1 Esquive quand un ennemi meurt.
+
+    Transformez-vous à 10 de Sauvagerie. Chaque transformation augmente le seuil de 2.'
+KgMoonMantle:
+  Name: Manteau de chasse
+  Description: 'Ajoute {BaseMana} à la base de mana.
+
+    Commencez avec 2 loups. Rappelez-en 1 chaque tour.
+
+    Glissements actifs uniquement. Nouvelle lune appelle des loups, Premier quartier augmente la Vigueur, Pleine lune donne <sprite="ManaSprite" name="P"> et vous transforme, Dernier quartier donne de l''Esquive.
+
+    Les autres phases combinent des effets plus faibles des deux côtés.
+
+    Gagnez 2 d''Esprit lors de la première transformation de chaque combat.
+
+    Après votre première transformation de chaque combat, vous pouvez donner |Appel| à 1 carte en main pour ce combat.'
+  FlavorText: La lune croît et décroît ; les ombres du bambou le savent.
+  GuestDescription: 'Ajoute {BaseMana} à la base de mana et quelques cartes de |Kagerou Imaizumi| à la réserve.
+
+    Après avoir joué une carte de Défense Basique, avancez d''une phase et recevez ses récompenses.
+
+    Les glissements naturels n''octroient aucune récompense.'
+KgWolfFumo:
+  Name: Fumo louve
+  Description: Après qu'un autre effet vous a soigné, soignez {Value1} PV.
+  FlavorText: Ouaf ! Ouaf !
+KgYuukaFumo:
+  Name: Fumo de Yuuka Kazami
+  Description: 'Au début du combat, ajoutez une Yuuka Kazami améliorée avec |Éthéré| en main.
+
+    Son coût temporaire est <sprite="ManaSprite" name="2">.
+
+    Tant qu''une Yuuka invoquée est en main, piochez 1 carte supplémentaire au début de votre tour, puis ajoutez jusqu''à 3 |Fleurs de plein été|, selon la place en main.
+
+    Les cartes piochées en plus sont envoyées en |Exil| et remplacées par des Fleurs tant qu''elle reste.
+
+    Les Fleurs ont |Éthéré| et se jouent automatiquement en arrivant en main.
+
+    Chacune donne {FlowerMana}, au maximum 3 fois par tour au total.
+
+    À la fin du début de tour, chaque Yuuka invoquée perd 2 d''Unité et s''en va à 0.'
+  FlavorText: « Mer de fleurs »
+KgMalletEcho:
+  Name: Écho du Maillet
+  Description: Au début de chaque combat, gagnez {Value1} de |Puissance|, {Value1} d'|Esprit|, {Value2} de |Puissance Temporaire| et {Value2} d'|Esprit Temporaire|.
+KgEndlessDarkness:
+  Name: Ténèbres sans fin
+  Description: 'En la ramassant, retirez toutes les cartes de Défense de votre deck ; gagnez 10 PV max par carte retirée.
+
+    Au début de chaque combat, gagnez 10 de |Puissance|, perdez 10 d''|Esprit| et jouez automatiquement 3 cartes de Compétence Rares aléatoires de Kagerou coûtant temporairement 0.
+
+    Au début de chacun de vos tours, perdez 10+n PV et 5+n PV max (n = numéro du tour actuel).
+
+    Chaque fois que vous battez personnellement un ennemi, soignez 10 PV et gagnez 10 PV max.'
+  FlavorText: Je te retrouverai, c'est certain.
+KgKogasaCharm:
+  Name: Porte-bonheur de frayeur
+  Description: Au début de chacun de vos tours, appliquez |Amélioré| au hasard à {Value1} cartes de votre main.
+  FlavorText: Même une louve-garou a sursauté — grand succès !
+KgMoonMirror:
+  Name: Miroir des lunes jumelles
+  Description: 'Chaque phase lunaire gagne 1 emplacement d''inscription supplémentaire.
+
+    Double clair de lune peut désormais apparaître.'

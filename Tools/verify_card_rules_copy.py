@@ -4,6 +4,10 @@ from pathlib import Path
 import yaml
 ROOT=Path(__file__).resolve().parents[1]
 LANGS=('ZhHans','ZhHant','En','Ja','Ko')
+ALL_LANGS=('ZhHans','ZhHant','En','Ja','Ko','Ru','Es','Fr','De','Pt','Pl','Vi','It','Tr','Uk','Hu')
+
+def active_langs(directory):
+    return ALL_LANGS if (directory/'CardsRu.yaml').is_file() else LANGS
 
 def encounter_issues(directory):
     """Validate script keys and format arguments independently of any one translation."""
@@ -22,7 +26,7 @@ def encounter_issues(directory):
         schema['WriggleDialog']['line:kg.wriggle.'+key]=int(key in ('meet','opt.invite','invite.reply','aside','invite.done','rest.reply'))
     errors=[]
     for table,rules in schema.items():
-        for lang in LANGS:
+        for lang in active_langs(directory):
             path=directory/f'{table}{lang}.yaml'
             if not path.is_file():
                 errors.append(f'{path.name}: missing event file')
@@ -47,7 +51,7 @@ def encounter_issues(directory):
 def adventure_issues(directory):
     errors=[]
     tables={}
-    for lang in LANGS:
+    for lang in active_langs(directory):
         for prefix in ('Adventures','GrassrootsDialog'):
             p=directory/f'{prefix}{lang}.yaml'
             if not p.is_file():
@@ -79,7 +83,7 @@ def adventure_issues(directory):
     adv_base=yaml.safe_load((directory/'AdventuresZhHans.yaml').read_text('utf-8-sig')) or {}
     if 'KgWriggleNight' in adv_base:
         wtables={}
-        for lang in LANGS:
+        for lang in active_langs(directory):
             ap=directory/f'Adventures{lang}.yaml'
             adata=yaml.safe_load(ap.read_text('utf-8-sig')) or {}
             wenc=adata.get('KgWriggleNight',{})
@@ -120,7 +124,7 @@ def issues(root):
     use_hand_zone_wording=False
     for table in ('Cards','StatusEffects','Exhibits'):
         sets={}
-        for language in LANGS:
+        for language in active_langs(root/'Localization'):
             p=root/'Localization'/f'{table}{language}.yaml'
             rows=yaml.safe_load(p.read_text('utf-8-sig'));sets[language]=set(rows)
             if table=='Cards' and contextual_previews:
@@ -153,6 +157,7 @@ def main():
     problems=issues(args.root)
     if problems:
         print('\n'.join(problems));return 1
-    print('PASS: five-language rule preflight and registered event text coverage.')
+    langs = active_langs(args.root/'Localization')
+    print(f'PASS: {len(langs)}-language rule preflight and registered event text coverage.')
     return 0
 if __name__=='__main__':sys.exit(main())

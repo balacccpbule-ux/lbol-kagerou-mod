@@ -1,0 +1,51 @@
+line:kg.rinnosuke.notice: “Aa, köşe rafta dış dünyadan bakım aletleri var... Dükkân sahibiyle konuşmadan önce bir bakalım mı?”
+line:kg.rinnosuke.option: '[Satın Al] |{1}|+ veya |{2}|+ için {0} <sprite="Point" name="Gold"> öde. {3} can iyileştir.'
+line:kg.rinnosuke.leave: '[Tezgâha git]'
+line:kg.rinnosuke.ask: “Dükkân sahibi, raftaki o beyaz rulo ve yanındaki ahşap fırça... gerçekten dış dünyadan bakım aletleri mi?”
+line:kg.rinnosuke.explain: “Aynen öyle. Antistatik kıllı bir fırça ve tüy rulosu — dolaşmaya meyilli kalın kürkü olan bir müşteriye pek yakışır.”
+line:kg.rinnosuke.pick: “Hmm... Kourindou kefil oluyorsa bir tane alayım! Buradayken bir fincan sıcak çay ödünç alabilir miyim?”
+line:kg.rinnosuke.bye: “Buyurun. İkisi de gümüş içermez, yani güvendesiniz. Peki satacak eski meraklık eşyanız var mı?”
+line:kg.kogasa.option: '[İyk!] {0} kazan.'
+line:kg.kogasa.yelp: “Gah—!? Nereden çıktın sen?! Kulaklarım neredeyse uçacaktı...”
+line:kg.kogasa.delight: “Vay! Gerçekten bir kurt kadını korkuttum! Yaşasın~! Hatıra olarak kendi dövdüğüm şu tılsımı al!”
+line:kg.kogasa.blush: “Öhöm, sadece ayak uyduruyordum! ...Gerçi bu küçük tılsım gerçekten hoşmuş.”
+line:kg.kogasa.boast: “Hehe! Artık ne kadar korkunç olduğumu biliyorsun!”
+line:kg.kogasa.helpless: “Sana karşı gerçekten kazanamıyorum...”
+line:kg.kogasa.walk: (İkisi kol kola yola devam eder.)
+line:kg.invite.mystia.opening: Kasada paralar şıngırdar. Mystia bir şişle kaseye vurarak ritim tutar. Kyouko Kasodani tepeden el sallar ve Choujuu Gigaku bir ezgi tutturur!
+line:kg.invite.mystia.verse: “Son şiş, dumanı üstünde! Sonuncuyu kim ister, hepsini kim ister? ♪”
+line:kg.invite.mystia.echo: 'Kyouko geri söyler: “Hepsini kim ister? ♪”'
+line:kg.invite.mystia.hum: “Hepsini ben alırım! ♪ ...Hı? Ama tıka basa doydum!”
+line:kg.invite.mystia.invite: “Kagerou, kulakların ritim tutuyor! Koro için pes bir sese ihtiyacımız var. Gel bizimle söyle!”
+line:kg.invite.mystia.option: '[Birlikte söyle] |{0}| kazan.'
+line:kg.invite.mystia.decline: '[Belki bir dahaki sefere]'
+line:kg.invite.mystia.hurry: “Bir kıta daha söylesem ikinciyi sipariş ederim! Hourai Mücevher Dalını geri almam gerek. Bir dahaki sefere!”
+line:kg.invite.mystia.farewell: “O halde bu senin için. İyi yolculuklar! ♪”
+line:kg.invite.mystia.goodbye: “İyi yolculuklar! ♪” Kyouko'nun yankısı Kagerou'yu sonraki iki tepe boyunca izler.
+line:kg.invite.mystia.ask: “Sadece bir nakarat! Hourai Mücevher Dalını geri almam gerek ve şu periler yine yolu kapatıyor…”
+line:kg.invite.mystia.reply: “Duyuyor musun? Ritimle alkışlıyorlar! Kyouko, Kagerou girdiğinde sesini doğuya gönder!”
+line:kg.invite.mystia.whisper: “O zaman biz de batıdan sıvışırız,” diye fısıldar Kagerou. Kyouko ağzını kapatır. “O kısmı yankılamasam iyi olur!”
+line:kg.invite.mystia.aside.solo: Mystia kaseye iki kez vurur. Üçüncü vuruşta şişi Kagerou'ya doğrultur.
+line:kg.invite.mystia.aside.lights: Rumia sahneyi karanlığa gömer. Wriggle'ın üç ateşböceği tam Kagerou'nun burnunun dibinde tek tek yanar.
+line:kg.invite.mystia.aside.duet: Wakasagihime suyun altından mırıldanır. Sekibanki'nin üç başı hep birlikte yanıt verir. “O üçü ben değildim!” diye itiraz eder Kyouko.
+line:kg.invite.mystia.aside.wriggle: Wriggle'ın işaretiyle ateşböcekleri şişin ritmine göre yanıp söner. Kagerou en parlağını izler. Bu sefer erken girmek yok!
+line:kg.invite.mystia.aside.rumia: Rumia ışıkları söndürür. Kagerou ritim için kulaklarını diker. Karanlıktan “Böyle miii oluyor?” sesi süzülür.
+line:kg.invite.mystia.aside.sekibanki: Sekibanki'nin başları perdenin ardından tek tek çıkar. “Sadece BİR pes ses istedim!” diye bağırır Mystia.
+line:kg.invite.mystia.aside.wakasa: Wakasagihime dere yüzeyine hafifçe vurur. Kagerou'nun kulakları ritimle seğirir.
+line:kg.invite.mystia.aside.kogasa: Kogasa şemsiyesini şak diye açar. Kagerou tiz bir nota ciyaklar. Kyouko nefes sesi dahil kusursuz taklit eder.
+line:kg.invite.mystia.aside.medicine: Medicine iki çıngırağı sallar, sonra avuçlarında boğar. Sadece Kagerou için bir vuruşluk sessizlik.
+line:kg.invite.mystia.aside.yuuka: 'Yuuka''nın yanındaki ayçiçekleri hep birlikte sahneye döner. Kagerou fısıldar: “Tüm o sıraya imza mı dağıtmam gerekiyor?”'
+line:kg.invite.mystia.cheer: “Auuuuuu! ♪”
+line:kg.invite.mystia.applause: Uluma doğu sırtında yankılanır. Periler yankının peşinden koşarken tezgahtaki kalabalık “Bir daha!” diye bağırır.
+line:kg.invite.mystia.join: “Tüm kalabalığı uyandırdın! Kyouko, tezgaha bak. Kagerou'ya o dalı geri almasında yardım edeceğim. Dönünce devam!”
+line:kg.invite.mystia.sendoff: “Döndüğünüzde solistlik sırası bende!” diye seslenir Kyouko. Gülüşerek ikisi batı patikasından bambulara süzülür.
+line:kg.invite.rumia.option: '[Siper al] |{0}| kazan.'
+line:kg.invite.rumia.ask: “Rumia, yolun şu kısmını gizleyebilir misin? Burunlarının dibinden sıvışmak istiyorum.”
+line:kg.invite.rumia.reply: “Öyle miii? Ben de geliyorum. ...Elimi tut, tamam mı? Son ağaç sertti.”
+line:kg.invite.rumia.aside: “Kogasa, şemsiyeni öne uzat. Hı? O ağaç az önce ‘ah’ mı dedi?”
+line:kg.invite.rumia.cheer: “Ben önden giderim. Elim, Rumia. O benim kuyruğum!”
+line:kg.invite.medicine.option: '[Rüzgarı yakala] |{0}| kazan.'
+line:kg.invite.medicine.ask: “Hemen arkamızdalar! Medicine, onlara küçük bir dolambaç yaşatabilir misin?”
+line:kg.invite.medicine.reply: “Duydun mu, Su-san? Sadece rüzgar yönünde birazcık. Kagerou, yanımda kal, tamam mı?”
+line:kg.invite.medicine.aside: “Wakasagihime derede mi? Sudan uzak dur, Su-san. Diğer yolu biz kapatırız.”
+line:kg.invite.medicine.cheer: “Hapşu! ...Rüzgar döndü! Çabuk, buradan!”

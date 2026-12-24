@@ -1,0 +1,482 @@
+? '
+
+  Additional entry after Moonshift {0}:'
+: '
+
+  Lần vào bổ sung sau Chuyển Pha {0}:'
+? '
+
+  Additional entry from Chasing the Moon:'
+: '
+
+  Lần vào bổ sung từ Đuổi Trăng:'
+? '
+
+  Chasing the Moon: additional Moonshift {0}.'
+: '
+
+  Đuổi Trăng: Chuyển Pha bổ sung {0}.'
+? '
+
+  Completed: '
+: '
+
+  Hoàn thành: '
+? '
+
+  Does not include future random moon growth from Moonlit Mantle.'
+: '
+
+  Không bao gồm tăng trưởng trăng ngẫu nhiên tương lai từ Áo Choàng Trăng.'
+? '
+
+  Includes high-level entry rewards; excludes Deep Lunar Imprint and other Ability bonuses'
+: '
+
+  Gồm thưởng vào cấp cao; không gồm Dấu Ấn Trăng Sâu và thưởng Năng Lực khác'
+? '
+
+  Mantle combat growth +{0}: effective +{1}'
+: '
+
+  Tăng trưởng chiến đấu Áo Choàng +{0}: hiệu lực +{1}'
+? '
+
+  Memories base +{0}: effective +{1}'
+: '
+
+  Nền ký ức +{0}: hiệu lực +{1}'
+? '
+
+  No active phase: random destination; gain entry rewards once.'
+: '
+
+  Chưa có pha hoạt động: đích ngẫu nhiên; nhận thưởng vào 1 lần.'
+? '
+
+  Refund 1 blue mana'
+: '
+
+  Hoàn lại [mana:1U]'
+? '
+
+  Temporary +{0}: effective +{1}'
+: '
+
+  Tạm thời +{0}: hiệu lực +{1}'
+? '
+
+  {0} No phase: establish or sustain a phase before natural entry'
+: '
+
+  {0} Chưa có pha: thiết lập hoặc duy trì pha trước khi vào tự nhiên'
+? '
+
+  {0} Unknown: random initial phase; distance determines destination.'
+: '
+
+  {0} Chưa rõ: pha khởi đầu ngẫu nhiên; khoảng cách quyết định đích.'
+? '
+
+  {0} |{1}| level {2}: {3}'
+: '
+
+  {0} |{1}| cấp {2}: {3}'
+' (Imprint: base reward ×{0} extra)': ' (Dấu ấn: thưởng cơ bản ×{0} thêm)'
+' (Mantle {0}': ' (Áo Choàng {0}'
+' (extra turn already claimed this round; not granted again)': ' (lượt phụ đã nhận vòng này; không cấp lại)'
+' (in progress)': ' (đang tiến hành)'
+' (total cap {0})': ' (giới hạn tổng {0})'
+' / ': ' / '
+' Each actual entry additionally grants {0} Temporary Firepower.': ' Mỗi lần vào thực tế cho thêm {0} Hỏa Lực Tạm Thời.'
+' Ends at |{0}| level {1}. ': ' Kết thúc ở |{0}| cấp {1}. '
+' Next: {0}.': ' Tiếp: {0}.'
+' and {0} |{1}|': ' và {0} |{1}|'
+' {0} times': ' {0} lần'
+'"Hehe..."': '"Hehe..."'
+'"Hey, you two—if you smash the console now, what are you going to play tomorrow night?"': '"Này, hai người — đập vỡ máy chơi game bây giờ thì tối mai chơi bằng gì?"'
+'"Hey—! Wipe that drool off before you say stuff like that!!"': '"Này—! Lau nước dãi trước khi nói mấy câu đó đi!!"'
+'"Hmph, who cares about coming back tomorrow anyway!"': '"Hừ, ai thèm quay lại ngày mai chứ!"'
+'"Just try laying a finger on it! ...I''ll come get it myself tomorrow night—don''t you dare slip up!"': '"Thử động ngón tay vào xem! ...Tối mai tôi tự tới lấy — đừng hòng sơ suất đấy!"'
+'"Oh? Then I''ll just go ahead and wipe that clear save of yours, shall I?"': '"Ồ? Vậy tôi xóa luôn file lưu phá đảo đó nhé?"'
+'"Sorry to worry you. Take this charm as my thanks."': '"Xin lỗi làm phiền. Cầm lấy bùa này coi như cảm ơn."'
+'"Splendid—I''ll be waiting with freshly washed hands, then."': '"Tuyệt — vậy tôi sẽ rửa sạch tay ngồi chờ nhé."'
+'"Take mine too. Ahem... Don''t go telling everyone about this."': '"Cầm cả của tôi nữa. Khụ... Đừng kể cho ai đấy."'
+'"Tewi, you''re so cute..."': '"Tewi, cậu đáng yêu quá..."'
+'"Whoa—! Ow... She left a pitfall on the way out? And where did this fur come from?"': '"Oa—! Ái... Nó gài hố lúc chạy ra à? Mà lông đâu ra thế này?"'
+): )
+', ': ', '
+', +{0} Temporary Firepower': ', +{0} Hỏa Lực Tạm Thời'
+', 1 extra turn': ', 1 lượt phụ'
+', 1 extra turn (once per round; resets after the entire enemy phase)': ', 1 lượt phụ (mỗi vòng 1 lần; đặt lại sau toàn bộ pha địch)'
+', 1 turn of Flawless': ', 1 lượt Không Tì Vết'
+', gain ': ', nhận '
+', gain 1 extra turn (once per round) and |Time Is Limited|': ', nhận 1 lượt phụ (mỗi vòng 1 lần) và |Giới Hạn Thời Gian|'
+', gain 1 extra turn (once per round); gain |Time Is Limited| when the extra turn starts': ', nhận 1 lượt phụ (mỗi vòng 1 lần); nhận |Giới Hạn Thời Gian| khi lượt phụ bắt đầu'
+', gain 1 extra turn (once per round); gain |Time Limit| when the extra turn starts': ', nhận 1 lượt phụ (mỗi vòng 1 lần); nhận |Giới Hạn Thời Gian| khi lượt phụ bắt đầu'
+', gain 1 rainbow mana': ', nhận [mana:1P]'
+', gain 1 turn of |Flawless|': ', nhận 1 lượt |Không Tì Vết|'
+', gain {0} Firepower': ', nhận {0} Hỏa Lực'
+', gain {0} flat Barrier': ', nhận {0} Rào Chắn cố định'
+', temporary level bonus {0}': ', thưởng cấp tạm thời {0}'
+', then advance {0} more': ', rồi tiến thêm {0}'
+.: .
+20 base Barrier: 20 Rào Chắn cơ bản
+20 base Block: 20 Khiên cơ bản
+50% chance to gain {0} |Block|; 50% chance to gain {1} |Barrier|.: 50% cơ hội nhận {0} |Khiên|; 50% cơ hội nhận {1} |Rào Chắn|.
+50% chance to gain |Block|; 50% chance to gain |Barrier|. The amount is (5 + 5 × {0})% of maximum life.: 50% cơ hội nhận |Khiên|; 50% cơ hội nhận |Rào Chắn|. Số lượng bằng (5 + 5 × {0})% sinh lực tối đa.
+50% for {0} Block, 50% for {1} Barrier: 50% nhận {0} Khiên, 50% nhận {1} Rào Chắn
+': ': ': '
+; clears at your next turn start: ; xóa vào đầu lượt sau
+; effective bonus +{0}: ; thưởng hiệu lực +{0}
+; extra 2 Philosopher's mana: ; thêm [mana:2P]
+'; lost to cap: {0}': '; mất do giới hạn: {0}'
+'A Rational Werewolf: transforming generates no Wolf Fur.': 'Người Sói Lý Trí: biến hình không tạo Lông Sói.'
+'A Rational Werewolf: while in Wolf Form, Wildness is capped at 1 below its threshold.': 'Người Sói Lý Trí: ở Dạng Sói, Dã Tính bị giới hạn ở 1 dưới ngưỡng.'
+Achieve a Perfect Victory as Kagerou.: Đạt Chiến Thắng Hoàn Hảo với Kagerou.
+Achieve a Perfect Victory on Lunatic as Kagerou.: Đạt Chiến Thắng Hoàn Hảo ở mức Lunatic với Kagerou.
+Add 2 |Wolf Fur| with |Replenish| to the discard pile.: Thêm 2 |Lông Sói| có |Lấp Đầy| vào chồng bỏ.
+Add {0} |Wolf Fur| to the discard pile.: Thêm {0} |Lông Sói| vào chồng bỏ.
+Add {0} |Wolf Fur| with |Replenish| to the discard pile.: Thêm {0} |Lông Sói| có |Lấp Đầy| vào chồng bỏ.
+'Additional chase {0}; ': 'Đuổi thêm {0}; '
+Advance one phase: Tiến một pha
+Advance or go back one phase and gain its reward. Without an active phase, enter a random one.: Tiến hoặc lùi một pha và nhận thưởng. Chưa có pha thì vào ngẫu nhiên.
+After entry: Sau khi vào
+Afterimage: Tàn Ảnh
+All enemies: Tất cả kẻ địch
+All phases are at their permanent level cap: Mọi pha đều ở giới hạn cấp vĩnh viễn
+All wolves gain {0} current and base Might this battle.: Mọi sói nhận {0} Uy Lực hiện tại và cơ bản trong trận này.
+Already active or incompatible: Đã kích hoạt hoặc không tương thích
+Always gain {0} |Barrier|.: Luôn nhận {0} |Rào Chắn|.
+Always gain |Barrier| equal to (5 + 5 × {0})% of maximum life.: Luôn nhận |Rào Chắn| bằng (5 + 5 × {0})% sinh lực tối đa.
+At the start of your turn, each copy grants 1 Spirit or Firepower with equal probability.: Đầu lượt, mỗi bản cho 1 Linh Lực hoặc Hỏa Lực xác suất bằng nhau.
+At the start of your turn, each copy grants 2 Spirit or Firepower with equal probability.: Đầu lượt, mỗi bản cho 2 Linh Lực hoặc Hỏa Lực xác suất bằng nhau.
+At this level, also gain {0} |Firepower| and {1} |Weariness|.: Ở cấp này, nhận thêm {0} |Hỏa Lực| và {1} |Rã Rời|.
+At this level, gain {0} |Weariness|.: Ở cấp này, nhận {0} |Rã Rời|.
+At turn start, randomly gain 1 Spirit or Firepower, repeated {0} times.: Đầu lượt ngẫu nhiên nhận 1 Linh Lực hoặc Hỏa Lực, lặp {0} lần.
+At turn start, randomly gain 2 Spirit or Firepower, repeated {0} times.: Đầu lượt ngẫu nhiên nhận 2 Linh Lực hoặc Hỏa Lực, lặp {0} lần.
+Attack stance: Thế tấn công
+? 'Attacked this round: {0}
+
+  Extra plays left: {1}; prepared for next turn: {2}'
+: 'Đòn đánh vòng này: {0}
+
+  Lượt đánh thêm còn: {1}; chuẩn bị cho lượt sau: {2}'
+Auto: Tự động
+? 'Bank {0} Spirit.
+
+  Spirit: {1} → {2}.
+
+  Gain {3} Temporary Spirit next turn.'
+: 'Trữ {0} Linh Lực.
+
+  Linh Lực: {1} → {2}.
+
+  Nhận {3} Linh Lực Tạm Thời lượt sau.'
+Barrier: Rào Chắn
+Base Might +{0}: Uy Lực cơ bản +{0}
+? 'Base rewards · FP = Firepower
+
+  Lines = opposites'
+: 'Thưởng cơ bản · FP = Hỏa Lực
+
+  Đường kẻ = đối lập'
+Being fluffy... is such a hassle.: Lông xù... phiền phức thật đấy.
+Block: Khiên
+Call {0} {1}: Gọi {0} {1}
+Call {0} {1}. At capacity, recall absent wolves instead.: Gọi {0} {1}. Đầy chỗ thì triệu hồi lại sói vắng mặt thay thế.
+Can follow up once for {0} this turn.: Có thể đánh bồi 1 lần gây {0} lượt này.
+Cannot be sent. Prevent up to {0} unblocked attack damage and leave. Deal {1} to the attacker if still alive.: Không thể phái đi. Ngăn tối đa {0} sát thương chưa chặn rồi rời đi. Gây {1} lên kẻ tấn công nếu còn sống.
+Cannot inscribe this mark here: Không thể khắc dấu ấn này ở đây
+Cannot raise the wolf limit: Không thể tăng giới hạn sói
+'Charges: {0}; next entry consumes {1}': 'Số lần: {0}; lần vào sau tốn {1}'
+Chase {0}: Đuổi {0}
+Choose 1 Rare card to add to hand (0 cost, Vanish): Chọn 1 lá Hiếm thêm vào tay (tốn 0, Tan Biến)
+Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): Chọn 1 lá (từ Kỹ Năng Hiếm Kagerou hoặc 4 Kỹ Năng Hiếm liên mod)
+Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Chọn 1 lá Hiếm Kagerou đã nâng cấp thêm vào tay trước khi rút tay mở màn.
+Choose a Teammate to receive support.: Chọn Đồng Đội để nhận hỗ trợ.
+Choose a card in hand to Upgrade: Chọn 1 lá trên tay để nâng cấp
+Choose how much Unity to transfer.: Chọn lượng Gắn Kết muốn chuyển.
+Choose the teammate giving Unity.: Chọn Đồng Đội trao Gắn Kết.
+Choose the teammate receiving Unity.: Chọn Đồng Đội nhận Gắn Kết.
+Clipboard unavailable: Không dùng được bộ nhớ tạm
+'Co-op: level 8 grants only the phase’s base reward.': 'Hợp tác: cấp 8 chỉ cho thưởng cơ bản của pha.'
+Counter stance: Thế phản đòn
+Current: Hiện tại
+'Current phase: ': 'Pha hiện tại: '
+'Current phase: |{0}| (level {1})': 'Pha hiện tại: |{0}| (cấp {1})'
+Dawn in the Bamboo Forest: Rừng Trúc Rạng Đông
+Deal {0}.: Gây {0}.
+Defeat Kagerou Imaizumi as the Act 1 boss.: Hạ Kagerou Imaizumi ở vị trí trùm Màn 1.
+Destination depends on the initial phase.: Đích phụ thuộc vào pha khởi đầu.
+Dispatch: Điều Phái
+Don't look down on a wolf—: Đừng coi thường sói—
+'Draw ': 'Rút '
+Draw 1: Rút 1
+During Triangle Fang, double Wildness gain; Wildness transformations have no trigger limit.: 'Khi Nanh Tam Giác hiệu lực: nhân đôi Dã Tính nhận được; biến hình Dã Tính không có giới hạn.'
+'During Triangle Fang: double Wildness gain, no per-round trigger limit.': 'Khi Nanh Tam Giác hiệu lực: nhân đôi Dã Tính nhận được, không giới hạn mỗi vòng.'
+Enter all eight moon phases in one combat as Kagerou.: Vào đủ tám pha trăng trong một trận với Kagerou.
+Enter |{0}|: Vào |{0}|
+'Enter |{0}|, then chase {1} to ': 'Vào |{0}|, rồi đuổi {1} đến '
+Entry {0}: Lần vào {0}
+Every transformation grants supplies, with no per-round limit.: Mỗi lần biến hình đều cho tiếp tế, không giới hạn mỗi vòng.
+Extra turn +: Lượt phụ +
+'Extra turn: used': 'Lượt phụ: đã dùng'
+Fang +2: Nanh +2
+Fang · Low +2: Nanh · Thấp +2
+Firepower: Hỏa Lực
+First: Đầu tiên
+First Quarter: Trăng Thượng Huyền
+'Flawless ': 'Không Tì Vết '
+From level 4, also gain 2 |Firepower| and |Weariness| equal to your level.: Từ cấp 4, nhận thêm 2 |Hỏa Lực| và |Rã Rời| bằng cấp độ.
+From level 4, gain |Weariness| equal to your level.: Từ cấp 4, nhận |Rã Rời| bằng cấp độ.
+Full Moon: Trăng Tròn
+Gain {0} Graze: Nhận {0} Né Tránh
+Gain {0} Graze.: Nhận {0} Né Tránh.
+Gain {0} Temporary Firepower.: Nhận {0} Hỏa Lực Tạm Thời.
+Gain {0} |Barrier|.: Nhận {0} |Rào Chắn|.
+Gain {0} |Block|.: Nhận {0} |Khiên|.
+Gain {Value1} |Temporary Firepower|.: Nhận {Value1} |Hỏa Lực Tạm Thời|.
+Give up to 1 card in hand Call: Gắn Hô Ứng cho tối đa 1 lá trên tay
+Go back one phase: Lùi một pha
+Graze: Né Tránh
+'Graze ': 'Né Tránh '
+HP: HP
+Heal 3 life each time. Excess healing becomes Barrier.: Hồi 3 sinh lực mỗi lần. Hồi dư biến thành Rào Chắn.
+Heal {0} life. Excess healing becomes |Barrier|.: Hồi {0} sinh lực. Hồi dư biến thành |Rào Chắn|.
+Healing decreases from 5 to −1 with each transformation; negative values cause life loss.: Hồi máu giảm từ 5 xuống −1 qua mỗi lần biến hình; số âm gây mất máu.
+Hehe, I'll definitely find you.: Hehe, tôi nhất định sẽ tìm ra bạn.
+Home: Nhà
+Home by Moonlight: Nhà Dưới Ánh Trăng
+Home · Recall 1: Nhà · Gọi về 1
+Home · Recall 1 wolf. If all are present, the strongest gains {0} Might.: Nhà · Triệu hồi lại 1 sói. Nếu đủ mặt, con mạnh nhất nhận {0} Uy Lực.
+Honestly, was scaring me that fun...? Don't pull a prank like that on me again!: Thật tình, dọa tôi vui đến thế à...? Đừng bày trò như thế nữa!
+Howl at the Moon: Hú Lên Trăng
+Human: Người
+I hope you'll keep me entertained this time.: Mong lần này ngươi sẽ làm ta vui.
+I want to, I want to stay with you forever...: Tôi muốn... muốn ở bên bạn mãi mãi...
+'If no further transformation occurs: ': 'Nếu không còn biến hình nào nữa: '
+'Illustrator: ': 'Minh họa: '
+Independent previews of Moonshift 1 / 2 (destination rewards only): Xem trước độc lập Chuyển Pha 1 / 2 (chỉ thưởng đích)
+Kagerou: Kagerou
+Kagerou Imaizumi: Kagerou Imaizumi
+Kagerou feels thoroughly refreshed.: Kagerou cảm thấy sảng khoái hoàn toàn.
+Last Quarter: Trăng Hạ Huyền
+Levels 1–3 generate no |Wolf Fur|. From level 4, add 4 |Wolf Fur| with |Replenish| to the discard pile.: Cấp 1–3 không tạo |Lông Sói|. Từ cấp 4, thêm 4 |Lông Sói| có |Lấp Đầy| vào chồng bỏ.
+Levels 1–3 generate no |Wolf Fur|. From level 4, add half your level in |Wolf Fur| to the discard pile, rounded up.: Cấp 1–3 không tạo |Lông Sói|. Từ cấp 4, thêm nửa cấp (làm tròn lên) |Lông Sói| vào chồng bỏ.
+Levels 1–3 heal 3 life; level 4 and above heal 1. Excess healing becomes |Barrier|.: Cấp 1–3 hồi 3 sinh lực; cấp 4 trở lên hồi 1. Hồi dư biến thành |Rào Chắn|.
+Light · Draw 1: Ánh Sáng · Rút 1
+'Lv ': 'Cấp '
+'Lv 8 extra turn: once per round; Time Limit when it begins': 'Cấp 8 lượt phụ: mỗi vòng 1 lần; Giới Hạn Thời Gian khi bắt đầu'
+Lv {0}: Cấp {0}
+? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
+
+  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
+: 'Các pha trăng xoay theo thứ tự. Mỗi lần vào nhận thưởng theo cấp điểm đến. Cấp gốc 1; tối đa 8.
+
+  Trăng Non → Trăng Lưỡi Liềm Đầu Tháng → Trăng Thượng Huyền → Trăng Khuyết Đầu Tháng → Trăng Tròn → Trăng Khuyết Cuối Tháng → Trăng Hạ Huyền → Trăng Lưỡi Liềm Cuối Tháng.'
+Moon rewards: Thưởng trăng
+Moonflip: Đảo Trăng
+Moonflip preview (enter the opposite phase directly): Xem trước Đảo Trăng (vào thẳng pha đối lập)
+Moonshift 1: Chuyển Pha 1
+Moonshift {0}: Chuyển Pha {0}
+'Moonshift:': 'Chuyển Pha:'
+New Moon: Trăng Non
+Next: Tiếp theo
+'Next follow-up: Wolfhair Needle{0} ({1}).': 'Đòn đánh bồi kế tiếp: Kim Lông Sói{0} ({1}).'
+Next two turn starts (assuming no further cards played): Hai đầu lượt kế tiếp (giả sử không đánh thêm lá)
+? 'Night of the Blood Moon.
+
+  Gain 210 <sprite="Point" name="Power">. Double all further <sprite="Point" name="Power"> gains this run.
+
+  Normal enemies favor attacks. At the start of combat, all units gain 1, 2, or 4 Firepower in Acts 1, 2, and 3 respectively.'
+: 'Đêm Huyết Nguyệt.
+
+  Nhận 210 <sprite="Point" name="Power">. Nhân đôi mọi <sprite="Point" name="Power"> nhận thêm trong lượt chơi này.
+
+  Kẻ địch thường ưu tiên tấn công. Đầu trận, mọi đơn vị nhận 1, 2 hoặc 4 Hỏa Lực ở Màn 1, 2, 3 tương ứng.'
+Night of the Full Moon.: Đêm Trăng Tròn.
+No Attack can gain Dispatch: Không có lá Tấn Công nào nhận được Điều Phái
+No active moon phase: Không có pha trăng hoạt động
+No active phase. Enter a random phase and gain its reward.: Chưa có pha hoạt động. Vào 1 pha ngẫu nhiên và nhận thưởng.
+No follow-up ready.: Chưa có đòn đánh bồi nào sẵn sàng.
+No other card can receive a permanent imprint: Không có lá khác nhận được dấu ấn vĩnh viễn
+No other hand card can receive an imprint: Không có lá khác trên tay nhận được dấu ấn
+No passive effect: Không có hiệu ứng bị động
+No phase, no reward: Không có pha, không có thưởng
+No summoned Teammate in your hand or discard pile.: Không có Đồng Đội đã triệu hồi trên tay hoặc chồng bỏ.
+No teammate in the draw pile.: Không có Đồng Đội trong chồng rút.
+No turn recorded yet: Chưa ghi nhận lượt nào
+No wolf available: Không có sói sẵn sàng
+Not in combat: Ngoài trận đấu
+? 'Only active shifts trigger the destination and its mark.
+
+  New calls wolves, First Quarter raises Might, Full grants 1 rainbow mana and transforms you, Last Quarter grants Graze. Other phases combine weaker effects from both sides.'
+: 'Chỉ chuyển pha chủ động kích hoạt điểm đến và dấu ấn.
+
+  Trăng Non gọi sói, Trăng Thượng Huyền tăng Uy Lực, Trăng Tròn cho [mana:1P] và biến hình, Trăng Hạ Huyền cho Né Tránh. Các pha khác kết hợp hiệu ứng nhỏ hơn của cả hai bên.'
+Permanent level {0}/3 (max).: Cấp vĩnh viễn {0}/3 (tối đa).
+'Permanent level: {0} → {1} (max 3).': 'Cấp vĩnh viễn: {0} → {1} (tối đa 3).'
+Permanently raise by 1 level, up to 3.: Tăng vĩnh viễn 1 cấp, tối đa 3.
+Play: Đánh
+Present · {0}/{1}: Có mặt · {0}/{1}
+'Progress: {0}.': 'Tiến độ: {0}.'
+Rainbow mana: Mana cầu vồng
+Random first phase, rewards unknown: Pha đầu ngẫu nhiên, chưa rõ thưởng
+Random initial phase: Pha khởi đầu ngẫu nhiên
+Random initial phase; distance determines destination. Enter and gain rewards only once, at the destination: Pha khởi đầu ngẫu nhiên; khoảng cách quyết định đích. Chỉ vào và nhận thưởng 1 lần tại đích
+Random phase; rewards unknown: Pha ngẫu nhiên; chưa rõ thưởng
+Ready: Sẵn sàng
+Refund 1 blue mana: Hoàn lại [mana:1U]
+Requires a non-X-cost card in the discard pile: Cần 1 lá không có chi phí X trong chồng bỏ
+Requires an active moon phase: Cần có pha trăng đang hoạt động
+Requires at least 1 Wolf Fur in the draw pile, discard pile or hand: Cần ít nhất 1 Lông Sói trong chồng rút, chồng bỏ hoặc trên tay
+Requires two summoned teammates with transferable Unity.: Cần hai Đồng Đội đã triệu hồi có Gắn Kết chuyển được.
+Rewards by level for this phase: Thưởng theo cấp cho pha này
+Scry 3: Tiên Đoán 3
+Second: Thứ hai
+'Seen this round: ': 'Đã thấy vòng này: '
+? 'So scary...
+
+  Humans are so scary...'
+: 'Sợ quá...
+
+  Con người đáng sợ quá...'
+? 'Spend {0} Temporary Spirit.
+
+  Spirit: {1} → {2}.
+
+  Base damage: {3}.'
+: 'Tiêu {0} Linh Lực Tạm Thời.
+
+  Linh Lực: {1} → {2}.
+
+  Sát thương gốc: {3}.'
+Spirit: Linh Lực
+Take a Breather: Thở Phào
+Take a Breather (Barrier): Thở Phào (Rào Chắn)
+Temp FP: HL Tạm
+Temp Spirit: LL Tạm
+Temp. FP: HL Tạm
+Temp. FP +{0}: HL Tạm +{0}
+Temp. Spirit: LL Tạm
+Temporary Firepower: Hỏa Lực Tạm Thời
+Temporary Spirit: Linh Lực Tạm Thời
+Tewi flees into the bamboo.: Tewi chạy vào rừng trúc.
+The Whole Lunar Cycle: Trọn Vòng Nguyệt Ảnh
+'This choice: Moonshift {0} (destination only)': 'Lựa chọn này: Chuyển Pha {0} (chỉ đích)'
+This level generates no |Wolf Fur|.: Cấp này không tạo |Lông Sói|.
+This level grants no base |Firepower| or |Weariness|.: Cấp này không cho |Hỏa Lực| hay |Rã Rời| cơ bản.
+This level grants no |Weariness|.: Cấp này không cho |Rã Rời|.
+This time, I've come prepared.: Lần này tôi đã chuẩn bị rồi.
+Three Howls in One Night: Ba Tiếng Hú Một Đêm
+Total Firepower: Tổng Hỏa Lực
+Transfer {0} Unity.: Chuyển {0} Gắn Kết.
+Transform: Biến hình
+Transform and gain {0}.: Biến hình và nhận {0}.
+Transform three times in one turn as Kagerou.: Biến hình ba lần trong một lượt với Kagerou.
+? 'Transformations this turn: {0}; highest single-turn count this combat: {1}.
+
+  Lasts for {2} more of your turns.'
+: 'Số lần biến hình lượt này: {0}; cao nhất một lượt trận này: {1}.
+
+  Còn {2} lượt nữa.'
+Triggers at most once per round.: Kích hoạt tối đa 1 lần mỗi vòng.
+Triggers at most once per round; afterwards, accumulate up to 1 below the next threshold.: Kích hoạt tối đa 1 lần mỗi vòng; sau đó tích đến 1 dưới ngưỡng kế tiếp.
+'True · ': 'Thật · '
+Turn: Lượt
+Turn copied: Lượt đã chép
+'Turns remaining: {0}; Weariness: {1}': 'Số lượt còn lại: {0}; Rã Rời: {1}'
+Uses no slot. Fades at the start of your next turn.: Không chiếm chỗ. Tan biến đầu lượt sau.
+Waiting for Wolf Form: Chờ Dạng Sói
+Waning Crescent: Trăng Lưỡi Liềm Cuối Tháng
+Waning Gibbous: Trăng Khuyết Cuối Tháng
+Waxing Crescent: Trăng Lưỡi Liềm Đầu Tháng
+Waxing Gibbous: Trăng Khuyết Đầu Tháng
+Werewolf of the Bamboo Forest: Người sói rừng trúc
+What did you do!?: Cô làm gì thế!?
+What, didn't get enough of a beating last time?: Sao, trận đòn lần trước chưa đủ à?
+Where are you...!: Bạn ở đâu rồi...!
+Wildness triggers Wolf Form at most twice between the starts of your turns, then caps at 1 below its threshold.: Dã Tính kích hoạt Dạng Sói tối đa 2 lần giữa các đầu lượt của bạn, rồi dừng ở 1 dưới ngưỡng.
+Wildness triggers Wolf Form at most twice per round.: Dã Tính kích hoạt Dạng Sói tối đa 2 lần mỗi vòng.
+Wildness triggers Wolf Form at most twice per round; afterwards, accumulate up to 1 below the next threshold.: Dã Tính kích hoạt Dạng Sói tối đa 2 lần mỗi vòng; sau đó dừng ở 1 dưới ngưỡng.
+? 'Wildness {0}/{1}; next Wolf Form level {2}
+
+  Manual Moonshifts this round: {3}; Weariness: {4}'
+: 'Dã Tính {0}/{1}; cấp Dạng Sói tiếp theo {2}
+
+  Chuyển Pha thủ công vòng này: {3}; Rã Rời: {4}'
+'Wildness: {0}/{1}.': 'Dã Tính: {0}/{1}.'
+Win a run as Kagerou.: Thắng một lượt chơi với Kagerou.
+? 'With her companions beside her, Kagerou keeps a cooler head. The Wildness threshold for her first transformation rises to {0}.
+
+  She can no longer focus deeply enough for a level 8 moon phase to grant an extra turn.'
+: 'Có đồng đội bên cạnh, Kagerou giữ được bình tĩnh. Ngưỡng Dã Tính lần biến hình đầu tăng lên {0}.
+
+  Cô không thể tập trung đủ sâu để pha trăng cấp 8 cho lượt phụ.'
+Wolf: Sói
+Wolf Form: Dạng Sói
+Wolf Form level: Cấp Dạng Sói
+'Wolf Form: 3 Temporary Firepower, heal 3 life, gain {0}, gain {1}, draw 1 card.': 'Dạng Sói: 3 Hỏa Lực Tạm Thời, hồi 3 sinh lực, nhận {0}, nhận {1}, rút 1 lá.'
+'Wolf Fur available: {0}.': 'Lông Sói hiện có: {0}.'
+'Wolf supplies claimed this round: {0}/{1}; reset after all enemies finish acting.': 'Tiếp tế sói đã nhận vòng này: {0}/{1}; đặt lại sau khi mọi kẻ địch hành động xong.'
+Wolf · Might {0}: Sói · Uy Lực {0}
+You again... Of all people.: Lại là cô... Trong bao nhiêu người.
+You're back...: Cô quay lại rồi...
+You're the challenger here!!!: Ngươi mới là kẻ thách đấu ở đây!!!
+'[Borrow] Lose 67%{0} max life. Gain Mallet''s Echo.': '[Mượn] Mất 67%{0} sinh lực tối đa. Nhận Tiếng Vọng Của Vồ.'
+'[Make Peace] Gain 100 <sprite="Point" name="Power">.': '[Làm hòa] Nhận 100 <sprite="Point" name="Power">.'
+'[Scare] Frighten Tewi away. Gain 1 |Wolf Fur|.': '[Dọa] Dọa Tewi chạy mất. Nhận 1 |Lông Sói|.'
+always gain {0} Barrier: luôn nhận {0} Rào Chắn
+discard pile: chồng bỏ
+draw {0} cards: rút {0} lá
+enter Wolf Form (level {0}), {1}, draw 1 card: vào Dạng Sói (cấp {0}), {1}, rút 1 lá
+enter Wolf Form once, {0}: vào Dạng Sói một lần, {0}
+'gain ': 'nhận '
+gain {0} Graze: nhận {0} Né Tránh
+gain {0} Temporary Firepower: nhận {0} Hỏa Lực Tạm Thời
+gain {0} Temporary Firepower, heal {1} (excess becomes Barrier); {2}: nhận {0} Hỏa Lực Tạm Thời, hồi {1} (dư thành Rào Chắn); {2}
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier), and always gain {2}% of maximum life as Barrier: nhận {0} Hỏa Lực Tạm Thời, hồi {1} sinh lực (dư thành Rào Chắn) và luôn nhận {2}% sinh lực tối đa làm Rào Chắn
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier); roll Block or Barrier equally at {2}% max life: nhận {0} Hỏa Lực Tạm Thời, hồi {1} sinh lực (dư thành Rào Chắn); quay Khiên hoặc Rào Chắn tỉ lệ bằng nhau ở {2}% sinh lực tối đa
+gain {0} Temporary Firepower, {1}; {2}: nhận {0} Hỏa Lực Tạm Thời, {1}; {2}
+gain {0} Temporary Spirit: nhận {0} Linh Lực Tạm Thời
+gain {0} blue mana: nhận [mana:{0}U]
+gain {0} green mana: nhận [mana:{0}G]
+gain {0} red mana: nhận [mana:{0}R]
+gain {0} |{1}|: nhận {0} |{1}|
+hand: tay
+heal {0} life: hồi {0} sinh lực
+level {0} Wolf Form, {1}, draw 1 card: Dạng Sói (cấp {0}), {1}, rút 1 lá
+level {0} Wolf Form, {1}, {2}, draw 1 card: Dạng Sói (cấp {0}), {1}, {2}, rút 1 lá
+'level {0} Wolf Form, {1}; supplies exhausted this round: no mana or card draw.': 'Dạng Sói (cấp {0}), {1}; hết tiếp tế vòng này: không mana hoặc rút lá.'
+lose {0} life: mất {0} sinh lực
+'no': không
+no life change: không đổi sinh lực
+none: không có
+transformations this turn: lần biến hình lượt này
+'yes': có
+'{0} (current level)': '{0} (cấp hiện tại)'
+'{0} + Wolf Form level': '{0} + cấp Dạng Sói'
+'{0} + {1} (current level) = {2}': '{0} + {1} (cấp hiện tại) = {2}'
+'{0} base Barrier': '{0} Rào Chắn cơ bản'
+'{0} base Block': '{0} Khiên cơ bản'
+'{0} damage{1}': '{0} sát thương{1}'
+'{0} level {1}/{2}; permanent {3}/3': '{0} cấp {1}/{2}; vĩnh viễn {3}/3'
+'{0}: |{1}|, level {2}: {3}': '{0}: |{1}|, cấp {2}: {3}'
+? '|Moonshift| {0}
+
+  '
+: '|Chuyển Pha| {0}
+
+  '
+? '|{0}| (level {1})
+
+  {2}'
+: '|{0}| (cấp {1})
+
+  {2}'
+“Hit me with it again.”: “Đánh tôi thêm lần nữa đi.”
+? “Pfft, peace and justice, really? Done! I'll put the mallet away—the echo is all yours. Just don't tear down the bamboo forest with it!”
+: “Phì, hòa bình với công lý thật à? Được thôi! Tôi cất vồ — tiếng vọng thuộc về cô. Đừng làm sập rừng trúc là được!”
+“Swing away! For peace and justice in Gensokyo!”: “Vung hết sức đi! Vì hòa bình và công lý ở Gensokyo!”
+“This hit is going to sting real bad. Are you sure?”: “Cú này đau lắm đấy. Chắc chưa?”

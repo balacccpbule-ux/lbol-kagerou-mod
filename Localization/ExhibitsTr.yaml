@@ -1,0 +1,76 @@
+KgWolfBlood:
+  Name: Kurt Soyu
+  Description: 'Mana tabanına {BaseMana} ekler. |Kagerou|''nun bazı özel kartları kart havuzuna eklenir.
+
+    Dönüşmek için Vahşet kullan.
+
+    Turunun başında Geçici Ateşgücü, bir düşmanı yendiğinde Sıyrılma kazan.
+
+    Tur başı: 1 Geçici Ateşgücü. Düşman yen: 1 Sıyrılma.'
+  FlavorText: Bilgelikten doğan incelik; olaylar için saklanan dişler.
+  GuestDescription: 'Mana tabanına {BaseMana} ve kart havuzuna |Kagerou Imaizumi|''nin bazı kartlarını ekler.
+
+    Turunun başında 1 Geçici Ateşgücü kazan. Bir düşman öldüğünde 1 Sıyrılma kazan.
+
+    10 Vahşette dönüş. Her dönüşüm eşiği 2 artırır.'
+KgMoonMantle:
+  Name: Av Pelerini
+  Description: 'Mana tabanına {BaseMana} ekler.
+
+    2 kurtla başla. Her tur 1 tanesini geri çağır.
+
+    Sadece aktif kayışlar. Yeni Ay kurt çağırır, İlk Dördün Gücü artırır, Dolunay <sprite="ManaSprite" name="P"> verip seni dönüştürür, Son Dördün Sıyrılma verir.
+
+    Diğer evreler iki tarafın zayıf etkilerini birleştirir.
+
+    Her savaşta ilk dönüşümde 2 Ruh kazan.
+
+    Her savaşta ilk dönüşümünden sonra elindeki 1 karta o savaş için |Çağrı| verebilirsin.'
+  FlavorText: Ay büyür ve küçülür; bambu gölgeleri bilir.
+  GuestDescription: 'Mana tabanına {BaseMana} ve kart havuzuna |Kagerou Imaizumi|''nin bazı kartlarını ekler.
+
+    Basit bir Savunma kartı oynadıktan sonra 1 evre ilerle ve ödüllerini al.
+
+    Doğal kayışlar ödül vermez.'
+KgWolfFumo:
+  Name: Kurt Fumo
+  Description: Başka bir etki seni iyileştirdikten sonra {Value1} can iyileştir.
+  FlavorText: Hav! Hav!
+KgYuukaFumo:
+  Name: Yuuka Kazami Fumo
+  Description: 'Savaş başında eline |Eterik| özellikli yükseltilmiş bir Yuuka Kazami ekle.
+
+    Geçici bedeli <sprite="ManaSprite" name="2">.
+
+    Elinde çağrılmış bir Yuuka varken tur başında 1 ek kart çek, sonra el boşluğu kadar en fazla 3 |Yaz Ortası Çiçekleri| ekle.
+
+    Fazladan çekilen kartlar o kalırken |Sürgün| edilir ve Çiçeklerle değişir.
+
+    Çiçekler |Eterik| özelliklidir ve ele geldiğinde otomatik oynanır.
+
+    Her biri {FlowerMana} verir; kendi turunda toplam en fazla 3 kez.
+
+    Tur başı işleme sonunda çağrılmış her Yuuka 2 Birlik kaybeder ve 0''da ayrılır.'
+  FlavorText: “Çiçek Denizi”
+KgMalletEcho:
+  Name: Tokmağın Yankısı
+  Description: Her savaşın başında {Value1} |Ateşgücü|, {Value1} |Ruh|, {Value2} |Geçici Ateşgücü| ve {Value2} |Geçici Ruh| kazan.
+KgEndlessDarkness:
+  Name: Sonsuz Karanlık
+  Description: 'Aldığında destendeki tüm Savunma kartlarını kaldır; kaldırılan her kart için 10 Azami Can kazan.
+
+    Her savaşın başında 10 |Ateşgücü| kazan, 10 |Ruh| kaybet ve geçici bedeli 0 olan 3 rastgele Nadir Kagerou Beceri kartını otomatik oyna.
+
+    Her turunun başında 10+n can ve 5+n Azami Can kaybet (n = mevcut tur sayısı).
+
+    Bir düşmanı bizzat yendiğinde 10 can iyileştir ve 10 Azami Can kazan.'
+  FlavorText: Seni kesinlikle bulacağım.
+KgKogasaCharm:
+  Name: Korku Hatıra Tılsımı
+  Description: Her turunun başında elindeki {Value1} karta rastgele |Yükseltme| uygula.
+  FlavorText: Bir kurt kadın bile o sürprizden sıçradı — büyük başarı!
+KgMoonMirror:
+  Name: İkiz Ay Aynası
+  Description: 'Her ay evresi 1 ek nakış yuvası kazanır.
+
+    İkiz Mehtap artık ortaya çıkabilir.'

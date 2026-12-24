@@ -39,7 +39,7 @@ namespace KagerouPrototype {
  public abstract class KgDispatchImprintCard:KgPermanentImprintCard {}
  public abstract class KgPermanentImprintCard:DisposableCard {
   bool Dispatch=>Id=="KgH36";
-  Card[] Targets()=>GameRun?.BaseDeck.Where(c=>c.InstanceId!=InstanceId&&(Dispatch?KgDispatchImprints.Eligible(c):!KgSummonImprints.Permanent(c))).ToArray()??Array.Empty<Card>();
+  Card[] Targets()=>GameRun?.BaseDeck.Where(c=>c.InstanceId!=InstanceId&&(Dispatch?KgDispatchImprints.Eligible(c):KgSummonImprints.Eligible(c)&&!KgSummonImprints.Permanent(c))).ToArray()??Array.Empty<Card>();
   public override bool CanUse=>(!Dispatch||GameRun?.Player is KgImaizumiKagerou p&&p.MoonMode)&&Targets().Length>0;
   public override string CantUseMessage=>Dispatch?Wolf055Text.Pick("没有可赋予派遣的攻击牌","沒有可賦予派遣的攻擊牌","No Attack can gain Dispatch","派遣を付与できる攻撃カードがない","출격을 부여할 공격 카드가 없습니다"):KgLocale.Text("没有可永久刻印的其他牌","No other card can receive a permanent imprint");
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){
@@ -60,7 +60,7 @@ namespace KagerouPrototype {
  }
  public abstract class KgTemporarySummonCard:KgTextCard {
   bool Defensive=>Id=="KgU40";
-  Card[] Targets()=>Battle?.HandZone.Where(c=>!ReferenceEquals(c,this)&&!KgSummonImprints.Has(c)).ToArray()??Array.Empty<Card>();
+  Card[] Targets()=>Battle?.HandZone.Where(c=>!ReferenceEquals(c,this)&&KgSummonImprints.Eligible(c)&&!KgSummonImprints.Has(c)).ToArray()??Array.Empty<Card>();
   public override bool CanUse=>Defensive||Targets().Length>0;
   public override string CantUseMessage=>KgLocale.Text("手中没有可刻印的其他牌","No other hand card can receive an imprint");
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){

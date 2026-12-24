@@ -41,7 +41,7 @@ namespace KagerouPrototype {
   private IEnumerable<Card> FurCards()=>Battle.DrawZone.Concat(Battle.DiscardZone).Concat(Battle.HandZone).Where(IsFur);
   public int FurAvailable=>Battle==null?0:FurCards().Count();
   public string FurAvailability=>Battle==null?"":FurAvailabilityText(FurAvailable);
-  public static string FurAvailabilityText(int n)=>Wolf055Text.Pick($"当前可处理：{n}张狼毛。",$"當前可處理：{n}張狼毛。",$"Wolf Fur available: {n}.",$"処理できる狼の毛：{n}枚。",$"처리 가능한 늑대 털: {n}장.");
+  public static string FurAvailabilityText(int n)=>Wolf055Text.PickFormat($"当前可处理：{n}张狼毛。",$"當前可處理：{n}張狼毛。",$"Wolf Fur available: {n}.",$"処理できる狼の毛：{n}枚。",$"처리 가능한 늑대 털: {n}장.");
   public int VisitedMoons=>Player?.Rules?.DistinctMoonsThisTurn??0;
   private int PendingBreakDamage;
   public int ThornLifeCost=>5;
@@ -114,8 +114,9 @@ namespace KagerouPrototype {
      foreach(var a in Shoot(new UnitSelector(Battle.AllAliveEnemies.Sample(GameRun.BattleRng)),1))yield return a;
    }
    if((Slot=="I06"||Slot=="C09"&&!keepMoon||Slot=="U12")&&p!=null)foreach(var a in p.MoveMoon())yield return a;
-   if(nums.B>0&&(Slot!="C11"||!Wolf))yield return new CastBlockShieldAction(unit,Block);
-   if(nums.S>0&&((Slot!="C11"&&Slot!="U11")||Wolf))yield return new CastBlockShieldAction(unit,Shield);
+   if(nums.B>0&&(Slot!="C11"||!Wolf)&&!Battle.BattleShouldEnd&&unit.IsAlive)yield return new CastBlockShieldAction(unit,Block);
+   if(nums.S>0&&((Slot!="C11"&&Slot!="U11")||Wolf)&&!Battle.BattleShouldEnd&&unit.IsAlive)yield return new CastBlockShieldAction(unit,Shield);
+   if(Battle.BattleShouldEnd||!unit.IsAlive)yield break;
    switch(Slot){
     case "C01":
      // A canceled or missing strike is not a blocked hit. Rabbit repeats
@@ -192,7 +193,7 @@ namespace KagerouPrototype {
     case "R19":{
      var weaveBatch=new KgExileBatchPresentation(FurCards());int removed=0;
      foreach(var c in weaveBatch.Cards){var exile=weaveBatch.For(c);yield return exile;if(!exile.IsCanceled)removed++;}
-     if(removed>=1){var coat=Library.CreateCard(removed>=N(5,3)?"KgT04":removed>=N(3,2)?"KgT03":"KgT02");if(IsUpgraded)coat.Upgrade();yield return new AddCardsToHandAction(coat);}break;}
+     if(removed>=1){var coat=Library.CreateCard(removed>=N(4,3)?"KgT04":removed>=N(2,2)?"KgT03":"KgT02");if(IsUpgraded)coat.Upgrade();yield return new AddCardsToHandAction(coat);}break;}
     case "R20":{
      var available=Battle.ExileZone.Where(c=>c.Id!=Id&&!c.IsForbidden&&c.CanUse
       &&(c.Config.MoneyCost??0)<=GameRun.Money).ToArray();
@@ -248,7 +249,7 @@ namespace KagerouPrototype {
     if(card==null)yield break;
     yield return new DrawSelectedCardAction(card);
     if(freeAndExile&&card.Zone==CardZone.Hand){
-     card.SetTurnCost(ManaGroup.Empty);
+     if(!card.IsXCost)card.SetTurnCost(ManaGroup.Empty);
      card.IsExile=true;
      card.NotifyChanged();
     }

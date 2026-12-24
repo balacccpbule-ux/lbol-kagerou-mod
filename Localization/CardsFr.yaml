@@ -1,0 +1,1584 @@
+KgI01:
+  Name: Bond
+  Description: Inflige {Damage} points de dégâts.
+  UpgradedDescription: Inflige {Damage} points de dégâts.
+KgI02:
+  Name: Se mettre à couvert
+  Description: Gagnez {Block} de |Bouclier|.
+  UpgradedDescription: Gagnez {Block} de |Bouclier|.
+KgI03:
+  Name: Chasse en tandem
+  Description: Inflige {Damage} points de dégâts.
+  UpgradedDescription: Inflige {Damage} points de dégâts.
+KgI04:
+  Name: Appel de la meute
+  Description: 'Appelez 1 loup.
+
+    |Bascule lunaire|.'
+  UpgradedDescription: 'Appelez 1 loup.
+
+    |Bascule lunaire|.'
+KgI05:
+  Name: Aiguiser les griffes
+  Description: 'Gagnez 2 de |Puissance Temporaire|.
+
+    Piochez 1 carte.'
+  UpgradedDescription: 'Gagnez 3 de |Puissance Temporaire|.
+
+    Piochez 1 carte d''Attaque.'
+KgI06:
+  Name: Veille lunaire
+  Description: '|Glissement lunaire| 1.
+
+    Gagnez {Block} de |Bouclier|.'
+  UpgradedDescription: '|Glissement lunaire| 1.
+
+    Gagnez {Block} de |Bouclier|.'
+KgI07:
+  Name: Goût du sang
+  Description: 'Perdez 1 PV.
+
+    Piochez 2 cartes.'
+  UpgradedDescription: 'Perdez 1 PV 2 fois.
+
+    Piochez 3 cartes.'
+KgC01:
+  Name: Griffes croisées
+  Description: 'Inflige {Damage} points de dégâts {TextValue1} fois.
+
+    Si aucun coup n''inflige de dégâts aux PV, applique 1 |Vulnérable| à la cible.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts {TextValue1} fois.
+
+    Si aucun coup n''inflige de dégâts aux PV, applique 1 |Vulnérable| à la cible.'
+KgC02:
+  Name: Balayage
+  Description: Inflige {Damage} points de dégâts à tous les ennemis.
+  UpgradedDescription: Inflige {Damage} points de dégâts à tous les ennemis. |Esprit| augmente ces dégâts.
+KgC03:
+  Name: Croc de loup « Croc de loup assoiffé de sang »
+  Description: 'Inflige {Damage} points de dégâts {BloodFangStrikes} fois.
+
+    Chaque |Forme de loup| déclenchée durant ce combat ajoute 1 coup.
+
+    À chaque coup faisant perdre des PV à un ennemi, restaure {RecoveryPerHit} PV.
+
+    Si cette carte restaure au moins {TextValue1} PV, piochez {TextValue2} Attaques. Elles ont un |Coût temporaire| de {FreeMana} et gagnent |Exil|.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts {BloodFangStrikes} fois.
+
+    Chaque |Forme de loup| déclenchée durant ce combat ajoute 1 coup.
+
+    À chaque coup faisant perdre des PV à un ennemi, restaure {RecoveryPerHit} PV.
+
+    Si cette carte restaure au moins {TextValue1} PV, piochez {TextValue2} Attaques. Elles ont un |Coût temporaire| de {FreeMana} et gagnent |Exil|.'
+KgC04:
+  Name: Sirius « Bond à grande vitesse »
+  Description: 'Inflige {Damage} points de dégâts {Hits} fois.
+
+    Si l''un des coups fait perdre des PV à la cible, gagnez {TextValue1} d''|Esquive|. Sinon, gagnez {Shield} de |Barrière|.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts {Hits} fois.
+
+    Si l''un des coups fait perdre des PV à la cible, gagnez {TextValue1} d''|Esquive|. Sinon, gagnez {Shield} de |Barrière|.'
+KgC05:
+  Name: Rugissement « Rugissement étrange »
+  Description: 'Applique {TextValue1} tours de |Faible| et {RoarPowerReduction} de |Diminution Temporaire de Puissance| à tous les ennemis.
+
+    La réduction est égale à votre nombre de transformations ce tour.'
+  UpgradedDescription: 'Applique {TextValue1} tours de |Faible| et {RoarPowerReduction} de |Diminution Temporaire de Puissance| à tous les ennemis.
+
+    La réduction est égale à votre nombre de transformations ce tour.'
+  NonbattleDescription: 'Applique {TextValue1} tours de |Faible| à tous les ennemis.
+
+    Applique |Diminution Temporaire de Puissance| à tous les ennemis égale au nombre de transformations ce tour.'
+  UpgradedNonbattleDescription: 'Applique {TextValue1} tours de |Faible| à tous les ennemis.
+
+    Applique |Diminution Temporaire de Puissance| à tous les ennemis égale au nombre de transformations ce tour.'
+KgC06:
+  Name: Transformation « Croc stellaire »
+  Description: 'Inflige {Damage} points de dégâts {Hits} fois.
+
+    Perdez toute votre |Puissance| et |Puissance Temporaire|.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts {Hits} fois.
+
+    La |Puissance| est deux fois plus efficace sur chaque coup.
+
+    Perdez toute votre |Puissance| et |Puissance Temporaire|.'
+KgC07:
+  Name: Garde accroupie
+  Description: Gagnez {Block} de |Bouclier|.
+  UpgradedDescription: Gagnez {Block} de |Bouclier|.
+KgC08:
+  Name: Voile de feuilles
+  Description: Gagnez {Block} de |Bouclier| et {TextValue1} d'|Esquive|.
+  UpgradedDescription: Gagnez {Block} de |Bouclier| et {TextValue1} d'|Esquive|.
+KgC09:
+  Name: Garde lunaire
+  Description: 'Choisissez : rester, gagner {TextValue1} d''|Esquive| et piocher 1 carte ; ou |Glissement lunaire| 1.
+
+    Gagnez {Block} de |Bouclier|.'
+  UpgradedDescription: 'Choisissez : rester, gagner {TextValue1} d''|Esquive| et piocher 1 carte ; ou |Glissement lunaire| 1.
+
+    Gagnez {Block} de |Bouclier|.'
+KgC10:
+  Name: Refuge épineux
+  Description: 'Perdez {ThornLifeCost} PV.
+
+    Gagnez {Block} de |Bouclier|.
+
+    Gagnez {ThornFirepower} de |Puissance Temporaire|.'
+  UpgradedDescription: 'Perdez {ThornLifeCost} PV.
+
+    Gagnez {Block} de |Bouclier|.
+
+    Gagnez {ThornFirepower} de |Puissance Temporaire|.'
+KgC11:
+  Name: Anticiper
+  Description: 'Gagnez {Block} de |Bouclier|.
+
+    En |Forme de loup|, gagnez {Shield} de |Barrière| à la place.'
+  UpgradedDescription: 'Gagnez {Block} de |Bouclier|.
+
+    En |Forme de loup|, gagnez {Shield} de |Barrière| à la place.'
+KgC12:
+  Name: Qu'est-ce que tu regardes ?
+  Description: 'Gagnez {TextValue1} de |Puissance Temporaire|.
+
+    |Exil| jusqu''à {TextValue2} |Fourrure de loup| de la pioche, de la défausse et de la main.
+
+    Si au moins une est envoyée en |Exil|, gagnez {TextValue3} d''|Esquive| et piochez 1 carte.'
+  UpgradedDescription: 'Gagnez {TextValue1} de |Puissance Temporaire|.
+
+    |Exil| jusqu''à {TextValue2} |Fourrure de loup| de la pioche, de la défausse et de la main.
+
+    Si au moins une est envoyée en |Exil|, gagnez {TextValue3} d''|Esquive| et piochez 1 carte.'
+KgC13:
+  Name: Écouter le vent
+  Description: '|Sonde| 3.
+
+    Piochez 1 carte.'
+  UpgradedDescription: '|Sonde| 5.
+
+    Piochez 1 carte.'
+KgC14:
+  Name: Bain de lune
+  Description: '|Glissement lunaire| {TextValue1}.
+
+    Piochez {TextValue2} carte.'
+  UpgradedDescription: '|Glissement lunaire| {TextValue1}.
+
+    Piochez {TextValue2} cartes.'
+KgC15:
+  Name: Pas de côté
+  Description: 'Gagnez {TextValue1} d''|Esquive|.
+
+    Piochez {TextValue2} carte.'
+  UpgradedDescription: 'Gagnez {TextValue1} d''|Esquive|.
+
+    Piochez {TextValue2} cartes.'
+KgC16:
+  Name: Regarde la lune !
+  Description: '|Glissement lunaire| 1.
+
+    Piochez 1 carte.'
+  UpgradedDescription: '|Glissement lunaire| 2.
+
+    Piochez 2 cartes.'
+KgC17:
+  Name: La voie du loup
+  Description: Chaque fois que vous entrez en |Forme de loup|, gagnez 1 de |Puissance| supplémentaire.
+  UpgradedDescription: Chaque fois que vous entrez en |Forme de loup|, gagnez 1 de |Puissance| supplémentaire.
+KgC18:
+  Name: Mes compagnes
+  Description: 'Gagnez {Block} de |Bouclier|.
+
+    Jouez toutes les cartes Alliée non invoquées de la pioche, de la défausse et de la main.
+
+    Les Alliées déjà invoquées dans ces zones gagnent {CompanionSupportGain} d''Unité et vont en main.
+
+    Au début de votre tour, gagnez au hasard {TextValue1} d''|Esprit| ou {TextValue1} de |Puissance|.
+
+    À la fin de votre tour, gagnez {TextValue2} de |Bouclier| par Alliée distincte en |Retenue| en main, jusqu''à {TextValue3} types. |Esprit| s''applique à chacune.'
+  UpgradedDescription: 'Gagnez {Block} de |Bouclier|.
+
+    Jouez toutes les cartes Alliée non invoquées de la pioche, de la défausse et de la main.
+
+    Les Alliées déjà invoquées dans ces zones gagnent {CompanionSupportGain} d''Unité et vont en main.
+
+    Au début de votre tour, gagnez au hasard {TextValue1} d''|Esprit| ou {TextValue1} de |Puissance|.
+
+    À la fin de votre tour, gagnez {TextValue2} de |Bouclier| par Alliée distincte en |Retenue| en main, jusqu''à {TextValue3} types. |Esprit| et |Puissance| s''appliquent à chacune.'
+KgU01:
+  Name: Griffes brise-armure
+  Description: 'Retire tout le |Bouclier| et toute la |Barrière| de la cible.
+
+    Inflige {Damage} points de dégâts {Hits} fois.'
+  UpgradedDescription: 'Retire tout le |Bouclier| et toute la |Barrière| de la cible.
+
+    Inflige {Damage} points de dégâts {Hits} fois.'
+KgU02:
+  Name: Rouvrir la plaie
+  Description: 'Inflige {Damage} points de dégâts 2 fois.
+
+    Si {SelfName} inflige des dégâts aux PV, applique 1 |Vulnérable| et |Faible|.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts 2 fois.
+
+    Si {SelfName} inflige des dégâts aux PV, applique 2 |Vulnérable| et |Faible|.'
+KgU03:
+  Name: Poursuite volante
+  Description: Ajoute {TextValue1} |Tête volante| en main.
+  UpgradedDescription: Ajoute {TextValue1} |Tête volante| en main.
+KgU04:
+  Name: Lame de vent
+  Description: 'Inflige {Damage} points de dégâts à chaque ennemi.
+
+    Gagnez {TextValue1} d''|Esquive|.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts à chaque ennemi.
+
+    Gagnez {TextValue1} d''|Esquive|.'
+KgU05:
+  Name: Signe du loup « Bond de l'anneau stellaire »
+  Description: 'Choisissez |Glissement lunaire| {TextValue1} ou {TextValue2}.
+
+    Inflige {Damage} points de dégâts {TextValue3} fois.'
+  UpgradedDescription: 'Choisissez |Glissement lunaire| {TextValue1}, {TextValue2} ou {TextValue3}.
+
+    Inflige {Damage} points de dégâts {TextValue4} fois.'
+KgU06:
+  Name: Sandévasion
+  Description: 'Gagnez {GrazeGain} d''|Esquive|.
+
+    Inflige {GrazeStrikePreview} points de dégâts.
+
+    Chaque |Esquive| ajoute {DamagePerGraze} points de dégâts.'
+  UpgradedDescription: 'Gagnez {GrazeGain} d''|Esquive|.
+
+    Inflige {GrazeStrikePreview} points de dégâts.
+
+    Chaque |Esquive| ajoute {DamagePerGraze} points de dégâts.'
+  NonbattleDescription: 'Gagnez {GrazeGain} d''|Esquive|.
+
+    Inflige {ConfigDamage} points de dégâts de base plus {DamagePerGraze} par |Esquive| que vous avez alors.'
+  UpgradedNonbattleDescription: 'Gagnez {GrazeGain} d''|Esquive|.
+
+    Inflige {ConfigDamage} points de dégâts de base plus {DamagePerGraze} par |Esquive| que vous avez alors.'
+KgU07:
+  Name: Croc bestial
+  Description: 'Perdez {TextValue1} PV.
+
+    Inflige {Damage} points de dégâts.
+
+    Gagnez {TextValue2} de |Puissance|.'
+  UpgradedDescription: 'Perdez {TextValue1} PV.
+
+    Inflige {Damage} points de dégâts.
+
+    Gagnez {TextValue2} de |Puissance|.'
+KgU08:
+  Name: Attendre son heure
+  Description: 'Inflige {Damage} points de dégâts.
+
+    Gagnez {ReflectionAmount} de |Réflexion|.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts.
+
+    Gagnez {ReflectionAmount} de |Réflexion|.'
+KgU09:
+  Name: Patrouille nocturne
+  Description: Gagnez {Block} de |Bouclier| et 2 de |Revigoration|.
+  UpgradedDescription: Gagnez {Block} de |Bouclier| et 3 de |Revigoration|.
+KgU10:
+  Name: Lucioles gardiennes
+  Description: 'Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+
+    Si une Alliée invoquée est en main, gagnez {OpeningCounterAmount} de |Contre d''ouverture|.'
+  UpgradedDescription: 'Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+
+    Si une Alliée invoquée est en main, gagnez {OpeningCounterAmount} de |Contre d''ouverture|.'
+KgU11:
+  Name: Garde instinctive
+  Description: 'Gagnez {Block} de |Bouclier|.
+
+    En |Forme de loup|, gagnez {Shield} de |Barrière|.'
+  UpgradedDescription: 'Gagnez {Block} de |Bouclier|.
+
+    En |Forme de loup|, gagnez {Shield} de |Barrière|.'
+KgU12:
+  Name: En attendant le lever de lune
+  Description: '|Glissement lunaire| {TextValue1}.
+
+    |Stocker l''Esprit| jusqu''à {TextValue2}.
+
+    Gagnez {Block} de |Bouclier|.'
+  UpgradedDescription: '|Glissement lunaire| {TextValue1}.
+
+    |Stocker l''Esprit| jusqu''à {TextValue2}.
+
+    Gagnez {Block} de |Bouclier|.'
+KgU13:
+  Name: Résistance des branches
+  Description: 'Gagnez {Block} de |Bouclier|.
+
+    Gagnez {TextValue1} de |Contre d''ouverture|.'
+  UpgradedDescription: 'Gagnez {Block} de |Bouclier|.
+
+    Gagnez {TextValue1} de |Contre d''ouverture|.'
+KgU14:
+  Name: Hurlement d'appel du sang
+  Description: 'Perdez {TextValue1} PV {TextValue2} fois séparément.
+
+    Gagnez {TextValue3} de |Puissance Temporaire|.
+
+    Piochez {TextValue4} carte.'
+  UpgradedDescription: 'Perdez {TextValue1} PV {TextValue2} fois séparément.
+
+    Gagnez {TextValue3} de |Puissance Temporaire|.
+
+    Piochez {TextValue4} cartes.'
+KgU15:
+  Name: Clair de lune dans les manches
+  Description: 'Gagnez {TextValue1} d''|Esprit Temporaire|.
+
+    |Glissement lunaire| {TextValue2}.'
+  UpgradedDescription: 'Gagnez {TextValue1} d''|Esprit Temporaire|.
+
+    |Glissement lunaire| {TextValue2}.'
+KgU16:
+  Name: Contemplation lunaire
+  Description: Piochez 1 carte.
+  UpgradedDescription: Piochez 1 carte.
+KgU17:
+  Name: Garder pour plus tard
+  Description: 'Piochez {TextValue1} carte.
+
+    Vous pouvez appliquer |Retenue| à une autre carte sans coût X en main.
+
+    Son premier lancement normal au prochain tour coûte {OneAnyMana} de moins.'
+  UpgradedDescription: 'Piochez {TextValue1} carte.
+
+    Vous pouvez appliquer |Retenue| à une autre carte sans coût X en main.
+
+    Son premier lancement normal au prochain tour coûte {OneAnyMana} de moins.'
+KgU18:
+  Name: Choisissez votre lune
+  Description: 'Choisissez |Glissement lunaire| 1 ou 2.
+
+    Choisir |Glissement lunaire| 1 rembourse [mana:1U].
+
+    Gagnez de l''Esprit Temporaire égal à la distance choisie.'
+  UpgradedDescription: 'Choisissez |Glissement lunaire| 1, 2 ou 3.
+
+    Choisir |Glissement lunaire| 1 rembourse [mana:1U].
+
+    Gagnez de l''Esprit Temporaire égal à la distance choisie.'
+KgU19:
+  Name: Secouer les feuilles
+  Description: 'Gagnez 2 de |Revigoration|.
+
+    Piochez 1 carte.'
+  UpgradedDescription: 'Gagnez 3 de |Revigoration|.
+
+    Piochez 1 carte.'
+KgU20:
+  Name: Respiration posée
+  Description: Piochez 3 cartes, puis envoyez en |Exil| 2 cartes de votre main.
+  UpgradedDescription: Piochez 4 cartes, puis envoyez en |Exil| jusqu'à 2 cartes de votre main.
+KgU21:
+  Name: Répit au clair de lune
+  Description: 'Gagnez [mana:2R] et [mana:2U].
+
+    |Découvert| 1.'
+  UpgradedDescription: 'Gagnez [mana:3R] et [mana:3U].
+
+    |Découvert| 2.'
+KgU22:
+  Name: N'est-ce pas ?
+  Description: 'À chaque tour, lorsque vous entrez en |Forme de loup|, gagnez 1 d''|Esprit|.
+
+    Après la pioche de début de tour, envoyez en |Exil| jusqu''à 1 carte d''État de votre main.'
+  UpgradedDescription: 'À chaque tour, lorsque vous entrez en |Forme de loup|, gagnez 2 d''|Esprit|.
+
+    Après la pioche de début de tour, envoyez en |Exil| jusqu''à 2 cartes d''État de votre main.'
+KgU23:
+  Name: Souffle d'une ombre passagère
+  Description: Pour les {TextValue1} premières attaques ennemies que vous esquivez avec |Esquive| chaque manche, gagnez {TextValue2} d'|Esprit Temporaire| au début de votre prochain tour.
+  UpgradedDescription: Pour les {TextValue1} premières attaques ennemies que vous esquivez avec |Esquive| chaque manche, gagnez {TextValue2} d'|Esprit Temporaire| au début de votre prochain tour.
+KgU24:
+  Name: Journal lunaire
+  Description: 'La première fois par tour que vous recevez une récompense de |Glissement lunaire| manuel, piochez 1 carte.
+
+    |Glissement lunaire| 1.'
+  UpgradedDescription: 'La première fois par tour que vous recevez une récompense de |Glissement lunaire| manuel, piochez 1 carte.
+
+    |Glissement lunaire| 1.'
+KgU25:
+  Name: Le sang s'emballe
+  Description: La première fois que vous perdez des PV, gagnez 1 de |Sauvagerie|. Se réinitialise au début de chacun de vos tours.
+  UpgradedDescription: La première fois que vous perdez des PV, gagnez 2 de |Sauvagerie|. Se réinitialise au début de chacun de vos tours.
+KgU26:
+  Name: Repos dans les bois
+  Description: Chaque fois que |Forme de loup| prend fin, gagnez 5 de |Barrière| et 1 d'|Esquive|.
+  UpgradedDescription: Chaque fois que |Forme de loup| prend fin, gagnez 8 de |Barrière| et 1 d'|Esquive|.
+KgU27:
+  Name: Sekibanki
+  Description: '{FriendS}Inflige {Damage} points de dégâts {TextValue1} fois.
+
+    {FriendP}À la fin de votre tour : inflige {PassiveDamage} points de dégâts à un ennemi aléatoire.'
+  ExtraDescription1: '{FriendA}Inflige {ActiveDamage} points de dégâts à l''ennemi ayant le moins de PV.'
+  ExtraDescription3: '{FriendU}Inflige {UltimateDamage} points de dégâts {TextValue1} fois à l''ennemi ayant le moins de PV. Piochez {TextValue2} carte.'
+  UpgradedDescription: '{FriendS}Inflige {Damage} points de dégâts {TextValue1} fois.
+
+    {FriendP}À la fin de votre tour : inflige {PassiveDamage} points de dégâts à un ennemi aléatoire.'
+  UpgradedExtraDescription1: '{FriendA}Inflige {ActiveDamage} points de dégâts à l''ennemi ayant le moins de PV.'
+  UpgradedExtraDescription3: '{FriendU}Inflige {UltimateDamage} points de dégâts {TextValue1} fois à l''ennemi ayant le moins de PV. Piochez {TextValue2} cartes.'
+  ExtraDescription2: '{FriendA2}Inflige {SecondActiveDamage} points de dégâts à chaque ennemi. Applique |Vulnérable| pour 1 tour.'
+  UpgradedExtraDescription2: '{FriendA2}Inflige {SecondActiveDamage} points de dégâts à chaque ennemi. Applique |Vulnérable| pour 1 tour.'
+KgU28:
+  Name: Wakasagihime
+  Description: '{FriendS}Gagnez {SummonShield} de |Barrière|.
+
+    {FriendP}À la fin de votre tour : gagnez {PassiveShield} de |Barrière|.'
+  ExtraDescription1: '{FriendA}Gagnez {ActiveBlock} de |Bouclier| et {TextValue4} d''|Esquive|.'
+  ExtraDescription3: '{FriendU}Gagnez {UltimateShield} de |Barrière|. Gagnez {TextValue6} de |Revigoration|.'
+  UpgradedDescription: '{FriendS}Gagnez {SummonShield} de |Barrière|.
+
+    {FriendP}À la fin de votre tour : gagnez {PassiveShield} de |Barrière|.'
+  UpgradedExtraDescription1: '{FriendA}Gagnez {ActiveBlock} de |Bouclier| et {TextValue4} d''|Esquive|.'
+  UpgradedExtraDescription3: '{FriendU}Gagnez {UltimateShield} de |Barrière|. Gagnez {TextValue6} de |Revigoration|.'
+  ExtraDescription2: '{FriendA2}Gagnez {SecondActiveSpirit} d''|Esprit Temporaire|. |Bascule lunaire|.'
+  UpgradedExtraDescription2: '{FriendA2}Gagnez {SecondActiveSpirit} d''|Esprit Temporaire|. |Bascule lunaire|.'
+KgR01:
+  Name: Signe du croc « Crocs canins lunaires »
+  Description: 'Inflige {Damage} points de dégâts deux fois.
+
+    En Forme de loup, chaque coup gagne 6 dégâts par transformation lors de votre tour le plus actif de ce combat.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts deux fois.
+
+    En Forme de loup, chaque coup gagne 8 dégâts par transformation lors de votre tour le plus actif de ce combat.'
+KgR02:
+  Name: Barrage de pépins de pastèque !
+  Description: Inflige {Damage} points de dégâts {TextValue1} fois, chaque coup visant un ennemi aléatoire.
+  UpgradedDescription: Inflige {Damage} points de dégâts {TextValue1} fois, chaque coup visant un ennemi aléatoire.
+KgR03:
+  Name: Briser l'encerclement
+  Description: 'Retire jusqu''à 20 de |Bouclier| et jusqu''à 20 de |Barrière| à la cible.
+
+    Inflige des dégâts égaux au total retiré.
+
+    Gagnez 1 d''|Esquive|.'
+  UpgradedDescription: 'Retire jusqu''à 30 de |Bouclier| et jusqu''à 30 de |Barrière| à la cible.
+
+    Inflige des dégâts égaux au total retiré.
+
+    Gagnez 2 d''|Esquive|.'
+KgR04:
+  Name: Coucher de lune, lever du jour
+  Description: 'Dépense tout votre |Esprit Temporaire disponible| pour augmenter les dégâts de {TextValue1} par point.
+
+    Inflige {Damage} points de dégâts à chaque ennemi.
+
+    |Précis|. |Exil|.'
+  UpgradedDescription: 'Dépense tout votre |Esprit Temporaire disponible| pour augmenter les dégâts de {TextValue1} par point.
+
+    Inflige {Damage} points de dégâts à chaque ennemi.
+
+    |Précis|. |Exil|.'
+KgR05:
+  Name: Perdue dans les bambous
+  Description: Gagnez {TextValue1} d'|Esquive| et {Shield} de |Barrière|.
+  UpgradedDescription: Gagnez {TextValue1} d'|Esquive| et {Shield} de |Barrière|.
+KgR06:
+  Name: Sanctuaire lunaire
+  Description: 'Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+
+    |Glissement lunaire| {TextValue3}.'
+  UpgradedDescription: 'Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+
+    |Glissement lunaire| {TextValue3}.'
+KgR07:
+  Name: Rugissement « Hurlement de pleine lune »
+  Description: 'Entrez en |Pleine lune|.
+
+    Si vous êtes déjà en |Pleine lune|, déclenchez-la à nouveau.
+
+    Compte comme {TextValue1} |Glissement lunaire| manuel.'
+  UpgradedDescription: 'Entrez en |Pleine lune|.
+
+    Si vous êtes déjà en |Pleine lune|, déclenchez-la à nouveau.
+
+    Compte comme {TextValue1} |Glissement lunaire| manuel.'
+KgR08:
+  Name: Graver la lune
+  Description: Inscrivez de façon permanente |Croc|, |Foyer| ou |Lumière| sur la phase actuelle.
+  UpgradedDescription: Inscrivez de façon permanente |Croc|, |Foyer| ou |Lumière| sur la phase actuelle.
+KgR09:
+  Name: Maîtrise de l'ombre lunaire
+  Description: 'Lors d''une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
+
+    |Bascule lunaire|.'
+  UpgradedDescription: 'Lors d''une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
+
+    |Bascule lunaire|.'
+KgR10:
+  Name: Un souffle entre les bambous
+  Description: '|Stocker l''Esprit| jusqu''à {TextValue1}.
+
+    Gagnez {Block} de |Bouclier|.'
+  UpgradedDescription: '|Stocker l''Esprit| jusqu''à {TextValue1}.
+
+    Gagnez {Block} de |Bouclier|.'
+KgR11:
+  Name: Respirer avec la lune
+  Description: À chaque tour, gagnez {TextValue2} d'|Esprit Temporaire| en entrant manuellement dans chacune des {TextValue1} premières phases lunaires distinctes.
+  UpgradedDescription: À chaque tour, gagnez {TextValue2} d'|Esprit Temporaire| en entrant manuellement dans chacune des {TextValue1} premières phases lunaires distinctes.
+KgR12:
+  Name: Emportée par le vent
+  Description: 'Entrez en |Forme de loup|.
+
+    Gagnez de la |Puissance Temporaire| égale à la somme de ses gains de base de toutes vos transformations ce combat, celle-ci incluse.
+
+    Gagnez autant de |Bouclier|, non affecté par |Esprit|.'
+  UpgradedDescription: 'Entrez en |Forme de loup|.
+
+    Gagnez de la |Puissance Temporaire| égale à la somme de ses gains de base de toutes vos transformations ce combat, celle-ci incluse.
+
+    Gagnez autant de |Bouclier|, non affecté par |Esprit|.'
+KgR13:
+  Name: Sang bestial bouillonnant
+  Description: Chaque fois que vous entrez en |Forme de loup|, gagnez {TextValue1} de |Puissance Temporaire| supplémentaire et <sprite="ManaSprite" name="R">, puis piochez {TextValue3} carte.
+  UpgradedDescription: Chaque fois que vous entrez en |Forme de loup|, gagnez {TextValue1} de |Puissance Temporaire| supplémentaire et <sprite="ManaSprite" name="P">, puis piochez {TextValue3} carte.
+KgR14:
+  Name: Empreinte lunaire profonde
+  Description: 'À chaque tour, complétez une paire de |Phases opposées| pour répéter la récompense de base de la seconde phase.
+
+    Une fois par paire et par tour.'
+  UpgradedDescription: 'À chaque tour, complétez une paire de |Phases opposées| pour répéter la récompense de base de la seconde phase.
+
+    Une fois par paire et par tour.'
+KgR15:
+  Name: La lune ne se couche jamais
+  Description: Piochez 1 carte.
+  UpgradedDescription: Piochez 1 carte.
+KgR16:
+  Name: Lune au-delà des bambous
+  Description: Les 2 premières fois par manche que vous esquivez une attaque ennemie avec |Esquive|, gagnez [mana:1G] et 2 de |Revigoration|.
+  UpgradedDescription: Les 3 premières fois par manche que vous esquivez une attaque ennemie avec |Esquive|, gagnez [mana:1G] et 2 de |Revigoration|.
+KgR17:
+  Name: Courage dans la retenue
+  Description: 'Gagnez {TextValue1} de |Barrière|.
+
+    À la fin de votre tour, si vous n''avez joué aucune carte d''Attaque ce tour, jouez les {TextValue2} premières cartes d''Attaque du prochain tour une fois de plus.'
+  UpgradedDescription: 'Gagnez {TextValue1} de |Barrière|.
+
+    À la fin de votre tour, si vous n''avez joué aucune carte d''Attaque ce tour, jouez les {TextValue2} premières cartes d''Attaque du prochain tour une fois de plus.'
+KgT01:
+  Name: Tête volante
+  Description: Inflige {Damage} points de dégâts.
+  UpgradedDescription: Inflige {Damage} points de dégâts.
+KgC19:
+  Name: Toilettage
+  Description: Envoyez en |Exil| jusqu'à {TextValue1} |Fourrure de loup| de la pioche, de la défausse et de la main.
+  UpgradedDescription: Envoyez en |Exil| jusqu'à {TextValue1} |Fourrure de loup| de la pioche, de la défausse et de la main.
+KgC20:
+  Name: Secouer les vêtements
+  Description: 'Gagnez {Block} de |Bouclier|.
+
+    Envoyez en |Exil| jusqu''à {TextValue1} |Fourrure de loup| de la pioche, de la défausse et de la main.'
+  UpgradedDescription: 'Gagnez {Block} de |Bouclier|.
+
+    Envoyez en |Exil| jusqu''à {TextValue1} |Fourrure de loup| de la pioche, de la défausse et de la main.'
+KgU29:
+  Name: Lisser la fourrure
+  Description: Pour chaque {TextValue1} |Fourrure de loup| envoyée en |Exil|, gagnez {TextValue2} de |Bouclier|.
+  UpgradedDescription: Pour chaque {TextValue1} |Fourrure de loup| envoyée en |Exil|, gagnez {TextValue2} de |Bouclier|.
+KgU30:
+  Name: Anticiper
+  Description: 'Placez 1 carte sans coût X de la défausse au sommet de la pioche.
+
+    Son prochain lancement normal coûte {PreparedMana}.'
+  UpgradedDescription: 'Placez 1 carte sans coût X de la défausse au sommet de la pioche.
+
+    Son prochain lancement normal coûte {PreparedMana}.'
+KgR18:
+  Name: Yuuka Kazami
+  Description: '{FriendS}Retirez définitivement toute |Fourrure de loup| de ce combat, exil compris, et de votre deck.
+
+    Envoyez en |Exil| toutes les cartes d''État et d''Infortune de votre main, pioche et défausse.
+
+    Si au moins {FurRewardThreshold} |Fourrure de loup| ont été retirées du combat, gagnez {FurRewardMana} et ajoutez |{FlowerMemoryName}| en main. Elle gagne |Éthéré| et coûte temporairement {FreeMana}.
+
+    Après invocation, déplacez cette carte dans la défausse.
+
+    {FriendP}À la fin de votre tour : gagnez {OneGreenMana} et piochez {PassiveDraw} carte(s). Envoyez en |Exil| {PassiveExileCount} carte(s) d''État de votre main.'
+  ExtraDescription1: '{FriendA}Ajoutez |Canon magique| en main.
+
+    Elle coûte temporairement {FreeMana}.'
+  ExtraDescription3: '{FriendU}Détruit de force un ennemi aléatoire.'
+  UpgradedDescription: '{FriendS}Retirez définitivement toute |Fourrure de loup| de ce combat, exil compris, et de votre deck.
+
+    Envoyez en |Exil| toutes les cartes d''État et d''Infortune de votre main, pioche et défausse.
+
+    Si au moins {FurRewardThreshold} |Fourrure de loup| ont été retirées du combat, gagnez {FurRewardMana} et ajoutez |{FlowerMemoryName}| en main. Elle gagne |Éthéré| et coûte temporairement {FreeMana}.
+
+    Après invocation, déplacez cette carte dans la défausse.
+
+    {FriendP}À la fin de votre tour : gagnez {OneGreenMana} et piochez {PassiveDraw} carte(s). Envoyez en |Exil| {PassiveExileCount} carte(s) d''État de votre main.'
+  UpgradedExtraDescription1: '{FriendA}Ajoutez |Canon magique+| en main.
+
+    Elle coûte temporairement {FreeMana}.'
+  UpgradedExtraDescription3: '{FriendU}Détruit de force un ennemi aléatoire.'
+KgR19:
+  Name: Tricoter un pull de « fourrure »
+  Description: 'Envoyez en |Exil| toute |Fourrure de loup| de la pioche, défausse et main.
+
+    Ajoutez un |Manteau de fourrure| en main.
+
+    Sa rareté dépend du nombre envoyé en |Exil| : {TextValue1} pour Commune, {TextValue2} pour Peu commune, {TextValue3} pour Rare.
+
+    Injouable sans |Fourrure de loup|.
+
+    {FurAvailability}'
+  UpgradedDescription: 'Envoyez en |Exil| toute |Fourrure de loup| de la pioche, défausse et main.
+
+    Ajoutez un |Manteau de fourrure| amélioré en main.
+
+    Sa rareté dépend du nombre envoyé en |Exil| : {TextValue1} pour Commune, {TextValue2} pour Peu commune, {TextValue3} pour Rare.
+
+    Injouable sans |Fourrure de loup|.
+
+    {FurAvailability}'
+KgR20:
+  Name: Raviver les braises
+  Description: 'Choisissez jusqu''à 1 carte en exil autre que {SelfName}. Jouez-la sur des cibles aléatoires.
+
+    Si aucune carte n''est éligible, piochez {TextValue1} carte.'
+  UpgradedDescription: 'Choisissez jusqu''à 1 carte en exil autre que {SelfName}. Jouez-la sur des cibles aléatoires.
+
+    Si aucune carte n''est éligible, piochez {TextValue1} carte.'
+KgR21:
+  Name: Feuilles en petit bois
+  Description: Les {TextValue1} premières fois par tour que vous envoyez une carte en |Exil|, gagnez [mana:{TextValue2}R].
+  UpgradedDescription: Les {TextValue1} premières fois par tour que vous envoyez une carte en |Exil|, gagnez [mana:{TextValue2}R].
+KgT02:
+  Name: Manteau de fourrure
+  Description: Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+  UpgradedDescription: Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+KgT03:
+  Name: Manteau de fourrure
+  Description: Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+  UpgradedDescription: Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+KgT04:
+  Name: Manteau de fourrure
+  Description: Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+  UpgradedDescription: Gagnez {Block} de |Bouclier| et {Shield} de |Barrière|.
+KgT05:
+  Name: Fourrure de loup
+  Description: 'Gagnez {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Se joue automatiquement en arrivant en main.'
+  UpgradedDescription: 'Gagnez {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Se joue automatiquement en arrivant en main.'
+KgR22:
+  Name: Toilettage scientifique
+  Description: 'Au début de chaque tour, gagnez {TextValue1} de |Revigoration|.
+
+    Déclenchez cet effet une fois immédiatement.
+
+    Toutes les {TextValue2} cartes envoyées en |Exil|, piochez 1 carte.'
+  UpgradedDescription: 'Au début de chaque tour, gagnez {TextValue1} de |Revigoration|.
+
+    Déclenchez cet effet une fois immédiatement.
+
+    Toutes les {TextValue2} cartes envoyées en |Exil|, piochez 1 carte.'
+KgU31:
+  Name: Chasse à travers les phases
+  Description: 'Inflige {Damage} points de dégâts.
+
+    Augmente les dégâts de {MoonDamageFactor} par phase distincte entrée ce tour et le tour précédent.
+
+    En Nouvelle lune ou Pleine lune, envoie tous les loups en posture d''attaque contre l''ennemi ayant le moins de PV.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts.
+
+    Augmente les dégâts de {MoonDamageFactor} par phase distincte entrée ce tour et le tour précédent.
+
+    En Nouvelle lune ou Pleine lune, envoie tous les loups en posture d''attaque contre l''ennemi ayant le moins de PV.'
+KgR23:
+  Name: Retour à la nature
+  Description: 'Envoyez en |Exil| {TextValue1} cartes aléatoires de la pioche et de la défausse confondues.
+
+    Puis inflige {Damage} points de dégâts {TextValue2} fois.
+
+    Inflige {TextValue4} dégâts supplémentaires pour chaque {TextValue3} carte en |Exil|.
+
+    Cette carte |ne peut pas être exilée|.'
+  UpgradedDescription: 'Envoyez en |Exil| {TextValue1} cartes aléatoires de la pioche et de la défausse confondues.
+
+    Puis inflige {Damage} points de dégâts {TextValue2} fois.
+
+    Inflige {TextValue4} dégâts supplémentaires pour chaque {TextValue3} carte en |Exil|.
+
+    Cette carte |ne peut pas être exilée|.'
+KgC21:
+  Name: Brosse à loup
+  Description: 'Inflige {Damage} points de dégâts.
+
+    Quand {SelfName} bat un ennemi, augmente définitivement les dégâts de {SelfName} de {TextValue1}.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts.
+
+    Quand {SelfName} bat un ennemi, augmente définitivement les dégâts de {SelfName} de {TextValue1}.'
+KgR24:
+  Name: Poursuivre la lune dans l'ombre
+  Description: 'Chaque fois que vous entrez dans une phase lunaire, gagnez {TextValue1} de |Puissance Temporaire|.
+
+    Après un |Glissement lunaire| manuel, |Glissement lunaire| {TextValue2} de plus.
+
+    |Glissement lunaire| 1.'
+  UpgradedDescription: 'Chaque fois que vous entrez dans une phase lunaire, gagnez {TextValue1} de |Puissance Temporaire|.
+
+    Après un |Glissement lunaire| manuel, |Glissement lunaire| {TextValue2} de plus.
+
+    |Glissement lunaire| 1.'
+KgR25:
+  Name: Croc triangulaire
+  Description: 'Entrez en |Forme de loup| maintenant et au début de chacun de vos tours.
+
+    Double le gain de |Sauvagerie| ; les transformations n''ont plus de limite.
+
+    Envoyez immédiatement en |Exil| toute nouvelle |Fourrure de loup| et gagnez 1 de |Puissance Temporaire| par carte.
+
+    Gagnez <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> et piochez 2 cartes.
+
+    Après résolution, réinitialise le seuil de |Sauvagerie| à {InitialWildThreshold}.
+
+    À la fin de votre deuxième tour (en comptant celui-ci), infligez-vous des dégâts |Précis| égaux à {ExpiryDamagePercent}% de vos PV max.'
+  UpgradedDescription: 'Entrez en |Forme de loup| maintenant et au début de chacun de vos tours.
+
+    Double le gain de |Sauvagerie| ; les transformations n''ont plus de limite.
+
+    Envoyez immédiatement en |Exil| toute nouvelle |Fourrure de loup| et gagnez 1 de |Puissance Temporaire| par carte.
+
+    Gagnez <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> et piochez 2 cartes.
+
+    Après résolution, réinitialise le seuil de |Sauvagerie| à {InitialWildThreshold}.
+
+    À la fin de votre troisième tour (en comptant celui-ci), infligez-vous des dégâts |Précis| égaux à {ExpiryDamagePercent}% de vos PV max.'
+KgR26:
+  Name: Ombre lunaire sans limites
+  Description: 'Au début de chacun de vos tours, entrez en |Pleine lune|.
+
+    Toute |Fourrure de loup| coûte 0 ce combat.
+
+    Chaque fois que vous jouez une |Fourrure de loup|, gagnez 1 d''|Esprit|.'
+  UpgradedDescription: 'Au début de chacun de vos tours, entrez en |Pleine lune|.
+
+    Toute |Fourrure de loup| coûte 0 ce combat.
+
+    Chaque fois que vous jouez une |Fourrure de loup|, gagnez 1 d''|Esprit|.'
+KgR27:
+  Name: Sang-froid parfait
+  Description: Lorsque vous entrez en |Forme de loup|, ajoutez |Reprendre son souffle (Barrière)| en main à la place.
+  UpgradedDescription: Lorsque vous entrez en |Forme de loup|, ajoutez |Reprendre son souffle (Barrière)| en main à la place.
+KgC22:
+  Name: Griffe de lune claire
+  Description: 'Inflige {Damage} points de dégâts à chaque ennemi.
+
+    Les dégâts reçoivent aussi le double du bonus d''|Esprit|.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts à chaque ennemi.
+
+    Les dégâts reçoivent aussi le double du bonus d''|Esprit|.'
+KgC23:
+  Name: Griffe de lumière empruntée
+  Description: 'Inflige {Damage} points de dégâts. |Esprit| augmente ces dégâts.
+
+    Si vous avez traversé le |Premier quartier| ou la |Pleine lune| ce tour, gagnez {TextValue1} d''|Esprit Temporaire|.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts. |Esprit| augmente ces dégâts.
+
+    Si vous avez traversé le |Premier quartier| ou la |Pleine lune| ce tour, gagnez {TextValue1} d''|Esprit Temporaire|.'
+KgC24:
+  Name: Pas du souffle concentré
+  Description: 'Dépense tout votre |Esprit Temporaire disponible|.
+
+    Gagnez {TextValue1} d''|Esquive|, plus {TextValue1} par tranche de {TextValue2} dépensée.'
+  UpgradedDescription: 'Dépense tout votre |Esprit Temporaire disponible|.
+
+    Gagnez {TextValue1} d''|Esquive|, plus {TextValue1} par tranche de {TextValue2} dépensée.'
+KgC25:
+  Name: Pas de côté au clair de lune
+  Description: 'Inflige {Damage} points de dégâts.
+
+    |Glissement lunaire| {TextValue1}.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts.
+
+    |Glissement lunaire| {TextValue1}.'
+KgU32:
+  Name: Lune et ombre réunies
+  Description: '|Glissement lunaire| 1.
+
+    Les loups présents gagnent {TextValue2} de Vigueur.'
+  UpgradedDescription: '|Glissement lunaire| 1.
+
+    Les loups présents gagnent {TextValue2} de Vigueur.'
+KgU33:
+  Name: Frappe brise-lune
+  Description: 'Dépense tout votre |Esprit Temporaire| pour augmenter les dégâts de {TextValue1} par point.
+
+    Inflige {Damage} points de dégâts.'
+  UpgradedDescription: 'Dépense tout votre |Esprit Temporaire| pour augmenter les dégâts de {TextValue1} par point.
+
+    Inflige {Damage} points de dégâts.'
+KgR28:
+  Name: Deux visages de la lune
+  Description: Échange la |Puissance Temporaire disponible| et l'|Esprit Temporaire disponible|.
+  UpgradedDescription: Échange la |Puissance Temporaire disponible| et l'|Esprit Temporaire disponible|.
+KgChoice0:
+  Name: Nouvelle lune
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: Premier croissant
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: Premier quartier
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: Gibbeuse croissante
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: Pleine lune
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: Gibbeuse décroissante
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: Dernier quartier
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: Dernier croissant
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: Avancer d'une phase
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: Avancer de deux phases
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: Avancer de trois phases
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: Ne rien payer
+  Description: Ne paie pas d'argent.
+KgChoice12:
+  Name: Payer 30 pièces
+  Description: Paie {TextValue1} pièces.
+KgChoice13:
+  Name: Arrêter de payer
+  Description: Arrête de payer.
+KgChoice14:
+  Name: Payer 1 mana incolore
+  Description: Paie [mana:{TextValue1}C].
+KgChoice15:
+  Name: Payer 1 mana blanc
+  Description: Paie [mana:{TextValue1}W].
+KgChoice16:
+  Name: Payer 1 mana bleu
+  Description: Paie [mana:{TextValue1}U].
+KgChoice17:
+  Name: Payer 1 mana noir
+  Description: Paie [mana:{TextValue1}B].
+KgChoice18:
+  Name: Payer 1 mana rouge
+  Description: Paie [mana:{TextValue1}R].
+KgChoice19:
+  Name: Payer 1 mana vert
+  Description: Paie [mana:{TextValue1}G].
+KgChoice20:
+  Name: Payer 1 mana philosophal
+  Description: Paie [mana:{TextValue1}P].
+KgChoice21:
+  Name: Confirmer
+  Description: Confirmer.
+KgChoice22:
+  Name: Un soupçon de parfum
+  Description: 'Gagnez {TextValue1} de |Puissance| et [mana:{TextValue2}G].
+
+    Piochez {TextValue2} cartes.
+
+    Dure {TextValue3} tours, en comptant celui-ci.
+
+    Si vous n''avez pas gagné à la fin du délai, perdez la |Puissance| empruntée et {TextValue4} PV, puis subissez {TextValue5} de |Diminution Temporaire de Puissance| et {TextValue5} de |Diminution Temporaire de l''Esprit| pour le tour.
+
+    Cette perte de PV peut être mortelle.'
+KgChoice23:
+  Name: Fleurs en pleine floraison
+  Description: 'Gagnez {TextValue1} de |Puissance| et [mana:{TextValue2}G].
+
+    Piochez {TextValue2} cartes.
+
+    Dure {TextValue3} tours, en comptant celui-ci.
+
+    Si vous n''avez pas gagné à la fin du délai, perdez la |Puissance| empruntée et {TextValue4} PV, puis subissez {TextValue5} de |Diminution Temporaire de Puissance| et {TextValue5} de |Diminution Temporaire de l''Esprit| pour le tour.
+
+    Cette perte de PV peut être mortelle.'
+KgChoice24:
+  Name: Un soupçon de parfum
+  Description: 'Gagnez {TextValue1} de |Puissance| et [mana:{TextValue2}G].
+
+    Piochez {TextValue2} cartes.
+
+    Dure {TextValue3} tours, en comptant celui-ci.
+
+    Si vous n''avez pas gagné à la fin du délai, perdez la |Puissance| empruntée et {TextValue4} PV, puis subissez {TextValue5} de |Diminution Temporaire de Puissance| et {TextValue5} de |Diminution Temporaire de l''Esprit| pour le tour.
+
+    Cette perte de PV peut être mortelle.'
+KgChoice25:
+  Name: Fleurs en pleine floraison
+  Description: 'Gagnez {TextValue1} de |Puissance| et [mana:{TextValue2}G].
+
+    Piochez {TextValue2} cartes.
+
+    Dure {TextValue3} tours, en comptant celui-ci.
+
+    Si vous n''avez pas gagné à la fin du délai, perdez la |Puissance| empruntée et {TextValue4} PV, puis subissez {TextValue5} de |Diminution Temporaire de Puissance| et {TextValue5} de |Diminution Temporaire de l''Esprit| pour le tour.
+
+    Cette perte de PV peut être mortelle.'
+KgChoice26:
+  Name: Stocker 0
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: Stocker 1
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: Stocker 2
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: Stocker 3
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: Stocker 4
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: Stocker 5
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: Rester
+  Description: 'Reste dans la phase lunaire actuelle.
+
+    Gagnez {StayGraze} d''|Esquive|. Piochez 1 carte.'
+KgChoice33:
+  Name: Dépenser 0
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: Dépenser 1
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: Dépenser 2
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: Dépenser 3
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: Dépenser 4
+  Description: '{SpiritOption}'
+KgC26:
+  Name: Pas traînant
+  Description: 'Gagnez <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Gagnez 1 d''|Esquive|.'
+  UpgradedDescription: 'Gagnez <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Gagnez 1 d''|Esquive|.'
+KgC27:
+  Name: Lever de lune sur les bambous
+  Description: 'Gagnez [mana:2U].
+
+    Piochez 1 carte.'
+  UpgradedDescription: 'Gagnez [mana:2U].
+
+    Piochez 2 cartes.'
+KgC28:
+  Name: Des cendres
+  Description: 'Renvoie 1 carte d''|Exil| en main.
+
+    S''il n''y en a aucune, piochez 1 carte.
+
+    Retire cette carte du combat après usage.'
+  UpgradedDescription: 'Renvoie 1 carte d''|Exil| en main.
+
+    S''il n''y en a aucune, piochez 1 carte.
+
+    Retire cette carte du combat après usage.'
+KgU34:
+  Name: Inscription lunaire
+  Description: Inscrivez définitivement |Lumière| sur la phase de votre choix.
+  UpgradedDescription: Inscrivez définitivement |Lumière| sur la phase de votre choix.
+KgU35:
+  Name: Une réponse nocturne
+  Description: 'Placez jusqu''à 2 cartes d''|Exil| au sommet de la pioche.
+
+    Piochez 1 carte.
+
+    Retire cette carte du combat après usage.'
+  UpgradedDescription: 'Placez jusqu''à 2 cartes d''|Exil| au sommet de la pioche.
+
+    Piochez 1 carte.
+
+    Retire cette carte du combat après usage.'
+KgT06:
+  Name: Canon magique
+  Description: 'Inflige {Damage} points de dégâts à chaque ennemi.
+
+    La |Puissance| affecte cette carte {PowerMultiplier} fois.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts à chaque ennemi.
+
+    La |Puissance| affecte cette carte {PowerMultiplier} fois.'
+KgFumoSummerFlower:
+  Name: Fleurs de plein été
+  Description: 'En arrivant en main, se joue automatiquement sur un ennemi aléatoire.
+
+    Inflige {Damage} points de dégâts.
+
+    Augmente les dégâts de toutes les Fleurs de plein été de {Value1} pour ce combat.
+
+    Gagnez [mana:1G].
+
+    Toutes les Fleurs de plein été partagent une limite de [mana:3G] par tour.'
+  UpgradedDescription: 'En arrivant en main, se joue automatiquement sur un ennemi aléatoire.
+
+    Inflige {Damage} points de dégâts.
+
+    Augmente les dégâts de toutes les Fleurs de plein été de {Value1} pour ce combat.
+
+    Gagnez [mana:1G].
+
+    Toutes les Fleurs de plein été partagent une limite de [mana:3G] par tour.'
+KgU36:
+  Name: Allez, allez, allez !
+  Description: 'Choisissez une Alliée invoquée en main ou dans la défausse. Ramenez-la en main si elle est dans la défausse.
+
+    Vous pouvez lui transférer jusqu''à {TransferCap} d''|Unité| depuis une autre Alliée invoquée en main.'
+  UpgradedDescription: 'Choisissez une Alliée invoquée en main ou dans la défausse. Ramenez-la en main si elle est dans la défausse.
+
+    Vous pouvez lui transférer jusqu''à {TransferCap} d''|Unité| depuis une autre Alliée invoquée en main.'
+KgU37:
+  Name: Hé, l'amie !
+  Description: Choisissez une carte Alliée de la pioche et placez-la en main.
+  UpgradedDescription: 'Choisissez une carte Alliée de la pioche et placez-la en main.
+
+    Elle gagne |Retenue|.'
+KgU38:
+  Name: Sen-YO !
+  Description: '|Choisir| : la prochaine carte d''Attaque jouée ce tour sera jouée deux fois ;
+
+    ou la prochaine carte de Défense jouée ce tour sera jouée deux fois.'
+  UpgradedDescription: '|Choisir| : la prochaine carte d''Attaque sera jouée deux fois ;
+
+    ou la prochaine carte de Défense sera jouée deux fois.'
+  ExtraDescription1: La prochaine carte d'Attaque jouée ce tour sera jouée deux fois.
+  ExtraDescription2: La prochaine carte de Défense jouée ce tour sera jouée deux fois.
+  UpgradedExtraDescription1: La prochaine carte d'Attaque sera jouée deux fois.
+  UpgradedExtraDescription2: La prochaine carte de Défense sera jouée deux fois.
+KgR29:
+  Name: Instinct gravé
+  Description: Choisissez une autre carte de votre deck. Elle gagne définitivement |Appel|.
+  UpgradedDescription: 'Choisissez une autre carte de votre deck. Elle gagne définitivement |Appel|.
+
+    Gagnez <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgU39:
+  Name: Un appel familier
+  Description: Une autre carte de votre main gagne |Appel| pour ce combat.
+  UpgradedDescription: Une autre carte de votre main gagne |Appel| pour ce combat.
+KgU40:
+  Name: Répondre à l'appel
+  Description: 'Gagnez {Block} de Bouclier.
+
+    Une autre carte de votre main gagne |Appel| pour ce combat.'
+  UpgradedDescription: 'Gagnez {Block} de Bouclier.
+
+    Une autre carte de votre main gagne |Appel| pour ce combat.'
+KgU41:
+  Name: Une louve-garou rationnelle
+  Description: '|Forme de loup| dure 2 de vos tours et ne génère pas de |Fourrure de loup|.
+
+    En transformation, |Sauvagerie| ne peut pas atteindre son seuil. Une capacité rare de Forme de loup active lève cette restriction.'
+  UpgradedDescription: '|Forme de loup| dure 2 de vos tours et ne génère pas de |Fourrure de loup|.
+
+    En transformation, |Sauvagerie| ne peut pas atteindre son seuil. Une capacité rare de Forme de loup active lève cette restriction.'
+KgR30:
+  Name: Sauvagerie de retour
+  Description: 'Piochée hors de la phase de pioche, cette carte coûte temporairement {FreeMana}.
+
+    Chaque fois que vous entrez en |Forme de loup|, gagnez {ReturnMana} supplémentaire.'
+  UpgradedDescription: 'Piochée hors de la phase de pioche, cette carte coûte temporairement {FreeMana}.
+
+    Chaque fois que vous entrez en |Forme de loup|, gagnez {ReturnMana} supplémentaire.
+
+    Entrez en |Forme de loup| maintenant.'
+KgU42:
+  Name: La bête intérieure
+  Description: Chaque fois que vous gagnez de la |Sauvagerie|, gagnez {TextValue1} de |Sauvagerie| supplémentaire.
+  UpgradedDescription: Chaque fois que vous gagnez de la |Sauvagerie|, gagnez {TextValue1} de |Sauvagerie| supplémentaire.
+KgU43:
+  Name: Saisir l'ouverture
+  Description: 'Tous les 5 |Glissements lunaires|, placez une Attaque aléatoire de la pioche en main.
+
+    |Glissement lunaire| 1 deux fois.'
+  UpgradedDescription: 'Tous les 3 |Glissements lunaires|, placez une Attaque aléatoire de la pioche en main.
+
+    |Glissement lunaire| 1 deux fois.'
+KgC29:
+  Name: Garde du rameau vert
+  Description: 'Gagnez {Block} de Bouclier.
+
+    Si vous avez utilisé |Glissement lunaire| au moins deux fois ce tour, gagnez 1 |Amulette|.'
+  UpgradedDescription: 'Gagnez {Block} de Bouclier.
+
+    Si vous avez utilisé |Glissement lunaire| au moins deux fois ce tour, gagnez 1 |Amulette|.'
+KgU44:
+  Name: Retour au clair de lune
+  Description: 'Inflige {Damage} points de dégâts.
+
+    Si vous avez utilisé |Glissement lunaire| au moins deux fois ce tour, |Esprit| augmente ces dégâts.
+
+    Gagnez de la |Barrière| égale à {BarrierPerShift} fois vos |Glissements lunaires| ce tour, augmentée par |Esprit|.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts.
+
+    Si vous avez utilisé |Glissement lunaire| au moins deux fois ce tour, |Esprit| augmente ces dégâts.
+
+    Gagnez de la |Barrière| égale à {BarrierPerShift} fois vos |Glissements lunaires| ce tour, augmentée par |Esprit|.'
+KgC30:
+  Name: Sprint au clair de lune
+  Description: '|Glissement lunaire| 1 deux fois.
+
+    Rappelez tous les loups absents.'
+  UpgradedDescription: '|Glissement lunaire| 1 deux fois.
+
+    Rappelez tous les loups absents.'
+KgU45:
+  Name: Élan lunaire
+  Description: Après la première Attaque jouée à votre tour, |Glissement lunaire| 1.
+  UpgradedDescription: Après chacune des 2 premières Attaques jouées à votre tour, |Glissement lunaire| 1.
+KgU46:
+  Name: Se retenir
+  Description: 'La prochaine fois que |Sauvagerie| atteint son seuil ce tour, ajoutez |Je n''en peux plus !| en main au lieu de vous transformer.
+
+    Gagnez {Value1} de |Sauvagerie|.'
+  UpgradedDescription: 'La prochaine fois que |Sauvagerie| atteint son seuil ce tour, ajoutez |Je n''en peux plus !| en main au lieu de vous transformer.
+
+    Gagnez {Value1} de |Sauvagerie|.'
+KgT07:
+  Name: Je n'en peux plus !
+  Description: Entrez immédiatement en |Forme de loup|.
+  UpgradedDescription: Entrez immédiatement en |Forme de loup|.
+KgU47:
+  Name: Aiguille en poil de loup
+  Description: 'Inflige {Damage} points de dégâts.
+
+    Augmente les dégâts de toutes les cartes {SelfName} de {Value1} pour ce combat.
+
+    Mélange une |Copie| de {SelfName} dans la pioche.
+
+    Après avoir joué |Fourrure de loup|, jouez une {SelfName} de la défausse contre un ennemi aléatoire.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts.
+
+    Augmente les dégâts de toutes les cartes {SelfName} de {Value1} pour ce combat.
+
+    Mélange une |Copie| de {SelfName} dans la pioche.
+
+    Après avoir joué |Fourrure de loup|, jouez une {SelfName} contre un ennemi aléatoire. Jouez d''abord une copie améliorée de la main, ou une de la défausse.'
+KgT08:
+  Name: Appeler du renfort
+  Description: Ajoutez une |Sekibanki| améliorée et une |Wakasagihime| améliorée en main. Elles coûtent temporairement {Mana}.
+  UpgradedDescription: Ajoutez une |Sekibanki| améliorée et une |Wakasagihime| améliorée en main. Elles coûtent temporairement {Mana}.
+KgU48:
+  Name: Journal d'expédition
+  Description: 'Au début de votre tour, si cette carte est en main, gagnez {Value1} PV.
+
+    Gagnez {JournalMaxHp} PV max, égal à {Value2}% des PV réellement récupérés durant cette partie.
+
+    Les soins sont conservés entre les combats et incluent les pauses aux Brèches et autres soins hors combat.'
+  UpgradedDescription: 'Au début de votre tour, si cette carte est en main, gagnez {Value1} PV.
+
+    Gagnez {JournalMaxHp} PV max, égal à {Value2}% des PV réellement récupérés durant cette partie.
+
+    Les soins sont conservés entre les combats et incluent les pauses aux Brèches et autres soins hors combat.'
+  NonbattleDescription: 'Au début de votre tour, si cette carte est en main, gagnez {Value1} PV.
+
+    Gagnez des PV max égaux à {Value2}% des PV réellement récupérés durant cette partie.
+
+    Les soins sont conservés entre les combats et incluent les pauses aux Brèches et autres soins hors combat.'
+  UpgradedNonbattleDescription: 'Au début de votre tour, si cette carte est en main, gagnez {Value1} PV.
+
+    Gagnez des PV max égaux à {Value2}% des PV réellement récupérés durant cette partie.
+
+    Les soins sont conservés entre les combats et incluent les pauses aux Brèches et autres soins hors combat.'
+KgU49:
+  Name: Tu es finie
+  Description: 'Après chaque transformation en |Forme de loup|, la prochaine Attaque jouée manuellement est |Précise|.
+
+    Après résolution, applique {Value1} |Vulnérable| à chaque ennemi attaqué.'
+  UpgradedDescription: 'Après chaque transformation en |Forme de loup|, la prochaine Attaque jouée manuellement est |Précise|.
+
+    Après résolution, applique {Value1} |Vulnérable| à chaque ennemi attaqué.'
+KgU50:
+  Name: Regarder la lune derrière soi
+  Description: Inflige {Damage} points de dégâts.
+  UpgradedDescription: Inflige {Damage} points de dégâts.
+  NonbattleDescription: 'Entrez dans la |Phase lunaire| suivante ou précédente. Sans phase active, entrez dans une phase aléatoire.
+
+    Inflige {Damage} points de dégâts.'
+  UpgradedNonbattleDescription: 'Entrez dans la |Phase lunaire| suivante ou précédente. Sans phase active, entrez dans une phase aléatoire.
+
+    Inflige {Damage} points de dégâts.'
+  ExtraDescription1: Aucune phase active. Entrez dans une phase aléatoire.
+  ExtraDescription2: Avancez vers |{ForwardMoon}| ou reculez vers |{BackwardMoon}|.
+KgT09:
+  Name: Reprendre son souffle
+  Description: 'Gagnez {Block} de |Bouclier|.
+
+    Gagnez {Value1} de |Diminution Temporaire de Puissance| et {Value2} d''|Esprit Temporaire|.'
+  UpgradedDescription: 'Gagnez {Block} de |Bouclier|.
+
+    Gagnez {Value1} de |Diminution Temporaire de Puissance| et {Value2} d''|Esprit Temporaire|.'
+KgU51:
+  Name: Tenir bon
+  Description: Pour le reste du combat, toutes les copies de |Reprendre son souffle| sont |améliorées|.
+  UpgradedDescription: Pour le reste du combat, toutes les copies de |Reprendre son souffle| sont |améliorées|.
+KgT10:
+  Name: Reprendre son souffle (Barrière)
+  Description: 'Gagnez {Shield} de |Barrière|.
+
+    Gagnez {Value1} de |Diminution Temporaire de Puissance| et {Value2} d''|Esprit Temporaire|.'
+  UpgradedDescription: 'Gagnez {Shield} de |Barrière|.
+
+    Gagnez {Value1} de |Diminution Temporaire de Puissance| et {Value2} d''|Esprit Temporaire|.'
+KgBossFur:
+  Name: Fourrure de loup
+  Description: Gagnez {Value1} <sprite="Point" name="Power">.
+KgU52:
+  Name: Mystia Lorelei
+  Description: '{FriendS}Gagnez 6 <sprite="Point" name="Power">.
+
+    {FriendP}Applique {PassiveDown} de |Diminution Temporaire de Puissance| à un ennemi aléatoire ayant une intention d''attaque.'
+  UpgradedDescription: '{FriendS}Gagnez 6 <sprite="Point" name="Power">.
+
+    {FriendP}Applique {PassiveDown} de |Diminution Temporaire de Puissance| à un ennemi aléatoire ayant une intention d''attaque.'
+  ExtraDescription1: '{FriendA}Gagnez {ActivePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription1: '{FriendA}Gagnez {ActivePower} <sprite="Point" name="Power">.'
+  ExtraDescription3: '{FriendU}Soigne 4 PV et gagnez {UltimatePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription3: '{FriendU}Soigne 4 PV et gagnez {UltimatePower} <sprite="Point" name="Power">.'
+KgU53:
+  Name: Kogasa Tatara
+  Description: '{FriendS}Applique 1 tour de |Faible| à la cible.
+
+    {FriendP}|Amélioré| une carte aléatoire de votre main.'
+  UpgradedDescription: '{FriendS}Applique 1 tour de |Faible| à la cible.
+
+    {FriendP}Au début du tour, |Amélioré| une carte aléatoire de votre main.'
+  ExtraDescription1: '{FriendA}Choisissez une carte en main à |Amélioré|. Si elle est ainsi améliorée, applique {ActiveVulnerable} tour(s) de |Vulnérable| à un ennemi aléatoire.'
+  UpgradedExtraDescription1: '{FriendA}Choisissez une carte en main à |Amélioré|. Si elle est ainsi améliorée, applique {ActiveVulnerable} tour(s) de |Vulnérable| à un ennemi aléatoire.'
+  ExtraDescription3: '{FriendU}|Amélioré| toutes les autres cartes de votre main. Applique 1 tour de |Faible| à chaque ennemi.'
+  UpgradedExtraDescription3: '{FriendU}|Amélioré| toutes les autres cartes de votre main. Applique 1 tour de |Faible| à chaque ennemi.'
+KgU54:
+  Name: Rumia
+  Description: '{FriendS}Perdez 2 PV et gagnez 1 d''|Esquive|.
+
+    {FriendP}Si vous avez perdu des PV ce tour, inflige {PassiveDamage} points de dégâts à l''ennemi ayant le moins de PV.'
+  UpgradedDescription: '{FriendS}Perdez 2 PV et gagnez 1 d''|Esquive|.
+
+    {FriendP}Si vous avez perdu des PV ce tour, inflige {PassiveDamage} points de dégâts à l''ennemi ayant le moins de PV.'
+  ExtraDescription1: '{FriendA}Perdez 2 PV et infligez {ActiveDamage} points de dégâts à la cible.'
+  UpgradedExtraDescription1: '{FriendA}Perdez 2 PV et infligez {ActiveDamage} points de dégâts à la cible.'
+  ExtraDescription2: '{FriendA2}Inflige {SecondActiveDamage} points de dégâts à chaque ennemi. Les dégâts augmentent de 1 par PV perdu ce tour.'
+  UpgradedExtraDescription2: '{FriendA2}Inflige {SecondActiveDamage} points de dégâts à chaque ennemi. Les dégâts augmentent de 2 par PV perdu ce tour et le tour précédent.'
+  ExtraDescription3: '{FriendU}Toutes vos attaques ont |Vol de vie| ce tour.'
+  UpgradedExtraDescription3: '{FriendU}Toutes vos attaques ont |Vol de vie| ce tour.'
+KgU55:
+  Name: Medicine Melancholy
+  Description: '{FriendS}Applique 3 |Poison| à la cible.
+
+    {FriendP}Applique 2 |Poison| à toutes les unités en combat.'
+  UpgradedDescription: '{FriendS}Applique 3 |Poison| à la cible.
+
+    {FriendP}Applique 2 |Poison| à toutes les unités en combat, plus 1 |Poison| supplémentaire à chaque ennemi.'
+  ExtraDescription1: '{FriendA}Applique 5 |Poison| à vous-même. Au début du prochain tour, gagnez une |Puissance| égale à votre |Poison| actuel.'
+  UpgradedExtraDescription1: '{FriendA}Applique 5 |Poison| à vous-même et soigne 5 PV. Au début du prochain tour, gagnez une |Puissance| égale à votre |Poison| actuel.'
+  ExtraDescription3: '{FriendU}Transfère tout votre |Poison| également à chaque ennemi, déclenche immédiatement le |Poison| de chaque ennemi une fois et soigne autant de PV que 100% des dégâts infligés.'
+  UpgradedExtraDescription3: '{FriendU}Transfère tout votre |Poison| également à chaque ennemi, déclenche immédiatement le |Poison| de chaque ennemi une fois et soigne autant de PV que 200% des dégâts infligés.'
+KgU56:
+  Name: Wriggle Nightbug
+  Description: '{FriendS}|Sonde| 2.
+
+    {FriendP}Si une carte en |Réserve| a été livrée ce tour, |Sonde| 2.'
+  UpgradedDescription: '{FriendS}|Sonde| 2.
+
+    {FriendP}Si une carte en |Réserve| a été livrée ce tour, |Sonde| 2.'
+  ExtraDescription1: '{FriendA}|Réserve| une carte d''Attaque, de Défense ou de Compétence. Au début du prochain tour, ajoute une carte aléatoire de ce type de la pioche en main ; piochez 1 s''il n''y en a aucune.'
+  UpgradedExtraDescription1: '{FriendA}|Réserve| une carte d''Attaque, de Défense ou de Compétence. Au début du prochain tour, ajoute une carte aléatoire de ce type de la pioche en main ; piochez 1 s''il n''y en a aucune.'
+  ExtraDescription3: '{FriendU}Choisissez jusqu''à 2 cartes de la pioche et ajoutez-les en main. |Sonde| 3 au début du prochain tour.'
+  UpgradedExtraDescription3: '{FriendU}Choisissez jusqu''à 2 cartes de la pioche et ajoutez-les en main. |Sonde| 3 au début du prochain tour.'
+KgInsectAttack:
+  Name: Attaque
+  Description: Les commandes sont livrées au début de votre prochain tour.
+KgInsectDefense:
+  Name: Défense
+  Description: Les commandes sont livrées au début de votre prochain tour.
+KgInsectSkill:
+  Name: Compétence
+  Description: Les commandes sont livrées au début de votre prochain tour.
+KgU57:
+  Name: Lune déclinante
+  Description: Piochez 1 carte.
+  UpgradedDescription: Piochez 1 carte.
+KgU58:
+  Name: Clair de lune lumineux
+  Description: Piochez 1 carte.
+  UpgradedDescription: Piochez 1 carte.
+KgR31:
+  Name: Scène empruntée
+  Description: Choisissez 1 carte parmi 3 aléatoires issues des Compétences Rares de Kagerou ou des 4 Compétences Rares inter-mods et ajoutez-la en main. Elle coûte temporairement 0 et gagne |Exil| et |Éthéré|.
+  UpgradedDescription: Choisissez 1 carte parmi 5 aléatoires issues des Compétences Rares de Kagerou ou des 4 Compétences Rares inter-mods et ajoutez-la en main. Elle coûte temporairement 0 et gagne |Exil| et |Éthéré|.
+KgL01:
+  Name: 'Prêtresse du vent : Sur la brise'
+  Description: Gagnez 1 d'|Esquive| et <sprite="ManaSprite" name="G">. Piochez 1 carte.
+  UpgradedDescription: Gagnez 2 d'|Esquive| et <sprite="ManaSprite" name="G">. Piochez 1 carte.
+KgL02:
+  Name: 'Amanojaku : Lune inversée'
+  Description: '|Bascule lunaire|. Applique 1 |Vulnérable| à tous les ennemis.'
+  UpgradedDescription: '|Bascule lunaire|. Applique 2 |Vulnérable| à tous les ennemis.'
+KgL03:
+  Name: Commerce sous la lune
+  Description: Payez 50 pièces d'or. Choisissez 1 carte Rare parmi 3 aléatoires à ajouter en main ; son coût devient 0 et elle gagne |Disparition|.
+  UpgradedDescription: Payez 25 pièces d'or. Choisissez 1 carte Rare parmi 5 aléatoires à ajouter en main ; son coût devient 0 et elle gagne |Disparition|.
+KgL04:
+  Name: 'Céleste : Clé de voûte apaisante'
+  Description: Gagnez {Shield} de |Barrière|. Applique 2 de |Diminution Temporaire de Puissance| à tous les ennemis.
+KgT11:
+  Name: Poisson grillé
+  Description: ''
+  FlavorText: Tu ne vas quand même pas manger ça... si ?
+KgT12:
+  Name: Yakitori
+  Description: ''
+  FlavorText: Tu ne vas quand même pas manger ça... si ?
+KgU59:
+  Name: Je ne suis pas fatiguée !
+  Description: Pour le reste du combat, envoyez automatiquement en |Exil| toutes les copies de |Reprendre son souffle|.
+  UpgradedDescription: Pour le reste du combat, envoyez automatiquement en |Exil| toutes les copies de |Reprendre son souffle|.
+KgDispatchChoice:
+  Name: Loup d'ombre
+  Description: Vigueur {Might}
+KgH01:
+  Name: Loup solitaire
+  Description: 'Ne gardez que le loup le plus fort. Limite 1. Ajoutez 10 à sa Vigueur actuelle et de base. Double les gains futurs de Vigueur et le bonus de Vigueur dû à la Puissance.
+
+    Entrez activement en Pleine lune.'
+  UpgradedDescription: 'Ne gardez que le loup le plus fort. Limite 1. Ajoutez 10 à sa Vigueur actuelle et de base. Double les gains futurs de Vigueur et le bonus de Vigueur dû à la Puissance.
+
+    Entrez activement en Pleine lune.'
+KgH02:
+  Name: Chef de meute
+  Description: Le loup le plus fort gagne 2 de Vigueur. Envoyez le plus fort en premier.
+  UpgradedDescription: Le loup le plus fort gagne 2 de Vigueur. Envoyez le plus fort en premier.
+KgH03:
+  Name: Chien fidèle
+  Description: 'Le premier loup à revenir chaque tour conserve sa Vigueur.
+
+    |Bascule lunaire|.'
+  UpgradedDescription: 'Le premier loup à revenir chaque tour conserve sa Vigueur.
+
+    |Bascule lunaire|.'
+KgH04:
+  Name: Renforts
+  Description: 'Rappelez 1 loup supplémentaire au début du tour.
+
+    Rappelez 1 loup.'
+  UpgradedDescription: 'Rappelez 1 loup supplémentaire au début du tour.
+
+    Rappelez 1 loup.'
+KgH05:
+  Name: Hurlements en chaîne
+  Description: Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 1 de Vigueur.
+  UpgradedDescription: Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 1 de Vigueur.
+KgH06:
+  Name: Pas de favoris
+  Description: À la fin du tour, le loup le plus faible gagne 3 de Vigueur.
+  UpgradedDescription: À la fin du tour, le loup le plus faible gagne 3 de Vigueur.
+KgH07:
+  Name: Pas au clair de lune
+  Description: 'Rappelez un loup lors de la première Esquive réussie de chaque tour.
+
+    |Bascule lunaire|.'
+  UpgradedDescription: 'Rappelez un loup lors de la première Esquive réussie de chaque tour.
+
+    |Bascule lunaire|.'
+KgH08:
+  Name: Une ouverture
+  Description: Lors d'une Esquive réussie, le loup le plus faible gagne 2 de Vigueur.
+  UpgradedDescription: Lors d'une Esquive réussie, le loup le plus faible gagne 2 de Vigueur.
+KgH09:
+  Name: Meute évanescente
+  Description: 'Gagnez 1 d''Esquive la première fois chaque tour que vous envoyez votre dernier loup.
+
+    Envoyez 1 loup sur l''ennemi ayant le moins de PV.'
+  UpgradedDescription: 'Gagnez 1 d''Esquive la première fois chaque tour que vous envoyez votre dernier loup.
+
+    Envoyez 1 loup sur l''ennemi ayant le moins de PV.'
+KgH10:
+  Name: Favori
+  Description: À la fin du tour, le loup le plus fort gagne 2 de Vigueur.
+  UpgradedDescription: À la fin du tour, le loup le plus fort gagne 2 de Vigueur.
+KgH11:
+  Name: Encerclé
+  Description: 'Les morsures infligent 2 dégâts supplémentaires par autre loup présent.
+
+    Envoyez 1 loup sur l''ennemi ayant le moins de PV.'
+  UpgradedDescription: 'Les morsures infligent 2 dégâts supplémentaires par autre loup présent.
+
+    Envoyez 1 loup sur l''ennemi ayant le moins de PV.'
+KgH12:
+  Name: Au pas
+  Description: 'Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
+
+    |Bascule lunaire|.'
+  UpgradedDescription: 'Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
+
+    |Bascule lunaire|.'
+KgH13:
+  Name: Suivre la cadence
+  Description: 'Les loups de retour gagnent 2 de Vigueur.
+
+    Rappelez 1 loup.'
+  UpgradedDescription: 'Les loups de retour gagnent 2 de Vigueur.
+
+    Rappelez 1 loup.'
+KgH14:
+  Name: Inscription de croc
+  Description: Inscrivez définitivement |Croc| sur la phase actuelle.
+  UpgradedDescription: Inscrivez définitivement |Croc| sur la phase actuelle.
+KgH15:
+  Name: Inscription de foyer
+  Description: Inscrivez définitivement |Foyer| sur la phase actuelle.
+  UpgradedDescription: Inscrivez définitivement |Foyer| sur la phase actuelle.
+KgH16:
+  Name: Inscription de lumière
+  Description: Inscrivez définitivement |Lumière| sur la phase actuelle.
+  UpgradedDescription: Inscrivez définitivement |Lumière| sur la phase actuelle.
+KgH17:
+  Name: Arrête !
+  Description: 'Inflige {Damage} points de dégâts.
+
+    Si un loup est envoyé, inflige 2 de Diminution Temporaire de Puissance.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts.
+
+    Si un loup est envoyé, inflige 2 de Diminution Temporaire de Puissance.'
+KgH18:
+  Name: Couvre-moi !
+  Description: Retirez 1 loup en posture d'attaque pour gagner {Block} de Bouclier.
+  UpgradedDescription: Retirez 1 loup en posture d'attaque pour gagner {Block} de Bouclier.
+KgH19:
+  Name: Dans l'ombre
+  Description: Retirez 1 loup en posture d'attaque pour gagner 1 d'Esquive.
+  UpgradedDescription: Retirez 1 loup en posture d'attaque pour gagner 1 d'Esquive.
+KgH20:
+  Name: Encerclement
+  Description: 'Inflige {Damage} points de dégâts.
+
+    Envoyez tous les loups en posture d''attaque sur la cible.'
+  UpgradedDescription: 'Inflige {Damage} points de dégâts.
+
+    Envoyez tous les loups en posture d''attaque sur la cible.'
+KgH21:
+  Name: Maître du micro
+  Description: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
+  UpgradedDescription: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
+KgH22:
+  Name: Meute grandissante
+  Description: 'Fixe la limite de base des loups à 4 et en appelle 1.
+
+    Sans effet avec Loup solitaire.'
+  UpgradedDescription: 'Fixe la limite de base des loups à 4 et en appelle 1.
+
+    Sans effet avec Loup solitaire.'
+KgH23:
+  Name: Coup fatal
+  Description: 'Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.
+
+    Entrez activement en Pleine lune.'
+  UpgradedDescription: 'Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.
+
+    Entrez activement en Pleine lune.'
+KgH24:
+  Name: Premier de la file
+  Description: Au plafond de loups avec tous les loups présents, chaque appel excédentaire envoie 1 loup sur l'ennemi ayant le moins de PV.
+  UpgradedDescription: Au plafond de loups avec tous les loups présents, chaque appel excédentaire envoie 1 loup sur l'ennemi ayant le moins de PV.
+KgH25:
+  Name: Dans ton ombre
+  Description: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
+  UpgradedDescription: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
+KgH26:
+  Name: Monter la garde
+  Description: 'Le loup suivant gagne 2 de Vigueur et adopte la posture |Contre|.
+
+    Si tous les loups présents sont en posture |Contre|, préparez-en 1 à attaquer à la place.'
+  UpgradedDescription: 'Le loup suivant gagne 2 de Vigueur et adopte la posture |Contre|.
+
+    Si tous les loups présents sont en posture |Contre|, préparez-en 1 à attaquer à la place.'
+KgH27:
+  Name: Garde de nuit
+  Description: Placez jusqu'à 2 loups attaquants en posture |Contre|.
+  UpgradedDescription: Placez jusqu'à 2 loups attaquants en posture |Contre|.
+KgH28:
+  Name: Croc pour croc
+  Description: '|Contre| inflige 3 points de dégâts supplémentaires.'
+  UpgradedDescription: '|Contre| inflige 3 points de dégâts supplémentaires.'
+KgH29:
+  Name: Relève de la garde
+  Description: Rappelez 1 loup après le premier |Contre| de chaque tour.
+  UpgradedDescription: Rappelez 1 loup après le premier |Contre| de chaque tour.
+KgH30:
+  Name: Garde attentive
+  Description: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
+  UpgradedDescription: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
+KgH31:
+  Name: Double clair de lune
+  Description: La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez 1 d'|Esquive| et piochez 1 carte.
+  UpgradedDescription: La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez 1 d'|Esquive| et piochez 1 carte.
+KgH32:
+  Name: Répondre à l'appel
+  Description: Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.
+  UpgradedDescription: Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.
+KgH33:
+  Name: Image rémanente
+  Description: Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.
+  UpgradedDescription: Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.
+KgH34:
+  Name: Rassemblement lunaire
+  Description: Augmente la limite de loups de 1 ce tour, jusqu'à 5. Appelez 1 loup.
+  UpgradedDescription: Augmente la limite de loups de 1 ce tour, jusqu'à 5. Appelez 1 loup.
+KgH35:
+  Name: Morsures déchirantes
+  Description: Envoyez 1 loup mordre la cible 2 fois.
+  UpgradedDescription: Envoyez 1 loup mordre la cible 3 fois.
+KgH36:
+  Name: Ordre de griffe
+  Description: Donnez définitivement |Envoi| à une Attaque de la pioche.
+  UpgradedDescription: 'Donnez définitivement |Envoi| à une Attaque de la pioche.
+
+    Gagnez <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgH37:
+  Name: Face cachée de la lune
+  Description: Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.
+  UpgradedDescription: Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.
+KgH38:
+  Name: Renverser la situation
+  Description: 'Le loup suivant adopte la posture |Contre|.
+
+    Après chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat.'
+  UpgradedDescription: 'Le loup suivant adopte la posture |Contre|.
+
+    Après chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat.'
+KgH39:
+  Name: Représailles de la meute
+  Description: Après un |Contre|, chaque loup en posture d'attaque enchaîne une fois contre l'attaquant.
+  UpgradedDescription: Après un |Contre|, chaque loup en posture d'attaque enchaîne une fois contre l'attaquant.
+KgH40:
+  Name: Attendre son heure
+  Description: À la fin de votre tour, le premier loup envoyé au prochain tour gagne 1 morsure supplémentaire par loup en posture d'attaque.
+  UpgradedDescription: À la fin de votre tour, le premier loup envoyé au prochain tour gagne 1 morsure supplémentaire par loup en posture d'attaque.

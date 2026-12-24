@@ -1,0 +1,482 @@
+? '
+
+  Additional entry after Moonshift {0}:'
+: '
+
+  Додатковий вхід після Зміни фази {0}:'
+? '
+
+  Additional entry from Chasing the Moon:'
+: '
+
+  Додатковий вхід від Погоні за місяцем:'
+? '
+
+  Chasing the Moon: additional Moonshift {0}.'
+: '
+
+  Погоня за місяцем: додаткова Зміна фази {0}.'
+? '
+
+  Completed: '
+: '
+
+  Завершено: '
+? '
+
+  Does not include future random moon growth from Moonlit Mantle.'
+: '
+
+  Не враховує майбутній випадковий ріст місяця від Місячної мантії.'
+? '
+
+  Includes high-level entry rewards; excludes Deep Lunar Imprint and other Ability bonuses'
+: '
+
+  Включає нагороди високого рівня; без Глибокого місячного відбитка та інших бонусів Здібностей'
+? '
+
+  Mantle combat growth +{0}: effective +{1}'
+: '
+
+  Бойовий ріст Мантії +{0}: ефективно +{1}'
+? '
+
+  Memories base +{0}: effective +{1}'
+: '
+
+  База спогадів +{0}: ефективно +{1}'
+? '
+
+  No active phase: random destination; gain entry rewards once.'
+: '
+
+  Немає активної фази: випадкова ціль; нагорода входу раз.'
+? '
+
+  Refund 1 blue mana'
+: '
+
+  Повернути [mana:1U]'
+? '
+
+  Temporary +{0}: effective +{1}'
+: '
+
+  Тимчасово +{0}: ефективно +{1}'
+? '
+
+  {0} No phase: establish or sustain a phase before natural entry'
+: '
+
+  {0} Немає фази: встановіть або підтримуйте фазу перед природним входом'
+? '
+
+  {0} Unknown: random initial phase; distance determines destination.'
+: '
+
+  {0} Невідомо: випадкова початкова фаза; відстань визначає ціль.'
+? '
+
+  {0} |{1}| level {2}: {3}'
+: '
+
+  {0} |{1}| рівень {2}: {3}'
+' (Imprint: base reward ×{0} extra)': ' (Відбиток: базова нагорода ×{0} додатково)'
+' (Mantle {0}': ' (Мантія {0}'
+' (extra turn already claimed this round; not granted again)': ' (додатковий хід уже отримано цього раунду; не видається знову)'
+' (in progress)': ' (у процесі)'
+' (total cap {0})': ' (загальний ліміт {0})'
+' / ': ' / '
+' Each actual entry additionally grants {0} Temporary Firepower.': ' Кожен реальний вхід додатково дає {0} Тимчасової Сили.'
+' Ends at |{0}| level {1}. ': ' Завершується в |{0}| рівень {1}. '
+' Next: {0}.': ' Далі: {0}.'
+' and {0} |{1}|': ' і {0} |{1}|'
+' {0} times': ' {0} рази'
+'"Hehe..."': '"Хе-хе..."'
+'"Hey, you two—if you smash the console now, what are you going to play tomorrow night?"': «Гей, ви двоє — якщо розіб'єте консоль зараз, у що гратимете завтра ввечері?»
+'"Hey—! Wipe that drool off before you say stuff like that!!"': «Гей—! Витри слину, перш ніж таке казати!!»
+'"Hmph, who cares about coming back tomorrow anyway!"': «Хмф, кому яка різниця, чи повертатися завтра!»
+'"Just try laying a finger on it! ...I''ll come get it myself tomorrow night—don''t you dare slip up!"': «Спробуй лише торкнутися! ...Я сама прийду по неї завтра ввечері — не смій схибити!»
+'"Oh? Then I''ll just go ahead and wipe that clear save of yours, shall I?"': «О? Тоді я просто видалю оте твоє пройдене збереження, гаразд?»
+'"Sorry to worry you. Take this charm as my thanks."': «Вибач, що змусила хвилюватися. Візьми цей оберіг на знак подяки.»
+'"Splendid—I''ll be waiting with freshly washed hands, then."': «Чудово — тоді чекатиму зі свіжовимитими руками.»
+'"Take mine too. Ahem... Don''t go telling everyone about this."': «Візьми й мій. Гм... Тільки не розказуй усім.»
+'"Tewi, you''re so cute..."': «Теві, ти така мила...»
+'"Whoa—! Ow... She left a pitfall on the way out? And where did this fur come from?"': «Ой—! Ай... Вона лишила пастку, тікаючи? І звідки це хутро?»
+): )
+', ': ', '
+', +{0} Temporary Firepower': ', +{0} Тимчасової Сили'
+', 1 extra turn': ', 1 додатковий хід'
+', 1 extra turn (once per round; resets after the entire enemy phase)': ', 1 додатковий хід (раз на раунд; скидається після всієї фази ворогів)'
+', 1 turn of Flawless': ', 1 хід Бездоганності'
+', gain ': ', отримайте '
+', gain 1 extra turn (once per round) and |Time Is Limited|': ', отримайте 1 додатковий хід (раз на раунд) і |Часовий Ліміт|'
+', gain 1 extra turn (once per round); gain |Time Is Limited| when the extra turn starts': ', отримайте 1 додатковий хід (раз на раунд); отримайте |Часовий Ліміт| на початку додаткового ходу'
+', gain 1 extra turn (once per round); gain |Time Limit| when the extra turn starts': ', отримайте 1 додатковий хід (раз на раунд); отримайте |Часовий Ліміт| на початку додаткового ходу'
+', gain 1 rainbow mana': ', отримайте [mana:1P]'
+', gain 1 turn of |Flawless|': ', отримайте 1 хід |Бездоганність|'
+', gain {0} Firepower': ', отримайте {0} Сили'
+', gain {0} flat Barrier': ', отримайте {0} фіксованого Бар''єра'
+', temporary level bonus {0}': ', тимчасовий бонус рівня {0}'
+', then advance {0} more': ', потім перейдіть ще на {0}'
+.: .
+20 base Barrier: 20 базового Бар'єра
+20 base Block: 20 базового Блоку
+50% chance to gain {0} |Block|; 50% chance to gain {1} |Barrier|.: 50% шанс отримати {0} |Блок|; 50% шанс отримати {1} |Бар'єр|.
+50% chance to gain |Block|; 50% chance to gain |Barrier|. The amount is (5 + 5 × {0})% of maximum life.: 50% шанс отримати |Блок|; 50% шанс отримати |Бар'єр|. Кількість становить (5 + 5 × {0})% макс. здоров'я.
+50% for {0} Block, 50% for {1} Barrier: 50% на {0} Блоку, 50% на {1} Бар'єра
+': ': ': '
+; clears at your next turn start: ; зникає на початку наступного ходу
+; effective bonus +{0}: ; ефективний бонус +{0}
+; extra 2 Philosopher's mana: ; додаткові [mana:2P]
+'; lost to cap: {0}': '; втрачено через ліміт: {0}'
+'A Rational Werewolf: transforming generates no Wolf Fur.': 'Розумна вовкулака: перетворення не створює Вовче хутро.'
+'A Rational Werewolf: while in Wolf Form, Wildness is capped at 1 below its threshold.': 'Розумна вовкулака: у Вовчій формі Дикість обмежена на 1 нижче порогу.'
+Achieve a Perfect Victory as Kagerou.: Здобудьте Бездоганну Перемогу за Каґеро.
+Achieve a Perfect Victory on Lunatic as Kagerou.: Здобудьте Бездоганну Перемогу на Lunatic за Каґеро.
+Add 2 |Wolf Fur| with |Replenish| to the discard pile.: Додайте 2 |Вовче хутро| з |Поповнюється| до скиду.
+Add {0} |Wolf Fur| to the discard pile.: Додайте {0} |Вовче хутро| до скиду.
+Add {0} |Wolf Fur| with |Replenish| to the discard pile.: Додайте {0} |Вовче хутро| з |Поповнюється| до скиду.
+'Additional chase {0}; ': 'Додаткова погоня {0}; '
+Advance one phase: Перейти на одну фазу вперед
+Advance or go back one phase and gain its reward. Without an active phase, enter a random one.: Перейдіть на одну фазу вперед або назад і отримайте нагороду. Без активної фази — у випадкову.
+After entry: Після входу
+Afterimage: Залишковий образ
+All enemies: Усі вороги
+All phases are at their permanent level cap: Усі фази на постійному ліміті рівня
+All wolves gain {0} current and base Might this battle.: Усі вовки отримують {0} поточної та базової Міці у цьому бою.
+Already active or incompatible: Уже активно або несумісно
+Always gain {0} |Barrier|.: Завжди отримуйте {0} |Бар'єр|.
+Always gain |Barrier| equal to (5 + 5 × {0})% of maximum life.: Завжди отримуйте |Бар'єр| у розмірі (5 + 5 × {0})% макс. здоров'я.
+At the start of your turn, each copy grants 1 Spirit or Firepower with equal probability.: На початку ходу кожна копія дає 1 Духу або Сили з рівною ймовірністю.
+At the start of your turn, each copy grants 2 Spirit or Firepower with equal probability.: На початку ходу кожна копія дає 2 Духу або Сили з рівною ймовірністю.
+At this level, also gain {0} |Firepower| and {1} |Weariness|.: На цьому рівні отримайте також {0} |Сила| і {1} |Знесилення|.
+At this level, gain {0} |Weariness|.: На цьому рівні отримайте {0} |Знесилення|.
+At turn start, randomly gain 1 Spirit or Firepower, repeated {0} times.: На початку ходу випадково 1 Дух або Сила, повторено {0} разів.
+At turn start, randomly gain 2 Spirit or Firepower, repeated {0} times.: На початку ходу випадково 2 Дух або Сила, повторено {0} разів.
+Attack stance: Стійка атаки
+? 'Attacked this round: {0}
+
+  Extra plays left: {1}; prepared for next turn: {2}'
+: 'Атаки цього раунду: {0}
+
+  Залишилось додаткових розіграшів: {1}; підготовлено на наступний хід: {2}'
+Auto: Авто
+? 'Bank {0} Spirit.
+
+  Spirit: {1} → {2}.
+
+  Gain {3} Temporary Spirit next turn.'
+: 'Запасти {0} Духу.
+
+  Дух: {1} → {2}.
+
+  Отримайте {3} Тимчасового Духу наступного ходу.'
+Barrier: Бар'єр
+Base Might +{0}: Базова Міць +{0}
+? 'Base rewards · FP = Firepower
+
+  Lines = opposites'
+: 'Базові нагороди · FP = Сила
+
+  Лінії = протилежні'
+Being fluffy... is such a hassle.: Бути пухнастою... така морока.
+Block: Блок
+Call {0} {1}: Викличте {0} {1}
+Call {0} {1}. At capacity, recall absent wolves instead.: Викличте {0} {1}. За повної місткості натомість відкличте відсутніх вовків.
+Can follow up once for {0} this turn.: Може завдати 1 додатковий удар на {0} цього ходу.
+Cannot be sent. Prevent up to {0} unblocked attack damage and leave. Deal {1} to the attacker if still alive.: Не можна відправити. Запобігає до {0} незаблокованої шкоди та йде. Завдає {1} нападнику, якщо той живий.
+Cannot inscribe this mark here: Цю мітку тут не можна викарбувати
+Cannot raise the wolf limit: Не можна збільшити ліміт вовків
+'Charges: {0}; next entry consumes {1}': 'Заряди: {0}; наступний вхід витрачає {1}'
+Chase {0}: Погоня {0}
+Choose 1 Rare card to add to hand (0 cost, Vanish): Виберіть 1 Рідкісну карту до руки (вартість 0, Зникнення)
+Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): Виберіть 1 карту (з Рідкісних Навичок Каґеро або 4 крос-мод Рідкісних Навичок)
+Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Виберіть 1 покращену Рідкісну карту Каґеро до руки перед початковим добором.
+Choose a Teammate to receive support.: Виберіть Союзника для отримання підтримки.
+Choose a card in hand to Upgrade: Виберіть карту в руці для покращення
+Choose how much Unity to transfer.: Виберіть, скільки Єдності передати.
+Choose the teammate giving Unity.: Виберіть Союзника, що віддає Єдність.
+Choose the teammate receiving Unity.: Виберіть Союзника, що отримує Єдність.
+Clipboard unavailable: Буфер обміну недоступний
+'Co-op: level 8 grants only the phase’s base reward.': 'Кооп: рівень 8 дає лише базову нагороду фази.'
+Counter stance: Стійка контрудару
+Current: Поточна
+'Current phase: ': 'Поточна фаза: '
+'Current phase: |{0}| (level {1})': 'Поточна фаза: |{0}| (рівень {1})'
+Dawn in the Bamboo Forest: Світанок у бамбуковому лісі
+Deal {0}.: Завдає {0}.
+Defeat Kagerou Imaizumi as the Act 1 boss.: Переможіть Каґеро Імаїдзумі як боса Акту 1.
+Destination depends on the initial phase.: Ціль залежить від початкової фази.
+Dispatch: Відправка
+Don't look down on a wolf—: Не недооцінюйте вовкулаку—
+'Draw ': 'Добір '
+Draw 1: Доберіть 1
+During Triangle Fang, double Wildness gain; Wildness transformations have no trigger limit.: Під час Трикутного ікла подвоює отримання Дикості; перетворення Дикості без ліміту.
+'During Triangle Fang: double Wildness gain, no per-round trigger limit.': 'Під час Трикутного ікла: подвійне отримання Дикості, без ліміту за раунд.'
+Enter all eight moon phases in one combat as Kagerou.: Увійдіть до всіх восьми фаз місяця в одному бою за Каґеро.
+Enter |{0}|: Увійдіть у |{0}|
+'Enter |{0}|, then chase {1} to ': 'Увійдіть у |{0}|, потім женіть {1} до '
+Entry {0}: Вхід {0}
+Every transformation grants supplies, with no per-round limit.: Кожне перетворення дає припаси без ліміту за раунд.
+Extra turn +: Додатковий хід +
+'Extra turn: used': 'Додатковий хід: використано'
+Fang +2: Ікло +2
+Fang · Low +2: Ікло · Слабк. +2
+Firepower: Сила
+First: Перша
+First Quarter: Перша чверть
+'Flawless ': 'Бездоганність '
+From level 4, also gain 2 |Firepower| and |Weariness| equal to your level.: З рівня 4 отримайте також 2 |Сила| і |Знесилення|, що дорівнює рівню.
+From level 4, gain |Weariness| equal to your level.: З рівня 4 отримайте |Знесилення|, що дорівнює рівню.
+Full Moon: Повня
+Gain {0} Graze: Отримайте {0} Маневр
+Gain {0} Graze.: Отримайте {0} Маневр.
+Gain {0} Temporary Firepower.: Отримайте {0} Тимчасової Сили.
+Gain {0} |Barrier|.: Отримайте {0} |Бар'єр|.
+Gain {0} |Block|.: Отримайте {0} |Блок|.
+Gain {Value1} |Temporary Firepower|.: Отримайте {Value1} |Тимчасова Сила|.
+Give up to 1 card in hand Call: Надайте Поклик до 1 карті в руці
+Go back one phase: На одну фазу назад
+Graze: Маневр
+'Graze ': 'Маневр '
+HP: HP
+Heal 3 life each time. Excess healing becomes Barrier.: Лікує 3 здоров'я щоразу. Надлишок стає Бар'єром.
+Heal {0} life. Excess healing becomes |Barrier|.: Вилікуйте {0} здоров'я. Надлишок стає |Бар'єр|.
+Healing decreases from 5 to −1 with each transformation; negative values cause life loss.: Лікування зменшується з 5 до −1 із кожним перетворенням; від'ємні значення забирають здоров'я.
+Hehe, I'll definitely find you.: Хе-хе, я обов'язково тебе знайду.
+Home: Дім
+Home by Moonlight: Дім при місяці
+Home · Recall 1: Дім · Відклич 1
+Home · Recall 1 wolf. If all are present, the strongest gains {0} Might.: Дім · Відкличте 1 вовка. Якщо всі присутні, найсильніший отримує {0} Міці.
+Honestly, was scaring me that fun...? Don't pull a prank like that on me again!: Чесно, лякати мене було так весело...? Більше так зі мною не жартуй!
+Howl at the Moon: Вити на місяць
+Human: Людина
+I hope you'll keep me entertained this time.: Сподіваюся, цього разу ти мене розважиш.
+I want to, I want to stay with you forever...: Я хочу... хочу бути з тобою назавжди...
+'If no further transformation occurs: ': 'Якщо іншого перетворення не станеться: '
+'Illustrator: ': 'Ілюстрація: '
+Independent previews of Moonshift 1 / 2 (destination rewards only): Окремі попередні перегляди Зміни фази 1 / 2 (лише нагороди цілі)
+Kagerou: Каґеро
+Kagerou Imaizumi: Каґеро Імаїдзумі
+Kagerou feels thoroughly refreshed.: Каґеро почувається цілком оновленою.
+Last Quarter: Остання чверть
+Levels 1–3 generate no |Wolf Fur|. From level 4, add 4 |Wolf Fur| with |Replenish| to the discard pile.: Рівні 1–3 не створюють |Вовче хутро|. З рівня 4 додайте 4 |Вовче хутро| з |Поповнюється| до скиду.
+Levels 1–3 generate no |Wolf Fur|. From level 4, add half your level in |Wolf Fur| to the discard pile, rounded up.: Рівні 1–3 не створюють |Вовче хутро|. З рівня 4 додайте половину рівня (округлено вгору) у |Вовче хутро| до скиду.
+Levels 1–3 heal 3 life; level 4 and above heal 1. Excess healing becomes |Barrier|.: Рівні 1–3 лікують 3 здоров'я; рівень 4 і вище лікують 1. Надлишок стає |Бар'єр|.
+Light · Draw 1: Світло · Доберіть 1
+'Lv ': 'Рів. '
+'Lv 8 extra turn: once per round; Time Limit when it begins': 'Рів. 8 додатковий хід: раз на раунд; Часовий Ліміт на початку'
+Lv {0}: Рів. {0}
+? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
+
+  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
+: 'Фази місяця змінюються по черзі. Кожен вхід дає нагороди залежно від рівня цілі. Базовий рівень 1; ліміт 8.
+
+  Молодик → Зростаючий серп → Перша чверть → Зростаючий місяць → Повня → Спадаючий місяць → Остання чверть → Спадаючий серп.'
+Moon rewards: Місячні нагороди
+Moonflip: Переворот місяця
+Moonflip preview (enter the opposite phase directly): Попередній перегляд Перевороту місяця (прямий перехід у протилежну фазу)
+Moonshift 1: Зміна фази 1
+Moonshift {0}: Зміна фази {0}
+'Moonshift:': 'Зміна фази:'
+New Moon: Молодик
+Next: Далі
+'Next follow-up: Wolfhair Needle{0} ({1}).': 'Наступний додатковий удар: Голка з вовчої шерсті{0} ({1}).'
+Next two turn starts (assuming no further cards played): Наступні два початки ходів (якщо не грати більше карт)
+? 'Night of the Blood Moon.
+
+  Gain 210 <sprite="Point" name="Power">. Double all further <sprite="Point" name="Power"> gains this run.
+
+  Normal enemies favor attacks. At the start of combat, all units gain 1, 2, or 4 Firepower in Acts 1, 2, and 3 respectively.'
+: 'Ніч Кривавого Місяця.
+
+  Отримайте 210 <sprite="Point" name="Power">. Подвоює всі подальші прирости <sprite="Point" name="Power"> у цьому забігу.
+
+  Звичайні вороги віддають перевагу атакам. На початку бою всі одиниці отримують 1, 2 або 4 Сили відповідно в Актах 1, 2 та 3.'
+Night of the Full Moon.: Ніч Повного Місяця.
+No Attack can gain Dispatch: Жодна Атака не може отримати Відправку
+No active moon phase: Немає активної фази місяця
+No active phase. Enter a random phase and gain its reward.: Немає активної фази. Увійдіть у випадкову фазу та отримайте нагороду.
+No follow-up ready.: Немає готового додаткового удару.
+No other card can receive a permanent imprint: Жодна інша карта не може отримати постійний відбиток
+No other hand card can receive an imprint: Жодна інша карта в руці не може отримати відбиток
+No passive effect: Немає пасивного ефекту
+No phase, no reward: Немає фази — немає нагороди
+No summoned Teammate in your hand or discard pile.: У руці або скиді немає викликаного Союзника.
+No teammate in the draw pile.: У колоді немає Союзника.
+No turn recorded yet: Ще немає записаного ходу
+No wolf available: Немає доступного вовка
+Not in combat: Поза боєм
+? 'Only active shifts trigger the destination and its mark.
+
+  New calls wolves, First Quarter raises Might, Full grants 1 rainbow mana and transforms you, Last Quarter grants Graze. Other phases combine weaker effects from both sides.'
+: 'Лише активні зміни активують ціль і її мітку.
+
+  Молодик викликає вовків, Перша чверть підіймає Міць, Повня дає [mana:1P] й перетворює вас, Остання чверть дає Маневр. Інші фази поєднують слабші ефекти обох сторін.'
+Permanent level {0}/3 (max).: Постійний рівень {0}/3 (макс.).
+'Permanent level: {0} → {1} (max 3).': 'Постійний рівень: {0} → {1} (макс. 3).'
+Permanently raise by 1 level, up to 3.: Назавжди підвищити на 1 рівень (до 3).
+Play: Грати
+Present · {0}/{1}: Присутні · {0}/{1}
+'Progress: {0}.': 'Прогрес: {0}.'
+Rainbow mana: Веселкова мана
+Random first phase, rewards unknown: Випадкова перша фаза, нагороди невідомі
+Random initial phase: Випадкова початкова фаза
+Random initial phase; distance determines destination. Enter and gain rewards only once, at the destination: Випадкова початкова фаза; відстань визначає ціль. Вхід і нагорода лише раз, на цілі
+Random phase; rewards unknown: Випадкова фаза; нагороди невідомі
+Ready: Готова
+Refund 1 blue mana: Повернути [mana:1U]
+Requires a non-X-cost card in the discard pile: Потрібна карта без вартості X у скиді
+Requires an active moon phase: Потрібна активна фаза місяця
+Requires at least 1 Wolf Fur in the draw pile, discard pile or hand: Потрібно щонайменше 1 Вовче хутро в колоді, скиді або руці
+Requires two summoned teammates with transferable Unity.: Потрібні два викликані Союзники з Єдністю, що передається.
+Rewards by level for this phase: Нагороди за рівнями для цієї фази
+Scry 3: Прогноз 3
+Second: Друга
+'Seen this round: ': 'Помічено цього раунду: '
+? 'So scary...
+
+  Humans are so scary...'
+: 'Так страшно...
+
+  Люди такі страшні...'
+? 'Spend {0} Temporary Spirit.
+
+  Spirit: {1} → {2}.
+
+  Base damage: {3}.'
+: 'Витратити {0} Тимчасового Духу.
+
+  Дух: {1} → {2}.
+
+  Базова шкода: {3}.'
+Spirit: Дух
+Take a Breather: Перепочити
+Take a Breather (Barrier): Перепочити (Бар'єр)
+Temp FP: Тимч. Сила
+Temp Spirit: Тимч. Дух
+Temp. FP: Тимч. Сила
+Temp. FP +{0}: Тимч. Сила +{0}
+Temp. Spirit: Тимч. Дух
+Temporary Firepower: Тимчасова Сила
+Temporary Spirit: Тимчасовий Дух
+Tewi flees into the bamboo.: Теві тікає в бамбук.
+The Whole Lunar Cycle: Повний місячний цикл
+'This choice: Moonshift {0} (destination only)': 'Цей вибір: Зміна фази {0} (лише ціль)'
+This level generates no |Wolf Fur|.: Цей рівень не створює |Вовче хутро|.
+This level grants no base |Firepower| or |Weariness|.: Цей рівень не дає базової |Сила| чи |Знесилення|.
+This level grants no |Weariness|.: Цей рівень не дає |Знесилення|.
+This time, I've come prepared.: Цього разу я підготувалася.
+Three Howls in One Night: Три виття за одну ніч
+Total Firepower: Загальна Сила
+Transfer {0} Unity.: Передати {0} Єдності.
+Transform: Перетворення
+Transform and gain {0}.: Перетворіться та отримайте {0}.
+Transform three times in one turn as Kagerou.: Перетворіться тричі за один хід за Каґеро.
+? 'Transformations this turn: {0}; highest single-turn count this combat: {1}.
+
+  Lasts for {2} more of your turns.'
+: 'Перетворень цього ходу: {0}; рекорд за хід у бою: {1}.
+
+  Триває ще {2} ваших ходів.'
+Triggers at most once per round.: Спрацьовує щонайбільше раз на раунд.
+Triggers at most once per round; afterwards, accumulate up to 1 below the next threshold.: Спрацьовує щонайбільше раз на раунд; потім накопичує до 1 нижче наступного порогу.
+'True · ': 'Істина · '
+Turn: Хід
+Turn copied: Скопійований хід
+'Turns remaining: {0}; Weariness: {1}': 'Залишилось ходів: {0}; Знесилення: {1}'
+Uses no slot. Fades at the start of your next turn.: Не займає місця. Зникає на початку наступного ходу.
+Waiting for Wolf Form: Очікування Вовчої форми
+Waning Crescent: Спадаючий серп
+Waning Gibbous: Спадаючий місяць
+Waxing Crescent: Зростаючий серп
+Waxing Gibbous: Зростаючий місяць
+Werewolf of the Bamboo Forest: Вовкулака бамбукового лісу
+What did you do!?: Що ти накоїла!?
+What, didn't get enough of a beating last time?: Що, минулого разу тобі замало дісталося?
+Where are you...!: Де ти...!
+Wildness triggers Wolf Form at most twice between the starts of your turns, then caps at 1 below its threshold.: Дикість запускає Вовчу форму щонайбільше двічі між початками ваших ходів, потім зупиняється на 1 нижче порогу.
+Wildness triggers Wolf Form at most twice per round.: Дикість запускає Вовчу форму щонайбільше двічі за раунд.
+Wildness triggers Wolf Form at most twice per round; afterwards, accumulate up to 1 below the next threshold.: Дикість запускає Вовчу форму щонайбільше двічі за раунд; потім зупиняється на 1 нижче порогу.
+? 'Wildness {0}/{1}; next Wolf Form level {2}
+
+  Manual Moonshifts this round: {3}; Weariness: {4}'
+: 'Дикість {0}/{1}; наступний рівень Вовчої форми {2}
+
+  Ручні Зміни фази цього раунду: {3}; Знесилення: {4}'
+'Wildness: {0}/{1}.': 'Дикість: {0}/{1}.'
+Win a run as Kagerou.: Виграйте забіг за Каґеро.
+? 'With her companions beside her, Kagerou keeps a cooler head. The Wildness threshold for her first transformation rises to {0}.
+
+  She can no longer focus deeply enough for a level 8 moon phase to grant an extra turn.'
+: 'Поруч із супутницями Каґеро зберігає холодну голову. Поріг Дикості для першого перетворення зростає до {0}.
+
+  Вона більше не може зосередитися достатньо, щоб фаза місяця рівня 8 дала додатковий хід.'
+Wolf: Вовк
+Wolf Form: Вовча форма
+Wolf Form level: Рівень Вовчої форми
+'Wolf Form: 3 Temporary Firepower, heal 3 life, gain {0}, gain {1}, draw 1 card.': 'Вовча форма: 3 Тимчасової Сили, вилікуйте 3 здоров''я, отримайте {0}, отримайте {1}, доберіть 1 карту.'
+'Wolf Fur available: {0}.': 'Доступне Вовче хутро: {0}.'
+'Wolf supplies claimed this round: {0}/{1}; reset after all enemies finish acting.': 'Вовчі припаси цього раунду: {0}/{1}; скидається після завершення дій усіх ворогів.'
+Wolf · Might {0}: Вовк · Міць {0}
+You again... Of all people.: Знову ти... З-поміж усіх.
+You're back...: Ти повернулася...
+You're the challenger here!!!: Це ти тут кидаєш виклик!!!
+'[Borrow] Lose 67%{0} max life. Gain Mallet''s Echo.': '[Позичити] Втратьте 67%{0} макс. здоров''я. Отримайте Відлуння Молотка.'
+'[Make Peace] Gain 100 <sprite="Point" name="Power">.': '[Помиритися] Отримайте 100 <sprite="Point" name="Power">.'
+'[Scare] Frighten Tewi away. Gain 1 |Wolf Fur|.': '[Налякати] Проженіть Теві. Отримайте 1 |Вовче хутро|.'
+always gain {0} Barrier: завжди отримуйте {0} Бар'єра
+discard pile: скид
+draw {0} cards: доберіть {0} карти
+enter Wolf Form (level {0}), {1}, draw 1 card: увійдіть у Вовчу форму (рівень {0}), {1}, доберіть 1 карту
+enter Wolf Form once, {0}: увійдіть один раз у Вовчу форму, {0}
+'gain ': 'отримайте '
+gain {0} Graze: отримайте {0} Маневр
+gain {0} Temporary Firepower: отримайте {0} Тимчасової Сили
+gain {0} Temporary Firepower, heal {1} (excess becomes Barrier); {2}: отримайте {0} Тимчасової Сили, вилікуйте {1} (надлишок стає Бар'єром); {2}
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier), and always gain {2}% of maximum life as Barrier: отримайте {0} Тимчасової Сили, вилікуйте {1} здоров'я (надлишок стає Бар'єром) і завжди отримуйте {2}% макс. здоров'я як Бар'єр
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier); roll Block or Barrier equally at {2}% max life: отримайте {0} Тимчасової Сили, вилікуйте {1} здоров'я (надлишок стає Бар'єром); киньте Блок або Бар'єр порівну на {2}% макс. здоров'я
+gain {0} Temporary Firepower, {1}; {2}: отримайте {0} Тимчасової Сили, {1}; {2}
+gain {0} Temporary Spirit: отримайте {0} Тимчасового Духу
+gain {0} blue mana: отримайте [mana:{0}U]
+gain {0} green mana: отримайте [mana:{0}G]
+gain {0} red mana: отримайте [mana:{0}R]
+gain {0} |{1}|: отримайте {0} |{1}|
+hand: рука
+heal {0} life: вилікуйте {0} здоров'я
+level {0} Wolf Form, {1}, draw 1 card: Вовча форма (рівень {0}), {1}, доберіть 1 карту
+level {0} Wolf Form, {1}, {2}, draw 1 card: Вовча форма (рівень {0}), {1}, {2}, доберіть 1 карту
+'level {0} Wolf Form, {1}; supplies exhausted this round: no mana or card draw.': 'Вовча форма (рівень {0}), {1}; припаси цього раунду вичерпано: без мани й добору.'
+lose {0} life: втратьте {0} здоров'я
+'no': ні
+no life change: без зміни здоров'я
+none: немає
+transformations this turn: перетворень цього ходу
+'yes': так
+'{0} (current level)': '{0} (поточний рівень)'
+'{0} + Wolf Form level': '{0} + рівень Вовчої форми'
+'{0} + {1} (current level) = {2}': '{0} + {1} (поточний рівень) = {2}'
+'{0} base Barrier': '{0} базового Бар''єра'
+'{0} base Block': '{0} базового Блоку'
+'{0} damage{1}': '{0} шкоди{1}'
+'{0} level {1}/{2}; permanent {3}/3': '{0} рівень {1}/{2}; постійний {3}/3'
+'{0}: |{1}|, level {2}: {3}': '{0}: |{1}|, рівень {2}: {3}'
+? '|Moonshift| {0}
+
+  '
+: '|Зміна фази| {0}
+
+  '
+? '|{0}| (level {1})
+
+  {2}'
+: '|{0}| (рівень {1})
+
+  {2}'
+“Hit me with it again.”: «Вдар мене ще раз.»
+? “Pfft, peace and justice, really? Done! I'll put the mallet away—the echo is all yours. Just don't tear down the bamboo forest with it!”
+: «Пф, мир і справедливість, серйозно? Домовилися! Я сховаю молоток — відлуння твоє. Тільки не рознеси ним бамбуковий ліс!»
+“Swing away! For peace and justice in Gensokyo!”: «Бий щосили! За мир і справедливість у Ґенсокьо!»
+“This hit is going to sting real bad. Are you sure?”: «Цей удар буде дуже болісним. Ти впевнена?»

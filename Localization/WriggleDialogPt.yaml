@@ -1,0 +1,11 @@
+line:kg.wriggle.intro: Uma saraivada raspa as orelhas de Kagerou. Ao saltar o riacho, vaga-lumes iluminam a bifurcação adiante.
+line:kg.wriggle.meet: '|{0}|  “Abaixa, Kagerou! ...Ufa, bem a tempo. Vai atrás do Ramo de Joias de Hourai? As fadas lá na frente acabaram de trocar de turno!”'
+line:kg.wriggle.opt.invite: '[Fazer equipe] Ganhe |{0}|.'
+line:kg.wriggle.opt.rest: '[Vigiar] Cure 15 de vida. Ganhe 15 <sprite="Point" name="Power">.'
+line:kg.wriggle.invite.ask: “Me dá uma mão, Wriggle! Procure uma abertura e mande um vaga-lume de volta. Depois avançamos juntas!”
+line:kg.wriggle.invite.reply: '|{0}|  “Já mandei! Dois lampejos à direita. Vou atrair o fogo delas. Siga as luzes!”'
+line:kg.wriggle.aside: '|{0}|  “Sekibanki, mande uma cabeça acima do bambu para nos guiar! ...Só uma! Você está confundindo os vaga-lumes!”'
+line:kg.wriggle.invite.cheer: “Entendi! Três, dois... Ei, espera! Dissemos juntas!”
+line:kg.wriggle.invite.done: As luzes disparam pela barragem. |{0}| entra no grupo.
+line:kg.wriggle.rest.reply: '|{0}|  “Recupere o fôlego atrás daquela pedra. Eu fico de vigia! Vá quando as luzes se apagarem. Elas estarão de costas.”'
+line:kg.wriggle.rest.done: As luzes se apagam. Kagerou corre pela margem. Cure 15 de vida e ganhe 15 <sprite="Point" name="Power">.

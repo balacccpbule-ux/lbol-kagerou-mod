@@ -1,0 +1,20 @@
+KgScarletHowl:
+  Title: Farkasjel
+  Content: Skarlát üvöltés a hold alatt
+  Description: 'Lépj |Farkasalak|-ba.
+
+    Okoz {Damage} sebzést 3 alkalommal.
+
+    |Pontos|.'
+KgSilentMoon:
+  Title: Holdjel
+  Content: Holdfényes vadászat
+  Description: 'Hívj 1 farkast.
+
+    Hívd vissza az összes távol lévő farkast.
+
+    Lépj aktívan Teliholdba.
+
+    Küldd az összes támadóállású farkast. Az első minden ellenséget megharap. A többiek a legkevesebb életerejű ellenséget harapják.
+
+    Ezúttal minden harapás 7 extra sebzést okoz.'

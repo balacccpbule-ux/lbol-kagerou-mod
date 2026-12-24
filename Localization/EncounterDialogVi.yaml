@@ -1,0 +1,51 @@
+line:kg.rinnosuke.notice: “Ồ, trên kệ góc có dụng cụ chải lông từ thế giới bên ngoài... Xem thử trước khi nói chuyện với chủ tiệm nhé?”
+line:kg.rinnosuke.option: '[Mua] Trả {0} <sprite="Point" name="Gold"> lấy |{1}|+ hoặc |{2}|+. Hồi {3} sinh lực.'
+line:kg.rinnosuke.leave: '[Đến quầy]'
+line:kg.rinnosuke.ask: “Chủ tiệm ơi, con lăn trắng trên kệ và chiếc lược gỗ bên cạnh... có thật là dụng cụ chải lông ngoài thế giới không?”
+line:kg.rinnosuke.explain: “Đúng vậy. Lược lông chống tĩnh điện và cây lăn bụi — rất hợp với khách có bộ lông dày dễ rối.”
+line:kg.rinnosuke.pick: “Ừm... nếu Kourindou đã đảm bảo thì tôi lấy một món! Tôi xin mượn một chén trà nóng lúc chờ nhé?”
+line:kg.rinnosuke.bye: “Mời cô. Cả hai đều không chứa bạc đâu, cứ yên tâm. Thế cô có đồ cổ nào muốn bán không?”
+line:kg.kogasa.option: '[Á!] Nhận {0}.'
+line:kg.kogasa.yelp: “Oái—!? Cô chui ra từ đâu thế?! Tai tôi suýt bay mất rồi...”
+line:kg.kogasa.delight: “Oa! Tôi dọa được cả người sói luôn! Hoan hô~! Cầm lấy lá bùa tôi tự rèn làm kỷ niệm nhé!”
+line:kg.kogasa.blush: “Khụ, tôi chỉ hùa theo thôi! ...Dù sao chiếc bùa nhỏ này cũng khá thích đấy.”
+line:kg.kogasa.boast: “Hehe! Giờ cô biết tôi đáng sợ cỡ nào rồi nhé!”
+line:kg.kogasa.helpless: “Thật chẳng thắng nổi cô...”
+line:kg.kogasa.walk: (Hai người khoác tay nhau đi tiếp.)
+line:kg.invite.mystia.opening: Tiền xu leng keng trong hộp. Mystia gõ nhịp bằng xiên thịt lên bát. Kyouko Kasodani vẫy tay từ trên đồi và Choujuu Gigaku trỗi nhạc!
+line:kg.invite.mystia.verse: “Xiên cuối nóng hổi đây! Ai lấy xiên cuối, ai hốt hết nào? ♪”
+line:kg.invite.mystia.echo: 'Kyouko hát vọng lại: “Ai hốt hết nào? ♪”'
+line:kg.invite.mystia.hum: “Tôi hốt hết! ♪ ...Ơ? Nhưng tôi no căng rồi!”
+line:kg.invite.mystia.invite: “Kagerou, tai cô đang bắt nhịp kìa! Bọn tôi cần giọng trầm cho đoạn điệp khúc. Ra hát cùng đi!”
+line:kg.invite.mystia.option: '[Hát cùng] Nhận |{0}|.'
+line:kg.invite.mystia.decline: '[Để lần sau nhé]'
+line:kg.invite.mystia.hurry: “Thêm một đoạn nữa là tôi gọi thêm suất đấy! Tôi còn phải lấy lại Cành Ngọc Bồng Lai. Lần sau nhé!”
+line:kg.invite.mystia.farewell: “Vậy bài này tặng cô. Lên đường bình an! ♪”
+line:kg.invite.mystia.goodbye: “Lên đường bình an! ♪” Tiếng vọng của Kyouko theo Kagerou qua hai ngọn đồi tiếp theo.
+line:kg.invite.mystia.ask: “Chỉ một điệp khúc thôi! Tôi phải lấy lại Cành Ngọc Bồng Lai, mà lũ tiên kia lại chắn đường rồi…”
+line:kg.invite.mystia.reply: “Nghe thấy chưa? Họ đang vỗ tay theo nhịp đấy! Kyouko, khi Kagerou vào giọng, hắt tiếng cô ấy về phía đông!”
+line:kg.invite.mystia.whisper: “Thế thì tụi mình lẻn ra phía tây,” Kagerou thì thầm. Kyouko bịt miệng. “Đoạn đó tôi không vọng lại đâu!”
+line:kg.invite.mystia.aside.solo: Mystia gõ bát hai lần. Ở nhịp thứ ba cô chỉ xiên thịt về phía Kagerou.
+line:kg.invite.mystia.aside.lights: Rumia phủ bóng tối lên sân khấu. Ba con đom đóm của Wriggle lần lượt sáng lên ngay trước mũi Kagerou.
+line:kg.invite.mystia.aside.duet: Wakasagihime ngân nga từ dưới nước. Ba cái đầu của Sekibanki cùng đáp lời. “Ba giọng đó không phải tôi!” Kyouko phản đối.
+line:kg.invite.mystia.aside.wriggle: Theo hiệu lệnh của Wriggle, đàn đom đóm nhấp nháy đúng nhịp xiên thịt. Kagerou dõi theo con sáng nhất. Lần này không vào sớm nữa!
+line:kg.invite.mystia.aside.rumia: Rumia tắt đèn. Kagerou vểnh tai nghe nhịp. “Hát thế nàyyy hả?” vọng ra từ bóng tối.
+line:kg.invite.mystia.aside.sekibanki: Các đầu của Sekibanki lần lượt thò ra sau rèm. “Tôi chỉ xin MỘT giọng trầm thôi mà!” Mystia hét lên.
+line:kg.invite.mystia.aside.wakasa: Wakasagihime vỗ nhẹ mặt suối. Tai Kagerou giật giật theo nhịp.
+line:kg.invite.mystia.aside.kogasa: Kogasa bật mở ô cái tách. Kagerou hét lên một nốt cao. Kyouko nhại lại y hệt, cả tiếng hít hơi.
+line:kg.invite.mystia.aside.medicine: Medicine lắc hai chiếc chuông rồi úp tay lại. Một nhịp lặng, chỉ dành riêng cho Kagerou.
+line:kg.invite.mystia.aside.yuuka: 'Những bông hướng dương cạnh Yuuka đồng loạt xoay về sân khấu. Kagerou thì thầm: “Tôi phải ký tên cho cả hàng đó hả?”'
+line:kg.invite.mystia.cheer: “Auuuuuu! ♪”
+line:kg.invite.mystia.applause: 'Tiếng hú vang qua sườn đông. Đám tiên đuổi theo tiếng vọng, còn đám đông quanh quầy hô vang: “Hát tiếp!”'
+line:kg.invite.mystia.join: “Cô làm tỉnh cả đám đông rồi! Kyouko, trông quầy nhé. Tôi đi giúp Kagerou lấy lại cành ngọc. Về sẽ hát thêm bài nữa!”
+line:kg.invite.mystia.sendoff: “Lúc về đến lượt tôi hát chính đấy!” Kyouko gọi với theo. Cười vang, hai người lẻn vào rừng trúc theo lối tây.
+line:kg.invite.rumia.option: '[Ẩn nấp] Nhận |{0}|.'
+line:kg.invite.rumia.ask: “Rumia, cô che đoạn đường kia được không? Tôi muốn lẻn ngay dưới mũi chúng.”
+line:kg.invite.rumia.reply: “Thật saooo? Tôi đi nữa. ...Nắm tay tôi nhé? Cái cây lúc nãy cứng lắm.”
+line:kg.invite.rumia.aside: “Kogasa, giơ ô ra trước đi. Hả? Cái cây đó vừa kêu ‘ối’ à?”
+line:kg.invite.rumia.cheer: “Tôi dẫn đường. Tay tôi đây, Rumia. Đó là đuôi tôi mà!”
+line:kg.invite.medicine.option: '[Nương theo gió] Nhận |{0}|.'
+line:kg.invite.medicine.ask: “Chúng sát phía sau rồi! Medicine, cô khiến chúng đi vòng một chút được không?”
+line:kg.invite.medicine.reply: “Nghe chưa, Su-san? Xuôi gió một chút thôi. Kagerou, ở cạnh tôi nhé?”
+line:kg.invite.medicine.aside: “Wakasagihime ở dưới suối à? Tránh xa nước ra, Su-san. Ta sẽ chặn lối kia.”
+line:kg.invite.medicine.cheer: “Hắt xì! ...Gió đổi chiều rồi! Nhanh lên, lối này!”

@@ -1,0 +1,11 @@
+line:kg.wriggle.intro: Salwa muska uszy Kagerou. Gdy przeskakuje strumień, świetliki oświetlają rozwidlenie przed nią.
+line:kg.wriggle.meet: '|{0}|  „Padnij, Kagerou! ...Uff, w samą porę. Idziesz po Klejnotową Gałązkę Hourai? Wróżki z przodu właśnie zmieniły wartę!”'
+line:kg.wriggle.opt.invite: '[Połącz siły] Zyskaj |{0}|.'
+line:kg.wriggle.opt.rest: '[Stój na straży] Wylecz 15 życia. Zyskaj 15 <sprite="Point" name="Power">.'
+line:kg.wriggle.invite.ask: „Pomóż mi, Wriggle! Wypatrz lukę i odeślij świetlika. Potem ruszamy razem!”
+line:kg.wriggle.invite.reply: '|{0}|  „Już wysłałam! Dwa błyski po prawej. Ściągnę ich ogień. Idź za światłami!”'
+line:kg.wriggle.aside: '|{0}|  „Sekibanki, wyślij głowę nad bambusy jako przewodnika! ...Tylko jedną! Mylisz świetliki!”'
+line:kg.wriggle.invite.cheer: „Zrozumiałam! Trzy, dwa... Ej, czekaj! Mówiłyśmy razem!”
+line:kg.wriggle.invite.done: Światła mkną przez nawałę pocisków. |{0}| dołącza do drużyny.
+line:kg.wriggle.rest.reply: '|{0}|  „Złap oddech za tym kamieniem. Ja pilnuję! Ruszaj, gdy zgasną światła. Będą odwrócone plecami.”'
+line:kg.wriggle.rest.done: Światła gasną. Kagerou biegnie wzdłuż brzegu. Wylecz 15 życia i zyskaj 15 <sprite="Point" name="Power">.

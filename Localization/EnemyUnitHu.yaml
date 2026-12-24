@@ -1,0 +1,30 @@
+KgKagerouMirror:
+  Name: Kagerou Imaizumi (Tükör)
+  Move:
+  - Holdfény karmok
+  - Bambuszőrség
+  - Telihold átalakulás
+  - Rávetés
+  Title: Tükrözött farkasnő
+KgImaizumiKagerou:
+  Name: Kagerou Imaizumi
+  Title: A bambuszerdő lakója telihold alatt
+  Move:
+  - Karomcsapás
+  - Bambuszőrség
+  - Telihold üvöltése
+  - Rávetés
+KgMalletChampion:
+  Name: Kagerou Imaizumi (Kalapácsőrület)
+  Title: A telihold elszabadult visszhangja
+  Move:
+  - Karomroham
+  - Farkasőrség
+  - Teliholdas üvöltés
+  - Kalapácshullám
+KgGrassrootsWitness:
+  Name: Sekibanki és Wakasagihime
+  Title: Alulról Szerveződő Youkai Hálózat
+KgWriggleWitness:
+  Name: Wriggle Nightbug
+  Title: Sötétben kúszó fény

@@ -1,0 +1,11 @@
+line:kg.wriggle.intro: Egy sortűz súrolja Kagerou fülét. Ahogy átugorja a patakot, szentjánosbogarak világítják meg az előtte lévő elágazást.
+line:kg.wriggle.meet: '|{0}|  „Bukj le, Kagerou! ...Hú, épphogy időben. A Hourai Ékszerágát keresed? Az előtted lévő tündérek most váltottak őrséget!”'
+line:kg.wriggle.opt.invite: '[Csapatmunka] Szerezz |{0}|-t.'
+line:kg.wriggle.opt.rest: '[Őrség] Gyógyíts 15 életet. Szerezz 15 <sprite="Point" name="Power">-t.'
+line:kg.wriggle.invite.ask: „Segíts, Wriggle! Keress egy rést, és küldj vissza egy szentjánosbogarat. Aztán együtt rohamozunk!”
+line:kg.wriggle.invite.reply: '|{0}|  „Már el is küldtem! Két villanás jobbra. Magamra vonom a tüzüket. Kövesd a fényeket!”'
+line:kg.wriggle.aside: '|{0}|  „Sekibanki, küldj egy fejet a bambusz fölé, hogy mutassa az utat! ...Csak egyet! Összezavarod a szentjánosbogarakat!”'
+line:kg.wriggle.invite.cheer: „Értettem! Három, kettő... Hé, várj! Azt mondtuk, együtt!”
+line:kg.wriggle.invite.done: A fények átsuhannak a lövedékzáporon. |{0}| csatlakozik a csapathoz.
+line:kg.wriggle.rest.reply: '|{0}|  „Szusszanj egyet amögött a szikla mögött. Én őrködöm! Indulj, amikor kialszanak a fények. Háttal lesznek neked.”'
+line:kg.wriggle.rest.done: A fények kialszanak. Kagerou végigvágtat a parton. Gyógyíts 15 életet és szerezz 15 <sprite="Point" name="Power">-t.

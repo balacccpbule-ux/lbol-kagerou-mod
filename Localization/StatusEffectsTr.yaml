@@ -1,0 +1,630 @@
+KgWild:
+  Name: Vahşet
+  Description: 'Bir düşman hasardan can kaybettiğinde 1 Vahşet kazan; sen can kaybettiğinde 2 kazan.
+
+    Eşikte tüm Vahşeti tüket ve dönüş.
+
+    Eşik {InitialWildThreshold} ile başlar ve her gerçek dönüşümden sonra {WildThresholdStep} artar.
+
+    {WildLimit}
+
+    Turunun başında tetikleme sayacını sıfırla.
+
+    {Detail}'
+  Brief: 'Bir düşman hasardan can kaybettiğinde 1 Vahşet kazan; sen can kaybettiğinde 2 kazan.
+
+    Eşikte tüm Vahşeti tüket ve dönüş.
+
+    Eşik {InitialWildThreshold} ile başlar ve her gerçek dönüşümden sonra {WildThresholdStep} artar.
+
+    {WildLimit}
+
+    Turunun başında tetikleme sayacını sıfırla.'
+KgWolf:
+  Name: Kurt Formu
+  Description: 'Geçici Ateşgücü ve erzak kazanmak, iyileşmek ve Kurt Kürkü üretmek için dönüş.
+
+    Geçici Ateşgücü: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Eline 2 |{RestCardName}| ekle.
+
+    <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> kazan ve 1 kart çek.
+
+    {WolfDetail}'
+  Brief: 'Geçici Ateşgücü ve erzak kazanmak, iyileşmek ve Kurt Kürkü üretmek için dönüş.
+
+    Geçici Ateşgücü: 3.
+
+    {WolfHealingRule}
+
+    {WolfFurAmount}
+
+    Eline 2 |{RestCardName}| ekle.
+
+    <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="U"> kazan ve 1 kart çek.'
+KgFatigue:
+  Name: Yorgunluk
+  Description: Bu mekanik kaldırıldı.
+  Brief: Bu mekanik kaldırıldı.
+KgPendingFatigue:
+  Name: Bitkinlik
+  Description: Bu mekanik kaldırıldı.
+  Brief: Bu mekanik kaldırıldı.
+KgCounter:
+  Name: Açılış Karşılığı
+  Description: Sonraki turunun başına kadar bir düşman saldırısı can kaybına yol açmadığında kaynağına mevcut |Ruh| değerinden etkilenen {Level} saldırı hasarı ver.
+  Brief: Sonraki turuna kadar bir düşman saldırısı sana can hasarı vermediğinde o düşmana |Ruh| ile artan Açılış Karşılığı kadar hasar ver.
+KgInvigorated:
+  Name: Canlanma
+  Description: Bir Kurt Kürkü sürgün ettiğinde <sprite="ManaSprite" name="C"> kazanmak için 1 Canlanma tüket. Hasarı artırmaz.
+  Brief: Bir Kurt Kürkü sürgün ettiğinde <sprite="ManaSprite" name="C"> kazanmak için 1 Canlanma tüket. Hasarı artırmaz.
+KgPhase0:
+  Name: Yeni Ay
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase1:
+  Name: Büyüyen Hilal
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase2:
+  Name: İlk Dördün
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase3:
+  Name: Şişkin Büyüyen
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase4:
+  Name: Dolunay
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase5:
+  Name: Şişkin Küçülen
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase6:
+  Name: Son Dördün
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgPhase7:
+  Name: Küçülen Hilal
+  Description: '{PhaseRewardText}
+
+    {NaturalMoonForecast}
+
+    {CurrentPhaseLevels}'
+  Brief: '{TargetPhaseBrief}'
+KgAbilityR27:
+  Name: Kusursuz Soğukkanlılık
+  Description: '|Kurt Formu|na girdiğinde eline bunun yerine |Nefes Al (Bariyer)| ekle.'
+  Brief: '|Kurt Formu|na girdiğinde eline bunun yerine |Nefes Al (Bariyer)| ekle.'
+KgAbilityC17:
+  Name: Kurdun Yolu
+  Description: '|Kurt Formu|na her girdiğinde ek {Level} |Ateşgücü| kazan.'
+  Brief: '|Kurt Formu|na her girdiğinde ek {Level} |Ateşgücü| kazan.'
+KgAbilityC18:
+  Name: Yoldaşlarım
+  Description: '{CompanionGrowthDetail}
+
+    Tur sonunda elinde |Sakla| ile başarıyla tutulan her farklı Takım Arkadaşı türü için mevcut |Ruh| ile artan {Level} |Blok| kazan; yükseltildiğinde |Ateşgücü| de etkiler. Tur başına en fazla üç tür; aynı adlılar bir kez sayılır. Birden fazla kopya taban |Blok| değerini toplar.
+
+    Şimdiye dek sayılan: {RetainedCount}/3.'
+  Brief: 'Turunun başında her kopya eşit olasılıkla 2 Ruh veya 2 Ateşgücü verir.
+
+    Tur sonunda elde tutulan en fazla üç farklı Takım Arkadaşı, Ruh ve (yükseltildiğinde) Ateşgücü ile artan Blok verir. Kopyalar taban Bloku toplar. Aynı adlılar bir kez sayılır.'
+KgAbilityU22:
+  Name: Değil mi?
+  Description: 'Her tur |Kurt Formu|na girdiğinde {Level} |Ruh| kazan.
+
+    Tur başı çekiminden sonra elinden en fazla {Level} Durum kartını |Sürgün| et.'
+  Brief: 'Her tur |Kurt Formu|na girdiğinde 1 |Ruh| kazan.
+
+    Tur başı çekiminden sonra elinden en fazla 1 Durum kartını |Sürgün| et.'
+KgAbilityU23:
+  Name: Geçen Gölgenin Nefesi
+  Description: Başarılı Sıyrılmalar sonraki turun için Geçici Ruh hazırlar.
+  Brief: Her kopya her rauntta başarıyla Sıyrılınan ilk 2 düşman saldırısı için 2 Geçici Ruh kaydeder (yükseltildiğinde 3). Sonraki tur başında alırsın. Kopyalar ayrı sayılır; İsabetli veya sıyrılınmayan saldırılar tetiklemez.
+KgAbilityU24:
+  Name: Ay Günlüğü
+  Description: Her turunun ilk etkili manuel |Ay Kayışı| sonrasında {Level} kart çek.
+  Brief: Her turunun ilk etkili manuel |Ay Kayışı| sonrasında {Level} kart çek.
+KgAbilityU25:
+  Name: Kan Coşuyor
+  Description: Can kaybettiğin ilk seferde {Level} |Vahşet| kazan. Her turunun başında sıfırlanır.
+  Brief: Can kaybettiğin ilk seferde ek |Vahşet| kazan. Her turunun başında sıfırlanır.
+KgAbilityU26:
+  Name: Ormanda Dinlenme
+  Description: '|Kurt Formu| her sona erdiğinde 5 |Bariyer| ve 1 |Sıyrılma| kazan; yükseltildiğinde 8 |Bariyer| ve 1 |Sıyrılma|. Birden fazla kopya toplanır.'
+  Brief: '|Kurt Formu| her sona erdiğinde 5 |Bariyer| ve 1 |Sıyrılma| kazan; yükseltildiğinde 8 |Bariyer| ve 1 |Sıyrılma|. Birden fazla kopya toplanır.'
+KgAbilityR13:
+  Name: Kaynayan Canavar Kanı
+  Description: Her |Kurt Formu| ek {FuryBonus} |Geçici Ateşgücü| ve {FuryMana} verir; {FuryDraw} kart çek.
+  Brief: Her |Kurt Formu| Kaynayan Canavar Kanı başına 1 ek kart çeker. Normal kopya [mana:1R] ve 1 |Geçici Ateşgücü| verir; yükseltilmiş kopya [mana:1P] ve 2 |Geçici Ateşgücü| verir.
+KgAbilityR14:
+  Name: Derin Ay İzi
+  Description: 'İkinci evrenin temel ödülünü tekrarlamak için bu tur bir karşıt evre çifti tamamla. Dolunayda tamamlamak Kurt Formunu yeniden tetikler.
+
+    Her çift: kendi turunda bir kez, ödülleri {Level} kez tekrarlar. Seviye 6–8 bonusları tekrarlanmaz.
+
+    {PairDetail}'
+  Brief: 'İkinci evrenin temel ödülünü tekrarlamak için bu tur bir karşıt evre çifti tamamla. Dolunayda tamamlamak Kurt Formunu yeniden tetikler.
+
+    Her yetenek kopyası ödülleri bir kez tekrarlar. Her çift tur başına bir kez tamamlanabilir; seviye 6–8 bonusları tekrarlanmaz.'
+KgRelativeMoonRule:
+  Name: Karşıt Evreler
+  Description: 'Yarım döngü arayla iki evre. Çiftler Yeteneği oynamadan önce dahil bu tur gerçekten girilen evreleri sayar.
+
+    4 adım arayla: Yeni Ay / Dolunay, Büyüyen Hilal / Şişkin Küçülen, İlk Dördün / Son Dördün, Şişkin Büyüyen / Küçülen Hilal.
+
+    Her çift kendi turunda bir kez tamamlanabilir.'
+  Brief: 'Yarım döngü arayla iki evre. Çiftler Yeteneği oynamadan önce dahil bu tur gerçekten girilen evreleri sayar.
+
+    4 adım arayla: Yeni Ay / Dolunay, Büyüyen Hilal / Şişkin Küçülen, İlk Dördün / Son Dördün, Şişkin Büyüyen / Küçülen Hilal.
+
+    Her çift kendi turunda bir kez tamamlanabilir.'
+KgAbilityR16:
+  Name: Bambunun Ötesindeki Ay
+  Description: Her rauntta bir düşman saldırısından |Sıyrılma| ile kaçındığın ilk {Level} seferde [mana:1G] ve 2 |Canlanma| kazan.
+  Brief: Her rauntta bir düşman saldırısından |Sıyrılma| ile kaçındığın ilk {Level} seferde [mana:1G] ve 2 |Canlanma| kazan.
+KgAbilityR17:
+  Name: Ölçülülükte Cesaret
+  Description: 'Turunun sonunda bu rauntta Saldırı kartı kullanılmadıysa, sonraki tur ilk {Level} Saldırı kartını bir kez daha oynamaya hazırlan.
+
+    Otomatik saldırılar da sayılır. Ek oynayışlar başka yük harcamaz. Başka bir etkiyle zaten tekrarlanan saldırılar tekrarlanmaz ve sayılmaz.
+
+    Birden fazla kopya yükleri toplar; yükler yalnızca hemen sonraki turda sürer.
+
+    {RestDetail}'
+  Brief: 'Saldırısız bir turdan sonra sonraki tur ilk 2 Saldırı kartını bir kez daha oynamaya hazırlan (yükseltildiğinde 3).
+
+    Otomatik saldırılar da sayılır. Ek oynayışlar başka yük harcamaz. Başka bir etkiyle zaten tekrarlanan saldırılar tekrarlanmaz ve sayılmaz.
+
+    Birden fazla kopya yükleri toplar; yükler yalnızca hemen sonraki turda sürer.'
+KgAbilityR22:
+  Name: Bilimsel Bakım
+  Description: 'Turunun başında {Level} |Canlanma| kazan.
+
+    Her kopya turlar arası ayrı sayılan her 4 |Sürgün| edilen kartta 1 kart çeker.'
+  Brief: 'Şimdi ve her turunun başında 3/5 |Canlanma| kazan.
+
+    4 kart |Sürgün| edildiğinde 1 kart çek.'
+KgAbilityR21:
+  Name: Yapraklardan Çıra
+  Description: Her tur bir kartı |Sürgün| ettiğin ilk {Level} seferde [mana:1R] kazan.
+  Brief: 'Her tur bir kartı |Sürgün| ettiğin ilk 2 seferde [mana:1R] kazan (yükseltildiğinde 3 kez).
+
+    Bu Yeteneği oynamadan önce |Sürgün| edilen kartlar da sayılır.'
+KgAbilityR24:
+  Name: Gölgelerde Ayı Kovalamak
+  Description: 'Bir evreye girmek Geçici Ateşgücü verir; manuel Ay Kayışı takip ekler. Tekrarlanan ödüller yeni giriş değildir.
+
+    Her giriş: {Level} Geçici Ateşgücü. Ek Ay Kayışı: {ChaseSteps}.
+
+    Kopyalar yalnızca Geçici Ateşgücünü biriktirir.'
+  Brief: 'Bir evreye girmek Geçici Ateşgücü verir; manuel Ay Kayışı takip ekler. Tekrarlanan ödüller yeni giriş değildir.
+
+    Normal: giriş başına 2 Geçici Ateşgücü ve ek Ay Kayışı 1. Yükseltilmiş: 3 Geçici Ateşgücü ve ek Ay Kayışı 1.
+
+    Kopyalar yalnızca Geçici Ateşgücünü biriktirir.'
+KgAbilityU29:
+  Name: Kürkü Düzelt
+  Description: '|Sürgün| edilen her 1 |Kurt Kürkü| için {Level} |Blok| kazan.'
+  Brief: '|Sürgün| edilen her 1 |Kurt Kürkü| için {Level} |Blok| kazan.'
+KgAbilityR25:
+  Name: Üçgen Diş
+  Description: 'Her turunun başında |Kurt Formu|na gir.
+
+    |Vahşet| kazancı ikiye katlanır; dönüşümlerin tetiklenme sınırı yoktur.
+
+    Yeni kazanılan |Kurt Kürkü| kartlarını hemen |Sürgün| et ve kart başına 1 |Geçici Ateşgücü| kazan.
+
+    {Level} turun kaldı. Süre dolduğunda kendine azami canının %{ExpiryDamagePercent} kadarı |İsabetli| hasar ver.'
+  Brief: 'Her turunun başında |Kurt Formu|na gir.
+
+    |Vahşet| kazancı ikiye katlanır; dönüşümlerin tetiklenme sınırı yoktur.
+
+    Yeni kazanılan |Kurt Kürkü| kartlarını hemen |Sürgün| et ve kart başına 1 |Geçici Ateşgücü| kazan.
+
+    {Level} turun kaldı. Süre dolduğunda kendine azami canının %{ExpiryDamagePercent} kadarı |İsabetli| hasar ver.'
+KgFlowerDebt:
+  Name: Çiçek Tanrıçasının Anlaşması
+  Description: 'Ödünç alınan güç {FlowerTurns} tur daha sürer.
+
+    Süre dolduğunda kazanmadıysan ödünç alınan |Ateşgücü| ile anlaşılan canı kaybedersin ve bu tur 6 |Geçici Azalan Ateşgücü| ile 6 |Geçici Azalan Ruh| alırsın.
+
+    Bu can kaybı ölümcül olabilir.'
+  Brief: 'Ödünç alınan güç {FlowerTurns} tur daha sürer.
+
+    Süre dolduğunda kazanmadıysan ödünç alınan |Ateşgücü| ile anlaşılan canı kaybedersin ve bu tur 6 |Geçici Azalan Ateşgücü| ile 6 |Geçici Azalan Ruh| alırsın.
+
+    Bu can kaybı ölümcül olabilir.'
+KgMoonMemory:
+  Name: Ay Gölgesi Ustalığı
+  Description: Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
+  Brief: Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
+KgMoonShiftRule:
+  Name: Ay Kayışı
+  Description: '{ManualMoonForecast}
+
+    Seçilen mesafe kadar ilerle ve yalnızca varış ödülünü al. Evre yoksa rastgele başlangıç evresi belirle.'
+  Brief: '{ManualMoonForecast}
+
+    Seçilen mesafe kadar ilerle ve yalnızca varış ödülünü al. Evre yoksa rastgele başlangıç evresi belirle.'
+KgAbilityR26:
+  Name: Sınırsız Ay Gölgesi
+  Description: 'Her turunun başında |Dolunay| evresine gir.
+
+    Bu savaşta tüm |Kurt Kürkü| kartları 0 bedellidir.
+
+    Bir |Kurt Kürkü| her oynadığında 1 |Ruh| kazan.'
+  Brief: 'Her turunun başında |Dolunay| evresine gir.
+
+    Bu savaşta tüm |Kurt Kürkü| kartları 0 bedellidir.
+
+    Bir |Kurt Kürkü| her oynadığında 1 |Ruh| kazan.'
+KgBankedSpirit:
+  Name: Ruh Biriktir
+  Description: Sonraki turunun başında {Level} Geçici Ruh kazan.
+  Brief: Belirtilen miktara kadar kullanılabilir Geçici Ruhu şimdi kaldırmak ve Yorgunluk ile doğal ay ödülünden sonra sonraki tur geri almak için seç. Sıfır biriktirebilirsin. Bu kart Bloku biriktirdikten sonra hesaplar. Biriktirmek Ayı Kovalamayı tetiklemez. Savaştan sonra temizlenir.
+KgSpiritSpendRule:
+  Name: Geçici Nitelik Dönüşümü
+  Description: Kullanılabilir geçici nitelikler, pozitif geçici durum ile mevcut toplam niteliğin küçük olanıdır (en az 0).
+  Brief: Yalnızca kullanılabilir pozitif geçici niteliği harca; kalıcı nitelikler ve negatif durumlar değişmez. Dönüşüm eşiği altındaki artan puanlar da harcanır. Hasar gerçekten ödenen miktarı kullanır; çoklu hedefler bir kez öder, tekrarlar yeniden öder. Takas mevcut Geçici Ateşgücü ve Geçici Ruhu kopyalamadan değiştirir.
+KgPreparedRule:
+  Name: Hazırlık
+  Description: Saklama ve bedel hazırlık kuralları.
+  Brief: 'Sonraya Sakla: X bedelli olmayan başka bir kartı sakla. Sonraki tura kalırsa ilk normal oynayışı [mana:1A] az tutar. Bu indirim aynı kartta birikmez ve tur sonunda biter. Önceden Planla: atılanlardan X bedelli olmayan bir kartı destenin üstüne koy; sonraki normal oynayışı [mana:1A] (yükseltildiğinde 0) tutar, sonra bedelini geri yükler. Otomatik oynayışlar bu indirimleri harcamaz.'
+KgFriendRule:
+  Name: Sekibanki'nin Takibi
+  Description: Her vuruştan önce mevcut canı en düşük düşmanı hedefler.
+  Brief: Her vuruştan önce mevcut canı en düşük düşmanı hedefler.
+KgFurRule:
+  Name: Otomatik Kurt Kürkü
+  Description: 'Ele geldiğinde bedelini otomatik öder ve oynanır.
+
+    Dönüşümle üretilen Kurt Kürkü |Yenile| özelliğine sahiptir.
+
+    Oynamak 1 <sprite="Point" name="Power"> verir; doğrudan sürgün etmek vermez.'
+  Brief: 'Kurt Kürkü otomatik olarak 1 mana öder, oynanır ve Sürgün edilir. Mana yoksa bekler ve mana kazanıldığında devam eder. Başka etkiyle sürgün etmek bu bedeli ödemez.
+
+    Dönüşümle üretilen Kurt Kürkü |Yenile| özelliğine sahiptir.
+
+    Oynamak 1 <sprite="Point" name="Power"> verir; doğrudan sürgün etmek vermez.'
+KgAbilityR11:
+  Name: Ayla Nefes Almak
+  Description: Her tur farklı ay evrelerine manuel girdiğinde Geçici Ruh kazan.
+  Brief: Her kopya tur başına ilk 2 farklı manuel hedefin her biri için 1 Geçici Ruh verir (yükseltildiğinde 3). Doğal girişler, atlanan evreler ve tekrarlanan ödüller sayılmaz. Kopyalar ayrı izlenir ve sonraki tur başında sıfırlanır.
+KgDelayedManaLoss:
+  Name: Mana Emme
+  Description: Sonraki turunun başında rastgele {Level} mana kaybet.
+  Brief: Sonraki turunun başında rastgele {Level} mana kaybet.
+KgMoonPhaseRule:
+  Name: Ay Evreleri
+  Brief: '{HuntPhaseRule}'
+  Description: '{HuntPhaseRule}'
+KgRabbitHunt:
+  Name: Tavşan Takibi
+  Description: Bir tavşan düşmana saldırdıktan sonra aynı hedefe saldırıyı bir kez tekrarla.
+  Brief: Bir tavşan düşmana saldırdıktan sonra aynı hedefe saldırıyı bir kez tekrarla.
+KgMoonflipRule:
+  Name: Ay Dönüşü
+  Description: '{MoonflipForecast}
+
+    Karşıt evreye gir ve ödüllerini al. Evre yoksa rastgele birine gir.
+
+    1 manuel Ay Kayışı sayılır; ara evrelerden geçilmez.'
+  Brief: '{MoonflipForecast}
+
+    Karşıt evreye gir ve ödüllerini al. Evre yoksa rastgele birine gir.
+
+    1 manuel Ay Kayışı sayılır; ara evrelerden geçilmez.'
+KgSenYoAttackTurn:
+  Name: Sen-YO! — Saldırı (Bu Tur)
+  Description: 'Ek mana ödemeden Saldırı kartlarını yeniden oyna.
+
+    {Level} kullanım kaldı. Mevcut tur sonunda biter.'
+  Brief: Ek mana ödemeden Saldırı kartlarını yeniden oyna. Yalnızca bu tur.
+KgSenYoAttackHold:
+  Name: Sen-YO! — Saldırı
+  Description: 'Ek mana ödemeden Saldırı kartlarını yeniden oyna.
+
+    {Level} kullanım kaldı. Bu savaşta turlar arası kalır.'
+  Brief: Ek mana ödemeden Saldırı kartlarını yeniden oyna. Yükler turlar arası kalır.
+KgSenYoDefenseTurn:
+  Name: Sen-YO! — Savunma (Bu Tur)
+  Description: 'Ek mana ödemeden Savunma kartlarını yeniden oyna.
+
+    {Level} kullanım kaldı. Mevcut tur sonunda biter.'
+  Brief: Ek mana ödemeden Savunma kartlarını yeniden oyna. Yalnızca bu tur.
+KgSenYoDefenseHold:
+  Name: Sen-YO! — Savunma
+  Description: 'Ek mana ödemeden Savunma kartlarını yeniden oyna.
+
+    {Level} kullanım kaldı. Bu savaşta turlar arası kalır.'
+  Brief: Ek mana ödemeden Savunma kartlarını yeniden oyna. Yükler turlar arası kalır.
+KgSummonRule:
+  Name: Çağrı
+  Description: Her dönüştüğünde bu kartı çekme destesi veya atılanlardan eline al. Tek başına kurt çağırmaz.
+  Brief: Her dönüştüğünde bu kartı çekme destesi veya atılanlardan eline al. Tek başına kurt çağırmaz.
+KgAbilityU41:
+  Name: Mantıklı Bir Kurt Kadın
+  Description: '|Kurt Formu| 2 turun boyunca sürer ve |Kurt Kürkü| üretmez.
+
+    Dönüşüm halindeyken |Vahşet| eşiğine ulaşamaz. Etkin bir Nadir Kurt Formu yeteneği bu kısıtı kaldırır.'
+  Brief: '|Kurt Formu| 2 turun boyunca sürer ve |Kurt Kürkü| üretmez.
+
+    Dönüşüm halindeyken |Vahşet| eşiğine ulaşamaz. Etkin bir Nadir Kurt Formu yeteneği bu kısıtı kaldırır.'
+KgAbilityR30:
+  Name: Dönen Vahşet
+  Description: Kurt Formuna her girdiğinde ek <sprite="ManaSprite" name="P">×{Level} kazan.
+  Brief: Kurt Formuna her girdiğinde ek <sprite="ManaSprite" name="P"> kazan.
+KgAbilityU42:
+  Name: İçteki Canavar
+  Description: Vahşet her kazandığında ek {Level} Vahşet kazan.
+  Brief: Vahşet her kazandığında ek 1 Vahşet kazan.
+KgAbilityU43:
+  Name: Açığı Yakala
+  Description: 'Her 5 Ay Kayışında (yükseltildiğinde 3) çekme destesinden rastgele bir Saldırıyı eline al. İlerleme turlar arası korunur; her kopya ayrı sayılır.
+
+    {ProgressDetail}'
+  Brief: Her 5 Ay Kayışında (yükseltildiğinde 3) çekme destesinden rastgele bir Saldırıyı eline al. İlerleme turlar arası korunur; her kopya ayrı sayılır.
+KgAbilityU45:
+  Name: Aya Doğru İvme
+  Description: 'Turunda oynanan ilk 1 (yükseltildiğinde 2) Saldırıdan sonra Ay Kayışı 1. Her kopya ayrı sayılır.
+
+    {ProgressDetail}'
+  Brief: Turunda oynanan ilk 1 (yükseltildiğinde 2) Saldırıdan sonra Ay Kayışı 1. Her kopya ayrı sayılır.
+KgHoldingBack:
+  Name: Kendini Tut
+  Description: 'Bu tur sonraki |Vahşet| eşiği |Tutamıyorum!| verir. Elin doluysa atılanlara gider.
+
+    Bir Vahşet tetiklemesi harcar. Kartı oynadığında |Kurt Formu| çözümlenir.'
+  Brief: Bu tur sonraki |Vahşet| eşiği |Tutamıyorum!| verir. Elin doluysa atılanlara gider.
+KgExileImmunityRule:
+  Name: Sürgün Edilemez
+  Description: Bu kart |Sürgün| yığınına konamaz.
+  Brief: Bu kart |Sürgün| yığınına konamaz.
+KgAbilityU49:
+  Name: İşin Bitti
+  Brief: '|Kurt Formu|na her dönüşümden sonra manuel oynadığın ilk Saldırı |İsabetli| olur.
+
+    Çözümlendikten sonra saldırdığı her düşmana {Level} |Savunmasız| uygula.'
+  Description: '|Kurt Formu|na her dönüşümden sonra manuel oynadığın ilk Saldırı |İsabetli| olur.
+
+    Çözümlendikten sonra saldırdığı her düşmana {Level} |Savunmasız| uygula.
+
+    {OpeningState}'
+KgAbilityU51:
+  Name: Dayan
+  Description: Bu savaşın geri kalanında tüm |Nefes Al| kopyaları |yükseltilmiş| olur.
+  Brief: Bu savaşın geri kalanında tüm |Nefes Al| kopyaları |yükseltilmiş| olur.
+KgBossHunt:
+  Name: Bambu Ay Avı
+  Description: '{Form} · Vahşet {Wildness}/{Threshold}
+
+    {Moon} → {NextMoon}
+
+    İnsan formunda can kaybettiren her darbe için 2 ve her hamleden sonra 2 Vahşet kazan. Eşikte dönüşmeye hazırlan. Kurt duruşundan sonra insan formuna dön.
+
+    Her hamle ayı bir evre ilerletir. İnsan formunda Dolunaya girmek 4 ek Vahşet verir. Yeni Aya girmek 4 Blok verir.'
+  Brief: Boss Vahşet eşiğinde dönüşür. Hamleleri ayı ilerletir.
+KgInsectNotice:
+  Name: Böcek Bildirimi
+  Description: 'Siparişler bir sonraki turunun başında teslim edilir.
+
+    {Orders}'
+  Brief: Siparişler bir sonraki turunun başında teslim edilir.
+KgAbilityU59:
+  Name: Yorgun Değilim!
+  Description: Bu savaşın geri kalanında tüm |Nefes Al| kopyalarını otomatik olarak |Sürgün| et.
+  Brief: Bu savaşın geri kalanında tüm |Nefes Al| kopyalarını otomatik olarak |Sürgün| et.
+KgLifesteal:
+  Name: Can Çalma
+  Description: Bu tur saldırın engellenmemiş can hasarı verdiğinde (Blok ve Bariyer hariç) o kadar can iyileştir.
+  Brief: Saldırılar verilen gerçek can hasarı kadar can iyileştirir (Blok ve Bariyer hariç).
+KgMedicineVenomPower:
+  Name: Zehir Dalgası
+  Description: Sonraki turunun başında (|Zehir| tetiklenmeden önce) mevcut |Zehir| × {Level} kadar |Ateşgücü| kazan.
+  Brief: Sonraki turunun başında |Zehir| tetiklenmeden önce mevcut |Zehir| kadar |Ateşgücü| kazan.
+KgReserveRule:
+  Name: Ayırtma
+  Description: Saldırı, Savunma veya Beceri seç. Sonraki tur başında çekme destesinden o türde rastgele bir kartı eline taşı; yoksa 1 çek.
+  Brief: Sonraki tur başında çekme destesinden teslim edilecek Saldırı, Savunma veya Beceri seç (yoksa 1 çek).
+KgMalletChampionStatus:
+  Name: Geçmiş Halinin Yankısı
+  Description: 'Arketip: {Archetype} ({MechanismState})
+
+    Seija''yı yenen son Tokmağın Yankısı Kagerou destenle oynar (Çekme {DrawCount} · El {HandCount} · Atılan {DiscardCount} · Sürgün {ExileCount}).
+
+    Evre 1 4/5/6 mana ölçeklenir (4–5 oynayış) ve her 2 turda +2 Ateşgücü kazanır. ≤%50 HP''de Kanlı Ay Aşırı Yüklemesi tetiklenir: zayıflatmaları temizler, 30 Blok & 20 Bariyer verir, sonra her tur 7 mana, 6 oynayış ve +2 Ateşgücü.
+
+    Kagerou aldığın her Kurt Kürkü için 1 Geçici Ateşgücü kazanır. O kartı oynamak veya sürgün etmek kart başına bir kez 1 puanı iptal eder.'
+  Brief: Son Tokmağın Yankısı zafer destenle oynar, yarı canda Kanlı Ay Aşırı Yüklemesini uyandırır ve tam kart dizilerini önceden gösterir.
+KgHuntingPack:
+  Name: Gölge Kurt
+  Brief: 'Yalnızca saldırı duruşundaki kurtlar gönderilebilir. Güçleri kadar ısırır ve ayrılırlar.
+
+    Ateşgücü her kurdun Gücünü artırır.
+
+    Her tur taban Güçle 1 tanesini geri çağır. Altın renk sıradaki kurdu işaretler.'
+  Description: 'Burada {Waiting}/{PackSize} · Sınır {PackCap} · Uygun {AvailableWolves}
+
+    Yalnızca saldırı duruşundaki kurtlar gönderilebilir. Güçleri kadar ısırır ve ayrılırlar.
+
+    Ateşgücü her kurdun Gücünü artırır.
+
+    Her tur taban Güçle 1 tanesini geri çağır. Altın renk sıradaki kurdu işaretler.
+
+    |Karşılık| Gönderilemez. Bir düşman saldırısı can kaybettireceğinde kurdun Gücü kadarını engeller, saldırgana Gücü kadar vurur ve ayrılır.'
+KgWolfGuardRule:
+  Name: Karşılık
+  Brief: Gönderilemez. Bir düşman saldırısı can kaybettireceğinde kurdun Gücü kadarını engeller, saldırgana Gücü kadar vurur ve ayrılır.
+  Description: Gönderilemez. Bir düşman saldırısı can kaybettireceğinde kurdun Gücü kadarını engeller, saldırgana Gücü kadar vurur ve ayrılır.
+KgInscription:
+  Name: Nakış
+  Brief: Her evre 1 işaret tutar (İkiz Ay Aynasıyla 2). Dolduğunda en eski işaret değişir.
+  Description: Her evre 1 işaret tutar (İkiz Ay Aynasıyla 2). Dolduğunda en eski işaret değişir.
+KgAbilityR09:
+  Name: Ay Ustalığı
+  Brief: Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
+  Description: Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
+KgAbilityH01:
+  Name: Yalnız Kurt
+  Brief: Kurt sınırı 1. Taban Güç +10. Güç kazançlarını ve Ateşgücünden gelen Güç bonusunu ikiye katlar.
+  Description: Kurt sınırı 1. Taban Güç +10. Güç kazançlarını ve Ateşgücünden gelen Güç bonusunu ikiye katlar.
+KgAbilityH02:
+  Name: Sürü Lideri
+  Brief: En yüksek Güçlü kurdu önce gönder.
+  Description: En yüksek Güçlü kurdu önce gönder.
+KgAbilityH03:
+  Name: Sadık Tazı
+  Brief: Her tur dönen ilk kurt Gücünü korur.
+  Description: Her tur dönen ilk kurt Gücünü korur.
+KgAbilityH04:
+  Name: Takviye
+  Brief: Tur başında 1 ek kurt geri çağır.
+  Description: Tur başında 1 ek kurt geri çağır.
+KgAbilityH05:
+  Name: Yankılanan Ulumalar
+  Brief: Bir kurt gönderildiğinde burada kalan tüm kurtlar 1 Güç kazanır.
+  Description: Bir kurt gönderildiğinde burada kalan tüm kurtlar 1 Güç kazanır.
+KgAbilityH06:
+  Name: Favori Yok
+  Brief: Tur sonunda en zayıf kurt 3 Güç kazanır.
+  Description: Tur sonunda en zayıf kurt 3 Güç kazanır.
+KgAbilityH07:
+  Name: Mehtap Adımları
+  Brief: Her tur ilk başarılı Sıyrılmada 1 kurt geri çağır.
+  Description: Her tur ilk başarılı Sıyrılmada 1 kurt geri çağır.
+KgAbilityH08:
+  Name: Bir Açık
+  Brief: Başarılı Sıyrılmada en zayıf kurt 2 Güç kazanır.
+  Description: Başarılı Sıyrılmada en zayıf kurt 2 Güç kazanır.
+KgAbilityH09:
+  Name: Kaybolan Sürü
+  Brief: Her tur son kurdunu gönderdiğin ilk seferde 1 Sıyrılma kazan.
+  Description: Her tur son kurdunu gönderdiğin ilk seferde 1 Sıyrılma kazan.
+KgAbilityH10:
+  Name: Gözde
+  Brief: Tur sonunda en güçlü kurt {MightBonus} Güç kazanır.
+  Description: Tur sonunda en güçlü kurt {MightBonus} Güç kazanır.
+KgAbilityH11:
+  Name: Kuşatılmış
+  Brief: Isırıklar mevcut diğer her kurt başına 2 ek hasar verir.
+  Description: Isırıklar mevcut diğer her kurt başına 2 ek hasar verir.
+KgAbilityH12:
+  Name: Aynı Adımda
+  Brief: Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
+  Description: Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
+KgAbilityH13:
+  Name: Ayak Uydur
+  Brief: Dönen kurtlar 2 Güç kazanır.
+  Description: Dönen kurtlar 2 Güç kazanır.
+KgAbilityH21:
+  Name: Mikro Ustası
+  Brief: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
+  Description: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
+KgAbilityH22:
+  Name: Büyüyen Sürü
+  Brief: Kurt sınırı 4. Yalnız Kurt ile etkisiz.
+  Description: Kurt sınırı 4. Yalnız Kurt ile etkisiz.
+KgAbilityH23:
+  Name: Öldürücü Darbe
+  Brief: Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.
+  Description: Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.
+KgAbilityH24:
+  Name: Sırada İlk
+  Brief: Tüm kurtlar mevcutken kurt sınırında yapılan her fazla çağrı, en düşük canlı düşmana 1 kurt gönderir.
+  Description: Tüm kurtlar mevcutken kurt sınırında yapılan her fazla çağrı, en düşük canlı düşmana 1 kurt gönderir.
+KgAbilityH25:
+  Name: Gölgende
+  Brief: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
+  Description: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
+KgAbilityH28:
+  Name: Dişe Diş
+  Brief: '|Karşılık| 3 daha fazla hasar verir.'
+  Description: '|Karşılık| 3 daha fazla hasar verir.'
+KgAbilityH29:
+  Name: Nöbet Değişimi
+  Brief: Her tur ilk |Karşılık| sonrasında 1 kurt geri çağır.
+  Description: Her tur ilk |Karşılık| sonrasında 1 kurt geri çağır.
+KgAbilityH30:
+  Name: Tetikte Muhafız
+  Brief: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
+  Description: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
+KgAbilityH31:
+  Name: İkiz Mehtap
+  Brief: Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde {Level} |Sıyrılma| kazan ve {Level} kart çek.
+  Description: Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde {Level} |Sıyrılma| kazan ve {Level} kart çek.
+KgAbilityH32:
+  Name: Çağrıya Yanıt Ver
+  Brief: Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.
+  Description: Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.
+KgMarkFang:
+  Name: Diş
+  Brief: Aktif girişte en düşük Güçlü kurt 2 Güç kazanır.
+  Description: Aktif girişte en düşük Güçlü kurt 2 Güç kazanır.
+KgMarkHome:
+  Name: Yuva
+  Brief: Aktif girişte 1 kurt geri çağır. Hepsi buradaysa en güçlüsü 1 Güç kazanır.
+  Description: Aktif girişte 1 kurt geri çağır. Hepsi buradaysa en güçlüsü 1 Güç kazanır.
+KgMarkLight:
+  Name: Işık
+  Brief: Aktif girişte 1 ek kart çek.
+  Description: Aktif girişte 1 ek kart çek.
+KgAbilityH33:
+  Name: Ardıl Görüntü
+  Brief: Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.
+  Description: Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.
+KgDispatchRule:
+  Name: Sevk
+  Brief: Bu kart bir düşmana her saldırdığında saldırı duruşundaki 1 kurdu o düşmana gönder.
+  Description: Bu kart bir düşmana her saldırdığında saldırı duruşundaki 1 kurdu o düşmana gönder.
+KgAbilityH37:
+  Name: Ayın Karanlık Yüzü
+  Brief: Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.
+  Description: Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.
+KgAbilityH38:
+  Name: Roller Değişsin
+  Brief: Her |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır.
+  Description: Her |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır.
+KgAbilityH39:
+  Name: Sürü Misillemesi
+  Brief: Bir |Karşılık| sonrasında saldırı duruşundaki her kurt saldırgana bir kez daha saldırır.
+  Description: Bir |Karşılık| sonrasında saldırı duruşundaki her kurt saldırgana bir kez daha saldırır.
+KgAbilityH40:
+  Name: Fırsat Kolla
+  Brief: Turunun sonunda, sonraki tur göndereceğin ilk kurt saldırı duruşundaki her kurt başına 1 ek ısırık kazanır.
+  Description: Turunun sonunda, sonraki tur göndereceğin ilk kurt saldırı duruşundaki her kurt başına 1 ek ısırık kazanır.

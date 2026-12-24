@@ -1,0 +1,1584 @@
+KgI01:
+  Name: Sprungangriff
+  Description: Füge {Damage} Schaden zu.
+  UpgradedDescription: Füge {Damage} Schaden zu.
+KgI02:
+  Name: In Deckung gehen
+  Description: Erhalte {Block} |Block|.
+  UpgradedDescription: Erhalte {Block} |Block|.
+KgI03:
+  Name: Gemeinsame Jagd
+  Description: Füge {Damage} Schaden zu.
+  UpgradedDescription: Füge {Damage} Schaden zu.
+KgI04:
+  Name: Ruf des Rudels
+  Description: 'Rufe 1 Wolf.
+
+    |Mondwechsel|.'
+  UpgradedDescription: 'Rufe 1 Wolf.
+
+    |Mondwechsel|.'
+KgI05:
+  Name: Krallen schärfen
+  Description: 'Erhalte 2 |Temporäre Feuerkraft|.
+
+    Ziehe 1 Karte.'
+  UpgradedDescription: 'Erhalte 3 |Temporäre Feuerkraft|.
+
+    Ziehe 1 Angriffskarte.'
+KgI06:
+  Name: Mondwacht
+  Description: '|Mondverschiebung| 1.
+
+    Erhalte {Block} |Block|.'
+  UpgradedDescription: '|Mondverschiebung| 1.
+
+    Erhalte {Block} |Block|.'
+KgI07:
+  Name: Geschmack von Blut
+  Description: 'Verliere 1 LP.
+
+    Ziehe 2 Karten.'
+  UpgradedDescription: 'Verliere 2-mal 1 LP.
+
+    Ziehe 3 Karten.'
+KgC01:
+  Name: Gekreuzte Krallen
+  Description: 'Füge {TextValue1}-mal {Damage} Schaden zu.
+
+    Wenn kein Treffer LP-Schaden verursacht, wende 1 |Verwundbar| auf das Ziel an.'
+  UpgradedDescription: 'Füge {TextValue1}-mal {Damage} Schaden zu.
+
+    Wenn kein Treffer LP-Schaden verursacht, wende 1 |Verwundbar| auf das Ziel an.'
+KgC02:
+  Name: Fegen
+  Description: Füge allen Gegnern {Damage} Schaden zu.
+  UpgradedDescription: Füge allen Gegnern {Damage} Schaden zu. |Geist| erhöht diesen Schaden.
+KgC03:
+  Name: Wolfszahn „Blutdürstiger Wolfszahn“
+  Description: 'Füge {BloodFangStrikes}-mal {Damage} Schaden zu.
+
+    Jede in diesem Kampf ausgelöste |Wolfsform| fügt 1 Treffer hinzu.
+
+    Jedes Mal, wenn ein Treffer einem Gegner LP raubt, stelle {RecoveryPerHit} LP wieder her.
+
+    Wenn dies mindestens {TextValue1} LP wiederherstellt, ziehe {TextValue2} Angriffe. Sie haben |Temporäre Kosten| von {FreeMana} und erhalten |Exil|.'
+  UpgradedDescription: 'Füge {BloodFangStrikes}-mal {Damage} Schaden zu.
+
+    Jede in diesem Kampf ausgelöste |Wolfsform| fügt 1 Treffer hinzu.
+
+    Jedes Mal, wenn ein Treffer einem Gegner LP raubt, stelle {RecoveryPerHit} LP wieder her.
+
+    Wenn dies mindestens {TextValue1} LP wiederherstellt, ziehe {TextValue2} Angriffe. Sie haben |Temporäre Kosten| von {FreeMana} und erhalten |Exil|.'
+KgC04:
+  Name: Sirius „Hochgeschwindigkeitssprung“
+  Description: 'Füge {Hits}-mal {Damage} Schaden zu.
+
+    Wenn ein Treffer dem Ziel LP raubt, erhalte {TextValue1} |Ausweichen|. Andernfalls erhalte {Shield} |Barriere|.'
+  UpgradedDescription: 'Füge {Hits}-mal {Damage} Schaden zu.
+
+    Wenn ein Treffer dem Ziel LP raubt, erhalte {TextValue1} |Ausweichen|. Andernfalls erhalte {Shield} |Barriere|.'
+KgC05:
+  Name: Brüllen „Seltsames Brüllen“
+  Description: 'Wende {TextValue1} Runden |Schwach| und {RoarPowerReduction} |Temporär Feuerkraft Senken| auf alle Gegner an.
+
+    Die Senkung entspricht deiner Anzahl an Verwandlungen in diesem Zug.'
+  UpgradedDescription: 'Wende {TextValue1} Runden |Schwach| und {RoarPowerReduction} |Temporär Feuerkraft Senken| auf alle Gegner an.
+
+    Die Senkung entspricht deiner Anzahl an Verwandlungen in diesem Zug.'
+  NonbattleDescription: 'Wende {TextValue1} Runden |Schwach| auf alle Gegner an.
+
+    Wende |Temporär Feuerkraft Senken| in Höhe deiner Verwandlungen in diesem Zug auf alle Gegner an.'
+  UpgradedNonbattleDescription: 'Wende {TextValue1} Runden |Schwach| auf alle Gegner an.
+
+    Wende |Temporär Feuerkraft Senken| in Höhe deiner Verwandlungen in diesem Zug auf alle Gegner an.'
+KgC06:
+  Name: Verwandlung „Sternenzahn“
+  Description: 'Füge {Hits}-mal {Damage} Schaden zu.
+
+    Verliere sämtliche |Feuerkraft| und |Temporäre Feuerkraft|.'
+  UpgradedDescription: 'Füge {Hits}-mal {Damage} Schaden zu.
+
+    |Feuerkraft| ist bei jedem Treffer doppelt so wirksam.
+
+    Verliere sämtliche |Feuerkraft| und |Temporäre Feuerkraft|.'
+KgC07:
+  Name: Duckende Deckung
+  Description: Erhalte {Block} |Block|.
+  UpgradedDescription: Erhalte {Block} |Block|.
+KgC08:
+  Name: Blätterschleier
+  Description: Erhalte {Block} |Block| und {TextValue1} |Ausweichen|.
+  UpgradedDescription: Erhalte {Block} |Block| und {TextValue1} |Ausweichen|.
+KgC09:
+  Name: Mondwache
+  Description: 'Wähle: bleiben, {TextValue1} |Ausweichen| erhalten und 1 Karte ziehen; oder |Mondverschiebung| 1.
+
+    Erhalte {Block} |Block|.'
+  UpgradedDescription: 'Wähle: bleiben, {TextValue1} |Ausweichen| erhalten und 1 Karte ziehen; oder |Mondverschiebung| 1.
+
+    Erhalte {Block} |Block|.'
+KgC10:
+  Name: Dornige Zuflucht
+  Description: 'Verliere {ThornLifeCost} LP.
+
+    Erhalte {Block} |Block|.
+
+    Erhalte {ThornFirepower} |Temporäre Feuerkraft|.'
+  UpgradedDescription: 'Verliere {ThornLifeCost} LP.
+
+    Erhalte {Block} |Block|.
+
+    Erhalte {ThornFirepower} |Temporäre Feuerkraft|.'
+KgC11:
+  Name: Vorausplanen
+  Description: 'Erhalte {Block} |Block|.
+
+    In |Wolfsform| erhältst du stattdessen {Shield} |Barriere|.'
+  UpgradedDescription: 'Erhalte {Block} |Block|.
+
+    In |Wolfsform| erhältst du stattdessen {Shield} |Barriere|.'
+KgC12:
+  Name: Was glotzt du so?
+  Description: 'Erhalte {TextValue1} |Temporäre Feuerkraft|.
+
+    Schicke bis zu {TextValue2} |Wolfsfell| aus Nachziehstapel, Ablagestapel und Hand ins |Exil|.
+
+    Wenn mindestens eines ins |Exil| geht, erhalte {TextValue3} |Ausweichen| und ziehe 1 Karte.'
+  UpgradedDescription: 'Erhalte {TextValue1} |Temporäre Feuerkraft|.
+
+    Schicke bis zu {TextValue2} |Wolfsfell| aus Nachziehstapel, Ablagestapel und Hand ins |Exil|.
+
+    Wenn mindestens eines ins |Exil| geht, erhalte {TextValue3} |Ausweichen| und ziehe 1 Karte.'
+KgC13:
+  Name: Dem Wind lauschen
+  Description: '|Hellsicht| 3.
+
+    Ziehe 1 Karte.'
+  UpgradedDescription: '|Hellsicht| 5.
+
+    Ziehe 1 Karte.'
+KgC14:
+  Name: Mondbad
+  Description: '|Mondverschiebung| {TextValue1}.
+
+    Ziehe {TextValue2} Karte.'
+  UpgradedDescription: '|Mondverschiebung| {TextValue1}.
+
+    Ziehe {TextValue2} Karten.'
+KgC15:
+  Name: Seitschritt
+  Description: 'Erhalte {TextValue1} |Ausweichen|.
+
+    Ziehe {TextValue2} Karte.'
+  UpgradedDescription: 'Erhalte {TextValue1} |Ausweichen|.
+
+    Ziehe {TextValue2} Karten.'
+KgC16:
+  Name: Schau, der Mond!
+  Description: '|Mondverschiebung| 1.
+
+    Ziehe 1 Karte.'
+  UpgradedDescription: '|Mondverschiebung| 2.
+
+    Ziehe 2 Karten.'
+KgC17:
+  Name: Weg des Wolfes
+  Description: Immer wenn du die |Wolfsform| annimmst, erhalte zusätzlich 1 |Feuerkraft|.
+  UpgradedDescription: Immer wenn du die |Wolfsform| annimmst, erhalte zusätzlich 1 |Feuerkraft|.
+KgC18:
+  Name: Meine Gefährtinnen
+  Description: 'Erhalte {Block} |Block|.
+
+    Spiele alle unbeschworenen Verbündeten-Karten aus Nachziehstapel, Ablagestapel und Hand.
+
+    Bereits beschworene Verbündete in diesen Zonen erhalten {CompanionSupportGain} Einheit und kommen auf die Hand.
+
+    Zu Beginn deines Zuges erhältst du zufällig {TextValue1} |Geist| oder {TextValue1} |Feuerkraft|.
+
+    Am Ende deines Zuges erhältst du {TextValue2} |Block| pro unterschiedlichem Verbündeten mit |Beibehalten| auf der Hand, bis zu {TextValue3} Typen. |Geist| wirkt auf jeden.'
+  UpgradedDescription: 'Erhalte {Block} |Block|.
+
+    Spiele alle unbeschworenen Verbündeten-Karten aus Nachziehstapel, Ablagestapel und Hand.
+
+    Bereits beschworene Verbündete in diesen Zonen erhalten {CompanionSupportGain} Einheit und kommen auf die Hand.
+
+    Zu Beginn deines Zuges erhältst du zufällig {TextValue1} |Geist| oder {TextValue1} |Feuerkraft|.
+
+    Am Ende deines Zuges erhältst du {TextValue2} |Block| pro unterschiedlichem Verbündeten mit |Beibehalten| auf der Hand, bis zu {TextValue3} Typen. |Geist| und |Feuerkraft| wirken auf jeden.'
+KgU01:
+  Name: Rüstungsbrechende Klauen
+  Description: 'Entferne sämtlichen |Block| und sämtliche |Barriere| vom Ziel.
+
+    Füge {Hits}-mal {Damage} Schaden zu.'
+  UpgradedDescription: 'Entferne sämtlichen |Block| und sämtliche |Barriere| vom Ziel.
+
+    Füge {Hits}-mal {Damage} Schaden zu.'
+KgU02:
+  Name: Wunde wieder aufreißen
+  Description: 'Füge 2-mal {Damage} Schaden zu.
+
+    Wenn {SelfName} LP-Schaden verursacht, wende 1 |Verwundbar| und |Schwach| an.'
+  UpgradedDescription: 'Füge 2-mal {Damage} Schaden zu.
+
+    Wenn {SelfName} LP-Schaden verursacht, wende 2 |Verwundbar| und |Schwach| an.'
+KgU03:
+  Name: Fliegende Verfolgung
+  Description: Füge {TextValue1} |Fliegender Kopf| deiner Hand hinzu.
+  UpgradedDescription: Füge {TextValue1} |Fliegender Kopf| deiner Hand hinzu.
+KgU04:
+  Name: Windklinge
+  Description: 'Füge jedem Gegner {Damage} Schaden zu.
+
+    Erhalte {TextValue1} |Ausweichen|.'
+  UpgradedDescription: 'Füge jedem Gegner {Damage} Schaden zu.
+
+    Erhalte {TextValue1} |Ausweichen|.'
+KgU05:
+  Name: Wolfszeichen „Sternenring-Sprung“
+  Description: 'Wähle |Mondverschiebung| {TextValue1} oder {TextValue2}.
+
+    Füge {TextValue3}-mal {Damage} Schaden zu.'
+  UpgradedDescription: 'Wähle |Mondverschiebung| {TextValue1}, {TextValue2} oder {TextValue3}.
+
+    Füge {TextValue4}-mal {Damage} Schaden zu.'
+KgU06:
+  Name: Sandevasion
+  Description: 'Erhalte {GrazeGain} |Ausweichen|.
+
+    Füge {GrazeStrikePreview} Schaden zu.
+
+    Jedes |Ausweichen| fügt {DamagePerGraze} Schaden hinzu.'
+  UpgradedDescription: 'Erhalte {GrazeGain} |Ausweichen|.
+
+    Füge {GrazeStrikePreview} Schaden zu.
+
+    Jedes |Ausweichen| fügt {DamagePerGraze} Schaden hinzu.'
+  NonbattleDescription: 'Erhalte {GrazeGain} |Ausweichen|.
+
+    Füge {ConfigDamage} Basisschaden plus {DamagePerGraze} für jedes |Ausweichen| hinzu, das du dann besitzt.'
+  UpgradedNonbattleDescription: 'Erhalte {GrazeGain} |Ausweichen|.
+
+    Füge {ConfigDamage} Basisschaden plus {DamagePerGraze} für jedes |Ausweichen| hinzu, das du dann besitzt.'
+KgU07:
+  Name: Bestienzahn
+  Description: 'Verliere {TextValue1} LP.
+
+    Füge {Damage} Schaden zu.
+
+    Erhalte {TextValue2} |Feuerkraft|.'
+  UpgradedDescription: 'Verliere {TextValue1} LP.
+
+    Füge {Damage} Schaden zu.
+
+    Erhalte {TextValue2} |Feuerkraft|.'
+KgU08:
+  Name: Auf den Moment warten
+  Description: 'Füge {Damage} Schaden zu.
+
+    Erhalte {ReflectionAmount} |Reflektion|.'
+  UpgradedDescription: 'Füge {Damage} Schaden zu.
+
+    Erhalte {ReflectionAmount} |Reflektion|.'
+KgU09:
+  Name: Nachtpatrouille
+  Description: Erhalte {Block} |Block| und 2 |Belebung|.
+  UpgradedDescription: Erhalte {Block} |Block| und 3 |Belebung|.
+KgU10:
+  Name: Wächter-Glühwürmchen
+  Description: 'Erhalte {Block} |Block| und {Shield} |Barriere|.
+
+    Wenn eine beschworene Verbündete auf deiner Hand ist, erhalte {OpeningCounterAmount} |Eröffnungskonter|.'
+  UpgradedDescription: 'Erhalte {Block} |Block| und {Shield} |Barriere|.
+
+    Wenn eine beschworene Verbündete auf deiner Hand ist, erhalte {OpeningCounterAmount} |Eröffnungskonter|.'
+KgU11:
+  Name: Instinktive Deckung
+  Description: 'Erhalte {Block} |Block|.
+
+    In |Wolfsform| erhältst du {Shield} |Barriere|.'
+  UpgradedDescription: 'Erhalte {Block} |Block|.
+
+    In |Wolfsform| erhältst du {Shield} |Barriere|.'
+KgU12:
+  Name: Warten auf den Mondaufgang
+  Description: '|Mondverschiebung| {TextValue1}.
+
+    |Geist speichern| bis zu {TextValue2}.
+
+    Erhalte {Block} |Block|.'
+  UpgradedDescription: '|Mondverschiebung| {TextValue1}.
+
+    |Geist speichern| bis zu {TextValue2}.
+
+    Erhalte {Block} |Block|.'
+KgU13:
+  Name: Zweig-Widerstand
+  Description: 'Erhalte {Block} |Block|.
+
+    Erhalte {TextValue1} |Eröffnungskonter|.'
+  UpgradedDescription: 'Erhalte {Block} |Block|.
+
+    Erhalte {TextValue1} |Eröffnungskonter|.'
+KgU14:
+  Name: Blutrufendes Heulen
+  Description: 'Verliere {TextValue2}-mal getrennt {TextValue1} LP.
+
+    Erhalte {TextValue3} |Temporäre Feuerkraft|.
+
+    Ziehe {TextValue4} Karte.'
+  UpgradedDescription: 'Verliere {TextValue2}-mal getrennt {TextValue1} LP.
+
+    Erhalte {TextValue3} |Temporäre Feuerkraft|.
+
+    Ziehe {TextValue4} Karten.'
+KgU15:
+  Name: Mondlicht im Ärmel
+  Description: 'Erhalte {TextValue1} |Temporärer Geist|.
+
+    |Mondverschiebung| {TextValue2}.'
+  UpgradedDescription: 'Erhalte {TextValue1} |Temporärer Geist|.
+
+    |Mondverschiebung| {TextValue2}.'
+KgU16:
+  Name: Mondschau
+  Description: Ziehe 1 Karte.
+  UpgradedDescription: Ziehe 1 Karte.
+KgU17:
+  Name: Für später aufheben
+  Description: 'Ziehe {TextValue1} Karte.
+
+    Du kannst eine andere Karte ohne X-Kosten auf deiner Hand |Beibehalten|.
+
+    Ihr nächstes normales Ausspielen im nächsten Zug kostet {OneAnyMana} weniger.'
+  UpgradedDescription: 'Ziehe {TextValue1} Karte.
+
+    Du kannst eine andere Karte ohne X-Kosten auf deiner Hand |Beibehalten|.
+
+    Ihr nächstes normales Ausspielen im nächsten Zug kostet {OneAnyMana} weniger.'
+KgU18:
+  Name: Wähle deinen Mond
+  Description: 'Wähle |Mondverschiebung| 1 oder 2.
+
+    |Mondverschiebung| 1 erstattet [mana:1U].
+
+    Erhalte Temporären Geist in Höhe der gewählten Distanz.'
+  UpgradedDescription: 'Wähle |Mondverschiebung| 1, 2 oder 3.
+
+    |Mondverschiebung| 1 erstattet [mana:1U].
+
+    Erhalte Temporären Geist in Höhe der gewählten Distanz.'
+KgU19:
+  Name: Blätter abschütteln
+  Description: 'Erhalte 2 |Belebung|.
+
+    Ziehe 1 Karte.'
+  UpgradedDescription: 'Erhalte 3 |Belebung|.
+
+    Ziehe 1 Karte.'
+KgU20:
+  Name: Ruhiger Atem
+  Description: Ziehe 3 Karten und schicke dann 2 Karten deiner Hand ins |Exil|.
+  UpgradedDescription: Ziehe 4 Karten und schicke dann bis zu 2 Karten deiner Hand ins |Exil|.
+KgU21:
+  Name: Mondlicht-Rast
+  Description: 'Erhalte [mana:2R] und [mana:2U].
+
+    |Überziehen| 1.'
+  UpgradedDescription: 'Erhalte [mana:3R] und [mana:3U].
+
+    |Überziehen| 2.'
+KgU22:
+  Name: Nicht wahr?
+  Description: 'Erhalte in jedem Zug beim Betreten der |Wolfsform| 1 |Geist|.
+
+    Nach dem Ziehen zu Zugbeginn kannst du bis zu 1 Statuskarte deiner Hand ins |Exil| schicken.'
+  UpgradedDescription: 'Erhalte in jedem Zug beim Betreten der |Wolfsform| 2 |Geist|.
+
+    Nach dem Ziehen zu Zugbeginn kannst du bis zu 2 Statuskarten deiner Hand ins |Exil| schicken.'
+KgU23:
+  Name: Atem eines vorüberziehenden Schattens
+  Description: Für die ersten {TextValue1} gegnerischen Angriffe, denen du pro Runde mit |Ausweichen| entgehst, erhältst du zu Beginn deines nächsten Zuges {TextValue2} |Temporärer Geist|.
+  UpgradedDescription: Für die ersten {TextValue1} gegnerischen Angriffe, denen du pro Runde mit |Ausweichen| entgehst, erhältst du zu Beginn deines nächsten Zuges {TextValue2} |Temporärer Geist|.
+KgU24:
+  Name: Mondtagebuch
+  Description: 'Wenn du in deinem Zug erstmals eine Belohnung durch manuelle |Mondverschiebung| erhältst, ziehe 1 Karte.
+
+    |Mondverschiebung| 1.'
+  UpgradedDescription: 'Wenn du in deinem Zug erstmals eine Belohnung durch manuelle |Mondverschiebung| erhältst, ziehe 1 Karte.
+
+    |Mondverschiebung| 1.'
+KgU25:
+  Name: Wildes Blut
+  Description: Das erste Mal, wenn du LP verlierst, erhalte 1 |Wildheit|. Wird zu Beginn jedes deiner Züge zurückgesetzt.
+  UpgradedDescription: Das erste Mal, wenn du LP verlierst, erhalte 2 |Wildheit|. Wird zu Beginn jedes deiner Züge zurückgesetzt.
+KgU26:
+  Name: Ruhe im Wald
+  Description: Immer wenn die |Wolfsform| endet, erhalte 5 |Barriere| und 1 |Ausweichen|.
+  UpgradedDescription: Immer wenn die |Wolfsform| endet, erhalte 8 |Barriere| und 1 |Ausweichen|.
+KgU27:
+  Name: Sekibanki
+  Description: '{FriendS}Füge {TextValue1}-mal {Damage} Schaden zu.
+
+    {FriendP}Am Ende deines Zuges: Füge einem zufälligen Gegner {PassiveDamage} Schaden zu.'
+  ExtraDescription1: '{FriendA}Füge dem Gegner mit den wenigsten LP {ActiveDamage} Schaden zu.'
+  ExtraDescription3: '{FriendU}Füge dem Gegner mit den wenigsten LP {TextValue1}-mal {UltimateDamage} Schaden zu. Ziehe {TextValue2} Karte.'
+  UpgradedDescription: '{FriendS}Füge {TextValue1}-mal {Damage} Schaden zu.
+
+    {FriendP}Am Ende deines Zuges: Füge einem zufälligen Gegner {PassiveDamage} Schaden zu.'
+  UpgradedExtraDescription1: '{FriendA}Füge dem Gegner mit den wenigsten LP {ActiveDamage} Schaden zu.'
+  UpgradedExtraDescription3: '{FriendU}Füge dem Gegner mit den wenigsten LP {TextValue1}-mal {UltimateDamage} Schaden zu. Ziehe {TextValue2} Karten.'
+  ExtraDescription2: '{FriendA2}Füge jedem Gegner {SecondActiveDamage} Schaden zu. Wende 1 Runde lang |Verwundbar| an.'
+  UpgradedExtraDescription2: '{FriendA2}Füge jedem Gegner {SecondActiveDamage} Schaden zu. Wende 1 Runde lang |Verwundbar| an.'
+KgU28:
+  Name: Wakasagihime
+  Description: '{FriendS}Erhalte {SummonShield} |Barriere|.
+
+    {FriendP}Am Ende deines Zuges: Erhalte {PassiveShield} |Barriere|.'
+  ExtraDescription1: '{FriendA}Erhalte {ActiveBlock} |Block| und {TextValue4} |Ausweichen|.'
+  ExtraDescription3: '{FriendU}Erhalte {UltimateShield} |Barriere|. Erhalte {TextValue6} |Belebung|.'
+  UpgradedDescription: '{FriendS}Erhalte {SummonShield} |Barriere|.
+
+    {FriendP}Am Ende deines Zuges: Erhalte {PassiveShield} |Barriere|.'
+  UpgradedExtraDescription1: '{FriendA}Erhalte {ActiveBlock} |Block| und {TextValue4} |Ausweichen|.'
+  UpgradedExtraDescription3: '{FriendU}Erhalte {UltimateShield} |Barriere|. Erhalte {TextValue6} |Belebung|.'
+  ExtraDescription2: '{FriendA2}Erhalte {SecondActiveSpirit} |Temporärer Geist|. |Mondwechsel|.'
+  UpgradedExtraDescription2: '{FriendA2}Erhalte {SecondActiveSpirit} |Temporärer Geist|. |Mondwechsel|.'
+KgR01:
+  Name: Zahnzeichen „Mondschein-Reißzähne“
+  Description: 'Füge zweimal {Damage} Schaden zu.
+
+    In Wolfsform erhält jeder Treffer +6 Schaden pro Verwandlung in deinem aktivsten Zug dieses Kampfes.'
+  UpgradedDescription: 'Füge zweimal {Damage} Schaden zu.
+
+    In Wolfsform erhält jeder Treffer +8 Schaden pro Verwandlung in deinem aktivsten Zug dieses Kampfes.'
+KgR02:
+  Name: Wassermelonenkern-Sperrfeuer!
+  Description: Füge {TextValue1}-mal {Damage} Schaden zu, wobei jeder Treffer einen zufälligen Gegner trifft.
+  UpgradedDescription: Füge {TextValue1}-mal {Damage} Schaden zu, wobei jeder Treffer einen zufälligen Gegner trifft.
+KgR03:
+  Name: Einkreisung durchbrechen
+  Description: 'Entferne bis zu 20 |Block| und bis zu 20 |Barriere| vom Ziel.
+
+    Füge Schaden in Höhe der entfernten Summe zu.
+
+    Erhalte 1 |Ausweichen|.'
+  UpgradedDescription: 'Entferne bis zu 30 |Block| und bis zu 30 |Barriere| vom Ziel.
+
+    Füge Schaden in Höhe der entfernten Summe zu.
+
+    Erhalte 2 |Ausweichen|.'
+KgR04:
+  Name: Monduntergang, Morgengrauen
+  Description: 'Verbrauche sämtlichen |Verfügbaren Temporären Geist|, um den Schaden um {TextValue1} pro Punkt zu erhöhen.
+
+    Füge jedem Gegner {Damage} Schaden zu.
+
+    |Präzise|. |Exil|.'
+  UpgradedDescription: 'Verbrauche sämtlichen |Verfügbaren Temporären Geist|, um den Schaden um {TextValue1} pro Punkt zu erhöhen.
+
+    Füge jedem Gegner {Damage} Schaden zu.
+
+    |Präzise|. |Exil|.'
+KgR05:
+  Name: Verirrt im Bambus
+  Description: Erhalte {TextValue1} |Ausweichen| und {Shield} |Barriere|.
+  UpgradedDescription: Erhalte {TextValue1} |Ausweichen| und {Shield} |Barriere|.
+KgR06:
+  Name: Mondschein-Heiligtum
+  Description: 'Erhalte {Block} |Block| und {Shield} |Barriere|.
+
+    |Mondverschiebung| {TextValue3}.'
+  UpgradedDescription: 'Erhalte {Block} |Block| und {Shield} |Barriere|.
+
+    |Mondverschiebung| {TextValue3}.'
+KgR07:
+  Name: Brüllen „Vollmondheulen“
+  Description: 'Betritt den |Vollmond|.
+
+    Falls bereits im |Vollmond|, löse ihn erneut aus.
+
+    Zählt als {TextValue1} manuelle |Mondverschiebung|.'
+  UpgradedDescription: 'Betritt den |Vollmond|.
+
+    Falls bereits im |Vollmond|, löse ihn erneut aus.
+
+    Zählt als {TextValue1} manuelle |Mondverschiebung|.'
+KgR08:
+  Name: Den Mond gravieren
+  Description: Ritze dauerhaft |Zahn|, |Heim| oder |Licht| in die aktuelle Phase ein.
+  UpgradedDescription: Ritze dauerhaft |Zahn|, |Heim| oder |Licht| in die aktuelle Phase ein.
+KgR09:
+  Name: Meisterschaft des Mondschattens
+  Description: 'Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
+
+    |Mondwechsel|.'
+  UpgradedDescription: 'Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
+
+    |Mondwechsel|.'
+KgR10:
+  Name: Ein Atemzug im Bambus
+  Description: '|Geist speichern| bis zu {TextValue1}.
+
+    Erhalte {Block} |Block|.'
+  UpgradedDescription: '|Geist speichern| bis zu {TextValue1}.
+
+    Erhalte {Block} |Block|.'
+KgR11:
+  Name: Mit dem Mond atmen
+  Description: Erhalte in jedem deiner Züge {TextValue2} |Temporärer Geist| beim manuellen Betreten jeder der ersten {TextValue1} verschiedenen Mondphasen.
+  UpgradedDescription: Erhalte in jedem deiner Züge {TextValue2} |Temporärer Geist| beim manuellen Betreten jeder der ersten {TextValue1} verschiedenen Mondphasen.
+KgR12:
+  Name: Vom Winde verweht
+  Description: 'Betritt die |Wolfsform|.
+
+    Erhalte |Temporäre Feuerkraft| in Höhe der Summe aller Grundboni deiner Verwandlungen in diesem Kampf (einschließlich dieser).
+
+    Erhalte ebenso viel |Block|, unbeeinflusst von |Geist|.'
+  UpgradedDescription: 'Betritt die |Wolfsform|.
+
+    Erhalte |Temporäre Feuerkraft| in Höhe der Summe aller Grundboni deiner Verwandlungen in diesem Kampf (einschließlich dieser).
+
+    Erhalte ebenso viel |Block|, unbeeinflusst von |Geist|.'
+KgR13:
+  Name: Kochendes Bestienblut
+  Description: Immer wenn du die |Wolfsform| annimmst, erhalte {TextValue1} zusätzliche |Temporäre Feuerkraft| und <sprite="ManaSprite" name="R">, dann ziehe {TextValue3} Karte.
+  UpgradedDescription: Immer wenn du die |Wolfsform| annimmst, erhalte {TextValue1} zusätzliche |Temporäre Feuerkraft| und <sprite="ManaSprite" name="P">, dann ziehe {TextValue3} Karte.
+KgR14:
+  Name: Tiefe Mondprägung
+  Description: 'Vervollständige in jedem Zug ein Paar |Gegenphasen|, um die Grundbelohnung der zweiten Phase zu wiederholen.
+
+    Einmal pro Paar und Zug.'
+  UpgradedDescription: 'Vervollständige in jedem Zug ein Paar |Gegenphasen|, um die Grundbelohnung der zweiten Phase zu wiederholen.
+
+    Einmal pro Paar und Zug.'
+KgR15:
+  Name: Der Mond geht niemals unter
+  Description: Ziehe 1 Karte.
+  UpgradedDescription: Ziehe 1 Karte.
+KgR16:
+  Name: Mond hinter dem Bambus
+  Description: Die ersten 2-mal pro Runde, wenn du einem gegnerischen Angriff mit |Ausweichen| entgehst, erhalte [mana:1G] und 2 |Belebung|.
+  UpgradedDescription: Die ersten 3-mal pro Runde, wenn du einem gegnerischen Angriff mit |Ausweichen| entgehst, erhalte [mana:1G] und 2 |Belebung|.
+KgR17:
+  Name: Mut in der Zurückhaltung
+  Description: 'Erhalte {TextValue1} |Barriere|.
+
+    Am Ende deines Zuges, falls du in diesem Zug keine Angriffskarten gespielt hast, spiele die ersten {TextValue2} Angriffskarten im nächsten Zug einmal zusätzlich.'
+  UpgradedDescription: 'Erhalte {TextValue1} |Barriere|.
+
+    Am Ende deines Zuges, falls du in diesem Zug keine Angriffskarten gespielt hast, spiele die ersten {TextValue2} Angriffskarten im nächsten Zug einmal zusätzlich.'
+KgT01:
+  Name: Fliegender Kopf
+  Description: Füge {Damage} Schaden zu.
+  UpgradedDescription: Füge {Damage} Schaden zu.
+KgC19:
+  Name: Fellpflege
+  Description: Schicke bis zu {TextValue1} |Wolfsfell| aus Nachziehstapel, Ablagestapel und Hand ins |Exil|.
+  UpgradedDescription: Schicke bis zu {TextValue1} |Wolfsfell| aus Nachziehstapel, Ablagestapel und Hand ins |Exil|.
+KgC20:
+  Name: Kleidung ausschütteln
+  Description: 'Erhalte {Block} |Block|.
+
+    Schicke bis zu {TextValue1} |Wolfsfell| aus Nachziehstapel, Ablagestapel und Hand ins |Exil|.'
+  UpgradedDescription: 'Erhalte {Block} |Block|.
+
+    Schicke bis zu {TextValue1} |Wolfsfell| aus Nachziehstapel, Ablagestapel und Hand ins |Exil|.'
+KgU29:
+  Name: Das Fell glätten
+  Description: Für je {TextValue1} ins |Exil| geschicktes |Wolfsfell| erhältst du {TextValue2} |Block|.
+  UpgradedDescription: Für je {TextValue1} ins |Exil| geschicktes |Wolfsfell| erhältst du {TextValue2} |Block|.
+KgU30:
+  Name: Vorausplanen
+  Description: 'Lege 1 Karte ohne X-Kosten vom Ablagestapel oben auf den Nachziehstapel.
+
+    Ihr nächstes normales Ausspielen kostet {PreparedMana}.'
+  UpgradedDescription: 'Lege 1 Karte ohne X-Kosten vom Ablagestapel oben auf den Nachziehstapel.
+
+    Ihr nächstes normales Ausspielen kostet {PreparedMana}.'
+KgR18:
+  Name: Yuuka Kazami
+  Description: '{FriendS}Entferne dauerhaft sämtliches |Wolfsfell| aus diesem Kampf (einschließlich Exil) und aus deinem Deck.
+
+    Schicke alle Status- und Pechkarten aus Hand, Nachzieh- und Ablagestapel ins |Exil|.
+
+    Wenn mindestens {FurRewardThreshold} |Wolfsfell| aus dem Kampf entfernt wurden, erhalte {FurRewardMana} und füge |{FlowerMemoryName}| deiner Hand hinzu. Sie erhält |Ätherisch| und kostet vorübergehend {FreeMana}.
+
+    Lege diese Karte nach dem Beschwören auf den Ablagestapel.
+
+    {FriendP}Am Ende deines Zuges: Erhalte {OneGreenMana} und ziehe {PassiveDraw} Karte(n). Schicke {PassiveExileCount} Statuskarte(n) deiner Hand ins |Exil|.'
+  ExtraDescription1: '{FriendA}Füge |Magiekanone| deiner Hand hinzu.
+
+    Sie kostet vorübergehend {FreeMana}.'
+  ExtraDescription3: '{FriendU}Vernichte einen zufälligen Gegner gewaltsam.'
+  UpgradedDescription: '{FriendS}Entferne dauerhaft sämtliches |Wolfsfell| aus diesem Kampf (einschließlich Exil) und aus deinem Deck.
+
+    Schicke alle Status- und Pechkarten aus Hand, Nachzieh- und Ablagestapel ins |Exil|.
+
+    Wenn mindestens {FurRewardThreshold} |Wolfsfell| aus dem Kampf entfernt wurden, erhalte {FurRewardMana} und füge |{FlowerMemoryName}| deiner Hand hinzu. Sie erhält |Ätherisch| und kostet vorübergehend {FreeMana}.
+
+    Lege diese Karte nach dem Beschwören auf den Ablagestapel.
+
+    {FriendP}Am Ende deines Zuges: Erhalte {OneGreenMana} und ziehe {PassiveDraw} Karte(n). Schicke {PassiveExileCount} Statuskarte(n) deiner Hand ins |Exil|.'
+  UpgradedExtraDescription1: '{FriendA}Füge |Magiekanone+| deiner Hand hinzu.
+
+    Sie kostet vorübergehend {FreeMana}.'
+  UpgradedExtraDescription3: '{FriendU}Vernichte einen zufälligen Gegner gewaltsam.'
+KgR19:
+  Name: Einen „Fell“-Pullover stricken
+  Description: 'Schicke sämtliches |Wolfsfell| aus Nachziehstapel, Ablagestapel und Hand ins |Exil|.
+
+    Füge einen |Fellmantel| deiner Hand hinzu.
+
+    Seine Seltenheit hängt von der Zahl der ins |Exil| geschickten Karten ab: {TextValue1} für Gewöhnlich, {TextValue2} für Ungewöhnlich, {TextValue3} für Selten.
+
+    Unspielbar ohne |Wolfsfell|.
+
+    {FurAvailability}'
+  UpgradedDescription: 'Schicke sämtliches |Wolfsfell| aus Nachziehstapel, Ablagestapel und Hand ins |Exil|.
+
+    Füge einen verbesserten |Fellmantel| deiner Hand hinzu.
+
+    Seine Seltenheit hängt von der Zahl der ins |Exil| geschickten Karten ab: {TextValue1} für Gewöhnlich, {TextValue2} für Ungewöhnlich, {TextValue3} für Selten.
+
+    Unspielbar ohne |Wolfsfell|.
+
+    {FurAvailability}'
+KgR20:
+  Name: Die Glut neu entfachen
+  Description: 'Wähle bis zu 1 Karte im Exil außer {SelfName}. Spiele sie auf zufällige Ziele.
+
+    Wenn keine Karte wählbar ist, ziehe {TextValue1} Karte.'
+  UpgradedDescription: 'Wähle bis zu 1 Karte im Exil außer {SelfName}. Spiele sie auf zufällige Ziele.
+
+    Wenn keine Karte wählbar ist, ziehe {TextValue1} Karte.'
+KgR21:
+  Name: Laub als Zunder
+  Description: Die ersten {TextValue1}-mal pro Zug, wenn du eine Karte ins |Exil| schickst, erhalte [mana:{TextValue2}R].
+  UpgradedDescription: Die ersten {TextValue1}-mal pro Zug, wenn du eine Karte ins |Exil| schickst, erhalte [mana:{TextValue2}R].
+KgT02:
+  Name: Fellmantel
+  Description: Erhalte {Block} |Block| und {Shield} |Barriere|.
+  UpgradedDescription: Erhalte {Block} |Block| und {Shield} |Barriere|.
+KgT03:
+  Name: Fellmantel
+  Description: Erhalte {Block} |Block| und {Shield} |Barriere|.
+  UpgradedDescription: Erhalte {Block} |Block| und {Shield} |Barriere|.
+KgT04:
+  Name: Fellmantel
+  Description: Erhalte {Block} |Block| und {Shield} |Barriere|.
+  UpgradedDescription: Erhalte {Block} |Block| und {Shield} |Barriere|.
+KgT05:
+  Name: Wolfsfell
+  Description: 'Erhalte {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Wird automatisch ausgespielt, wenn sie auf deine Hand gelangt.'
+  UpgradedDescription: 'Erhalte {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Wird automatisch ausgespielt, wenn sie auf deine Hand gelangt.'
+KgR22:
+  Name: Wissenschaftliche Fellpflege
+  Description: 'Erhalte zu Beginn jedes Zuges {TextValue1} |Belebung|.
+
+    Löse diesen Effekt sofort einmal aus.
+
+    Für je {TextValue2} ins |Exil| geschickte Karten ziehe 1 Karte.'
+  UpgradedDescription: 'Erhalte zu Beginn jedes Zuges {TextValue1} |Belebung|.
+
+    Löse diesen Effekt sofort einmal aus.
+
+    Für je {TextValue2} ins |Exil| geschickte Karten ziehe 1 Karte.'
+KgU31:
+  Name: Jagd durch die Phasen
+  Description: 'Füge {Damage} Schaden zu.
+
+    Erhöhe den Schaden um {MoonDamageFactor} für jede verschiedene Phase, die in diesem und im letzten Zug betreten wurde.
+
+    Bei Neumond oder Vollmond schicke alle Wölfe in Angriffsstellung auf den Gegner mit den wenigsten LP.'
+  UpgradedDescription: 'Füge {Damage} Schaden zu.
+
+    Erhöhe den Schaden um {MoonDamageFactor} für jede verschiedene Phase, die in diesem und im letzten Zug betreten wurde.
+
+    Bei Neumond oder Vollmond schicke alle Wölfe in Angriffsstellung auf den Gegner mit den wenigsten LP.'
+KgR23:
+  Name: Rückkehr zur Natur
+  Description: 'Schicke {TextValue1} zufällige Karten aus Nachzieh- und Ablagestapel zusammen ins |Exil|.
+
+    Füge dann {TextValue2}-mal {Damage} Schaden zu.
+
+    Füge {TextValue4} zusätzlichen Schaden für jede {TextValue3} Karte im |Exil| zu.
+
+    Diese Karte |kann nicht ins Exil geschickt werden|.'
+  UpgradedDescription: 'Schicke {TextValue1} zufällige Karten aus Nachzieh- und Ablagestapel zusammen ins |Exil|.
+
+    Füge dann {TextValue2}-mal {Damage} Schaden zu.
+
+    Füge {TextValue4} zusätzlichen Schaden für jede {TextValue3} Karte im |Exil| zu.
+
+    Diese Karte |kann nicht ins Exil geschickt werden|.'
+KgC21:
+  Name: Wolfsbürste
+  Description: 'Füge {Damage} Schaden zu.
+
+    Wenn {SelfName} einen Gegner besiegt, erhöhe den Schaden von {SelfName} dauerhaft um {TextValue1}.'
+  UpgradedDescription: 'Füge {Damage} Schaden zu.
+
+    Wenn {SelfName} einen Gegner besiegt, erhöhe den Schaden von {SelfName} dauerhaft um {TextValue1}.'
+KgR24:
+  Name: Den Mond durch Schatten jagen
+  Description: 'Immer wenn du eine Mondphase betrittst, erhalte {TextValue1} |Temporäre Feuerkraft|.
+
+    Nach einer manuellen |Mondverschiebung|: |Mondverschiebung| {TextValue2} weiter.
+
+    |Mondverschiebung| 1.'
+  UpgradedDescription: 'Immer wenn du eine Mondphase betrittst, erhalte {TextValue1} |Temporäre Feuerkraft|.
+
+    Nach einer manuellen |Mondverschiebung|: |Mondverschiebung| {TextValue2} weiter.
+
+    |Mondverschiebung| 1.'
+KgR25:
+  Name: Dreieckszahn
+  Description: 'Betritt die |Wolfsform| jetzt und zu Beginn jedes deiner Züge.
+
+    Verdoppelt den Gewinn von |Wildheit|; Verwandlungen haben kein Limit.
+
+    Schicke neu erhaltenes |Wolfsfell| sofort ins |Exil| und erhalte 1 |Temporäre Feuerkraft| pro Karte.
+
+    Erhalte <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> und ziehe 2 Karten.
+
+    Setzt nach dem Auflösen die Schwelle für |Wildheit| auf {InitialWildThreshold} zurück.
+
+    Füge dir am Ende deines zweiten Zuges (diesen mitgezählt) |Präzise|-Schaden in Höhe von {ExpiryDamagePercent}% deiner maximalen LP zu.'
+  UpgradedDescription: 'Betritt die |Wolfsform| jetzt und zu Beginn jedes deiner Züge.
+
+    Verdoppelt den Gewinn von |Wildheit|; Verwandlungen haben kein Limit.
+
+    Schicke neu erhaltenes |Wolfsfell| sofort ins |Exil| und erhalte 1 |Temporäre Feuerkraft| pro Karte.
+
+    Erhalte <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> und ziehe 2 Karten.
+
+    Setzt nach dem Auflösen die Schwelle für |Wildheit| auf {InitialWildThreshold} zurück.
+
+    Füge dir am Ende deines dritten Zuges (diesen mitgezählt) |Präzise|-Schaden in Höhe von {ExpiryDamagePercent}% deiner maximalen LP zu.'
+KgR26:
+  Name: Grenzenloser Mondschatten
+  Description: 'Betritt zu Beginn jedes deiner Züge den |Vollmond|.
+
+    Jedes |Wolfsfell| kostet in diesem Kampf 0.
+
+    Immer wenn du ein |Wolfsfell| spielst, erhalte 1 |Geist|.'
+  UpgradedDescription: 'Betritt zu Beginn jedes deiner Züge den |Vollmond|.
+
+    Jedes |Wolfsfell| kostet in diesem Kampf 0.
+
+    Immer wenn du ein |Wolfsfell| spielst, erhalte 1 |Geist|.'
+KgR27:
+  Name: Perfekte Fassung
+  Description: Wenn du die |Wolfsform| annimmst, füge stattdessen |Durchatmen (Barriere)| deiner Hand hinzu.
+  UpgradedDescription: Wenn du die |Wolfsform| annimmst, füge stattdessen |Durchatmen (Barriere)| deiner Hand hinzu.
+KgC22:
+  Name: Klarmond-Klaue
+  Description: 'Füge jedem Gegner {Damage} Schaden zu.
+
+    Der Schaden erhält zudem den doppelten |Geist|-Bonus.'
+  UpgradedDescription: 'Füge jedem Gegner {Damage} Schaden zu.
+
+    Der Schaden erhält zudem den doppelten |Geist|-Bonus.'
+KgC23:
+  Name: Klaue des geliehenen Lichts
+  Description: 'Füge {Damage} Schaden zu. |Geist| erhöht diesen Schaden.
+
+    Wenn du in diesem Zug |Erstes Viertel| oder |Vollmond| passiert hast, erhalte {TextValue1} |Temporärer Geist|.'
+  UpgradedDescription: 'Füge {Damage} Schaden zu. |Geist| erhöht diesen Schaden.
+
+    Wenn du in diesem Zug |Erstes Viertel| oder |Vollmond| passiert hast, erhalte {TextValue1} |Temporärer Geist|.'
+KgC24:
+  Name: Atem-Sammelschritt
+  Description: 'Verbrauche sämtlichen |Verfügbaren Temporären Geist|.
+
+    Erhalte {TextValue1} |Ausweichen|, plus {TextValue1} pro {TextValue2} verbrauchten Punkten.'
+  UpgradedDescription: 'Verbrauche sämtlichen |Verfügbaren Temporären Geist|.
+
+    Erhalte {TextValue1} |Ausweichen|, plus {TextValue1} pro {TextValue2} verbrauchten Punkten.'
+KgC25:
+  Name: Seitschritt ins Mondlicht
+  Description: 'Füge {Damage} Schaden zu.
+
+    |Mondverschiebung| {TextValue1}.'
+  UpgradedDescription: 'Füge {Damage} Schaden zu.
+
+    |Mondverschiebung| {TextValue1}.'
+KgU32:
+  Name: Mond und Schatten vereint
+  Description: '|Mondverschiebung| 1.
+
+    Anwesende Wölfe erhalten {TextValue2} Macht.'
+  UpgradedDescription: '|Mondverschiebung| 1.
+
+    Anwesende Wölfe erhalten {TextValue2} Macht.'
+KgU33:
+  Name: Mondbrechender Schlag
+  Description: 'Verbrauche sämtlichen |Temporärer Geist|, um den Schaden um {TextValue1} pro Punkt zu erhöhen.
+
+    Füge {Damage} Schaden zu.'
+  UpgradedDescription: 'Verbrauche sämtlichen |Temporärer Geist|, um den Schaden um {TextValue1} pro Punkt zu erhöhen.
+
+    Füge {Damage} Schaden zu.'
+KgR28:
+  Name: Zwei Gesichter des Mondes
+  Description: Tausche |Verfügbare Temporäre Feuerkraft| und |Verfügbaren Temporären Geist|.
+  UpgradedDescription: Tausche |Verfügbare Temporäre Feuerkraft| und |Verfügbaren Temporären Geist|.
+KgChoice0:
+  Name: Neumond
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: Zunehmende Sichel
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: Erstes Viertel
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: Zunehmender Mond
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: Vollmond
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: Abnehmender Mond
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: Letztes Viertel
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: Abnehmende Sichel
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: Eine Phase vorrücken
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: Zwei Phasen vorrücken
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: Drei Phasen vorrücken
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: Nichts zahlen
+  Description: Kein Geld zahlen.
+KgChoice12:
+  Name: 30 Geld zahlen
+  Description: '{TextValue1} Geld zahlen.'
+KgChoice13:
+  Name: Aufhören zu zahlen
+  Description: Zahlung beenden.
+KgChoice14:
+  Name: 1 farbloses Mana zahlen
+  Description: '[mana:{TextValue1}C] zahlen.'
+KgChoice15:
+  Name: 1 weißes Mana zahlen
+  Description: '[mana:{TextValue1}W] zahlen.'
+KgChoice16:
+  Name: 1 blaues Mana zahlen
+  Description: '[mana:{TextValue1}U] zahlen.'
+KgChoice17:
+  Name: 1 schwarzes Mana zahlen
+  Description: '[mana:{TextValue1}B] zahlen.'
+KgChoice18:
+  Name: 1 rotes Mana zahlen
+  Description: '[mana:{TextValue1}R] zahlen.'
+KgChoice19:
+  Name: 1 grünes Mana zahlen
+  Description: '[mana:{TextValue1}G] zahlen.'
+KgChoice20:
+  Name: 1 Philosophen-Mana zahlen
+  Description: '[mana:{TextValue1}P] zahlen.'
+KgChoice21:
+  Name: Bestätigen
+  Description: Bestätigen.
+KgChoice22:
+  Name: Ein Hauch von Duft
+  Description: 'Erhalte {TextValue1} |Feuerkraft| und [mana:{TextValue2}G].
+
+    Ziehe {TextValue2} Karten.
+
+    Hält {TextValue3} Züge an (diesen mitgezählt).
+
+    Wenn du bei Ablauf noch nicht gewonnen hast, verliere die geliehene |Feuerkraft| sowie {TextValue4} LP und erhalte für diesen Zug {TextValue5} |Temporär Feuerkraft Senken| und {TextValue5} |Temporär Geist Senken|.
+
+    Dieser LP-Verlust kann tödlich sein.'
+KgChoice23:
+  Name: Blumen in voller Blüte
+  Description: 'Erhalte {TextValue1} |Feuerkraft| und [mana:{TextValue2}G].
+
+    Ziehe {TextValue2} Karten.
+
+    Hält {TextValue3} Züge an (diesen mitgezählt).
+
+    Wenn du bei Ablauf noch nicht gewonnen hast, verliere die geliehene |Feuerkraft| sowie {TextValue4} LP und erhalte für diesen Zug {TextValue5} |Temporär Feuerkraft Senken| und {TextValue5} |Temporär Geist Senken|.
+
+    Dieser LP-Verlust kann tödlich sein.'
+KgChoice24:
+  Name: Ein Hauch von Duft
+  Description: 'Erhalte {TextValue1} |Feuerkraft| und [mana:{TextValue2}G].
+
+    Ziehe {TextValue2} Karten.
+
+    Hält {TextValue3} Züge an (diesen mitgezählt).
+
+    Wenn du bei Ablauf noch nicht gewonnen hast, verliere die geliehene |Feuerkraft| sowie {TextValue4} LP und erhalte für diesen Zug {TextValue5} |Temporär Feuerkraft Senken| und {TextValue5} |Temporär Geist Senken|.
+
+    Dieser LP-Verlust kann tödlich sein.'
+KgChoice25:
+  Name: Blumen in voller Blüte
+  Description: 'Erhalte {TextValue1} |Feuerkraft| und [mana:{TextValue2}G].
+
+    Ziehe {TextValue2} Karten.
+
+    Hält {TextValue3} Züge an (diesen mitgezählt).
+
+    Wenn du bei Ablauf noch nicht gewonnen hast, verliere die geliehene |Feuerkraft| sowie {TextValue4} LP und erhalte für diesen Zug {TextValue5} |Temporär Feuerkraft Senken| und {TextValue5} |Temporär Geist Senken|.
+
+    Dieser LP-Verlust kann tödlich sein.'
+KgChoice26:
+  Name: 0 speichern
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: 1 speichern
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: 2 speichern
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: 3 speichern
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: 4 speichern
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: 5 speichern
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: Bleiben
+  Description: 'Bleibe in der aktuellen Mondphase.
+
+    Erhalte {StayGraze} |Ausweichen|. Ziehe 1 Karte.'
+KgChoice33:
+  Name: 0 ausgeben
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: 1 ausgeben
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: 2 ausgeben
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: 3 ausgeben
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: 4 ausgeben
+  Description: '{SpiritOption}'
+KgC26:
+  Name: Schlurfschritt
+  Description: 'Erhalte <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Erhalte 1 |Ausweichen|.'
+  UpgradedDescription: 'Erhalte <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Erhalte 1 |Ausweichen|.'
+KgC27:
+  Name: Mondaufgang über dem Bambus
+  Description: 'Erhalte [mana:2U].
+
+    Ziehe 1 Karte.'
+  UpgradedDescription: 'Erhalte [mana:2U].
+
+    Ziehe 2 Karten.'
+KgC28:
+  Name: Aus der Asche
+  Description: 'Hole 1 Karte aus dem |Exil| auf deine Hand zurück.
+
+    Wenn keine vorhanden ist, ziehe 1 Karte.
+
+    Entferne diese Karte nach Gebrauch aus dem Kampf.'
+  UpgradedDescription: 'Hole 1 Karte aus dem |Exil| auf deine Hand zurück.
+
+    Wenn keine vorhanden ist, ziehe 1 Karte.
+
+    Entferne diese Karte nach Gebrauch aus dem Kampf.'
+KgU34:
+  Name: Mondinschrift
+  Description: Ritze dauerhaft |Licht| in eine Phase deiner Wahl ein.
+  UpgradedDescription: Ritze dauerhaft |Licht| in eine Phase deiner Wahl ein.
+KgU35:
+  Name: Eine Antwort über Nacht
+  Description: 'Lege bis zu 2 Karten aus dem |Exil| oben auf den Nachziehstapel.
+
+    Ziehe 1 Karte.
+
+    Entferne diese Karte nach Gebrauch aus dem Kampf.'
+  UpgradedDescription: 'Lege bis zu 2 Karten aus dem |Exil| oben auf den Nachziehstapel.
+
+    Ziehe 1 Karte.
+
+    Entferne diese Karte nach Gebrauch aus dem Kampf.'
+KgT06:
+  Name: Magiekanone
+  Description: 'Füge jedem Gegner {Damage} Schaden zu.
+
+    |Feuerkraft| wirkt {PowerMultiplier}-mal auf diese Karte.'
+  UpgradedDescription: 'Füge jedem Gegner {Damage} Schaden zu.
+
+    |Feuerkraft| wirkt {PowerMultiplier}-mal auf diese Karte.'
+KgFumoSummerFlower:
+  Name: Hochsommerblumen
+  Description: 'Wird beim Ziehen auf die Hand automatisch auf einen zufälligen Gegner gespielt.
+
+    Füge {Damage} Schaden zu.
+
+    Erhöhe den Schaden aller Hochsommerblumen für diesen Kampf um {Value1}.
+
+    Erhalte [mana:1G].
+
+    Alle Hochsommerblumen teilen sich ein Limit von [mana:3G] pro eigenem Zug.'
+  UpgradedDescription: 'Wird beim Ziehen auf die Hand automatisch auf einen zufälligen Gegner gespielt.
+
+    Füge {Damage} Schaden zu.
+
+    Erhöhe den Schaden aller Hochsommerblumen für diesen Kampf um {Value1}.
+
+    Erhalte [mana:1G].
+
+    Alle Hochsommerblumen teilen sich ein Limit von [mana:3G] pro eigenem Zug.'
+KgU36:
+  Name: Los, los, los!
+  Description: 'Wähle eine beschworene Verbündete auf Hand oder Ablagestapel. Hole sie vom Ablagestapel auf die Hand zurück.
+
+    Du kannst bis zu {TransferCap} |Einheit| von einer anderen beschworenen Verbündeten auf deiner Hand übertragen.'
+  UpgradedDescription: 'Wähle eine beschworene Verbündete auf Hand oder Ablagestapel. Hole sie vom Ablagestapel auf die Hand zurück.
+
+    Du kannst bis zu {TransferCap} |Einheit| von einer anderen beschworenen Verbündeten auf deiner Hand übertragen.'
+KgU37:
+  Name: Hey, Kumpel!
+  Description: Wähle eine Verbündeten-Karte aus dem Nachziehstapel und nimm sie auf die Hand.
+  UpgradedDescription: 'Wähle eine Verbündeten-Karte aus dem Nachziehstapel und nimm sie auf die Hand.
+
+    Sie erhält |Beibehalten|.'
+KgU38:
+  Name: Sen-YO!
+  Description: '|Wählen|: Die nächste Angriffskarte in diesem Zug wird zweimal gespielt;
+
+    oder die nächste Verteidigungskarte in diesem Zug wird zweimal gespielt.'
+  UpgradedDescription: '|Wählen|: Die nächste Angriffskarte wird zweimal gespielt;
+
+    oder die nächste Verteidigungskarte wird zweimal gespielt.'
+  ExtraDescription1: Die nächste Angriffskarte in diesem Zug wird zweimal gespielt.
+  ExtraDescription2: Die nächste Verteidigungskarte in diesem Zug wird zweimal gespielt.
+  UpgradedExtraDescription1: Die nächste Angriffskarte wird zweimal gespielt.
+  UpgradedExtraDescription2: Die nächste Verteidigungskarte wird zweimal gespielt.
+KgR29:
+  Name: Eingebrannter Instinkt
+  Description: Wähle eine andere Karte in deinem Deck. Sie erhält dauerhaft |Ruf|.
+  UpgradedDescription: 'Wähle eine andere Karte in deinem Deck. Sie erhält dauerhaft |Ruf|.
+
+    Erhalte <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgU39:
+  Name: Ein vertrauter Ruf
+  Description: Eine andere Karte deiner Hand erhält für diesen Kampf |Ruf|.
+  UpgradedDescription: Eine andere Karte deiner Hand erhält für diesen Kampf |Ruf|.
+KgU40:
+  Name: Dem Ruf folgen
+  Description: 'Erhalte {Block} Block.
+
+    Eine andere Karte deiner Hand erhält für diesen Kampf |Ruf|.'
+  UpgradedDescription: 'Erhalte {Block} Block.
+
+    Eine andere Karte deiner Hand erhält für diesen Kampf |Ruf|.'
+KgU41:
+  Name: Eine vernünftige Werwölfin
+  Description: '|Wolfsform| hält 2 deiner Züge an und erzeugt kein |Wolfsfell|.
+
+    Während der Verwandlung kann |Wildheit| ihre Schwelle nicht erreichen. Eine aktive seltene Wolfsform-Fähigkeit hebt diese Einschränkung auf.'
+  UpgradedDescription: '|Wolfsform| hält 2 deiner Züge an und erzeugt kein |Wolfsfell|.
+
+    Während der Verwandlung kann |Wildheit| ihre Schwelle nicht erreichen. Eine aktive seltene Wolfsform-Fähigkeit hebt diese Einschränkung auf.'
+KgR30:
+  Name: Zurückkehrende Wildheit
+  Description: 'Wird diese Karte außerhalb der Ziehphase gezogen, kostet sie vorübergehend {FreeMana}.
+
+    Immer wenn du die |Wolfsform| annimmst, erhalte zusätzlich {ReturnMana}.'
+  UpgradedDescription: 'Wird diese Karte außerhalb der Ziehphase gezogen, kostet sie vorübergehend {FreeMana}.
+
+    Immer wenn du die |Wolfsform| annimmst, erhalte zusätzlich {ReturnMana}.
+
+    Betritt jetzt die |Wolfsform|.'
+KgU42:
+  Name: Die Bestie im Inneren
+  Description: Immer wenn du |Wildheit| erhältst, erhalte zusätzlich {TextValue1} |Wildheit|.
+  UpgradedDescription: Immer wenn du |Wildheit| erhältst, erhalte zusätzlich {TextValue1} |Wildheit|.
+KgU43:
+  Name: Die Gelegenheit ergreifen
+  Description: 'Nach jeweils 5 |Mondverschiebungen| nimm einen zufälligen Angriff aus dem Nachziehstapel auf die Hand.
+
+    |Mondverschiebung| 1 zweimal.'
+  UpgradedDescription: 'Nach jeweils 3 |Mondverschiebungen| nimm einen zufälligen Angriff aus dem Nachziehstapel auf die Hand.
+
+    |Mondverschiebung| 1 zweimal.'
+KgC29:
+  Name: Grünzweig-Schutz
+  Description: 'Erhalte {Block} Block.
+
+    Wenn du in diesem Zug mindestens zweimal |Mondverschiebung| genutzt hast, erhalte 1 |Amulett|.'
+  UpgradedDescription: 'Erhalte {Block} Block.
+
+    Wenn du in diesem Zug mindestens zweimal |Mondverschiebung| genutzt hast, erhalte 1 |Amulett|.'
+KgU44:
+  Name: Mondschein-Rückkehr
+  Description: 'Füge {Damage} Schaden zu.
+
+    Wenn du in diesem Zug mindestens zweimal |Mondverschiebung| genutzt hast, erhöht |Geist| diesen Schaden.
+
+    Erhalte |Barriere| in Höhe von {BarrierPerShift} mal deinen |Mondverschiebungen| in diesem Zug, erhöht durch |Geist|.'
+  UpgradedDescription: 'Füge {Damage} Schaden zu.
+
+    Wenn du in diesem Zug mindestens zweimal |Mondverschiebung| genutzt hast, erhöht |Geist| diesen Schaden.
+
+    Erhalte |Barriere| in Höhe von {BarrierPerShift} mal deinen |Mondverschiebungen| in diesem Zug, erhöht durch |Geist|.'
+KgC30:
+  Name: Mondschein-Sprint
+  Description: '|Mondverschiebung| 1 zweimal.
+
+    Rufe alle abwesenden Wölfe zurück.'
+  UpgradedDescription: '|Mondverschiebung| 1 zweimal.
+
+    Rufe alle abwesenden Wölfe zurück.'
+KgU45:
+  Name: Mondwärtiger Schwung
+  Description: 'Nach dem ersten gespielten Angriff in deinem Zug: |Mondverschiebung| 1.'
+  UpgradedDescription: 'Nach jedem der ersten 2 gespielten Angriffe in deinem Zug: |Mondverschiebung| 1.'
+KgU46:
+  Name: Zurückhalten
+  Description: 'Wenn |Wildheit| in diesem Zug das nächste Mal ihre Schwelle erreicht, füge statt zu verwandeln |Kann es nicht zurückhalten!| deiner Hand hinzu.
+
+    Erhalte {Value1} |Wildheit|.'
+  UpgradedDescription: 'Wenn |Wildheit| in diesem Zug das nächste Mal ihre Schwelle erreicht, füge statt zu verwandeln |Kann es nicht zurückhalten!| deiner Hand hinzu.
+
+    Erhalte {Value1} |Wildheit|.'
+KgT07:
+  Name: Kann es nicht zurückhalten!
+  Description: Betritt sofort die |Wolfsform|.
+  UpgradedDescription: Betritt sofort die |Wolfsform|.
+KgU47:
+  Name: Wolfshaarnadel
+  Description: 'Füge {Damage} Schaden zu.
+
+    Erhöhe den Schaden aller {SelfName}-Karten für diesen Kampf um {Value1}.
+
+    Mische eine |Kopie| von {SelfName} in den Nachziehstapel.
+
+    Nachdem du |Wolfsfell| gespielt hast, spiele eine {SelfName} vom Ablagestapel auf einen zufälligen Gegner.'
+  UpgradedDescription: 'Füge {Damage} Schaden zu.
+
+    Erhöhe den Schaden aller {SelfName}-Karten für diesen Kampf um {Value1}.
+
+    Mische eine |Kopie| von {SelfName} in den Nachziehstapel.
+
+    Nachdem du |Wolfsfell| gespielt hast, spiele eine {SelfName} auf einen zufälligen Gegner. Spiele zuerst eine verbesserte Kopie von der Hand oder eine vom Ablagestapel.'
+KgT08:
+  Name: Verstärkung rufen
+  Description: Füge eine verbesserte |Sekibanki| und eine verbesserte |Wakasagihime| deiner Hand hinzu. Sie kosten vorübergehend {Mana}.
+  UpgradedDescription: Füge eine verbesserte |Sekibanki| und eine verbesserte |Wakasagihime| deiner Hand hinzu. Sie kosten vorübergehend {Mana}.
+KgU48:
+  Name: Expeditionstagebuch
+  Description: 'Zu Beginn deines Zuges, wenn sich diese Karte auf deiner Hand befindet, erhalte {Value1} LP.
+
+    Erhalte {JournalMaxHp} maximale LP, entsprechend {Value2}% der in diesem Lauf tatsächlich wiederhergestellten LP.
+
+    Heilung wird zwischen Kämpfen übernommen und umfasst Rasten an Lücken und andere Heilung außerhalb des Kampfes.'
+  UpgradedDescription: 'Zu Beginn deines Zuges, wenn sich diese Karte auf deiner Hand befindet, erhalte {Value1} LP.
+
+    Erhalte {JournalMaxHp} maximale LP, entsprechend {Value2}% der in diesem Lauf tatsächlich wiederhergestellten LP.
+
+    Heilung wird zwischen Kämpfen übernommen und umfasst Rasten an Lücken und andere Heilung außerhalb des Kampfes.'
+  NonbattleDescription: 'Zu Beginn deines Zuges, wenn sich diese Karte auf deiner Hand befindet, erhalte {Value1} LP.
+
+    Erhalte maximale LP entsprechend {Value2}% der in diesem Lauf tatsächlich wiederhergestellten LP.
+
+    Heilung wird zwischen Kämpfen übernommen und umfasst Rasten an Lücken und andere Heilung außerhalb des Kampfes.'
+  UpgradedNonbattleDescription: 'Zu Beginn deines Zuges, wenn sich diese Karte auf deiner Hand befindet, erhalte {Value1} LP.
+
+    Erhalte maximale LP entsprechend {Value2}% der in diesem Lauf tatsächlich wiederhergestellten LP.
+
+    Heilung wird zwischen Kämpfen übernommen und umfasst Rasten an Lücken und andere Heilung außerhalb des Kampfes.'
+KgU49:
+  Name: Jetzt bist du dran
+  Description: 'Nach jeder Verwandlung in die |Wolfsform| ist der nächste manuell gespielte Angriff |Präzise|.
+
+    Wende nach dessen Auflösung {Value1} |Verwundbar| auf jeden angegriffenen Gegner an.'
+  UpgradedDescription: 'Nach jeder Verwandlung in die |Wolfsform| ist der nächste manuell gespielte Angriff |Präzise|.
+
+    Wende nach dessen Auflösung {Value1} |Verwundbar| auf jeden angegriffenen Gegner an.'
+KgU50:
+  Name: Blick zurück zum Mond
+  Description: Füge {Damage} Schaden zu.
+  UpgradedDescription: Füge {Damage} Schaden zu.
+  NonbattleDescription: 'Betritt die nächste oder vorherige |Mondphase|. Ohne aktive Phase betritt eine zufällige.
+
+    Füge {Damage} Schaden zu.'
+  UpgradedNonbattleDescription: 'Betritt die nächste oder vorherige |Mondphase|. Ohne aktive Phase betritt eine zufällige.
+
+    Füge {Damage} Schaden zu.'
+  ExtraDescription1: Keine aktive Phase. Betritt eine zufällige Phase.
+  ExtraDescription2: Rücke vor zu |{ForwardMoon}| oder zurück zu |{BackwardMoon}|.
+KgT09:
+  Name: Durchatmen
+  Description: 'Erhalte {Block} |Block|.
+
+    Erhalte {Value1} |Temporär Feuerkraft Senken| und {Value2} |Temporärer Geist|.'
+  UpgradedDescription: 'Erhalte {Block} |Block|.
+
+    Erhalte {Value1} |Temporär Feuerkraft Senken| und {Value2} |Temporärer Geist|.'
+KgU51:
+  Name: Durchhalten
+  Description: Für den Rest dieses Kampfes sind alle Kopien von |Durchatmen| |verbessert|.
+  UpgradedDescription: Für den Rest dieses Kampfes sind alle Kopien von |Durchatmen| |verbessert|.
+KgT10:
+  Name: Durchatmen (Barriere)
+  Description: 'Erhalte {Shield} |Barriere|.
+
+    Erhalte {Value1} |Temporär Feuerkraft Senken| und {Value2} |Temporärer Geist|.'
+  UpgradedDescription: 'Erhalte {Shield} |Barriere|.
+
+    Erhalte {Value1} |Temporär Feuerkraft Senken| und {Value2} |Temporärer Geist|.'
+KgBossFur:
+  Name: Wolfsfell
+  Description: Erhalte {Value1} <sprite="Point" name="Power">.
+KgU52:
+  Name: Mystia Lorelei
+  Description: '{FriendS}Erhalte 6 <sprite="Point" name="Power">.
+
+    {FriendP}Wende {PassiveDown} |Temporär Feuerkraft Senken| auf einen zufälligen Gegner mit Angriffsabsicht an.'
+  UpgradedDescription: '{FriendS}Erhalte 6 <sprite="Point" name="Power">.
+
+    {FriendP}Wende {PassiveDown} |Temporär Feuerkraft Senken| auf einen zufälligen Gegner mit Angriffsabsicht an.'
+  ExtraDescription1: '{FriendA}Erhalte {ActivePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription1: '{FriendA}Erhalte {ActivePower} <sprite="Point" name="Power">.'
+  ExtraDescription3: '{FriendU}Heile 4 LP und erhalte {UltimatePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription3: '{FriendU}Heile 4 LP und erhalte {UltimatePower} <sprite="Point" name="Power">.'
+KgU53:
+  Name: Kogasa Tatara
+  Description: '{FriendS}Wende 1 Runde |Schwach| auf das Ziel an.
+
+    {FriendP}|Verbesserung| für eine zufällige Karte deiner Hand.'
+  UpgradedDescription: '{FriendS}Wende 1 Runde |Schwach| auf das Ziel an.
+
+    {FriendP}Zu Zugbeginn: |Verbesserung| für eine zufällige Karte deiner Hand.'
+  ExtraDescription1: '{FriendA}Wähle eine Karte deiner Hand zur |Verbesserung|. Wenn sie so verbessert wird, wende {ActiveVulnerable} Runde(n) |Verwundbar| auf einen zufälligen Gegner an.'
+  UpgradedExtraDescription1: '{FriendA}Wähle eine Karte deiner Hand zur |Verbesserung|. Wenn sie so verbessert wird, wende {ActiveVulnerable} Runde(n) |Verwundbar| auf einen zufälligen Gegner an.'
+  ExtraDescription3: '{FriendU}|Verbesserung| für alle anderen Karten deiner Hand. Wende 1 Runde |Schwach| auf jeden Gegner an.'
+  UpgradedExtraDescription3: '{FriendU}|Verbesserung| für alle anderen Karten deiner Hand. Wende 1 Runde |Schwach| auf jeden Gegner an.'
+KgU54:
+  Name: Rumia
+  Description: '{FriendS}Verliere 2 LP und erhalte 1 |Ausweichen|.
+
+    {FriendP}Wenn du in diesem Zug LP verloren hast, füge dem Gegner mit den wenigsten LP {PassiveDamage} Schaden zu.'
+  UpgradedDescription: '{FriendS}Verliere 2 LP und erhalte 1 |Ausweichen|.
+
+    {FriendP}Wenn du in diesem Zug LP verloren hast, füge dem Gegner mit den wenigsten LP {PassiveDamage} Schaden zu.'
+  ExtraDescription1: '{FriendA}Verliere 2 LP und füge dem Ziel {ActiveDamage} Schaden zu.'
+  UpgradedExtraDescription1: '{FriendA}Verliere 2 LP und füge dem Ziel {ActiveDamage} Schaden zu.'
+  ExtraDescription2: '{FriendA2}Füge jedem Gegner {SecondActiveDamage} Schaden zu. Der Schaden steigt um 1 pro in diesem Zug verlorenen LP.'
+  UpgradedExtraDescription2: '{FriendA2}Füge jedem Gegner {SecondActiveDamage} Schaden zu. Der Schaden steigt um 2 pro in diesem und im letzten Zug verlorenen LP.'
+  ExtraDescription3: '{FriendU}Alle deine Angriffe haben in diesem Zug |Lebensraub|.'
+  UpgradedExtraDescription3: '{FriendU}Alle deine Angriffe haben in diesem Zug |Lebensraub|.'
+KgU55:
+  Name: Medicine Melancholy
+  Description: '{FriendS}Wende 3 |Gift| auf das Ziel an.
+
+    {FriendP}Wende 2 |Gift| auf alle Einheiten im Kampf an.'
+  UpgradedDescription: '{FriendS}Wende 3 |Gift| auf das Ziel an.
+
+    {FriendP}Wende 2 |Gift| auf alle Einheiten im Kampf an, plus 1 zusätzliches |Gift| auf jeden Gegner.'
+  ExtraDescription1: '{FriendA}Wende 5 |Gift| auf dich selbst an. Erhalte zu Beginn des nächsten Zuges |Feuerkraft| in Höhe deines aktuellen |Gift|.'
+  UpgradedExtraDescription1: '{FriendA}Wende 5 |Gift| auf dich selbst an und heile 5 LP. Erhalte zu Beginn des nächsten Zuges |Feuerkraft| in Höhe deines aktuellen |Gift|.'
+  ExtraDescription3: '{FriendU}Übertrage all dein |Gift| zu gleichen Teilen auf jeden Gegner, löse das |Gift| jedes Gegners sofort einmal aus und heile LP in Höhe von 100% des verursachten Schadens.'
+  UpgradedExtraDescription3: '{FriendU}Übertrage all dein |Gift| zu gleichen Teilen auf jeden Gegner, löse das |Gift| jedes Gegners sofort einmal aus und heile LP in Höhe von 200% des verursachten Schadens.'
+KgU56:
+  Name: Wriggle Nightbug
+  Description: '{FriendS}|Hellsicht| 2.
+
+    {FriendP}Wenn in diesem Zug eine Karte aus |Reservierung| geliefert wurde, |Hellsicht| 2.'
+  UpgradedDescription: '{FriendS}|Hellsicht| 2.
+
+    {FriendP}Wenn in diesem Zug eine Karte aus |Reservierung| geliefert wurde, |Hellsicht| 2.'
+  ExtraDescription1: '{FriendA}Lege eine Angriffs-, Verteidigungs- oder Fähigkeitskarte in |Reservierung|. Zu Beginn des nächsten Zuges nimm eine zufällige Karte dieses Typs aus dem Nachziehstapel auf die Hand; ziehe 1, falls keine vorhanden ist.'
+  UpgradedExtraDescription1: '{FriendA}Lege eine Angriffs-, Verteidigungs- oder Fähigkeitskarte in |Reservierung|. Zu Beginn des nächsten Zuges nimm eine zufällige Karte dieses Typs aus dem Nachziehstapel auf die Hand; ziehe 1, falls keine vorhanden ist.'
+  ExtraDescription3: '{FriendU}Wähle bis zu 2 Karten aus dem Nachziehstapel und nimm sie auf die Hand. Zu Beginn des nächsten Zuges: |Hellsicht| 3.'
+  UpgradedExtraDescription3: '{FriendU}Wähle bis zu 2 Karten aus dem Nachziehstapel und nimm sie auf die Hand. Zu Beginn des nächsten Zuges: |Hellsicht| 3.'
+KgInsectAttack:
+  Name: Angriff
+  Description: Bestellungen werden zu Beginn deines nächsten Zuges geliefert.
+KgInsectDefense:
+  Name: Verteidigung
+  Description: Bestellungen werden zu Beginn deines nächsten Zuges geliefert.
+KgInsectSkill:
+  Name: Fähigkeit
+  Description: Bestellungen werden zu Beginn deines nächsten Zuges geliefert.
+KgU57:
+  Name: Schwindender Mond
+  Description: Ziehe 1 Karte.
+  UpgradedDescription: Ziehe 1 Karte.
+KgU58:
+  Name: Strahlendes Mondlicht
+  Description: Ziehe 1 Karte.
+  UpgradedDescription: Ziehe 1 Karte.
+KgR31:
+  Name: Geliehene Szene
+  Description: Wähle 1 von 3 zufälligen Karten aus Kagerous seltenen Fähigkeiten oder den 4 Cross-Mod-Fähigkeiten und nimm sie auf die Hand. Sie kostet vorübergehend 0 und erhält |Exil| und |Ätherisch|.
+  UpgradedDescription: Wähle 1 von 5 zufälligen Karten aus Kagerous seltenen Fähigkeiten oder den 4 Cross-Mod-Fähigkeiten und nimm sie auf die Hand. Sie kostet vorübergehend 0 und erhält |Exil| und |Ätherisch|.
+KgL01:
+  Name: 'Windmädchen: Auf der Brise reiten'
+  Description: Erhalte 1 |Ausweichen| und <sprite="ManaSprite" name="G">. Ziehe 1 Karte.
+  UpgradedDescription: Erhalte 2 |Ausweichen| und <sprite="ManaSprite" name="G">. Ziehe 1 Karte.
+KgL02:
+  Name: 'Amanojaku: Umgekehrter Mond'
+  Description: '|Mondwechsel|. Wende 1 |Verwundbar| auf alle Gegner an.'
+  UpgradedDescription: '|Mondwechsel|. Wende 2 |Verwundbar| auf alle Gegner an.'
+KgL03:
+  Name: Mondlicht-Handel
+  Description: Zahle 50 Gold. Wähle 1 von 3 zufälligen seltenen Karten für deine Hand; ihre Kosten werden zu 0 und sie erhält |Verschwinden|.
+  UpgradedDescription: Zahle 25 Gold. Wähle 1 von 5 zufälligen seltenen Karten für deine Hand; ihre Kosten werden zu 0 und sie erhält |Verschwinden|.
+KgL04:
+  Name: 'Himmlische: Gezeitenberuhigender Schlussstein'
+  Description: Erhalte {Shield} |Barriere|. Wende 2 |Temporär Feuerkraft Senken| auf alle Gegner an.
+KgT11:
+  Name: Gegrillter Fisch
+  Description: ''
+  FlavorText: Das würdest du doch nicht wirklich essen... oder?
+KgT12:
+  Name: Yakitori
+  Description: ''
+  FlavorText: Das würdest du doch nicht wirklich essen... oder?
+KgU59:
+  Name: Ich bin nicht müde!
+  Description: Für den Rest dieses Kampfes gehen alle Kopien von |Durchatmen| automatisch ins |Exil|.
+  UpgradedDescription: Für den Rest dieses Kampfes gehen alle Kopien von |Durchatmen| automatisch ins |Exil|.
+KgDispatchChoice:
+  Name: Schattenwolf
+  Description: Macht {Might}
+KgH01:
+  Name: Einsamer Wolf
+  Description: 'Behalte nur den stärksten Wolf. Limit 1. Addiere 10 zu seiner aktuellen und Basis-Macht. Verdopple weitere Machtgewinne und den Machtbonus durch Feuerkraft.
+
+    Betritt aktiv den Vollmond.'
+  UpgradedDescription: 'Behalte nur den stärksten Wolf. Limit 1. Addiere 10 zu seiner aktuellen und Basis-Macht. Verdopple weitere Machtgewinne und den Machtbonus durch Feuerkraft.
+
+    Betritt aktiv den Vollmond.'
+KgH02:
+  Name: Rudelführer
+  Description: Der stärkste Wolf erhält 2 Macht. Sende zuerst den stärksten.
+  UpgradedDescription: Der stärkste Wolf erhält 2 Macht. Sende zuerst den stärksten.
+KgH03:
+  Name: Treuer Hund
+  Description: 'Der erste zurückkehrende Wolf pro Zug behält seine Macht.
+
+    |Mondwechsel|.'
+  UpgradedDescription: 'Der erste zurückkehrende Wolf pro Zug behält seine Macht.
+
+    |Mondwechsel|.'
+KgH04:
+  Name: Verstärkung
+  Description: 'Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.
+
+    Rufe 1 Wolf zurück.'
+  UpgradedDescription: 'Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.
+
+    Rufe 1 Wolf zurück.'
+KgH05:
+  Name: Rollendes Heulen
+  Description: Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 1 Macht.
+  UpgradedDescription: Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 1 Macht.
+KgH06:
+  Name: Keine Lieblinge
+  Description: Am Zugende erhält der schwächste Wolf 3 Macht.
+  UpgradedDescription: Am Zugende erhält der schwächste Wolf 3 Macht.
+KgH07:
+  Name: Mondlichtschritte
+  Description: 'Rufe beim ersten erfolgreichen Ausweichen pro Zug 1 Wolf zurück.
+
+    |Mondwechsel|.'
+  UpgradedDescription: 'Rufe beim ersten erfolgreichen Ausweichen pro Zug 1 Wolf zurück.
+
+    |Mondwechsel|.'
+KgH08:
+  Name: Eine Öffnung
+  Description: Bei erfolgreichem Ausweichen erhält der schwächste Wolf 2 Macht.
+  UpgradedDescription: Bei erfolgreichem Ausweichen erhält der schwächste Wolf 2 Macht.
+KgH09:
+  Name: Schwindendes Rudel
+  Description: 'Erhalte 1 Ausweichen, wenn du erstmals pro Zug deinen letzten Wolf entsendest.
+
+    Entsende 1 Wolf auf den Gegner mit den wenigsten LP.'
+  UpgradedDescription: 'Erhalte 1 Ausweichen, wenn du erstmals pro Zug deinen letzten Wolf entsendest.
+
+    Entsende 1 Wolf auf den Gegner mit den wenigsten LP.'
+KgH10:
+  Name: Liebling
+  Description: Am Zugende erhält der stärkste Wolf 2 Macht.
+  UpgradedDescription: Am Zugende erhält der stärkste Wolf 2 Macht.
+KgH11:
+  Name: Umzingelt
+  Description: 'Bisse verursachen 2 zusätzlichen Schaden pro weiterem anwesenden Wolf.
+
+    Entsende 1 Wolf auf den Gegner mit den wenigsten LP.'
+  UpgradedDescription: 'Bisse verursachen 2 zusätzlichen Schaden pro weiterem anwesenden Wolf.
+
+    Entsende 1 Wolf auf den Gegner mit den wenigsten LP.'
+KgH12:
+  Name: Im Gleichschritt
+  Description: 'Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
+
+    |Mondwechsel|.'
+  UpgradedDescription: 'Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
+
+    |Mondwechsel|.'
+KgH13:
+  Name: Mithalten
+  Description: 'Zurückkehrende Wölfe erhalten 2 Macht.
+
+    Rufe 1 Wolf zurück.'
+  UpgradedDescription: 'Zurückkehrende Wölfe erhalten 2 Macht.
+
+    Rufe 1 Wolf zurück.'
+KgH14:
+  Name: Zahninschrift
+  Description: Ritze dauerhaft |Zahn| in die aktuelle Phase ein.
+  UpgradedDescription: Ritze dauerhaft |Zahn| in die aktuelle Phase ein.
+KgH15:
+  Name: Heiminschrift
+  Description: Ritze dauerhaft |Heim| in die aktuelle Phase ein.
+  UpgradedDescription: Ritze dauerhaft |Heim| in die aktuelle Phase ein.
+KgH16:
+  Name: Lichtinschrift
+  Description: Ritze dauerhaft |Licht| in die aktuelle Phase ein.
+  UpgradedDescription: Ritze dauerhaft |Licht| in die aktuelle Phase ein.
+KgH17:
+  Name: Halt!
+  Description: 'Füge {Damage} Schaden zu.
+
+    Wenn ein Wolf entsandt wird, füge 2 Temporär Feuerkraft Senken zu.'
+  UpgradedDescription: 'Füge {Damage} Schaden zu.
+
+    Wenn ein Wolf entsandt wird, füge 2 Temporär Feuerkraft Senken zu.'
+KgH18:
+  Name: Deckung!
+  Description: Ziehe 1 Wolf in Angriffsstellung zurück, um {Block} Block zu erhalten.
+  UpgradedDescription: Ziehe 1 Wolf in Angriffsstellung zurück, um {Block} Block zu erhalten.
+KgH19:
+  Name: In die Schatten
+  Description: Ziehe 1 Wolf in Angriffsstellung zurück, um 1 Ausweichen zu erhalten.
+  UpgradedDescription: Ziehe 1 Wolf in Angriffsstellung zurück, um 1 Ausweichen zu erhalten.
+KgH20:
+  Name: Einkreisen
+  Description: 'Füge {Damage} Schaden zu.
+
+    Entsende alle Wölfe in Angriffsstellung auf das Ziel.'
+  UpgradedDescription: 'Füge {Damage} Schaden zu.
+
+    Entsende alle Wölfe in Angriffsstellung auf das Ziel.'
+KgH21:
+  Name: Mikromeister
+  Description: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
+  UpgradedDescription: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
+KgH22:
+  Name: Wachsendes Rudel
+  Description: 'Setzt das Basis-Wolfslimit auf 4 und ruft 1.
+
+    Ohne Wirkung mit Einsamer Wolf.'
+  UpgradedDescription: 'Setzt das Basis-Wolfslimit auf 4 und ruft 1.
+
+    Ohne Wirkung mit Einsamer Wolf.'
+KgH23:
+  Name: Todesstoß
+  Description: 'Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.
+
+    Betritt aktiv den Vollmond.'
+  UpgradedDescription: 'Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.
+
+    Betritt aktiv den Vollmond.'
+KgH24:
+  Name: Erster in der Reihe
+  Description: Bei vollem Wolfslimit mit allen Wölfen anwesend entsendet jeder überschüssige Ruf 1 Wolf auf den Gegner mit den wenigsten LP.
+  UpgradedDescription: Bei vollem Wolfslimit mit allen Wölfen anwesend entsendet jeder überschüssige Ruf 1 Wolf auf den Gegner mit den wenigsten LP.
+KgH25:
+  Name: In deinem Schatten
+  Description: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
+  UpgradedDescription: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
+KgH26:
+  Name: Wache stehen
+  Description: 'Der nächste Wolf erhält 2 Macht und geht in |Konter|-Haltung.
+
+    Wenn alle anwesenden Wölfe in |Konter|-Haltung sind, mache stattdessen 1 angriffsbereit.'
+  UpgradedDescription: 'Der nächste Wolf erhält 2 Macht und geht in |Konter|-Haltung.
+
+    Wenn alle anwesenden Wölfe in |Konter|-Haltung sind, mache stattdessen 1 angriffsbereit.'
+KgH27:
+  Name: Nachtwache
+  Description: Versetze bis zu 2 angreifende Wölfe in |Konter|-Haltung.
+  UpgradedDescription: Versetze bis zu 2 angreifende Wölfe in |Konter|-Haltung.
+KgH28:
+  Name: Zahn um Zahn
+  Description: '|Konter| verursacht 3 zusätzlichen Schaden.'
+  UpgradedDescription: '|Konter| verursacht 3 zusätzlichen Schaden.'
+KgH29:
+  Name: Wachablösung
+  Description: Rufe nach dem ersten |Konter| pro Zug 1 Wolf zurück.
+  UpgradedDescription: Rufe nach dem ersten |Konter| pro Zug 1 Wolf zurück.
+KgH30:
+  Name: Wachsame Garde
+  Description: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
+  UpgradedDescription: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
+KgH31:
+  Name: Zwillingsmondlicht
+  Description: Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte 1 |Ausweichen| und ziehe 1 Karte.
+  UpgradedDescription: Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte 1 |Ausweichen| und ziehe 1 Karte.
+KgH32:
+  Name: Dem Ruf folgen
+  Description: Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.
+  UpgradedDescription: Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.
+KgH33:
+  Name: Nachbild
+  Description: Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.
+  UpgradedDescription: Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.
+KgH34:
+  Name: Mondschein-Sammlung
+  Description: Erhöhe das Wolfslimit in diesem Zug um 1, bis zu 5. Rufe 1 Wolf.
+  UpgradedDescription: Erhöhe das Wolfslimit in diesem Zug um 1, bis zu 5. Rufe 1 Wolf.
+KgH35:
+  Name: Reißende Bisse
+  Description: Entsende 1 Wolf, um das Ziel 2-mal zu beißen.
+  UpgradedDescription: Entsende 1 Wolf, um das Ziel 3-mal zu beißen.
+KgH36:
+  Name: Krallenbefehl
+  Description: Verleihe einem Angriff im Deck dauerhaft |Entsenden|.
+  UpgradedDescription: 'Verleihe einem Angriff im Deck dauerhaft |Entsenden|.
+
+    Erhalte <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgH37:
+  Name: Dunkle Seite des Mondes
+  Description: Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.
+  UpgradedDescription: Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.
+KgH38:
+  Name: Das Blatt wenden
+  Description: 'Der nächste Wolf geht in |Konter|-Haltung.
+
+    Nach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht.'
+  UpgradedDescription: 'Der nächste Wolf geht in |Konter|-Haltung.
+
+    Nach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht.'
+KgH39:
+  Name: Rache des Rudels
+  Description: Nach einem |Konter| setzt jeder Wolf in Angriffsstellung einmal gegen den Angreifer nach.
+  UpgradedDescription: Nach einem |Konter| setzt jeder Wolf in Angriffsstellung einmal gegen den Angreifer nach.
+KgH40:
+  Name: Auf den Moment warten
+  Description: Am Ende deines Zuges erhält der erste Wolf, den du im nächsten Zug entsendest, 1 zusätzlichen Biss pro Wolf in Angriffsstellung.
+  UpgradedDescription: Am Ende deines Zuges erhält der erste Wolf, den du im nächsten Zug entsendest, 1 zusätzlichen Biss pro Wolf in Angriffsstellung.

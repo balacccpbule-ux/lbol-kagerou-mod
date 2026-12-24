@@ -1,0 +1,482 @@
+? '
+
+  Additional entry after Moonshift {0}:'
+: '
+
+  Zusätzlicher Eintritt nach Mondverschiebung {0}:'
+? '
+
+  Additional entry from Chasing the Moon:'
+: '
+
+  Zusätzlicher Eintritt durch Den Mond jagen:'
+? '
+
+  Chasing the Moon: additional Moonshift {0}.'
+: '
+
+  Den Mond jagen: zusätzliche Mondverschiebung {0}.'
+? '
+
+  Completed: '
+: '
+
+  Abgeschlossen: '
+? '
+
+  Does not include future random moon growth from Moonlit Mantle.'
+: '
+
+  Enthält nicht das künftige zufällige Mondwachstum durch den Mondmantel.'
+? '
+
+  Includes high-level entry rewards; excludes Deep Lunar Imprint and other Ability bonuses'
+: '
+
+  Enthält Eintrittsbelohnungen hoher Stufen; ohne Tiefe Mondprägung und andere Fähigkeitsboni'
+? '
+
+  Mantle combat growth +{0}: effective +{1}'
+: '
+
+  Mantel-Kampfwachstum +{0}: effektiv +{1}'
+? '
+
+  Memories base +{0}: effective +{1}'
+: '
+
+  Erinnerungs-Basis +{0}: effektiv +{1}'
+? '
+
+  No active phase: random destination; gain entry rewards once.'
+: '
+
+  Keine aktive Phase: zufälliges Ziel; Eintrittsbelohnung einmalig.'
+? '
+
+  Refund 1 blue mana'
+: '
+
+  [mana:1U] erstatten'
+? '
+
+  Temporary +{0}: effective +{1}'
+: '
+
+  Temporär +{0}: effektiv +{1}'
+? '
+
+  {0} No phase: establish or sustain a phase before natural entry'
+: '
+
+  {0} Keine Phase: lege vor dem natürlichen Eintritt eine Phase fest oder halte sie'
+? '
+
+  {0} Unknown: random initial phase; distance determines destination.'
+: '
+
+  {0} Unbekannt: zufällige Startphase; die Distanz bestimmt das Ziel.'
+? '
+
+  {0} |{1}| level {2}: {3}'
+: '
+
+  {0} |{1}| Stufe {2}: {3}'
+' (Imprint: base reward ×{0} extra)': ' (Prägung: Grundbelohnung ×{0} extra)'
+' (Mantle {0}': ' (Mantel {0}'
+' (extra turn already claimed this round; not granted again)': ' (Extrazug in dieser Runde bereits beansprucht; nicht erneut gewährt)'
+' (in progress)': ' (in Arbeit)'
+' (total cap {0})': ' (Gesamtlimit {0})'
+' / ': ' / '
+' Each actual entry additionally grants {0} Temporary Firepower.': ' Jeder echte Eintritt gewährt zusätzlich {0} Temporäre Feuerkraft.'
+' Ends at |{0}| level {1}. ': ' Endet in |{0}| Stufe {1}. '
+' Next: {0}.': ' Nächstes: {0}.'
+' and {0} |{1}|': ' und {0} |{1}|'
+' {0} times': ' {0}-mal'
+'"Hehe..."': '"Hehe..."'
+'"Hey, you two—if you smash the console now, what are you going to play tomorrow night?"': '"Hey, ihr zwei — wenn ihr die Konsole jetzt zertrümmert, womit spielt ihr dann morgen Abend?"'
+'"Hey—! Wipe that drool off before you say stuff like that!!"': '"Hey—! Wisch dir erst den Sabber ab, bevor du so was sagst!!"'
+'"Hmph, who cares about coming back tomorrow anyway!"': '"Hmpf, wen interessiert''s, morgen wiederzukommen!"'
+'"Just try laying a finger on it! ...I''ll come get it myself tomorrow night—don''t you dare slip up!"': '"Wag es ja nicht, sie anzufassen! ...Ich hole sie mir morgen Abend selbst — wehe, ihr patzt!"'
+'"Oh? Then I''ll just go ahead and wipe that clear save of yours, shall I?"': '"Oh? Dann lösche ich wohl einfach diesen Durchspiel-Speicherstand von dir, ja?"'
+'"Sorry to worry you. Take this charm as my thanks."': '"Tut mir leid, dass du dir Sorgen gemacht hast. Nimm diesen Glücksbringer als Dank."'
+'"Splendid—I''ll be waiting with freshly washed hands, then."': '"Wunderbar — dann warte ich mit frisch gewaschenen Händen."'
+'"Take mine too. Ahem... Don''t go telling everyone about this."': '"Nimm meinen auch. Ähem... Erzähl das bloß nicht jedem weiter."'
+'"Tewi, you''re so cute..."': '"Tewi, du bist so niedlich..."'
+'"Whoa—! Ow... She left a pitfall on the way out? And where did this fur come from?"': '"Whoa—! Au... Hat sie beim Gehen eine Fallgrube hinterlassen? Und woher kommt dieses Fell?"'
+): )
+', ': ', '
+', +{0} Temporary Firepower': ', +{0} Temporäre Feuerkraft'
+', 1 extra turn': ', 1 Extrazug'
+', 1 extra turn (once per round; resets after the entire enemy phase)': ', 1 Extrazug (einmal pro Runde; nach der gesamten Gegnerphase zurückgesetzt)'
+', 1 turn of Flawless': ', 1 Runde Makellos'
+', gain ': ', erhalte '
+', gain 1 extra turn (once per round) and |Time Is Limited|': ', erhalte 1 Extrazug (einmal pro Runde) und |Zeitlimit|'
+', gain 1 extra turn (once per round); gain |Time Is Limited| when the extra turn starts': ', erhalte 1 Extrazug (einmal pro Runde); erhalte |Zeitlimit| zu Beginn des Extrazugs'
+', gain 1 extra turn (once per round); gain |Time Limit| when the extra turn starts': ', erhalte 1 Extrazug (einmal pro Runde); erhalte |Zeitlimit| zu Beginn des Extrazugs'
+', gain 1 rainbow mana': ', erhalte [mana:1P]'
+', gain 1 turn of |Flawless|': ', erhalte 1 Runde |Makellos|'
+', gain {0} Firepower': ', erhalte {0} Feuerkraft'
+', gain {0} flat Barrier': ', erhalte {0} feste Barriere'
+', temporary level bonus {0}': ', temporärer Stufenbonus {0}'
+', then advance {0} more': ', dann {0} weiter vorrücken'
+.: .
+20 base Barrier: 20 Basis-Barriere
+20 base Block: 20 Basis-Block
+50% chance to gain {0} |Block|; 50% chance to gain {1} |Barrier|.: 50% Chance auf {0} |Block|; 50% Chance auf {1} |Barriere|.
+50% chance to gain |Block|; 50% chance to gain |Barrier|. The amount is (5 + 5 × {0})% of maximum life.: 50% Chance auf |Block|; 50% Chance auf |Barriere|. Die Menge beträgt (5 + 5 × {0})% der maximalen LP.
+50% for {0} Block, 50% for {1} Barrier: 50% für {0} Block, 50% für {1} Barriere
+': ': ': '
+; clears at your next turn start: ; verfällt zu Beginn deines nächsten Zuges
+; effective bonus +{0}: ; effektiver Bonus +{0}
+; extra 2 Philosopher's mana: ; zusätzlich [mana:2P]
+'; lost to cap: {0}': '; durch Limit verloren: {0}'
+'A Rational Werewolf: transforming generates no Wolf Fur.': 'Eine vernünftige Werwölfin: Verwandeln erzeugt kein Wolfsfell.'
+'A Rational Werewolf: while in Wolf Form, Wildness is capped at 1 below its threshold.': 'Eine vernünftige Werwölfin: In Wolfsform ist Wildheit bei 1 unter ihrer Schwelle gedeckelt.'
+Achieve a Perfect Victory as Kagerou.: Erziele einen Perfekten Sieg mit Kagerou.
+Achieve a Perfect Victory on Lunatic as Kagerou.: Erziele einen Perfekten Sieg auf Lunatic mit Kagerou.
+Add 2 |Wolf Fur| with |Replenish| to the discard pile.: Füge 2 |Wolfsfell| mit |Nachschub| dem Ablagestapel hinzu.
+Add {0} |Wolf Fur| to the discard pile.: Füge {0} |Wolfsfell| dem Ablagestapel hinzu.
+Add {0} |Wolf Fur| with |Replenish| to the discard pile.: Füge {0} |Wolfsfell| mit |Nachschub| dem Ablagestapel hinzu.
+'Additional chase {0}; ': 'Zusätzliche Verfolgung {0}; '
+Advance one phase: Eine Phase vorrücken
+Advance or go back one phase and gain its reward. Without an active phase, enter a random one.: Rücke eine Phase vor oder zurück und erhalte ihre Belohnung. Ohne aktive Phase betritt eine zufällige.
+After entry: Nach Eintritt
+Afterimage: Nachbild
+All enemies: Alle Gegner
+All phases are at their permanent level cap: Alle Phasen sind auf ihrem dauerhaften Stufenlimit
+All wolves gain {0} current and base Might this battle.: Alle Wölfe erhalten in diesem Kampf {0} aktuelle und Basis-Macht.
+Already active or incompatible: Bereits aktiv oder unvereinbar
+Always gain {0} |Barrier|.: Erhalte immer {0} |Barriere|.
+Always gain |Barrier| equal to (5 + 5 × {0})% of maximum life.: Erhalte immer |Barriere| in Höhe von (5 + 5 × {0})% der maximalen LP.
+At the start of your turn, each copy grants 1 Spirit or Firepower with equal probability.: Zu Beginn deines Zuges gewährt jede Kopie mit gleicher Wahrscheinlichkeit 1 Geist oder Feuerkraft.
+At the start of your turn, each copy grants 2 Spirit or Firepower with equal probability.: Zu Beginn deines Zuges gewährt jede Kopie mit gleicher Wahrscheinlichkeit 2 Geist oder Feuerkraft.
+At this level, also gain {0} |Firepower| and {1} |Weariness|.: Auf dieser Stufe erhältst du außerdem {0} |Feuerkraft| und {1} |Müdigkeit|.
+At this level, gain {0} |Weariness|.: Auf dieser Stufe erhältst du {0} |Müdigkeit|.
+At turn start, randomly gain 1 Spirit or Firepower, repeated {0} times.: Zu Zugbeginn zufällig 1 Geist oder Feuerkraft, {0}-mal wiederholt.
+At turn start, randomly gain 2 Spirit or Firepower, repeated {0} times.: Zu Zugbeginn zufällig 2 Geist oder Feuerkraft, {0}-mal wiederholt.
+Attack stance: Angriffsstellung
+? 'Attacked this round: {0}
+
+  Extra plays left: {1}; prepared for next turn: {2}'
+: 'Angriffe diese Runde: {0}
+
+  Verbleibende Bonus-Spiele: {1}; für nächsten Zug vorbereitet: {2}'
+Auto: Auto
+? 'Bank {0} Spirit.
+
+  Spirit: {1} → {2}.
+
+  Gain {3} Temporary Spirit next turn.'
+: '{0} Geist speichern.
+
+  Geist: {1} → {2}.
+
+  Erhalte im nächsten Zug {3} Temporären Geist.'
+Barrier: Barriere
+Base Might +{0}: Basis-Macht +{0}
+? 'Base rewards · FP = Firepower
+
+  Lines = opposites'
+: 'Grundbelohnungen · FP = Feuerkraft
+
+  Linien = Gegensätze'
+Being fluffy... is such a hassle.: So flauschig zu sein... ist echt mühsam.
+Block: Block
+Call {0} {1}: Rufe {0} {1}
+Call {0} {1}. At capacity, recall absent wolves instead.: Rufe {0} {1}. Bei voller Kapazität rufe stattdessen abwesende Wölfe zurück.
+Can follow up once for {0} this turn.: Kann in diesem Zug einmal für {0} nachsetzen.
+Cannot be sent. Prevent up to {0} unblocked attack damage and leave. Deal {1} to the attacker if still alive.: Kann nicht entsandt werden. Verhindert bis zu {0} ungeblockten Angriffsschaden und geht. Fügt dem Angreifer {1} zu, falls er noch lebt.
+Cannot inscribe this mark here: Diese Marke kann hier nicht eingeritzt werden
+Cannot raise the wolf limit: Wolfslimit kann nicht erhöht werden
+'Charges: {0}; next entry consumes {1}': 'Ladungen: {0}; nächster Eintritt verbraucht {1}'
+Chase {0}: Verfolgung {0}
+Choose 1 Rare card to add to hand (0 cost, Vanish): Wähle 1 seltene Karte für die Hand (Kosten 0, Verschwinden)
+Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): Wähle 1 Karte (aus Kagerous seltenen Fähigkeiten oder 4 Cross-Mod-Fähigkeiten)
+Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Wähle 1 verbesserte seltene Kagerou-Karte für deine Hand, bevor du deine Starthand ziehst.
+Choose a Teammate to receive support.: Wähle eine Verbündete für Unterstützung.
+Choose a card in hand to Upgrade: Wähle eine Karte auf der Hand zum Verbessern
+Choose how much Unity to transfer.: Wähle, wie viel Einheit übertragen werden soll.
+Choose the teammate giving Unity.: Wähle die Verbündete, die Einheit gibt.
+Choose the teammate receiving Unity.: Wähle die Verbündete, die Einheit erhält.
+Clipboard unavailable: Zwischenablage nicht verfügbar
+'Co-op: level 8 grants only the phase’s base reward.': 'Ko-op: Stufe 8 gewährt nur die Grundbelohnung der Phase.'
+Counter stance: Konterhaltung
+Current: Aktuell
+'Current phase: ': 'Aktuelle Phase: '
+'Current phase: |{0}| (level {1})': 'Aktuelle Phase: |{0}| (Stufe {1})'
+Dawn in the Bamboo Forest: Morgengrauen im Bambuswald
+Deal {0}.: Füge {0} zu.
+Defeat Kagerou Imaizumi as the Act 1 boss.: Besiege Kagerou Imaizumi als Bossin von Akt 1.
+Destination depends on the initial phase.: Das Ziel hängt von der Startphase ab.
+Dispatch: Entsenden
+Don't look down on a wolf—: Unterschätze keine Wölfin—
+'Draw ': 'Ziehe '
+Draw 1: Ziehe 1
+During Triangle Fang, double Wildness gain; Wildness transformations have no trigger limit.: 'Während Dreieckszahn: doppelter Wildheitsgewinn; Verwandlungen durch Wildheit haben kein Limit.'
+'During Triangle Fang: double Wildness gain, no per-round trigger limit.': 'Während Dreieckszahn: doppelter Wildheitsgewinn, kein Auslöselimit pro Runde.'
+Enter all eight moon phases in one combat as Kagerou.: Betritt alle acht Mondphasen in einem Kampf als Kagerou.
+Enter |{0}|: Betritt |{0}|
+'Enter |{0}|, then chase {1} to ': 'Betritt |{0}|, dann verfolge {1} zu '
+Entry {0}: Eintritt {0}
+Every transformation grants supplies, with no per-round limit.: Jede Verwandlung gewährt Vorräte, ohne Rundenlimit.
+Extra turn +: Extrazug +
+'Extra turn: used': 'Extrazug: verbraucht'
+Fang +2: Zahn +2
+Fang · Low +2: Zahn · Niedrig +2
+Firepower: Feuerkraft
+First: Erste
+First Quarter: Erstes Viertel
+'Flawless ': 'Makellos '
+From level 4, also gain 2 |Firepower| and |Weariness| equal to your level.: Ab Stufe 4 erhältst du außerdem 2 |Feuerkraft| und |Müdigkeit| in Höhe deiner Stufe.
+From level 4, gain |Weariness| equal to your level.: Ab Stufe 4 erhältst du |Müdigkeit| in Höhe deiner Stufe.
+Full Moon: Vollmond
+Gain {0} Graze: Erhalte {0} Ausweichen
+Gain {0} Graze.: Erhalte {0} Ausweichen.
+Gain {0} Temporary Firepower.: Erhalte {0} Temporäre Feuerkraft.
+Gain {0} |Barrier|.: Erhalte {0} |Barriere|.
+Gain {0} |Block|.: Erhalte {0} |Block|.
+Gain {Value1} |Temporary Firepower|.: Erhalte {Value1} |Temporäre Feuerkraft|.
+Give up to 1 card in hand Call: Verleihe bis zu 1 Karte auf der Hand Ruf
+Go back one phase: Eine Phase zurück
+Graze: Ausweichen
+'Graze ': 'Ausweichen '
+HP: LP
+Heal 3 life each time. Excess healing becomes Barrier.: Heilt jedes Mal 3 LP. Überschüssige Heilung wird zu Barriere.
+Heal {0} life. Excess healing becomes |Barrier|.: Heile {0} LP. Überschüssige Heilung wird zu |Barriere|.
+Healing decreases from 5 to −1 with each transformation; negative values cause life loss.: Die Heilung sinkt mit jeder Verwandlung von 5 auf −1; negative Werte verursachen LP-Verlust.
+Hehe, I'll definitely find you.: Hehe, ich finde dich bestimmt.
+Home: Heim
+Home by Moonlight: Heim im Mondlicht
+Home · Recall 1: Heim · Rufe 1 zurück
+Home · Recall 1 wolf. If all are present, the strongest gains {0} Might.: Heim · Rufe 1 Wolf zurück. Sind alle anwesend, erhält der stärkste {0} Macht.
+Honestly, was scaring me that fun...? Don't pull a prank like that on me again!: Ehrlich, mir Angst einzujagen war so lustig...? Spiel mir nie wieder so einen Streich!
+Howl at the Moon: Den Mond anheulen
+Human: Mensch
+I hope you'll keep me entertained this time.: Ich hoffe, du kannst mich diesmal unterhalten.
+I want to, I want to stay with you forever...: Ich will... ich will für immer bei dir bleiben...
+'If no further transformation occurs: ': 'Falls keine weitere Verwandlung erfolgt: '
+'Illustrator: ': 'Illustration: '
+Independent previews of Moonshift 1 / 2 (destination rewards only): Unabhängige Vorschauen für Mondverschiebung 1 / 2 (nur Zielbelohnungen)
+Kagerou: Kagerou
+Kagerou Imaizumi: Kagerou Imaizumi
+Kagerou feels thoroughly refreshed.: Kagerou fühlt sich rundum erfrischt.
+Last Quarter: Letztes Viertel
+Levels 1–3 generate no |Wolf Fur|. From level 4, add 4 |Wolf Fur| with |Replenish| to the discard pile.: Stufen 1–3 erzeugen kein |Wolfsfell|. Ab Stufe 4 füge 4 |Wolfsfell| mit |Nachschub| dem Ablagestapel hinzu.
+Levels 1–3 generate no |Wolf Fur|. From level 4, add half your level in |Wolf Fur| to the discard pile, rounded up.: Stufen 1–3 erzeugen kein |Wolfsfell|. Ab Stufe 4 füge die Hälfte deiner Stufe (aufgerundet) als |Wolfsfell| dem Ablagestapel hinzu.
+Levels 1–3 heal 3 life; level 4 and above heal 1. Excess healing becomes |Barrier|.: Stufen 1–3 heilen 3 LP; Stufe 4 und höher heilen 1. Überschüssige Heilung wird zu |Barriere|.
+Light · Draw 1: Licht · Ziehe 1
+'Lv ': 'St. '
+'Lv 8 extra turn: once per round; Time Limit when it begins': 'St. 8 Extrazug: einmal pro Runde; Zeitlimit bei Beginn'
+Lv {0}: St. {0}
+? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
+
+  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
+: 'Die Mondphasen wechseln der Reihe nach. Jeder Eintritt gewährt stufenabhängige Zielbelohnungen. Basisstufe 1; Limit 8.
+
+  Neumond → Zunehmende Sichel → Erstes Viertel → Zunehmender Mond → Vollmond → Abnehmender Mond → Letztes Viertel → Abnehmende Sichel.'
+Moon rewards: Mondbelohnungen
+Moonflip: Mondwechsel
+Moonflip preview (enter the opposite phase directly): Vorschau auf Mondwechsel (direkt in die gegenüberliegende Phase)
+Moonshift 1: Mondverschiebung 1
+Moonshift {0}: Mondverschiebung {0}
+'Moonshift:': 'Mondverschiebung:'
+New Moon: Neumond
+Next: Nächste
+'Next follow-up: Wolfhair Needle{0} ({1}).': 'Nächster Folgeangriff: Wolfshaarnadel{0} ({1}).'
+Next two turn starts (assuming no further cards played): Nächste zwei Zuganfänge (ohne weitere gespielte Karten)
+? 'Night of the Blood Moon.
+
+  Gain 210 <sprite="Point" name="Power">. Double all further <sprite="Point" name="Power"> gains this run.
+
+  Normal enemies favor attacks. At the start of combat, all units gain 1, 2, or 4 Firepower in Acts 1, 2, and 3 respectively.'
+: 'Nacht des Blutmonds.
+
+  Erhalte 210 <sprite="Point" name="Power">. Verdoppelt alle weiteren <sprite="Point" name="Power">-Gewinne in diesem Lauf.
+
+  Normale Gegner bevorzugen Angriffe. Zu Kampfbeginn erhalten alle Einheiten 1, 2 bzw. 4 Feuerkraft in Akt 1, 2 bzw. 3.'
+Night of the Full Moon.: Nacht des Vollmonds.
+No Attack can gain Dispatch: Kein Angriff kann Entsenden erhalten
+No active moon phase: Keine aktive Mondphase
+No active phase. Enter a random phase and gain its reward.: Keine aktive Phase. Betritt eine zufällige Phase und erhalte ihre Belohnung.
+No follow-up ready.: Kein Folgeangriff bereit.
+No other card can receive a permanent imprint: Keine andere Karte kann eine dauerhafte Prägung erhalten
+No other hand card can receive an imprint: Keine andere Handkarte kann eine Prägung erhalten
+No passive effect: Kein passiver Effekt
+No phase, no reward: Keine Phase, keine Belohnung
+No summoned Teammate in your hand or discard pile.: Keine beschworene Verbündete auf Hand oder Ablagestapel.
+No teammate in the draw pile.: Keine Verbündete im Nachziehstapel.
+No turn recorded yet: Noch kein Zug aufgezeichnet
+No wolf available: Kein Wolf verfügbar
+Not in combat: Nicht im Kampf
+? 'Only active shifts trigger the destination and its mark.
+
+  New calls wolves, First Quarter raises Might, Full grants 1 rainbow mana and transforms you, Last Quarter grants Graze. Other phases combine weaker effects from both sides.'
+: 'Nur aktive Wechsel lösen Ziel und Marke aus.
+
+  Neumond ruft Wölfe, Erstes Viertel erhöht Macht, Vollmond gewährt [mana:1P] und verwandelt dich, Letztes Viertel gewährt Ausweichen. Andere Phasen kombinieren schwächere Effekte beider Seiten.'
+Permanent level {0}/3 (max).: Dauerhafte Stufe {0}/3 (Max.).
+'Permanent level: {0} → {1} (max 3).': 'Dauerhafte Stufe: {0} → {1} (max. 3).'
+Permanently raise by 1 level, up to 3.: Dauerhaft um 1 Stufe erhöhen, bis 3.
+Play: Spielen
+Present · {0}/{1}: Anwesend · {0}/{1}
+'Progress: {0}.': 'Fortschritt: {0}.'
+Rainbow mana: Regenbogenmana
+Random first phase, rewards unknown: Zufällige erste Phase, Belohnung unbekannt
+Random initial phase: Zufällige Startphase
+Random initial phase; distance determines destination. Enter and gain rewards only once, at the destination: Zufällige Startphase; Distanz bestimmt das Ziel. Eintritt und Belohnung nur einmal, am Ziel
+Random phase; rewards unknown: Zufällige Phase; Belohnung unbekannt
+Ready: Bereit
+Refund 1 blue mana: '[mana:1U] erstatten'
+Requires a non-X-cost card in the discard pile: Erfordert eine Karte ohne X-Kosten im Ablagestapel
+Requires an active moon phase: Erfordert eine aktive Mondphase
+Requires at least 1 Wolf Fur in the draw pile, discard pile or hand: Erfordert mindestens 1 Wolfsfell in Nachziehstapel, Ablagestapel oder Hand
+Requires two summoned teammates with transferable Unity.: Erfordert zwei beschworene Verbündete mit übertragbarer Einheit.
+Rewards by level for this phase: Belohnungen nach Stufe für diese Phase
+Scry 3: Hellsicht 3
+Second: Zweite
+'Seen this round: ': 'In dieser Runde gesehen: '
+? 'So scary...
+
+  Humans are so scary...'
+: 'So gruselig...
+
+  Menschen sind so gruselig...'
+? 'Spend {0} Temporary Spirit.
+
+  Spirit: {1} → {2}.
+
+  Base damage: {3}.'
+: '{0} Temporären Geist ausgeben.
+
+  Geist: {1} → {2}.
+
+  Basisschaden: {3}.'
+Spirit: Geist
+Take a Breather: Durchatmen
+Take a Breather (Barrier): Durchatmen (Barriere)
+Temp FP: Temp. FK
+Temp Spirit: Temp. Geist
+Temp. FP: Temp. FK
+Temp. FP +{0}: Temp. FK +{0}
+Temp. Spirit: Temp. Geist
+Temporary Firepower: Temporäre Feuerkraft
+Temporary Spirit: Temporärer Geist
+Tewi flees into the bamboo.: Tewi flieht in den Bambus.
+The Whole Lunar Cycle: Der volle Mondzyklus
+'This choice: Moonshift {0} (destination only)': 'Diese Wahl: Mondverschiebung {0} (nur Ziel)'
+This level generates no |Wolf Fur|.: Diese Stufe erzeugt kein |Wolfsfell|.
+This level grants no base |Firepower| or |Weariness|.: Diese Stufe gewährt keine Basis-|Feuerkraft| oder |Müdigkeit|.
+This level grants no |Weariness|.: Diese Stufe gewährt keine |Müdigkeit|.
+This time, I've come prepared.: Diesmal bin ich vorbereitet.
+Three Howls in One Night: Drei Heuler in einer Nacht
+Total Firepower: Gesamt-Feuerkraft
+Transfer {0} Unity.: '{0} Einheit übertragen.'
+Transform: Verwandeln
+Transform and gain {0}.: Verwandle dich und erhalte {0}.
+Transform three times in one turn as Kagerou.: Verwandle dich dreimal in einem Zug als Kagerou.
+? 'Transformations this turn: {0}; highest single-turn count this combat: {1}.
+
+  Lasts for {2} more of your turns.'
+: 'Verwandlungen in diesem Zug: {0}; höchster Wert pro Zug in diesem Kampf: {1}.
+
+  Hält noch {2} deiner Züge an.'
+Triggers at most once per round.: Löst höchstens einmal pro Runde aus.
+Triggers at most once per round; afterwards, accumulate up to 1 below the next threshold.: Löst höchstens einmal pro Runde aus; sammelt danach bis 1 unter der nächsten Schwelle.
+'True · ': 'Wahr · '
+Turn: Zug
+Turn copied: Kopierter Zug
+'Turns remaining: {0}; Weariness: {1}': 'Verbleibende Züge: {0}; Müdigkeit: {1}'
+Uses no slot. Fades at the start of your next turn.: Belegt keinen Platz. Schwindet zu Beginn deines nächsten Zuges.
+Waiting for Wolf Form: Wartet auf Wolfsform
+Waning Crescent: Abnehmende Sichel
+Waning Gibbous: Abnehmender Mond
+Waxing Crescent: Zunehmende Sichel
+Waxing Gibbous: Zunehmender Mond
+Werewolf of the Bamboo Forest: Werwölfin des Bambuswaldes
+What did you do!?: Was hast du getan!?
+What, didn't get enough of a beating last time?: Was, hat dir die Abreibung vom letzten Mal nicht gereicht?
+Where are you...!: Wo bist du...!
+Wildness triggers Wolf Form at most twice between the starts of your turns, then caps at 1 below its threshold.: Wildheit löst Wolfsform höchstens zweimal zwischen deinen Zuganfängen aus und stoppt dann bei 1 unter ihrer Schwelle.
+Wildness triggers Wolf Form at most twice per round.: Wildheit löst Wolfsform höchstens zweimal pro Runde aus.
+Wildness triggers Wolf Form at most twice per round; afterwards, accumulate up to 1 below the next threshold.: Wildheit löst Wolfsform höchstens zweimal pro Runde aus; sammelt danach bis 1 unter der nächsten Schwelle.
+? 'Wildness {0}/{1}; next Wolf Form level {2}
+
+  Manual Moonshifts this round: {3}; Weariness: {4}'
+: 'Wildheit {0}/{1}; nächste Wolfsform-Stufe {2}
+
+  Manuelle Mondverschiebungen diese Runde: {3}; Müdigkeit: {4}'
+'Wildness: {0}/{1}.': 'Wildheit: {0}/{1}.'
+Win a run as Kagerou.: Gewinne einen Lauf mit Kagerou.
+? 'With her companions beside her, Kagerou keeps a cooler head. The Wildness threshold for her first transformation rises to {0}.
+
+  She can no longer focus deeply enough for a level 8 moon phase to grant an extra turn.'
+: 'Mit ihren Gefährtinnen an ihrer Seite bewahrt Kagerou einen kühlen Kopf. Die Wildheitsschwelle für ihre erste Verwandlung steigt auf {0}.
+
+  Sie kann sich nicht mehr tief genug konzentrieren, damit eine Mondphase auf Stufe 8 einen Extrazug gewährt.'
+Wolf: Wolf
+Wolf Form: Wolfsform
+Wolf Form level: Wolfsform-Stufe
+'Wolf Form: 3 Temporary Firepower, heal 3 life, gain {0}, gain {1}, draw 1 card.': 'Wolfsform: 3 Temporäre Feuerkraft, heile 3 LP, erhalte {0}, erhalte {1}, ziehe 1 Karte.'
+'Wolf Fur available: {0}.': 'Verfügbares Wolfsfell: {0}.'
+'Wolf supplies claimed this round: {0}/{1}; reset after all enemies finish acting.': 'In dieser Runde abgeholte Wolfsvorräte: {0}/{1}; zurückgesetzt, nachdem alle Gegner gehandelt haben.'
+Wolf · Might {0}: Wolf · Macht {0}
+You again... Of all people.: Schon wieder du... Ausgerechnet du.
+You're back...: Du bist zurück...
+You're the challenger here!!!: Du bist hier die Herausforderin!!!
+'[Borrow] Lose 67%{0} max life. Gain Mallet''s Echo.': '[Leihen] Verliere 67%{0} maximale LP. Erhalte Echo des Schlegels.'
+'[Make Peace] Gain 100 <sprite="Point" name="Power">.': '[Frieden schließen] Erhalte 100 <sprite="Point" name="Power">.'
+'[Scare] Frighten Tewi away. Gain 1 |Wolf Fur|.': '[Erschrecken] Verscheuche Tewi. Erhalte 1 |Wolfsfell|.'
+always gain {0} Barrier: erhalte immer {0} Barriere
+discard pile: Ablagestapel
+draw {0} cards: ziehe {0} Karten
+enter Wolf Form (level {0}), {1}, draw 1 card: betritt Wolfsform (Stufe {0}), {1}, ziehe 1 Karte
+enter Wolf Form once, {0}: betritt einmal Wolfsform, {0}
+'gain ': 'erhalte '
+gain {0} Graze: erhalte {0} Ausweichen
+gain {0} Temporary Firepower: erhalte {0} Temporäre Feuerkraft
+gain {0} Temporary Firepower, heal {1} (excess becomes Barrier); {2}: erhalte {0} Temporäre Feuerkraft, heile {1} (Überschuss wird Barriere); {2}
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier), and always gain {2}% of maximum life as Barrier: erhalte {0} Temporäre Feuerkraft, heile {1} LP (Überschuss wird Barriere) und erhalte immer {2}% der maximalen LP als Barriere
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier); roll Block or Barrier equally at {2}% max life: erhalte {0} Temporäre Feuerkraft, heile {1} LP (Überschuss wird Barriere); würfle Block oder Barriere gleich bei {2}% max. LP
+gain {0} Temporary Firepower, {1}; {2}: erhalte {0} Temporäre Feuerkraft, {1}; {2}
+gain {0} Temporary Spirit: erhalte {0} Temporären Geist
+gain {0} blue mana: erhalte [mana:{0}U]
+gain {0} green mana: erhalte [mana:{0}G]
+gain {0} red mana: erhalte [mana:{0}R]
+gain {0} |{1}|: erhalte {0} |{1}|
+hand: Hand
+heal {0} life: heile {0} LP
+level {0} Wolf Form, {1}, draw 1 card: Stufe {0} Wolfsform, {1}, ziehe 1 Karte
+level {0} Wolf Form, {1}, {2}, draw 1 card: Stufe {0} Wolfsform, {1}, {2}, ziehe 1 Karte
+'level {0} Wolf Form, {1}; supplies exhausted this round: no mana or card draw.': 'Stufe {0} Wolfsform, {1}; Vorräte dieser Runde aufgebraucht: kein Mana oder Kartenziehen.'
+lose {0} life: verliere {0} LP
+'no': nein
+no life change: keine LP-Änderung
+none: keine
+transformations this turn: Verwandlungen in diesem Zug
+'yes': ja
+'{0} (current level)': '{0} (aktuelle Stufe)'
+'{0} + Wolf Form level': '{0} + Wolfsform-Stufe'
+'{0} + {1} (current level) = {2}': '{0} + {1} (aktuelle Stufe) = {2}'
+'{0} base Barrier': '{0} Basis-Barriere'
+'{0} base Block': '{0} Basis-Block'
+'{0} damage{1}': '{0} Schaden{1}'
+'{0} level {1}/{2}; permanent {3}/3': '{0} Stufe {1}/{2}; dauerhaft {3}/3'
+'{0}: |{1}|, level {2}: {3}': '{0}: |{1}|, Stufe {2}: {3}'
+? '|Moonshift| {0}
+
+  '
+: '|Mondverschiebung| {0}
+
+  '
+? '|{0}| (level {1})
+
+  {2}'
+: '|{0}| (Stufe {1})
+
+  {2}'
+“Hit me with it again.”: „Schlag mich noch einmal.“
+? “Pfft, peace and justice, really? Done! I'll put the mallet away—the echo is all yours. Just don't tear down the bamboo forest with it!”
+: „Pfft, Frieden und Gerechtigkeit, echt jetzt? Abgemacht! Ich leg den Schlegel weg — das Echo gehört dir. Reiß damit bloß nicht den Bambuswald nieder!“
+“Swing away! For peace and justice in Gensokyo!”: „Schwing los! Für Frieden und Gerechtigkeit in Gensokyo!“
+“This hit is going to sting real bad. Are you sure?”: „Dieser Schlag wird richtig wehtun. Bist du sicher?“

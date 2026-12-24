@@ -1,0 +1,482 @@
+? '
+
+  Additional entry after Moonshift {0}:'
+: '
+
+  Entrée supplémentaire après Glissement lunaire {0} :'
+? '
+
+  Additional entry from Chasing the Moon:'
+: '
+
+  Entrée supplémentaire de Poursuivre la lune :'
+? '
+
+  Chasing the Moon: additional Moonshift {0}.'
+: '
+
+  Poursuivre la lune : Glissement lunaire supplémentaire {0}.'
+? '
+
+  Completed: '
+: '
+
+  Terminé : '
+? '
+
+  Does not include future random moon growth from Moonlit Mantle.'
+: '
+
+  N''inclut pas la croissance lunaire aléatoire future du Manteau lunaire.'
+? '
+
+  Includes high-level entry rewards; excludes Deep Lunar Imprint and other Ability bonuses'
+: '
+
+  Inclut les récompenses d''entrée de haut niveau ; exclut Empreinte lunaire profonde et les autres bonus de Capacité'
+? '
+
+  Mantle combat growth +{0}: effective +{1}'
+: '
+
+  Croissance de combat du Manteau +{0} : effectif +{1}'
+? '
+
+  Memories base +{0}: effective +{1}'
+: '
+
+  Base des souvenirs +{0} : effectif +{1}'
+? '
+
+  No active phase: random destination; gain entry rewards once.'
+: '
+
+  Aucune phase active : destination aléatoire ; récompenses d''entrée reçues une fois.'
+? '
+
+  Refund 1 blue mana'
+: '
+
+  Rembourse [mana:1U]'
+? '
+
+  Temporary +{0}: effective +{1}'
+: '
+
+  Temporaire +{0} : effectif +{1}'
+? '
+
+  {0} No phase: establish or sustain a phase before natural entry'
+: '
+
+  {0} Aucune phase : établit ou maintient une phase avant l''entrée naturelle'
+? '
+
+  {0} Unknown: random initial phase; distance determines destination.'
+: '
+
+  {0} Inconnu : phase initiale aléatoire ; la distance détermine la destination.'
+? '
+
+  {0} |{1}| level {2}: {3}'
+: '
+
+  {0} |{1}| niveau {2} : {3}'
+' (Imprint: base reward ×{0} extra)': ' (Empreinte : récompense de base ×{0} supplémentaire)'
+' (Mantle {0}': ' (Manteau {0}'
+' (extra turn already claimed this round; not granted again)': ' (tour supplémentaire déjà obtenu cette manche ; non réattribué)'
+' (in progress)': ' (en cours)'
+' (total cap {0})': ' (limite totale {0})'
+' / ': ' / '
+' Each actual entry additionally grants {0} Temporary Firepower.': ' Chaque entrée réelle donne en plus {0} de Puissance Temporaire.'
+' Ends at |{0}| level {1}. ': ' Termine en |{0}| niveau {1}. '
+' Next: {0}.': ' Suivant : {0}.'
+' and {0} |{1}|': ' et {0} |{1}|'
+' {0} times': ' {0} fois'
+'"Hehe..."': « Héhé... »
+'"Hey, you two—if you smash the console now, what are you going to play tomorrow night?"': « Hé, vous deux — si vous cassez la console maintenant, à quoi allez-vous jouer demain soir ? »
+'"Hey—! Wipe that drool off before you say stuff like that!!"': « Hé— ! Essuie cette bave avant de dire des trucs pareils !! »
+'"Hmph, who cares about coming back tomorrow anyway!"': « Humph, qui se soucie de revenir demain de toute façon ! »
+'"Just try laying a finger on it! ...I''ll come get it myself tomorrow night—don''t you dare slip up!"': « Essaie seulement d'y toucher ! ...Je viendrai la chercher moi-même demain soir — n'ose pas te rater ! »
+'"Oh? Then I''ll just go ahead and wipe that clear save of yours, shall I?"': « Oh ? Alors je vais juste effacer cette sauvegarde terminée, d'accord ? »
+'"Sorry to worry you. Take this charm as my thanks."': « Désolée de t'inquiéter. Prends ce porte-bonheur en remerciement. »
+'"Splendid—I''ll be waiting with freshly washed hands, then."': « Splendide — j'attendrai les mains fraîchement lavées, alors. »
+'"Take mine too. Ahem... Don''t go telling everyone about this."': « Prends le mien aussi. Hum... N'en parle pas à tout le monde. »
+'"Tewi, you''re so cute..."': « Tewi, tu es si mignonne... »
+'"Whoa—! Ow... She left a pitfall on the way out? And where did this fur come from?"': « Ouah— ! Aïe... Elle a laissé une fosse en partant ? Et d'où vient cette fourrure ? »
+): )
+', ': ', '
+', +{0} Temporary Firepower': ', +{0} de Puissance Temporaire'
+', 1 extra turn': ', 1 tour supplémentaire'
+', 1 extra turn (once per round; resets after the entire enemy phase)': ', 1 tour supplémentaire (une fois par manche ; réinitialisé après toute la phase ennemie)'
+', 1 turn of Flawless': ', 1 tour de Perfection'
+', gain ': ', gagnez '
+', gain 1 extra turn (once per round) and |Time Is Limited|': ', gagnez 1 tour supplémentaire (une fois par manche) et |Limite de Temps|'
+', gain 1 extra turn (once per round); gain |Time Is Limited| when the extra turn starts': ', gagnez 1 tour supplémentaire (une fois par manche) ; gagnez |Limite de Temps| au début du tour supplémentaire'
+', gain 1 extra turn (once per round); gain |Time Limit| when the extra turn starts': ', gagnez 1 tour supplémentaire (une fois par manche) ; gagnez |Limite de Temps| au début du tour supplémentaire'
+', gain 1 rainbow mana': ', gagnez [mana:1P]'
+', gain 1 turn of |Flawless|': ', gagnez 1 tour de |Perfection|'
+', gain {0} Firepower': ', gagnez {0} de Puissance'
+', gain {0} flat Barrier': ', gagnez {0} de Barrière fixe'
+', temporary level bonus {0}': ', bonus de niveau temporaire {0}'
+', then advance {0} more': ', puis avancez de {0} de plus'
+.: .
+20 base Barrier: 20 de Barrière de base
+20 base Block: 20 de Bouclier de base
+50% chance to gain {0} |Block|; 50% chance to gain {1} |Barrier|.: 50% de chance de gagner {0} de |Bouclier| ; 50% de chance de gagner {1} de |Barrière|.
+50% chance to gain |Block|; 50% chance to gain |Barrier|. The amount is (5 + 5 × {0})% of maximum life.: 50% de chance de gagner |Bouclier| ; 50% de chance de gagner |Barrière|. Le montant est de (5 + 5 × {0})% des PV max.
+50% for {0} Block, 50% for {1} Barrier: 50% pour {0} de Bouclier, 50% pour {1} de Barrière
+': ': ': '
+; clears at your next turn start: ; s'efface au début de votre prochain tour
+; effective bonus +{0}: ; bonus effectif +{0}
+; extra 2 Philosopher's mana: ; [mana:2P] supplémentaires
+'; lost to cap: {0}': '; perdus par la limite : {0}'
+'A Rational Werewolf: transforming generates no Wolf Fur.': 'Une louve-garou rationnelle : se transformer ne génère pas de Fourrure de loup.'
+'A Rational Werewolf: while in Wolf Form, Wildness is capped at 1 below its threshold.': 'Une louve-garou rationnelle : en Forme de loup, Sauvagerie est plafonnée à 1 sous son seuil.'
+Achieve a Perfect Victory as Kagerou.: Obtenez une Victoire Parfaite avec Kagerou.
+Achieve a Perfect Victory on Lunatic as Kagerou.: Obtenez une Victoire Parfaite en Lunatique avec Kagerou.
+Add 2 |Wolf Fur| with |Replenish| to the discard pile.: Ajoutez 2 |Fourrure de loup| avec |Renfloue| dans la défausse.
+Add {0} |Wolf Fur| to the discard pile.: Ajoutez {0} |Fourrure de loup| dans la défausse.
+Add {0} |Wolf Fur| with |Replenish| to the discard pile.: Ajoutez {0} |Fourrure de loup| avec |Renfloue| dans la défausse.
+'Additional chase {0}; ': 'Poursuite supplémentaire {0} ; '
+Advance one phase: Avancer d'une phase
+Advance or go back one phase and gain its reward. Without an active phase, enter a random one.: Avancez ou reculez d'une phase et recevez sa récompense. Sans phase active, entrez dans une phase aléatoire.
+After entry: Après l'entrée
+Afterimage: Image rémanente
+All enemies: Tous les ennemis
+All phases are at their permanent level cap: Toutes les phases sont à leur niveau permanent maximal
+All wolves gain {0} current and base Might this battle.: Tous les loups gagnent {0} de Vigueur actuelle et de base pour ce combat.
+Already active or incompatible: Déjà actif ou incompatible
+Always gain {0} |Barrier|.: Gagnez toujours {0} de |Barrière|.
+Always gain |Barrier| equal to (5 + 5 × {0})% of maximum life.: Gagnez toujours de la |Barrière| égale à (5 + 5 × {0})% des PV max.
+At the start of your turn, each copy grants 1 Spirit or Firepower with equal probability.: Au début de votre tour, chaque copie donne 1 d'Esprit ou de Puissance à parts égales.
+At the start of your turn, each copy grants 2 Spirit or Firepower with equal probability.: Au début de votre tour, chaque copie donne 2 d'Esprit ou de Puissance à parts égales.
+At this level, also gain {0} |Firepower| and {1} |Weariness|.: À ce niveau, gagnez aussi {0} de |Puissance| et {1} d'|Épuisement|.
+At this level, gain {0} |Weariness|.: À ce niveau, gagnez {0} d'|Épuisement|.
+At turn start, randomly gain 1 Spirit or Firepower, repeated {0} times.: Au début du tour, gagnez au hasard 1 d'Esprit ou de Puissance, répété {0} fois.
+At turn start, randomly gain 2 Spirit or Firepower, repeated {0} times.: Au début du tour, gagnez au hasard 2 d'Esprit ou de Puissance, répété {0} fois.
+Attack stance: Posture d'attaque
+? 'Attacked this round: {0}
+
+  Extra plays left: {1}; prepared for next turn: {2}'
+: 'Attaques cette manche : {0}
+
+  Lancers bonus restants : {1} ; préparés pour le prochain tour : {2}'
+Auto: Auto
+? 'Bank {0} Spirit.
+
+  Spirit: {1} → {2}.
+
+  Gain {3} Temporary Spirit next turn.'
+: 'Stocker {0} d''Esprit.
+
+  Esprit : {1} → {2}.
+
+  Gagnez {3} d''Esprit Temporaire au prochain tour.'
+Barrier: Barrière
+Base Might +{0}: Vigueur de base +{0}
+? 'Base rewards · FP = Firepower
+
+  Lines = opposites'
+: 'Récompenses de base · FP = Puissance
+
+  Lignes = opposées'
+Being fluffy... is such a hassle.: Être duveteuse... quelle corvée.
+Block: Bouclier
+Call {0} {1}: Appelez {0} {1}
+Call {0} {1}. At capacity, recall absent wolves instead.: Appelez {0} {1}. À capacité max, rappelez les loups absents à la place.
+Can follow up once for {0} this turn.: Peut enchaîner une fois pour {0} ce tour.
+Cannot be sent. Prevent up to {0} unblocked attack damage and leave. Deal {1} to the attacker if still alive.: Ne peut pas être envoyé. Empêche jusqu'à {0} dégâts non bloqués et repart. Inflige {1} à l'attaquant s'il est encore en vie.
+Cannot inscribe this mark here: Impossible d'inscrire cette marque ici
+Cannot raise the wolf limit: Impossible d'augmenter la limite de loups
+'Charges: {0}; next entry consumes {1}': 'Charges : {0} ; la prochaine entrée consomme {1}'
+Chase {0}: Poursuite {0}
+Choose 1 Rare card to add to hand (0 cost, Vanish): Choisissez 1 carte Rare à ajouter en main (coût 0, Disparition)
+Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): Choisissez 1 carte (parmi les Compétences Rares de Kagerou ou 4 Compétences Rares inter-mods)
+Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Choisissez 1 carte Rare de Kagerou améliorée à ajouter en main avant de piocher votre main de départ.
+Choose a Teammate to receive support.: Choisissez une Alliée pour recevoir du soutien.
+Choose a card in hand to Upgrade: Choisissez une carte en main à améliorer
+Choose how much Unity to transfer.: Choisissez combien d'Unité transférer.
+Choose the teammate giving Unity.: Choisissez l'Alliée qui donne l'Unité.
+Choose the teammate receiving Unity.: Choisissez l'Alliée qui reçoit l'Unité.
+Clipboard unavailable: Presse-papiers indisponible
+'Co-op: level 8 grants only the phase’s base reward.': 'Co-op : le niveau 8 n''accorde que la récompense de base de la phase.'
+Counter stance: Posture de contre
+Current: Actuelle
+'Current phase: ': 'Phase actuelle : '
+'Current phase: |{0}| (level {1})': 'Phase actuelle : |{0}| (niveau {1})'
+Dawn in the Bamboo Forest: Aube dans la forêt de bambous
+Deal {0}.: Inflige {0}.
+Defeat Kagerou Imaizumi as the Act 1 boss.: Battez Kagerou Imaizumi en tant que boss de l'Acte 1.
+Destination depends on the initial phase.: La destination dépend de la phase initiale.
+Dispatch: Envoi
+Don't look down on a wolf—: Ne sous-estime pas une louve—
+'Draw ': 'Piochez '
+Draw 1: Piochez 1
+During Triangle Fang, double Wildness gain; Wildness transformations have no trigger limit.: Pendant Croc triangulaire, double le gain de Sauvagerie ; les transformations par Sauvagerie n'ont pas de limite.
+'During Triangle Fang: double Wildness gain, no per-round trigger limit.': 'Pendant Croc triangulaire : double le gain de Sauvagerie, sans limite de déclenchements par manche.'
+Enter all eight moon phases in one combat as Kagerou.: Entrez dans les huit phases lunaires en un combat avec Kagerou.
+Enter |{0}|: Entrez en |{0}|
+'Enter |{0}|, then chase {1} to ': 'Entrez en |{0}|, puis poursuivez {1} vers '
+Entry {0}: Entrée {0}
+Every transformation grants supplies, with no per-round limit.: Chaque transformation octroie des provisions, sans limite par manche.
+Extra turn +: Tour supplémentaire +
+'Extra turn: used': 'Tour supplémentaire : utilisé'
+Fang +2: Croc +2
+Fang · Low +2: Croc · Bas +2
+Firepower: Puissance
+First: Première
+First Quarter: Premier quartier
+'Flawless ': 'Perfection '
+From level 4, also gain 2 |Firepower| and |Weariness| equal to your level.: Dès le niveau 4, gagnez aussi 2 de |Puissance| et |Épuisement| égal à votre niveau.
+From level 4, gain |Weariness| equal to your level.: Dès le niveau 4, gagnez |Épuisement| égal à votre niveau.
+Full Moon: Pleine lune
+Gain {0} Graze: Gagnez {0} d'Esquive
+Gain {0} Graze.: Gagnez {0} d'Esquive.
+Gain {0} Temporary Firepower.: Gagnez {0} de Puissance Temporaire.
+Gain {0} |Barrier|.: Gagnez {0} de |Barrière|.
+Gain {0} |Block|.: Gagnez {0} de |Bouclier|.
+Gain {Value1} |Temporary Firepower|.: Gagnez {Value1} de |Puissance Temporaire|.
+Give up to 1 card in hand Call: Donnez Appel à jusqu'à 1 carte en main
+Go back one phase: Reculer d'une phase
+Graze: Esquive
+'Graze ': 'Esquive '
+HP: PV
+Heal 3 life each time. Excess healing becomes Barrier.: Soigne 3 PV à chaque fois. L'excédent devient de la Barrière.
+Heal {0} life. Excess healing becomes |Barrier|.: Soigne {0} PV. L'excédent devient de la |Barrière|.
+Healing decreases from 5 to −1 with each transformation; negative values cause life loss.: Le soin diminue de 5 à −1 à chaque transformation ; les valeurs négatives causent une perte de PV.
+Hehe, I'll definitely find you.: Héhé, je te retrouverai à coup sûr.
+Home: Foyer
+Home by Moonlight: Foyer au clair de lune
+Home · Recall 1: Foyer · Rappelle 1
+Home · Recall 1 wolf. If all are present, the strongest gains {0} Might.: Foyer · Rappelle 1 loup. Si tous sont présents, le plus fort gagne {0} de Vigueur.
+Honestly, was scaring me that fun...? Don't pull a prank like that on me again!: Franchement, me faire peur était si drôle... ? Ne me refais plus jamais une blague pareille !
+Howl at the Moon: Hurler à la lune
+Human: Humaine
+I hope you'll keep me entertained this time.: J'espère que tu sauras me distraire cette fois.
+I want to, I want to stay with you forever...: Je veux... je veux rester avec toi pour toujours...
+'If no further transformation occurs: ': 'Si aucune autre transformation ne survient : '
+'Illustrator: ': 'Illustrateur : '
+Independent previews of Moonshift 1 / 2 (destination rewards only): Aperçus indépendants de Glissement lunaire 1 / 2 (récompenses d'arrivée uniquement)
+Kagerou: Kagerou
+Kagerou Imaizumi: Kagerou Imaizumi
+Kagerou feels thoroughly refreshed.: Kagerou se sent parfaitement revigorée.
+Last Quarter: Dernier quartier
+Levels 1–3 generate no |Wolf Fur|. From level 4, add 4 |Wolf Fur| with |Replenish| to the discard pile.: Niveaux 1–3 ne génèrent pas de |Fourrure de loup|. Dès le niveau 4, ajoutez 4 |Fourrure de loup| avec |Renfloue| en défausse.
+Levels 1–3 generate no |Wolf Fur|. From level 4, add half your level in |Wolf Fur| to the discard pile, rounded up.: Niveaux 1–3 ne génèrent pas de |Fourrure de loup|. Dès le niveau 4, ajoutez la moitié de votre niveau en |Fourrure de loup| en défausse, arrondi au supérieur.
+Levels 1–3 heal 3 life; level 4 and above heal 1. Excess healing becomes |Barrier|.: Niveaux 1–3 soignent 3 PV ; niveau 4 et plus soignent 1 PV. L'excédent devient de la |Barrière|.
+Light · Draw 1: Lumière · Piochez 1
+'Lv ': 'Niv '
+'Lv 8 extra turn: once per round; Time Limit when it begins': 'Niv 8 tour supplémentaire : une fois par manche ; Limite de Temps au début'
+Lv {0}: Niv {0}
+? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
+
+  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
+: 'Les phases lunaires défilent dans l''ordre. Chaque entrée donne les récompenses selon le niveau de destination. Niveau de base 1 ; limite 8.
+
+  Nouvelle lune → Premier croissant → Premier quartier → Gibbeuse croissante → Pleine lune → Gibbeuse décroissante → Dernier quartier → Dernier croissant.'
+Moon rewards: Récompenses lunaires
+Moonflip: Bascule lunaire
+Moonflip preview (enter the opposite phase directly): Aperçu de Bascule lunaire (entre directement dans la phase opposée)
+Moonshift 1: Glissement lunaire 1
+Moonshift {0}: Glissement lunaire {0}
+'Moonshift:': 'Glissement lunaire :'
+New Moon: Nouvelle lune
+Next: Suivant
+'Next follow-up: Wolfhair Needle{0} ({1}).': 'Prochaine attaque bonus : Aiguille en poil de loup{0} ({1}).'
+Next two turn starts (assuming no further cards played): Deux prochains débuts de tour (en supposant qu'aucune autre carte ne soit jouée)
+? 'Night of the Blood Moon.
+
+  Gain 210 <sprite="Point" name="Power">. Double all further <sprite="Point" name="Power"> gains this run.
+
+  Normal enemies favor attacks. At the start of combat, all units gain 1, 2, or 4 Firepower in Acts 1, 2, and 3 respectively.'
+: 'Nuit de la Lune de Sang.
+
+  Gagnez 210 <sprite="Point" name="Power">. Doublez tous les gains de <sprite="Point" name="Power"> cette partie.
+
+  Les ennemis normaux privilégient les attaques. Au début du combat, toutes les unités gagnent 1, 2 ou 4 de Puissance aux Actes 1, 2 et 3 respectivement.'
+Night of the Full Moon.: Nuit de Pleine Lune.
+No Attack can gain Dispatch: Aucune Attaque ne peut recevoir Envoi
+No active moon phase: Aucune phase lunaire active
+No active phase. Enter a random phase and gain its reward.: Aucune phase active. Entrez dans une phase aléatoire et recevez sa récompense.
+No follow-up ready.: Aucune attaque bonus prête.
+No other card can receive a permanent imprint: Aucune autre carte ne peut recevoir d'empreinte permanente
+No other hand card can receive an imprint: Aucune autre carte en main ne peut recevoir d'empreinte
+No passive effect: Aucun effet passif
+No phase, no reward: Pas de phase, pas de récompense
+No summoned Teammate in your hand or discard pile.: Aucune Alliée invoquée en main ou en défausse.
+No teammate in the draw pile.: Aucune Alliée dans la pioche.
+No turn recorded yet: Aucun tour enregistré pour l'instant
+No wolf available: Aucun loup disponible
+Not in combat: Hors combat
+? 'Only active shifts trigger the destination and its mark.
+
+  New calls wolves, First Quarter raises Might, Full grants 1 rainbow mana and transforms you, Last Quarter grants Graze. Other phases combine weaker effects from both sides.'
+: 'Seuls les glissements actifs déclenchent la destination et sa marque.
+
+  Nouvelle lune appelle des loups, Premier quartier augmente la Vigueur, Pleine lune donne [mana:1P] et vous transforme, Dernier quartier donne de l''Esquive. Les autres phases combinent des effets plus faibles des deux côtés.'
+Permanent level {0}/3 (max).: Niveau permanent {0}/3 (max).
+'Permanent level: {0} → {1} (max 3).': 'Niveau permanent : {0} → {1} (max 3).'
+Permanently raise by 1 level, up to 3.: Augmente définitivement d'un niveau, jusqu'à 3.
+Play: Jouer
+Present · {0}/{1}: Présents · {0}/{1}
+'Progress: {0}.': 'Progression : {0}.'
+Rainbow mana: Mana arc-en-ciel
+Random first phase, rewards unknown: Première phase aléatoire, récompenses inconnues
+Random initial phase: Phase initiale aléatoire
+Random initial phase; distance determines destination. Enter and gain rewards only once, at the destination: Phase initiale aléatoire ; la distance détermine la destination. Entrée et récompenses une seule fois, à destination
+Random phase; rewards unknown: Phase aléatoire ; récompenses inconnues
+Ready: Prête
+Refund 1 blue mana: Rembourse [mana:1U]
+Requires a non-X-cost card in the discard pile: Requiert une carte sans coût X dans la défausse
+Requires an active moon phase: Requiert une phase lunaire active
+Requires at least 1 Wolf Fur in the draw pile, discard pile or hand: Requiert au moins 1 Fourrure de loup dans la pioche, défausse ou main
+Requires two summoned teammates with transferable Unity.: Requiert deux Alliées invoquées avec de l'Unité transférable.
+Rewards by level for this phase: Récompenses par niveau pour cette phase
+Scry 3: Sonde 3
+Second: Seconde
+'Seen this round: ': 'Vu cette manche : '
+? 'So scary...
+
+  Humans are so scary...'
+: 'Quelle frousse...
+
+  Les humains sont si effrayants...'
+? 'Spend {0} Temporary Spirit.
+
+  Spirit: {1} → {2}.
+
+  Base damage: {3}.'
+: 'Dépense {0} d''Esprit Temporaire.
+
+  Esprit : {1} → {2}.
+
+  Dégâts de base : {3}.'
+Spirit: Esprit
+Take a Breather: Reprendre son souffle
+Take a Breather (Barrier): Reprendre son souffle (Barrière)
+Temp FP: Puiss. temp.
+Temp Spirit: Esprit temp.
+Temp. FP: Puiss. temp.
+Temp. FP +{0}: Puiss. temp. +{0}
+Temp. Spirit: Esprit temp.
+Temporary Firepower: Puissance Temporaire
+Temporary Spirit: Esprit Temporaire
+Tewi flees into the bamboo.: Tewi s'enfuit entre les bambous.
+The Whole Lunar Cycle: Le cycle lunaire complet
+'This choice: Moonshift {0} (destination only)': 'Ce choix : Glissement lunaire {0} (destination uniquement)'
+This level generates no |Wolf Fur|.: Ce niveau ne génère pas de |Fourrure de loup|.
+This level grants no base |Firepower| or |Weariness|.: Ce niveau n'octroie ni |Puissance| ni |Épuisement| de base.
+This level grants no |Weariness|.: Ce niveau n'octroie pas d'|Épuisement|.
+This time, I've come prepared.: Cette fois, je suis préparée.
+Three Howls in One Night: Trois hurlements en une nuit
+Total Firepower: Puissance totale
+Transfer {0} Unity.: Transférer {0} d'Unité.
+Transform: Transformer
+Transform and gain {0}.: Transformez-vous et gagnez {0}.
+Transform three times in one turn as Kagerou.: Transformez-vous trois fois en un tour avec Kagerou.
+? 'Transformations this turn: {0}; highest single-turn count this combat: {1}.
+
+  Lasts for {2} more of your turns.'
+: 'Transformations ce tour : {0} ; plus grand nombre en un tour ce combat : {1}.
+
+  Dure encore {2} de vos tours.'
+Triggers at most once per round.: Se déclenche au maximum une fois par manche.
+Triggers at most once per round; afterwards, accumulate up to 1 below the next threshold.: Se déclenche au maximum une fois par manche ; ensuite, s'accumule jusqu'à 1 sous le seuil suivant.
+'True · ': 'Vrai · '
+Turn: Tour
+Turn copied: Tour copié
+'Turns remaining: {0}; Weariness: {1}': 'Tours restants : {0} ; Épuisement : {1}'
+Uses no slot. Fades at the start of your next turn.: N'occupe aucun emplacement. Disparaît au début de votre prochain tour.
+Waiting for Wolf Form: En attente de Forme de loup
+Waning Crescent: Dernier croissant
+Waning Gibbous: Gibbeuse décroissante
+Waxing Crescent: Premier croissant
+Waxing Gibbous: Gibbeuse croissante
+Werewolf of the Bamboo Forest: Louve-garou de la forêt de bambous
+What did you do!?: Qu'est-ce que tu as fait !?
+What, didn't get enough of a beating last time?: Quoi, la raclée de la dernière fois ne t'a pas suffi ?
+Where are you...!: Où es-tu... !
+Wildness triggers Wolf Form at most twice between the starts of your turns, then caps at 1 below its threshold.: Sauvagerie déclenche Forme de loup au maximum deux fois entre vos débuts de tour, puis se plafonne à 1 sous son seuil.
+Wildness triggers Wolf Form at most twice per round.: Sauvagerie déclenche Forme de loup au maximum deux fois par manche.
+Wildness triggers Wolf Form at most twice per round; afterwards, accumulate up to 1 below the next threshold.: Sauvagerie déclenche Forme de loup au maximum deux fois par manche ; ensuite, s'accumule jusqu'à 1 sous son seuil.
+? 'Wildness {0}/{1}; next Wolf Form level {2}
+
+  Manual Moonshifts this round: {3}; Weariness: {4}'
+: 'Sauvagerie {0}/{1} ; prochain niveau de Forme de loup {2}
+
+  Glissements lunaires manuels cette manche : {3} ; Épuisement : {4}'
+'Wildness: {0}/{1}.': 'Sauvagerie : {0}/{1}.'
+Win a run as Kagerou.: Gagnez une partie avec Kagerou.
+? 'With her companions beside her, Kagerou keeps a cooler head. The Wildness threshold for her first transformation rises to {0}.
+
+  She can no longer focus deeply enough for a level 8 moon phase to grant an extra turn.'
+: 'Avec ses compagnes à ses côtés, Kagerou garde la tête froide. Le seuil de Sauvagerie pour sa première transformation passe à {0}.
+
+  Elle ne parvient plus à se concentrer assez pour qu''une phase lunaire de niveau 8 octroie un tour supplémentaire.'
+Wolf: Loup
+Wolf Form: Forme de loup
+Wolf Form level: Niveau de Forme de loup
+'Wolf Form: 3 Temporary Firepower, heal 3 life, gain {0}, gain {1}, draw 1 card.': 'Forme de loup : 3 de Puissance Temporaire, soigne 3 PV, gagnez {0}, gagnez {1}, piochez 1 carte.'
+'Wolf Fur available: {0}.': 'Fourrure de loup disponible : {0}.'
+'Wolf supplies claimed this round: {0}/{1}; reset after all enemies finish acting.': 'Provisions de loup réclamées cette manche : {0}/{1} ; réinitialisé après le tour de tous les ennemis.'
+Wolf · Might {0}: Loup · Vigueur {0}
+You again... Of all people.: Encore toi... Entre toutes les personnes.
+You're back...: Te revoilà...
+You're the challenger here!!!: C'est toi qui lances le défi ici !!!
+'[Borrow] Lose 67%{0} max life. Gain Mallet''s Echo.': '[Emprunter] Perdez 67%{0} PV max. Gagnez Écho du Maillet.'
+'[Make Peace] Gain 100 <sprite="Point" name="Power">.': '[Faire la paix] Gagnez 100 <sprite="Point" name="Power">.'
+'[Scare] Frighten Tewi away. Gain 1 |Wolf Fur|.': '[Effrayer] Faites fuir Tewi. Gagnez 1 |Fourrure de loup|.'
+always gain {0} Barrier: gagnez toujours {0} de Barrière
+discard pile: défausse
+draw {0} cards: piochez {0} cartes
+enter Wolf Form (level {0}), {1}, draw 1 card: entrez en Forme de loup (niveau {0}), {1}, piochez 1 carte
+enter Wolf Form once, {0}: entrez une fois en Forme de loup, {0}
+'gain ': 'gagnez '
+gain {0} Graze: gagnez {0} d'Esquive
+gain {0} Temporary Firepower: gagnez {0} de Puissance Temporaire
+gain {0} Temporary Firepower, heal {1} (excess becomes Barrier); {2}: gagnez {0} de Puissance Temporaire, soigne {1} (l'excédent devient Barrière) ; {2}
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier), and always gain {2}% of maximum life as Barrier: gagnez {0} de Puissance Temporaire, soigne {1} PV (l'excédent devient Barrière) et gagnez toujours {2}% des PV max en Barrière
+gain {0} Temporary Firepower, heal {1} life (excess becomes Barrier); roll Block or Barrier equally at {2}% max life: gagnez {0} de Puissance Temporaire, soigne {1} PV (l'excédent devient Barrière) ; tirez au sort Bouclier ou Barrière à {2}% des PV max
+gain {0} Temporary Firepower, {1}; {2}: gagnez {0} de Puissance Temporaire, {1} ; {2}
+gain {0} Temporary Spirit: gagnez {0} d'Esprit Temporaire
+gain {0} blue mana: gagnez [mana:{0}U]
+gain {0} green mana: gagnez [mana:{0}G]
+gain {0} red mana: gagnez [mana:{0}R]
+gain {0} |{1}|: gagnez {0} |{1}|
+hand: main
+heal {0} life: soigne {0} PV
+level {0} Wolf Form, {1}, draw 1 card: Forme de loup (niveau {0}), {1}, piochez 1 carte
+level {0} Wolf Form, {1}, {2}, draw 1 card: Forme de loup (niveau {0}), {1}, {2}, piochez 1 carte
+'level {0} Wolf Form, {1}; supplies exhausted this round: no mana or card draw.': 'Forme de loup (niveau {0}), {1} ; provisions épuisées cette manche : ni mana ni pioche.'
+lose {0} life: perdez {0} PV
+'no': non
+no life change: aucun changement de PV
+none: aucun
+transformations this turn: transformations ce tour
+'yes': oui
+'{0} (current level)': '{0} (niveau actuel)'
+'{0} + Wolf Form level': '{0} + niveau de Forme de loup'
+'{0} + {1} (current level) = {2}': '{0} + {1} (niveau actuel) = {2}'
+'{0} base Barrier': '{0} de Barrière de base'
+'{0} base Block': '{0} de Bouclier de base'
+'{0} damage{1}': '{0} points de dégâts{1}'
+'{0} level {1}/{2}; permanent {3}/3': '{0} niveau {1}/{2} ; permanent {3}/3'
+'{0}: |{1}|, level {2}: {3}': '{0}: |{1}|, niveau {2}: {3}'
+? '|Moonshift| {0}
+
+  '
+: '|Glissement lunaire| {0}
+
+  '
+? '|{0}| (level {1})
+
+  {2}'
+: '|{0}| (niveau {1})
+
+  {2}'
+“Hit me with it again.”: « Frappe-moi encore. »
+? “Pfft, peace and justice, really? Done! I'll put the mallet away—the echo is all yours. Just don't tear down the bamboo forest with it!”
+: « Pfft, la paix et la justice, vraiment ? Marché conclu ! Je range le maillet — l'écho est à toi. Évite juste de démolir la forêt de bambous avec ! »
+“Swing away! For peace and justice in Gensokyo!”: « Frappe fort ! Pour la paix et la justice à Gensokyo ! »
+“This hit is going to sting real bad. Are you sure?”: « Ce coup va faire très mal. Tu es sûre ? »

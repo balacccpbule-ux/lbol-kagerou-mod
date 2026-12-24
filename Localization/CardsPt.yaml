@@ -1,0 +1,1584 @@
+KgI01:
+  Name: Salto
+  Description: Cause {Damage} de dano.
+  UpgradedDescription: Cause {Damage} de dano.
+KgI02:
+  Name: Proteger-se
+  Description: Ganhe {Block} de |Bloqueio|.
+  UpgradedDescription: Ganhe {Block} de |Bloqueio|.
+KgI03:
+  Name: Caçada conjunta
+  Description: Cause {Damage} de dano.
+  UpgradedDescription: Cause {Damage} de dano.
+KgI04:
+  Name: Chamado da matilha
+  Description: 'Chame 1 lobo.
+
+    |Virada lunar|.'
+  UpgradedDescription: 'Chame 1 lobo.
+
+    |Virada lunar|.'
+KgI05:
+  Name: Afiar garras
+  Description: 'Ganhe 2 de |Poder de Fogo Temporário|.
+
+    Compre 1 carta.'
+  UpgradedDescription: 'Ganhe 3 de |Poder de Fogo Temporário|.
+
+    Compre 1 carta de Ataque.'
+KgI06:
+  Name: Vigília lunar
+  Description: '|Desvio lunar| 1.
+
+    Ganhe {Block} de |Bloqueio|.'
+  UpgradedDescription: '|Desvio lunar| 1.
+
+    Ganhe {Block} de |Bloqueio|.'
+KgI07:
+  Name: Gosto de sangue
+  Description: 'Perca 1 de vida.
+
+    Compre 2 cartas.'
+  UpgradedDescription: 'Perca 1 de vida 2 vezes.
+
+    Compre 3 cartas.'
+KgC01:
+  Name: Garras cruzadas
+  Description: 'Cause {Damage} de dano {TextValue1} vezes.
+
+    Se nenhum golpe causar dano à vida, aplique 1 de |Vulnerável| ao alvo.'
+  UpgradedDescription: 'Cause {Damage} de dano {TextValue1} vezes.
+
+    Se nenhum golpe causar dano à vida, aplique 1 de |Vulnerável| ao alvo.'
+KgC02:
+  Name: Varredura
+  Description: Cause {Damage} de dano a todos os inimigos.
+  UpgradedDescription: Cause {Damage} de dano a todos os inimigos. |Espírito| aumenta este dano.
+KgC03:
+  Name: Presa de lobo "Presa de lobo sedenta de sangue"
+  Description: 'Cause {Damage} de dano {BloodFangStrikes} vezes.
+
+    Cada |Forma de lobo| ativada neste combate adiciona 1 golpe.
+
+    Sempre que um golpe fizer um inimigo perder vida, restaure {RecoveryPerHit} de vida.
+
+    Se esta carta restaurar pelo menos {TextValue1} de vida, compre {TextValue2} Ataques. Eles têm |Custo temporário| {FreeMana} e ganham |Exilar|.'
+  UpgradedDescription: 'Cause {Damage} de dano {BloodFangStrikes} vezes.
+
+    Cada |Forma de lobo| ativada neste combate adiciona 1 golpe.
+
+    Sempre que um golpe fizer um inimigo perder vida, restaure {RecoveryPerHit} de vida.
+
+    Se esta carta restaurar pelo menos {TextValue1} de vida, compre {TextValue2} Ataques. Eles têm |Custo temporário| {FreeMana} e ganham |Exilar|.'
+KgC04:
+  Name: Sirius "Salto em alta velocidade"
+  Description: 'Cause {Damage} de dano {Hits} vezes.
+
+    Se algum golpe fizer o alvo perder vida, ganhe {TextValue1} de |Desvio|. Caso contrário, ganhe {Shield} de |Barreira|.'
+  UpgradedDescription: 'Cause {Damage} de dano {Hits} vezes.
+
+    Se algum golpe fizer o alvo perder vida, ganhe {TextValue1} de |Desvio|. Caso contrário, ganhe {Shield} de |Barreira|.'
+KgC05:
+  Name: Rugido "Rugido estranho"
+  Description: 'Aplique {TextValue1} turnos de |Fraca| e {RoarPowerReduction} de |Redução Temporária de Poder de Fogo| a todos os inimigos.
+
+    A redução equivale ao seu número de transformações neste turno.'
+  UpgradedDescription: 'Aplique {TextValue1} turnos de |Fraca| e {RoarPowerReduction} de |Redução Temporária de Poder de Fogo| a todos os inimigos.
+
+    A redução equivale ao seu número de transformações neste turno.'
+  NonbattleDescription: 'Aplique {TextValue1} turnos de |Fraca| a todos os inimigos.
+
+    Aplique |Redução Temporária de Poder de Fogo| a todos os inimigos igual ao número de vezes que você se transformou neste turno.'
+  UpgradedNonbattleDescription: 'Aplique {TextValue1} turnos de |Fraca| a todos os inimigos.
+
+    Aplique |Redução Temporária de Poder de Fogo| a todos os inimigos igual ao número de vezes que você se transformou neste turno.'
+KgC06:
+  Name: Transformação "Presa estelar"
+  Description: 'Cause {Damage} de dano {Hits} vezes.
+
+    Perca todo o |Poder de Fogo| e |Poder de Fogo Temporário|.'
+  UpgradedDescription: 'Cause {Damage} de dano {Hits} vezes.
+
+    |Poder de Fogo| tem o dobro de efeito em cada golpe.
+
+    Perca todo o |Poder de Fogo| e |Poder de Fogo Temporário|.'
+KgC07:
+  Name: Guarda agachada
+  Description: Ganhe {Block} de |Bloqueio|.
+  UpgradedDescription: Ganhe {Block} de |Bloqueio|.
+KgC08:
+  Name: Véu de folhas
+  Description: Ganhe {Block} de |Bloqueio| e {TextValue1} de |Desvio|.
+  UpgradedDescription: Ganhe {Block} de |Bloqueio| e {TextValue1} de |Desvio|.
+KgC09:
+  Name: Guarda lunar
+  Description: 'Escolha: ficar, ganhar {TextValue1} de |Desvio| e comprar 1 carta; ou |Desvio lunar| 1.
+
+    Ganhe {Block} de |Bloqueio|.'
+  UpgradedDescription: 'Escolha: ficar, ganhar {TextValue1} de |Desvio| e comprar 1 carta; ou |Desvio lunar| 1.
+
+    Ganhe {Block} de |Bloqueio|.'
+KgC10:
+  Name: Refúgio espinhoso
+  Description: 'Perca {ThornLifeCost} de vida.
+
+    Ganhe {Block} de |Bloqueio|.
+
+    Ganhe {ThornFirepower} de |Poder de Fogo Temporário|.'
+  UpgradedDescription: 'Perca {ThornLifeCost} de vida.
+
+    Ganhe {Block} de |Bloqueio|.
+
+    Ganhe {ThornFirepower} de |Poder de Fogo Temporário|.'
+KgC11:
+  Name: Planejar adiante
+  Description: 'Ganhe {Block} de |Bloqueio|.
+
+    Em |Forma de lobo|, ganhe {Shield} de |Barreira| em vez disso.'
+  UpgradedDescription: 'Ganhe {Block} de |Bloqueio|.
+
+    Em |Forma de lobo|, ganhe {Shield} de |Barreira| em vez disso.'
+KgC12:
+  Name: O que você está olhando?
+  Description: 'Ganhe {TextValue1} de |Poder de Fogo Temporário|.
+
+    Envie para |Exilar| até {TextValue2} |Pelo de lobo| da pilha de compra, descarte e mão.
+
+    Se algum for enviado para |Exilar|, ganhe {TextValue3} de |Desvio| e compre 1 carta.'
+  UpgradedDescription: 'Ganhe {TextValue1} de |Poder de Fogo Temporário|.
+
+    Envie para |Exilar| até {TextValue2} |Pelo de lobo| da pilha de compra, descarte e mão.
+
+    Se algum for enviado para |Exilar|, ganhe {TextValue3} de |Desvio| e compre 1 carta.'
+KgC13:
+  Name: Ouvir o vento
+  Description: '|Prever| 3.
+
+    Compre 1 carta.'
+  UpgradedDescription: '|Prever| 5.
+
+    Compre 1 carta.'
+KgC14:
+  Name: Banho de lua
+  Description: '|Desvio lunar| {TextValue1}.
+
+    Compre {TextValue2} carta.'
+  UpgradedDescription: '|Desvio lunar| {TextValue1}.
+
+    Compre {TextValue2} cartas.'
+KgC15:
+  Name: Passo lateral
+  Description: 'Ganhe {TextValue1} de |Desvio|.
+
+    Compre {TextValue2} carta.'
+  UpgradedDescription: 'Ganhe {TextValue1} de |Desvio|.
+
+    Compre {TextValue2} cartas.'
+KgC16:
+  Name: Olha a lua!
+  Description: '|Desvio lunar| 1.
+
+    Compre 1 carta.'
+  UpgradedDescription: '|Desvio lunar| 2.
+
+    Compre 2 cartas.'
+KgC17:
+  Name: O caminho do lobo
+  Description: Sempre que entrar em |Forma de lobo|, ganhe 1 de |Poder de Fogo| adicional.
+  UpgradedDescription: Sempre que entrar em |Forma de lobo|, ganhe 1 de |Poder de Fogo| adicional.
+KgC18:
+  Name: Minhas companheiras
+  Description: 'Ganhe {Block} de |Bloqueio|.
+
+    Jogue todas as cartas de Aliada não invocadas da pilha de compra, descarte e mão.
+
+    Aliadas já invocadas nessas zonas ganham {CompanionSupportGain} de Unidade e vão para a mão.
+
+    No início do seu turno, ganhe aleatoriamente {TextValue1} de |Espírito| ou {TextValue1} de |Poder de Fogo|.
+
+    No fim do seu turno, ganhe {TextValue2} de |Bloqueio| por Aliada distinta com |Reter| na mão, até {TextValue3} tipos. |Espírito| se aplica a cada uma.'
+  UpgradedDescription: 'Ganhe {Block} de |Bloqueio|.
+
+    Jogue todas as cartas de Aliada não invocadas da pilha de compra, descarte e mão.
+
+    Aliadas já invocadas nessas zonas ganham {CompanionSupportGain} de Unidade e vão para a mão.
+
+    No início do seu turno, ganhe aleatoriamente {TextValue1} de |Espírito| ou {TextValue1} de |Poder de Fogo|.
+
+    No fim do seu turno, ganhe {TextValue2} de |Bloqueio| por Aliada distinta com |Reter| na mão, até {TextValue3} tipos. |Espírito| e |Poder de Fogo| se aplicam a cada uma.'
+KgU01:
+  Name: Garras quebra-armadura
+  Description: 'Remova todo o |Bloqueio| e a |Barreira| do alvo.
+
+    Cause {Damage} de dano {Hits} vezes.'
+  UpgradedDescription: 'Remova todo o |Bloqueio| e a |Barreira| do alvo.
+
+    Cause {Damage} de dano {Hits} vezes.'
+KgU02:
+  Name: Reabrir a ferida
+  Description: 'Cause {Damage} de dano 2 vezes.
+
+    Se {SelfName} causar dano à vida, aplique 1 de |Vulnerável| e |Fraca|.'
+  UpgradedDescription: 'Cause {Damage} de dano 2 vezes.
+
+    Se {SelfName} causar dano à vida, aplique 2 de |Vulnerável| e |Fraca|.'
+KgU03:
+  Name: Perseguição voadora
+  Description: Adicione {TextValue1} |Cabeça voadora| à mão.
+  UpgradedDescription: Adicione {TextValue1} |Cabeça voadora| à mão.
+KgU04:
+  Name: Lâmina de vento
+  Description: 'Cause {Damage} de dano a cada inimigo.
+
+    Ganhe {TextValue1} de |Desvio|.'
+  UpgradedDescription: 'Cause {Damage} de dano a cada inimigo.
+
+    Ganhe {TextValue1} de |Desvio|.'
+KgU05:
+  Name: Sinal do lobo "Salto do anel estelar"
+  Description: 'Escolha |Desvio lunar| {TextValue1} ou {TextValue2}.
+
+    Cause {Damage} de dano {TextValue3} vezes.'
+  UpgradedDescription: 'Escolha |Desvio lunar| {TextValue1}, {TextValue2} ou {TextValue3}.
+
+    Cause {Damage} de dano {TextValue4} vezes.'
+KgU06:
+  Name: Sandevasão
+  Description: 'Ganhe {GrazeGain} de |Desvio|.
+
+    Cause {GrazeStrikePreview} de dano.
+
+    Cada |Desvio| adiciona {DamagePerGraze} de dano.'
+  UpgradedDescription: 'Ganhe {GrazeGain} de |Desvio|.
+
+    Cause {GrazeStrikePreview} de dano.
+
+    Cada |Desvio| adiciona {DamagePerGraze} de dano.'
+  NonbattleDescription: 'Ganhe {GrazeGain} de |Desvio|.
+
+    Cause {ConfigDamage} de dano base mais {DamagePerGraze} por cada |Desvio| que você tiver então.'
+  UpgradedNonbattleDescription: 'Ganhe {GrazeGain} de |Desvio|.
+
+    Cause {ConfigDamage} de dano base mais {DamagePerGraze} por cada |Desvio| que você tiver então.'
+KgU07:
+  Name: Presa bestial
+  Description: 'Perca {TextValue1} de vida.
+
+    Cause {Damage} de dano.
+
+    Ganhe {TextValue2} de |Poder de Fogo|.'
+  UpgradedDescription: 'Perca {TextValue1} de vida.
+
+    Cause {Damage} de dano.
+
+    Ganhe {TextValue2} de |Poder de Fogo|.'
+KgU08:
+  Name: Esperar o momento
+  Description: 'Cause {Damage} de dano.
+
+    Ganhe {ReflectionAmount} de |Reflexo|.'
+  UpgradedDescription: 'Cause {Damage} de dano.
+
+    Ganhe {ReflectionAmount} de |Reflexo|.'
+KgU09:
+  Name: Patrulha noturna
+  Description: Ganhe {Block} de |Bloqueio| e 2 de |Revigoramento|.
+  UpgradedDescription: Ganhe {Block} de |Bloqueio| e 3 de |Revigoramento|.
+KgU10:
+  Name: Vaga-lumes guardiões
+  Description: 'Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+
+    Se houver uma Aliada invocada na sua mão, ganhe {OpeningCounterAmount} de |Contra-abertura|.'
+  UpgradedDescription: 'Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+
+    Se houver uma Aliada invocada na sua mão, ganhe {OpeningCounterAmount} de |Contra-abertura|.'
+KgU11:
+  Name: Guarda instintiva
+  Description: 'Ganhe {Block} de |Bloqueio|.
+
+    Em |Forma de lobo|, ganhe {Shield} de |Barreira|.'
+  UpgradedDescription: 'Ganhe {Block} de |Bloqueio|.
+
+    Em |Forma de lobo|, ganhe {Shield} de |Barreira|.'
+KgU12:
+  Name: Aguardando o nascer da lua
+  Description: '|Desvio lunar| {TextValue1}.
+
+    |Guardar Espírito| até {TextValue2}.
+
+    Ganhe {Block} de |Bloqueio|.'
+  UpgradedDescription: '|Desvio lunar| {TextValue1}.
+
+    |Guardar Espírito| até {TextValue2}.
+
+    Ganhe {Block} de |Bloqueio|.'
+KgU13:
+  Name: Resistência entre galhos
+  Description: 'Ganhe {Block} de |Bloqueio|.
+
+    Ganhe {TextValue1} de |Contra-abertura|.'
+  UpgradedDescription: 'Ganhe {Block} de |Bloqueio|.
+
+    Ganhe {TextValue1} de |Contra-abertura|.'
+KgU14:
+  Name: Uivo chama-sangue
+  Description: 'Perca {TextValue1} de vida {TextValue2} vezes separadamente.
+
+    Ganhe {TextValue3} de |Poder de Fogo Temporário|.
+
+    Compre {TextValue4} carta.'
+  UpgradedDescription: 'Perca {TextValue1} de vida {TextValue2} vezes separadamente.
+
+    Ganhe {TextValue3} de |Poder de Fogo Temporário|.
+
+    Compre {TextValue4} cartas.'
+KgU15:
+  Name: Luar nas mangas
+  Description: 'Ganhe {TextValue1} de |Espírito Temporário|.
+
+    |Desvio lunar| {TextValue2}.'
+  UpgradedDescription: 'Ganhe {TextValue1} de |Espírito Temporário|.
+
+    |Desvio lunar| {TextValue2}.'
+KgU16:
+  Name: Contemplação lunar
+  Description: Compre 1 carta.
+  UpgradedDescription: Compre 1 carta.
+KgU17:
+  Name: Guardar para depois
+  Description: 'Compre {TextValue1} carta.
+
+    Você pode dar |Reter| a outra carta sem custo X na sua mão.
+
+    O primeiro uso normal dela no próximo turno custa {OneAnyMana} a menos.'
+  UpgradedDescription: 'Compre {TextValue1} carta.
+
+    Você pode dar |Reter| a outra carta sem custo X na sua mão.
+
+    O primeiro uso normal dela no próximo turno custa {OneAnyMana} a menos.'
+KgU18:
+  Name: Escolha sua lua
+  Description: 'Escolha |Desvio lunar| 1 ou 2.
+
+    Escolher |Desvio lunar| 1 reembolsa [mana:1U].
+
+    Ganhe Espírito Temporário igual à distância escolhida.'
+  UpgradedDescription: 'Escolha |Desvio lunar| 1, 2 ou 3.
+
+    Escolher |Desvio lunar| 1 reembolsa [mana:1U].
+
+    Ganhe Espírito Temporário igual à distância escolhida.'
+KgU19:
+  Name: Sacudir as folhas
+  Description: 'Ganhe 2 de |Revigoramento|.
+
+    Compre 1 carta.'
+  UpgradedDescription: 'Ganhe 3 de |Revigoramento|.
+
+    Compre 1 carta.'
+KgU20:
+  Name: Respiração firme
+  Description: Compre 3 cartas e depois envie 2 cartas da sua mão para |Exilar|.
+  UpgradedDescription: Compre 4 cartas e depois envie até 2 cartas da sua mão para |Exilar|.
+KgU21:
+  Name: Descanso ao luar
+  Description: 'Ganhe [mana:2R] e [mana:2U].
+
+    |Débito| 1.'
+  UpgradedDescription: 'Ganhe [mana:3R] e [mana:3U].
+
+    |Débito| 2.'
+KgU22:
+  Name: Não é?
+  Description: 'Todo turno, ao entrar em |Forma de lobo|, ganhe 1 de |Espírito|.
+
+    Após comprar no início do turno, envie até 1 carta de Status da sua mão para |Exilar|.'
+  UpgradedDescription: 'Todo turno, ao entrar em |Forma de lobo|, ganhe 2 de |Espírito|.
+
+    Após comprar no início do turno, envie até 2 cartas de Status da sua mão para |Exilar|.'
+KgU23:
+  Name: Sopro de uma sombra passageira
+  Description: Nos primeiros {TextValue1} ataques inimigos que você evitar com |Desvio| a cada rodada, ganhe {TextValue2} de |Espírito Temporário| no início do seu próximo turno.
+  UpgradedDescription: Nos primeiros {TextValue1} ataques inimigos que você evitar com |Desvio| a cada rodada, ganhe {TextValue2} de |Espírito Temporário| no início do seu próximo turno.
+KgU24:
+  Name: Diário lunar
+  Description: 'Na primeira vez por turno que você receber uma recompensa de |Desvio lunar| manual, compre 1 carta.
+
+    |Desvio lunar| 1.'
+  UpgradedDescription: 'Na primeira vez por turno que você receber uma recompensa de |Desvio lunar| manual, compre 1 carta.
+
+    |Desvio lunar| 1.'
+KgU25:
+  Name: O sangue ferve
+  Description: Na primeira vez que perder vida, ganhe 1 de |Selvageria|. Reinicia no início de cada turno.
+  UpgradedDescription: Na primeira vez que perder vida, ganhe 2 de |Selvageria|. Reinicia no início de cada turno.
+KgU26:
+  Name: Descanso na mata
+  Description: Sempre que |Forma de lobo| terminar, ganhe 5 de |Barreira| e 1 de |Desvio|.
+  UpgradedDescription: Sempre que |Forma de lobo| terminar, ganhe 8 de |Barreira| e 1 de |Desvio|.
+KgU27:
+  Name: Sekibanki
+  Description: '{FriendS}Cause {Damage} de dano {TextValue1} vezes.
+
+    {FriendP}No fim do seu turno: cause {PassiveDamage} de dano a um inimigo aleatório.'
+  ExtraDescription1: '{FriendA}Cause {ActiveDamage} de dano ao inimigo com menos vida.'
+  ExtraDescription3: '{FriendU}Cause {UltimateDamage} de dano {TextValue1} vezes ao inimigo com menos vida. Compre {TextValue2} carta.'
+  UpgradedDescription: '{FriendS}Cause {Damage} de dano {TextValue1} vezes.
+
+    {FriendP}No fim do seu turno: cause {PassiveDamage} de dano a um inimigo aleatório.'
+  UpgradedExtraDescription1: '{FriendA}Cause {ActiveDamage} de dano ao inimigo com menos vida.'
+  UpgradedExtraDescription3: '{FriendU}Cause {UltimateDamage} de dano {TextValue1} vezes ao inimigo com menos vida. Compre {TextValue2} cartas.'
+  ExtraDescription2: '{FriendA2}Cause {SecondActiveDamage} de dano a cada inimigo. Aplique |Vulnerável| por 1 turno.'
+  UpgradedExtraDescription2: '{FriendA2}Cause {SecondActiveDamage} de dano a cada inimigo. Aplique |Vulnerável| por 1 turno.'
+KgU28:
+  Name: Wakasagihime
+  Description: '{FriendS}Ganhe {SummonShield} de |Barreira|.
+
+    {FriendP}No fim do seu turno: ganhe {PassiveShield} de |Barreira|.'
+  ExtraDescription1: '{FriendA}Ganhe {ActiveBlock} de |Bloqueio| e {TextValue4} de |Desvio|.'
+  ExtraDescription3: '{FriendU}Ganhe {UltimateShield} de |Barreira|. Ganhe {TextValue6} de |Revigoramento|.'
+  UpgradedDescription: '{FriendS}Ganhe {SummonShield} de |Barreira|.
+
+    {FriendP}No fim do seu turno: ganhe {PassiveShield} de |Barreira|.'
+  UpgradedExtraDescription1: '{FriendA}Ganhe {ActiveBlock} de |Bloqueio| e {TextValue4} de |Desvio|.'
+  UpgradedExtraDescription3: '{FriendU}Ganhe {UltimateShield} de |Barreira|. Ganhe {TextValue6} de |Revigoramento|.'
+  ExtraDescription2: '{FriendA2}Ganhe {SecondActiveSpirit} de |Espírito Temporário|. |Virada lunar|.'
+  UpgradedExtraDescription2: '{FriendA2}Ganhe {SecondActiveSpirit} de |Espírito Temporário|. |Virada lunar|.'
+KgR01:
+  Name: Sinal de presa "Presas caninas ao luar"
+  Description: 'Cause {Damage} de dano duas vezes.
+
+    Em Forma de lobo, cada golpe ganha 6 de dano por transformação no seu turno mais ativo deste combate.'
+  UpgradedDescription: 'Cause {Damage} de dano duas vezes.
+
+    Em Forma de lobo, cada golpe ganha 8 de dano por transformação no seu turno mais ativo deste combate.'
+KgR02:
+  Name: Rajada de sementes de melancia!
+  Description: Cause {Damage} de dano {TextValue1} vezes, cada golpe mirando um inimigo aleatório.
+  UpgradedDescription: Cause {Damage} de dano {TextValue1} vezes, cada golpe mirando um inimigo aleatório.
+KgR03:
+  Name: Romper o cerco
+  Description: 'Remova até 20 de |Bloqueio| e até 20 de |Barreira| do alvo.
+
+    Cause dano igual ao total removido.
+
+    Ganhe 1 de |Desvio|.'
+  UpgradedDescription: 'Remova até 30 de |Bloqueio| e até 30 de |Barreira| do alvo.
+
+    Cause dano igual ao total removido.
+
+    Ganhe 2 de |Desvio|.'
+KgR04:
+  Name: Pôr da lua, amanhecer
+  Description: 'Gaste todo o |Espírito Temporário disponível| para aumentar o dano em {TextValue1} por ponto.
+
+    Cause {Damage} de dano a cada inimigo.
+
+    |Preciso|. |Exilar|.'
+  UpgradedDescription: 'Gaste todo o |Espírito Temporário disponível| para aumentar o dano em {TextValue1} por ponto.
+
+    Cause {Damage} de dano a cada inimigo.
+
+    |Preciso|. |Exilar|.'
+KgR05:
+  Name: Perdida no bambu
+  Description: Ganhe {TextValue1} de |Desvio| e {Shield} de |Barreira|.
+  UpgradedDescription: Ganhe {TextValue1} de |Desvio| e {Shield} de |Barreira|.
+KgR06:
+  Name: Santuário ao luar
+  Description: 'Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+
+    |Desvio lunar| {TextValue3}.'
+  UpgradedDescription: 'Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+
+    |Desvio lunar| {TextValue3}.'
+KgR07:
+  Name: Rugido "Uivo da lua cheia"
+  Description: 'Entre em |Lua cheia|.
+
+    Se já estiver em |Lua cheia|, ative-a novamente.
+
+    Conta como {TextValue1} |Desvio lunar| manual.'
+  UpgradedDescription: 'Entre em |Lua cheia|.
+
+    Se já estiver em |Lua cheia|, ative-a novamente.
+
+    Conta como {TextValue1} |Desvio lunar| manual.'
+KgR08:
+  Name: Gravar a lua
+  Description: Inscreva permanentemente |Presa|, |Lar| ou |Luz| na fase atual.
+  UpgradedDescription: Inscreva permanentemente |Presa|, |Lar| ou |Luz| na fase atual.
+KgR09:
+  Name: Maestria da sombra lunar
+  Description: 'Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
+
+    |Virada lunar|.'
+  UpgradedDescription: 'Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
+
+    |Virada lunar|.'
+KgR10:
+  Name: Um fôlego entre o bambu
+  Description: '|Guardar Espírito| até {TextValue1}.
+
+    Ganhe {Block} de |Bloqueio|.'
+  UpgradedDescription: '|Guardar Espírito| até {TextValue1}.
+
+    Ganhe {Block} de |Bloqueio|.'
+KgR11:
+  Name: Respirando com a lua
+  Description: Em cada turno, ganhe {TextValue2} de |Espírito Temporário| ao entrar manualmente em cada uma das primeiras {TextValue1} fases lunares distintas.
+  UpgradedDescription: Em cada turno, ganhe {TextValue2} de |Espírito Temporário| ao entrar manualmente em cada uma das primeiras {TextValue1} fases lunares distintas.
+KgR12:
+  Name: Levada pelo vento
+  Description: 'Entre em |Forma de lobo|.
+
+    Ganhe |Poder de Fogo Temporário| igual à soma dos bônus base de todas as suas transformações neste combate, incluindo esta.
+
+    Ganhe a mesma quantidade de |Bloqueio|, não afetado por |Espírito|.'
+  UpgradedDescription: 'Entre em |Forma de lobo|.
+
+    Ganhe |Poder de Fogo Temporário| igual à soma dos bônus base de todas as suas transformações neste combate, incluindo esta.
+
+    Ganhe a mesma quantidade de |Bloqueio|, não afetado por |Espírito|.'
+KgR13:
+  Name: Sangue bestial fervente
+  Description: Sempre que entrar em |Forma de lobo|, ganhe {TextValue1} de |Poder de Fogo Temporário| adicional e <sprite="ManaSprite" name="R">, então compre {TextValue3} carta.
+  UpgradedDescription: Sempre que entrar em |Forma de lobo|, ganhe {TextValue1} de |Poder de Fogo Temporário| adicional e <sprite="ManaSprite" name="P">, então compre {TextValue3} carta.
+KgR14:
+  Name: Marca lunar profunda
+  Description: 'Em cada turno, complete um par de |Fases opostas| para repetir a recompensa básica da segunda fase.
+
+    Uma vez por par por turno.'
+  UpgradedDescription: 'Em cada turno, complete um par de |Fases opostas| para repetir a recompensa básica da segunda fase.
+
+    Uma vez por par por turno.'
+KgR15:
+  Name: A lua nunca se põe
+  Description: Compre 1 carta.
+  UpgradedDescription: Compre 1 carta.
+KgR16:
+  Name: Lua além do bambu
+  Description: Nas primeiras 2 vezes por rodada que evitar um ataque inimigo com |Desvio|, ganhe [mana:1G] e 2 de |Revigoramento|.
+  UpgradedDescription: Nas primeiras 3 vezes por rodada que evitar um ataque inimigo com |Desvio|, ganhe [mana:1G] e 2 de |Revigoramento|.
+KgR17:
+  Name: Coragem na contenção
+  Description: 'Ganhe {TextValue1} de |Barreira|.
+
+    No fim do seu turno, se não jogou cartas de Ataque neste turno, jogue as primeiras {TextValue2} cartas de Ataque no próximo turno uma vez adicional.'
+  UpgradedDescription: 'Ganhe {TextValue1} de |Barreira|.
+
+    No fim do seu turno, se não jogou cartas de Ataque neste turno, jogue as primeiras {TextValue2} cartas de Ataque no próximo turno uma vez adicional.'
+KgT01:
+  Name: Cabeça voadora
+  Description: Cause {Damage} de dano.
+  UpgradedDescription: Cause {Damage} de dano.
+KgC19:
+  Name: Higiene
+  Description: Envie para |Exilar| até {TextValue1} |Pelo de lobo| da pilha de compra, descarte e mão.
+  UpgradedDescription: Envie para |Exilar| até {TextValue1} |Pelo de lobo| da pilha de compra, descarte e mão.
+KgC20:
+  Name: Sacudir as roupas
+  Description: 'Ganhe {Block} de |Bloqueio|.
+
+    Envie para |Exilar| até {TextValue1} |Pelo de lobo| da pilha de compra, descarte e mão.'
+  UpgradedDescription: 'Ganhe {Block} de |Bloqueio|.
+
+    Envie para |Exilar| até {TextValue1} |Pelo de lobo| da pilha de compra, descarte e mão.'
+KgU29:
+  Name: Alisar o pelo
+  Description: Para cada {TextValue1} |Pelo de lobo| enviado para |Exilar|, ganhe {TextValue2} de |Bloqueio|.
+  UpgradedDescription: Para cada {TextValue1} |Pelo de lobo| enviado para |Exilar|, ganhe {TextValue2} de |Bloqueio|.
+KgU30:
+  Name: Planejar adiante
+  Description: 'Coloque 1 carta sem custo X da pilha de descarte no topo da pilha de compra.
+
+    O próximo uso normal dela custa {PreparedMana}.'
+  UpgradedDescription: 'Coloque 1 carta sem custo X da pilha de descarte no topo da pilha de compra.
+
+    O próximo uso normal dela custa {PreparedMana}.'
+KgR18:
+  Name: Yuuka Kazami
+  Description: '{FriendS}Remova permanentemente todo o |Pelo de lobo| deste combate, incluindo o exílio, e do seu baralho.
+
+    Envie para |Exilar| todas as cartas de Status e Infortúnio da sua mão, compra e descarte.
+
+    Se ao menos {FurRewardThreshold} |Pelo de lobo| foram removidos do combate, ganhe {FurRewardMana} e adicione |{FlowerMemoryName}| à sua mão. Ela ganha |Etéreo| e custa temporariamente {FreeMana}.
+
+    Após ser invocada, mova esta carta para o descarte.
+
+    {FriendP}No fim do seu turno: ganhe {OneGreenMana} e compre {PassiveDraw} carta(s). Envie {PassiveExileCount} carta(s) de Status da mão para |Exilar|.'
+  ExtraDescription1: '{FriendA}Adicione |Canhão mágico| à sua mão.
+
+    Ela custa temporariamente {FreeMana}.'
+  ExtraDescription3: '{FriendU}Destrua à força um inimigo aleatório.'
+  UpgradedDescription: '{FriendS}Remova permanentemente todo o |Pelo de lobo| deste combate, incluindo o exílio, e do seu baralho.
+
+    Envie para |Exilar| todas as cartas de Status e Infortúnio da sua mão, compra e descarte.
+
+    Se ao menos {FurRewardThreshold} |Pelo de lobo| foram removidos do combate, ganhe {FurRewardMana} e adicione |{FlowerMemoryName}| à sua mão. Ela ganha |Etéreo| e custa temporariamente {FreeMana}.
+
+    Após ser invocada, mova esta carta para o descarte.
+
+    {FriendP}No fim do seu turno: ganhe {OneGreenMana} e compre {PassiveDraw} carta(s). Envie {PassiveExileCount} carta(s) de Status da mão para |Exilar|.'
+  UpgradedExtraDescription1: '{FriendA}Adicione |Canhão mágico+| à sua mão.
+
+    Ela custa temporariamente {FreeMana}.'
+  UpgradedExtraDescription3: '{FriendU}Destrua à força um inimigo aleatório.'
+KgR19:
+  Name: Tricotar um suéter de "pelo"
+  Description: 'Envie para |Exilar| todo o |Pelo de lobo| da pilha de compra, descarte e mão.
+
+    Adicione um |Casaco de pele| à mão.
+
+    Sua raridade depende da quantidade enviada para |Exilar|: {TextValue1} para Comum, {TextValue2} para Incomum, {TextValue3} para Rara.
+
+    Não jogável sem |Pelo de lobo|.
+
+    {FurAvailability}'
+  UpgradedDescription: 'Envie para |Exilar| todo o |Pelo de lobo| da pilha de compra, descarte e mão.
+
+    Adicione um |Casaco de pele| melhorado à mão.
+
+    Sua raridade depende da quantidade enviada para |Exilar|: {TextValue1} para Comum, {TextValue2} para Incomum, {TextValue3} para Rara.
+
+    Não jogável sem |Pelo de lobo|.
+
+    {FurAvailability}'
+KgR20:
+  Name: Reacender as brasas
+  Description: 'Escolha até 1 carta no exílio diferente de {SelfName}. Jogue-a com alvos aleatórios.
+
+    Se nenhuma carta for elegível, compre {TextValue1} carta.'
+  UpgradedDescription: 'Escolha até 1 carta no exílio diferente de {SelfName}. Jogue-a com alvos aleatórios.
+
+    Se nenhuma carta for elegível, compre {TextValue1} carta.'
+KgR21:
+  Name: Folhas em lenha
+  Description: Nas primeiras {TextValue1} vezes por turno que enviar uma carta para |Exilar|, ganhe [mana:{TextValue2}R].
+  UpgradedDescription: Nas primeiras {TextValue1} vezes por turno que enviar uma carta para |Exilar|, ganhe [mana:{TextValue2}R].
+KgT02:
+  Name: Casaco de pele
+  Description: Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+  UpgradedDescription: Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+KgT03:
+  Name: Casaco de pele
+  Description: Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+  UpgradedDescription: Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+KgT04:
+  Name: Casaco de pele
+  Description: Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+  UpgradedDescription: Ganhe {Block} de |Bloqueio| e {Shield} de |Barreira|.
+KgT05:
+  Name: Pelo de lobo
+  Description: 'Ganhe {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Joga-se automaticamente ao entrar na sua mão.'
+  UpgradedDescription: 'Ganhe {FurPowerAmount} <sprite="Point" name="Power">.
+
+    Joga-se automaticamente ao entrar na sua mão.'
+KgR22:
+  Name: Higiene científica
+  Description: 'No início de cada turno, ganhe {TextValue1} de |Revigoramento|.
+
+    Ative este efeito uma vez imediatamente.
+
+    Para cada {TextValue2} cartas enviadas para |Exilar|, compre 1 carta.'
+  UpgradedDescription: 'No início de cada turno, ganhe {TextValue1} de |Revigoramento|.
+
+    Ative este efeito uma vez imediatamente.
+
+    Para cada {TextValue2} cartas enviadas para |Exilar|, compre 1 carta.'
+KgU31:
+  Name: Caçada pelas fases
+  Description: 'Cause {Damage} de dano.
+
+    Aumente o dano em {MoonDamageFactor} para cada fase distinta entrada neste turno e no turno passado.
+
+    Em Lua nova ou Lua cheia, envie todos os lobos em postura de ataque contra o inimigo com menos vida.'
+  UpgradedDescription: 'Cause {Damage} de dano.
+
+    Aumente o dano em {MoonDamageFactor} para cada fase distinta entrada neste turno e no turno passado.
+
+    Em Lua nova ou Lua cheia, envie todos os lobos em postura de ataque contra o inimigo com menos vida.'
+KgR23:
+  Name: Retorno à natureza
+  Description: 'Envie para |Exilar| {TextValue1} cartas aleatórias da pilha de compra e descarte combinadas.
+
+    Então cause {Damage} de dano {TextValue2} vezes.
+
+    Cause {TextValue4} de dano adicional para cada {TextValue3} carta em |Exilar|.
+
+    Esta carta |não pode ser exilada|.'
+  UpgradedDescription: 'Envie para |Exilar| {TextValue1} cartas aleatórias da pilha de compra e descarte combinadas.
+
+    Então cause {Damage} de dano {TextValue2} vezes.
+
+    Cause {TextValue4} de dano adicional para cada {TextValue3} carta em |Exilar|.
+
+    Esta carta |não pode ser exilada|.'
+KgC21:
+  Name: Escova de lobo
+  Description: 'Cause {Damage} de dano.
+
+    Depois que {SelfName} derrotar um inimigo, aumente permanentemente o dano de {SelfName} em {TextValue1}.'
+  UpgradedDescription: 'Cause {Damage} de dano.
+
+    Depois que {SelfName} derrotar um inimigo, aumente permanentemente o dano de {SelfName} em {TextValue1}.'
+KgR24:
+  Name: Perseguindo a lua pelas sombras
+  Description: 'Sempre que entrar em uma fase lunar, ganhe {TextValue1} de |Poder de Fogo Temporário|.
+
+    Após um |Desvio lunar| manual, |Desvio lunar| {TextValue2} a mais.
+
+    |Desvio lunar| 1.'
+  UpgradedDescription: 'Sempre que entrar em uma fase lunar, ganhe {TextValue1} de |Poder de Fogo Temporário|.
+
+    Após um |Desvio lunar| manual, |Desvio lunar| {TextValue2} a mais.
+
+    |Desvio lunar| 1.'
+KgR25:
+  Name: Presa triangular
+  Description: 'Entre em |Forma de lobo| agora e no início de cada um dos seus turnos.
+
+    Dobra o ganho de |Selvageria|; transformações não têm limite.
+
+    Envie imediatamente para |Exilar| todo novo |Pelo de lobo| obtido e ganhe 1 de |Poder de Fogo Temporário| por carta.
+
+    Ganhe <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> e compre 2 cartas.
+
+    Após resolver, reinicia o limiar de |Selvageria| para {InitialWildThreshold}.
+
+    No fim do seu segundo turno (contando este), cause dano |Preciso| a si mesma igual a {ExpiryDamagePercent}% da sua vida máxima.'
+  UpgradedDescription: 'Entre em |Forma de lobo| agora e no início de cada um dos seus turnos.
+
+    Dobra o ganho de |Selvageria|; transformações não têm limite.
+
+    Envie imediatamente para |Exilar| todo novo |Pelo de lobo| obtido e ganhe 1 de |Poder de Fogo Temporário| por carta.
+
+    Ganhe <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> e compre 2 cartas.
+
+    Após resolver, reinicia o limiar de |Selvageria| para {InitialWildThreshold}.
+
+    No fim do seu terceiro turno (contando este), cause dano |Preciso| a si mesma igual a {ExpiryDamagePercent}% da sua vida máxima.'
+KgR26:
+  Name: Sombra lunar sem limites
+  Description: 'No início de cada um dos seus turnos, entre em |Lua cheia|.
+
+    Todo |Pelo de lobo| custa 0 neste combate.
+
+    Sempre que jogar um |Pelo de lobo|, ganhe 1 de |Espírito|.'
+  UpgradedDescription: 'No início de cada um dos seus turnos, entre em |Lua cheia|.
+
+    Todo |Pelo de lobo| custa 0 neste combate.
+
+    Sempre que jogar um |Pelo de lobo|, ganhe 1 de |Espírito|.'
+KgR27:
+  Name: Compostura perfeita
+  Description: Ao entrar em |Forma de lobo|, adicione |Tomar fôlego (Barreira)| à sua mão em vez disso.
+  UpgradedDescription: Ao entrar em |Forma de lobo|, adicione |Tomar fôlego (Barreira)| à sua mão em vez disso.
+KgC22:
+  Name: Garra de lua clara
+  Description: 'Cause {Damage} de dano a cada inimigo.
+
+    O dano também recebe o dobro do bônus de |Espírito|.'
+  UpgradedDescription: 'Cause {Damage} de dano a cada inimigo.
+
+    O dano também recebe o dobro do bônus de |Espírito|.'
+KgC23:
+  Name: Garra de luz emprestada
+  Description: 'Cause {Damage} de dano. |Espírito| aumenta este dano.
+
+    Se você passou por |Quarto crescente| ou |Lua cheia| neste turno, ganhe {TextValue1} de |Espírito Temporário|.'
+  UpgradedDescription: 'Cause {Damage} de dano. |Espírito| aumenta este dano.
+
+    Se você passou por |Quarto crescente| ou |Lua cheia| neste turno, ganhe {TextValue1} de |Espírito Temporário|.'
+KgC24:
+  Name: Passo do fôlego concentrado
+  Description: 'Gaste todo o |Espírito Temporário disponível|.
+
+    Ganhe {TextValue1} de |Desvio|, mais {TextValue1} a cada {TextValue2} gasto.'
+  UpgradedDescription: 'Gaste todo o |Espírito Temporário disponível|.
+
+    Ganhe {TextValue1} de |Desvio|, mais {TextValue1} a cada {TextValue2} gasto.'
+KgC25:
+  Name: Passo lateral ao luar
+  Description: 'Cause {Damage} de dano.
+
+    |Desvio lunar| {TextValue1}.'
+  UpgradedDescription: 'Cause {Damage} de dano.
+
+    |Desvio lunar| {TextValue1}.'
+KgU32:
+  Name: Lua e sombra juntas
+  Description: '|Desvio lunar| 1.
+
+    Os lobos presentes ganham {TextValue2} de Força.'
+  UpgradedDescription: '|Desvio lunar| 1.
+
+    Os lobos presentes ganham {TextValue2} de Força.'
+KgU33:
+  Name: Golpe quebra-lua
+  Description: 'Gaste todo o |Espírito Temporário| para aumentar o dano em {TextValue1} por ponto.
+
+    Cause {Damage} de dano.'
+  UpgradedDescription: 'Gaste todo o |Espírito Temporário| para aumentar o dano em {TextValue1} por ponto.
+
+    Cause {Damage} de dano.'
+KgR28:
+  Name: Duas faces da lua
+  Description: Troque o |Poder de Fogo Temporário disponível| e o |Espírito Temporário disponível|.
+  UpgradedDescription: Troque o |Poder de Fogo Temporário disponível| e o |Espírito Temporário disponível|.
+KgChoice0:
+  Name: Lua nova
+  Description: '{GrowthOption}'
+KgChoice1:
+  Name: Lua crescente
+  Description: '{GrowthOption}'
+KgChoice2:
+  Name: Quarto crescente
+  Description: '{GrowthOption}'
+KgChoice3:
+  Name: Gibosa crescente
+  Description: '{GrowthOption}'
+KgChoice4:
+  Name: Lua cheia
+  Description: '{GrowthOption}'
+KgChoice5:
+  Name: Gibosa minguante
+  Description: '{GrowthOption}'
+KgChoice6:
+  Name: Quarto minguante
+  Description: '{GrowthOption}'
+KgChoice7:
+  Name: Lua minguante
+  Description: '{GrowthOption}'
+KgChoice8:
+  Name: Avançar uma fase
+  Description: '{MoonRoute}'
+KgChoice9:
+  Name: Avançar duas fases
+  Description: '{MoonRoute}'
+KgChoice10:
+  Name: Avançar três fases
+  Description: '{MoonRoute}'
+KgChoice11:
+  Name: Não pagar nada
+  Description: Não paga dinheiro.
+KgChoice12:
+  Name: Pagar 30 de dinheiro
+  Description: Paga {TextValue1} de dinheiro.
+KgChoice13:
+  Name: Parar de pagar
+  Description: Para de pagar.
+KgChoice14:
+  Name: Pagar 1 mana incolor
+  Description: Paga [mana:{TextValue1}C].
+KgChoice15:
+  Name: Pagar 1 mana branco
+  Description: Paga [mana:{TextValue1}W].
+KgChoice16:
+  Name: Pagar 1 mana azul
+  Description: Paga [mana:{TextValue1}U].
+KgChoice17:
+  Name: Pagar 1 mana preto
+  Description: Paga [mana:{TextValue1}B].
+KgChoice18:
+  Name: Pagar 1 mana vermelho
+  Description: Paga [mana:{TextValue1}R].
+KgChoice19:
+  Name: Pagar 1 mana verde
+  Description: Paga [mana:{TextValue1}G].
+KgChoice20:
+  Name: Pagar 1 mana filosofal
+  Description: Paga [mana:{TextValue1}P].
+KgChoice21:
+  Name: Confirmar
+  Description: Confirmar.
+KgChoice22:
+  Name: Um toque de fragrância
+  Description: 'Ganhe {TextValue1} de |Poder de Fogo| e [mana:{TextValue2}G].
+
+    Compre {TextValue2} cartas.
+
+    Dura {TextValue3} turnos, contando este.
+
+    Se não tiver vencido ao acabar o tempo, perca o |Poder de Fogo| emprestado e {TextValue4} de vida, e ganhe {TextValue5} de |Redução Temporária de Poder de Fogo| e {TextValue5} de |Redução Temporária de Espírito| neste turno.
+
+    Essa perda de vida pode ser letal.'
+KgChoice23:
+  Name: Flores em plena floração
+  Description: 'Ganhe {TextValue1} de |Poder de Fogo| e [mana:{TextValue2}G].
+
+    Compre {TextValue2} cartas.
+
+    Dura {TextValue3} turnos, contando este.
+
+    Se não tiver vencido ao acabar o tempo, perca o |Poder de Fogo| emprestado e {TextValue4} de vida, e ganhe {TextValue5} de |Redução Temporária de Poder de Fogo| e {TextValue5} de |Redução Temporária de Espírito| neste turno.
+
+    Essa perda de vida pode ser letal.'
+KgChoice24:
+  Name: Um toque de fragrância
+  Description: 'Ganhe {TextValue1} de |Poder de Fogo| e [mana:{TextValue2}G].
+
+    Compre {TextValue2} cartas.
+
+    Dura {TextValue3} turnos, contando este.
+
+    Se não tiver vencido ao acabar o tempo, perca o |Poder de Fogo| emprestado e {TextValue4} de vida, e ganhe {TextValue5} de |Redução Temporária de Poder de Fogo| e {TextValue5} de |Redução Temporária de Espírito| neste turno.
+
+    Essa perda de vida pode ser letal.'
+KgChoice25:
+  Name: Flores em plena floração
+  Description: 'Ganhe {TextValue1} de |Poder de Fogo| e [mana:{TextValue2}G].
+
+    Compre {TextValue2} cartas.
+
+    Dura {TextValue3} turnos, contando este.
+
+    Se não tiver vencido ao acabar o tempo, perca o |Poder de Fogo| emprestado e {TextValue4} de vida, e ganhe {TextValue5} de |Redução Temporária de Poder de Fogo| e {TextValue5} de |Redução Temporária de Espírito| neste turno.
+
+    Essa perda de vida pode ser letal.'
+KgChoice26:
+  Name: Guardar 0
+  Description: '{SpiritOption}'
+KgChoice27:
+  Name: Guardar 1
+  Description: '{SpiritOption}'
+KgChoice28:
+  Name: Guardar 2
+  Description: '{SpiritOption}'
+KgChoice29:
+  Name: Guardar 3
+  Description: '{SpiritOption}'
+KgChoice30:
+  Name: Guardar 4
+  Description: '{SpiritOption}'
+KgChoice31:
+  Name: Guardar 5
+  Description: '{SpiritOption}'
+KgChoice32:
+  Name: Ficar
+  Description: 'Permanece na fase lunar atual.
+
+    Ganhe {StayGraze} de |Desvio|. Compre 1 carta.'
+KgChoice33:
+  Name: Gastar 0
+  Description: '{SpiritOption}'
+KgChoice34:
+  Name: Gastar 1
+  Description: '{SpiritOption}'
+KgChoice35:
+  Name: Gastar 2
+  Description: '{SpiritOption}'
+KgChoice36:
+  Name: Gastar 3
+  Description: '{SpiritOption}'
+KgChoice37:
+  Name: Gastar 4
+  Description: '{SpiritOption}'
+KgC26:
+  Name: Passo arrastado
+  Description: 'Ganhe <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Ganhe 1 de |Desvio|.'
+  UpgradedDescription: 'Ganhe <sprite="ManaSprite" name="R"><sprite="ManaSprite" name="R">.
+
+    Ganhe 1 de |Desvio|.'
+KgC27:
+  Name: Nascer da lua sobre o bambu
+  Description: 'Ganhe [mana:2U].
+
+    Compre 1 carta.'
+  UpgradedDescription: 'Ganhe [mana:2U].
+
+    Compre 2 cartas.'
+KgC28:
+  Name: Das cinzas
+  Description: 'Devolva 1 carta de |Exilar| para sua mão.
+
+    Se não houver nenhuma, compre 1 carta.
+
+    Remova esta carta do combate após usar.'
+  UpgradedDescription: 'Devolva 1 carta de |Exilar| para sua mão.
+
+    Se não houver nenhuma, compre 1 carta.
+
+    Remova esta carta do combate após usar.'
+KgU34:
+  Name: Inscrição lunar
+  Description: Inscreva permanentemente |Luz| em uma fase à sua escolha.
+  UpgradedDescription: Inscreva permanentemente |Luz| em uma fase à sua escolha.
+KgU35:
+  Name: Uma resposta noturna
+  Description: 'Coloque até 2 cartas de |Exilar| no topo da pilha de compra.
+
+    Compre 1 carta.
+
+    Remova esta carta do combate após usar.'
+  UpgradedDescription: 'Coloque até 2 cartas de |Exilar| no topo da pilha de compra.
+
+    Compre 1 carta.
+
+    Remova esta carta do combate após usar.'
+KgT06:
+  Name: Canhão mágico
+  Description: 'Cause {Damage} de dano a cada inimigo.
+
+    |Poder de Fogo| afeta esta carta {PowerMultiplier} vezes.'
+  UpgradedDescription: 'Cause {Damage} de dano a cada inimigo.
+
+    |Poder de Fogo| afeta esta carta {PowerMultiplier} vezes.'
+KgFumoSummerFlower:
+  Name: Flores de pleno verão
+  Description: 'Ao entrar na sua mão, joga-se automaticamente em um inimigo aleatório.
+
+    Cause {Damage} de dano.
+
+    Aumente o dano de todas as Flores de pleno verão em {Value1} neste combate.
+
+    Ganhe [mana:1G].
+
+    Todas as Flores de pleno verão compartilham um limite de [mana:3G] por turno.'
+  UpgradedDescription: 'Ao entrar na sua mão, joga-se automaticamente em um inimigo aleatório.
+
+    Cause {Damage} de dano.
+
+    Aumente o dano de todas as Flores de pleno verão em {Value1} neste combate.
+
+    Ganhe [mana:1G].
+
+    Todas as Flores de pleno verão compartilham um limite de [mana:3G] por turno.'
+KgU36:
+  Name: Vai, vai, vai!
+  Description: 'Escolha uma Aliada invocada na sua mão ou descarte. Devolva-a para sua mão se estiver no descarte.
+
+    Você pode transferir até {TransferCap} de |Unidade| para ela de outra Aliada invocada na sua mão.'
+  UpgradedDescription: 'Escolha uma Aliada invocada na sua mão ou descarte. Devolva-a para sua mão se estiver no descarte.
+
+    Você pode transferir até {TransferCap} de |Unidade| para ela de outra Aliada invocada na sua mão.'
+KgU37:
+  Name: Ei, parceira!
+  Description: Escolha uma carta de Aliada na pilha de compra e coloque-a na sua mão.
+  UpgradedDescription: 'Escolha uma carta de Aliada na pilha de compra e coloque-a na sua mão.
+
+    Ela ganha |Reter|.'
+KgU38:
+  Name: Sen-YO!
+  Description: '|Escolher|: a próxima carta de Ataque jogada neste turno será jogada duas vezes;
+
+    ou a próxima carta de Defesa jogada neste turno será jogada duas vezes.'
+  UpgradedDescription: '|Escolher|: a próxima carta de Ataque será jogada duas vezes;
+
+    ou a próxima carta de Defesa será jogada duas vezes.'
+  ExtraDescription1: A próxima carta de Ataque jogada neste turno será jogada duas vezes.
+  ExtraDescription2: A próxima carta de Defesa jogada neste turno será jogada duas vezes.
+  UpgradedExtraDescription1: A próxima carta de Ataque será jogada duas vezes.
+  UpgradedExtraDescription2: A próxima carta de Defesa será jogada duas vezes.
+KgR29:
+  Name: Instinto gravado
+  Description: Escolha outra carta do seu baralho. Ela ganha permanentemente |Chamado|.
+  UpgradedDescription: 'Escolha outra carta do seu baralho. Ela ganha permanentemente |Chamado|.
+
+    Ganhe <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgU39:
+  Name: Um chamado familiar
+  Description: Outra carta da sua mão ganha |Chamado| neste combate.
+  UpgradedDescription: Outra carta da sua mão ganha |Chamado| neste combate.
+KgU40:
+  Name: Atender ao chamado
+  Description: 'Ganhe {Block} de Bloqueio.
+
+    Outra carta da sua mão ganha |Chamado| neste combate.'
+  UpgradedDescription: 'Ganhe {Block} de Bloqueio.
+
+    Outra carta da sua mão ganha |Chamado| neste combate.'
+KgU41:
+  Name: Uma lobisomem racional
+  Description: '|Forma de lobo| dura 2 dos seus turnos e não gera |Pelo de lobo|.
+
+    Enquanto transformada, |Selvageria| não pode atingir seu limiar. Uma habilidade rara de Forma de lobo ativa anula essa restrição.'
+  UpgradedDescription: '|Forma de lobo| dura 2 dos seus turnos e não gera |Pelo de lobo|.
+
+    Enquanto transformada, |Selvageria| não pode atingir seu limiar. Uma habilidade rara de Forma de lobo ativa anula essa restrição.'
+KgR30:
+  Name: Selvageria retornando
+  Description: 'Quando comprada fora da fase de compra, esta carta custa temporariamente {FreeMana}.
+
+    Sempre que entrar em |Forma de lobo|, ganhe {ReturnMana} adicional.'
+  UpgradedDescription: 'Quando comprada fora da fase de compra, esta carta custa temporariamente {FreeMana}.
+
+    Sempre que entrar em |Forma de lobo|, ganhe {ReturnMana} adicional.
+
+    Entre em |Forma de lobo| agora.'
+KgU42:
+  Name: A fera interior
+  Description: Sempre que ganhar |Selvageria|, ganhe {TextValue1} de |Selvageria| adicional.
+  UpgradedDescription: Sempre que ganhar |Selvageria|, ganhe {TextValue1} de |Selvageria| adicional.
+KgU43:
+  Name: Aproveitar a abertura
+  Description: 'A cada 5 |Desvios lunares|, coloque um Ataque aleatório da pilha de compra na sua mão.
+
+    |Desvio lunar| 1 duas vezes.'
+  UpgradedDescription: 'A cada 3 |Desvios lunares|, coloque um Ataque aleatório da pilha de compra na sua mão.
+
+    |Desvio lunar| 1 duas vezes.'
+KgC29:
+  Name: Proteção do ramo verde
+  Description: 'Ganhe {Block} de Bloqueio.
+
+    Se usou |Desvio lunar| pelo menos duas vezes neste turno, ganhe 1 |Amuleto|.'
+  UpgradedDescription: 'Ganhe {Block} de Bloqueio.
+
+    Se usou |Desvio lunar| pelo menos duas vezes neste turno, ganhe 1 |Amuleto|.'
+KgU44:
+  Name: Retorno ao luar
+  Description: 'Cause {Damage} de dano.
+
+    Se usou |Desvio lunar| pelo menos duas vezes neste turno, |Espírito| aumenta este dano.
+
+    Ganhe |Barreira| igual a {BarrierPerShift} vezes seus |Desvios lunares| neste turno, aumentada por |Espírito|.'
+  UpgradedDescription: 'Cause {Damage} de dano.
+
+    Se usou |Desvio lunar| pelo menos duas vezes neste turno, |Espírito| aumenta este dano.
+
+    Ganhe |Barreira| igual a {BarrierPerShift} vezes seus |Desvios lunares| neste turno, aumentada por |Espírito|.'
+KgC30:
+  Name: Corrida ao luar
+  Description: '|Desvio lunar| 1 duas vezes.
+
+    Recolha todos os lobos ausentes.'
+  UpgradedDescription: '|Desvio lunar| 1 duas vezes.
+
+    Recolha todos os lobos ausentes.'
+KgU45:
+  Name: Ímpeto lunar
+  Description: Após o primeiro Ataque jogado no seu turno, |Desvio lunar| 1.
+  UpgradedDescription: Após cada um dos primeiros 2 Ataques jogados no seu turno, |Desvio lunar| 1.
+KgU46:
+  Name: Segurar
+  Description: 'Da próxima vez que |Selvageria| atingir seu limiar neste turno, adicione |Não consigo segurar!| à sua mão em vez de se transformar.
+
+    Ganhe {Value1} de |Selvageria|.'
+  UpgradedDescription: 'Da próxima vez que |Selvageria| atingir seu limiar neste turno, adicione |Não consigo segurar!| à sua mão em vez de se transformar.
+
+    Ganhe {Value1} de |Selvageria|.'
+KgT07:
+  Name: Não consigo segurar!
+  Description: Entre em |Forma de lobo| imediatamente.
+  UpgradedDescription: Entre em |Forma de lobo| imediatamente.
+KgU47:
+  Name: Agulha de pelo de lobo
+  Description: 'Cause {Damage} de dano.
+
+    Aumente o dano de todas as cartas {SelfName} em {Value1} neste combate.
+
+    Embaralhe uma |Cópia| de {SelfName} na pilha de compra.
+
+    Após jogar |Pelo de lobo|, jogue uma {SelfName} do descarte contra um inimigo aleatório.'
+  UpgradedDescription: 'Cause {Damage} de dano.
+
+    Aumente o dano de todas as cartas {SelfName} em {Value1} neste combate.
+
+    Embaralhe uma |Cópia| de {SelfName} na pilha de compra.
+
+    Após jogar |Pelo de lobo|, jogue uma {SelfName} contra um inimigo aleatório. Jogue primeiro uma cópia melhorada da mão, ou uma do descarte.'
+KgT08:
+  Name: Chamar reforços
+  Description: Adicione uma |Sekibanki| melhorada e uma |Wakasagihime| melhorada à sua mão. Elas custam temporariamente {Mana}.
+  UpgradedDescription: Adicione uma |Sekibanki| melhorada e uma |Wakasagihime| melhorada à sua mão. Elas custam temporariamente {Mana}.
+KgU48:
+  Name: Diário de expedição
+  Description: 'No início do seu turno, se estiver na mão, ganhe {Value1} de vida.
+
+    Ganhe {JournalMaxHp} de vida máxima, igual a {Value2}% da vida realmente recuperada nesta partida.
+
+    A cura persiste entre combates e inclui descansar em Fendas e outras curas fora de combate.'
+  UpgradedDescription: 'No início do seu turno, se estiver na mão, ganhe {Value1} de vida.
+
+    Ganhe {JournalMaxHp} de vida máxima, igual a {Value2}% da vida realmente recuperada nesta partida.
+
+    A cura persiste entre combates e inclui descansar em Fendas e outras curas fora de combate.'
+  NonbattleDescription: 'No início do seu turno, se estiver na mão, ganhe {Value1} de vida.
+
+    Ganhe vida máxima igual a {Value2}% da vida realmente recuperada nesta partida.
+
+    A cura persiste entre combates e inclui descansar em Fendas e outras curas fora de combate.'
+  UpgradedNonbattleDescription: 'No início do seu turno, se estiver na mão, ganhe {Value1} de vida.
+
+    Ganhe vida máxima igual a {Value2}% da vida realmente recuperada nesta partida.
+
+    A cura persiste entre combates e inclui descansar em Fendas e outras curas fora de combate.'
+KgU49:
+  Name: Você já era
+  Description: 'Após cada transformação em |Forma de lobo|, o próximo Ataque jogado manualmente é |Preciso|.
+
+    Após resolver, aplique {Value1} de |Vulnerável| a cada inimigo atacado.'
+  UpgradedDescription: 'Após cada transformação em |Forma de lobo|, o próximo Ataque jogado manualmente é |Preciso|.
+
+    Após resolver, aplique {Value1} de |Vulnerável| a cada inimigo atacado.'
+KgU50:
+  Name: Olhar para trás para a lua
+  Description: Cause {Damage} de dano.
+  UpgradedDescription: Cause {Damage} de dano.
+  NonbattleDescription: 'Entre na |Fase lunar| seguinte ou anterior. Sem fase ativa, entre em uma aleatória.
+
+    Cause {Damage} de dano.'
+  UpgradedNonbattleDescription: 'Entre na |Fase lunar| seguinte ou anterior. Sem fase ativa, entre em uma aleatória.
+
+    Cause {Damage} de dano.'
+  ExtraDescription1: Sem fase ativa. Entre em uma fase aleatória.
+  ExtraDescription2: Avance para |{ForwardMoon}| ou recue para |{BackwardMoon}|.
+KgT09:
+  Name: Tomar fôlego
+  Description: 'Ganhe {Block} de |Bloqueio|.
+
+    Ganhe {Value1} de |Redução Temporária de Poder de Fogo| e {Value2} de |Espírito Temporário|.'
+  UpgradedDescription: 'Ganhe {Block} de |Bloqueio|.
+
+    Ganhe {Value1} de |Redução Temporária de Poder de Fogo| e {Value2} de |Espírito Temporário|.'
+KgU51:
+  Name: Aguentar
+  Description: Pelo resto deste combate, todas as cópias de |Tomar fôlego| são |melhoradas|.
+  UpgradedDescription: Pelo resto deste combate, todas as cópias de |Tomar fôlego| são |melhoradas|.
+KgT10:
+  Name: Tomar fôlego (Barreira)
+  Description: 'Ganhe {Shield} de |Barreira|.
+
+    Ganhe {Value1} de |Redução Temporária de Poder de Fogo| e {Value2} de |Espírito Temporário|.'
+  UpgradedDescription: 'Ganhe {Shield} de |Barreira|.
+
+    Ganhe {Value1} de |Redução Temporária de Poder de Fogo| e {Value2} de |Espírito Temporário|.'
+KgBossFur:
+  Name: Pelo de lobo
+  Description: Ganhe {Value1} <sprite="Point" name="Power">.
+KgU52:
+  Name: Mystia Lorelei
+  Description: '{FriendS}Ganhe 6 <sprite="Point" name="Power">.
+
+    {FriendP}Aplique {PassiveDown} de |Redução Temporária de Poder de Fogo| a um inimigo aleatório com intenção de ataque.'
+  UpgradedDescription: '{FriendS}Ganhe 6 <sprite="Point" name="Power">.
+
+    {FriendP}Aplique {PassiveDown} de |Redução Temporária de Poder de Fogo| a um inimigo aleatório com intenção de ataque.'
+  ExtraDescription1: '{FriendA}Ganhe {ActivePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription1: '{FriendA}Ganhe {ActivePower} <sprite="Point" name="Power">.'
+  ExtraDescription3: '{FriendU}Cure 4 de vida e ganhe {UltimatePower} <sprite="Point" name="Power">.'
+  UpgradedExtraDescription3: '{FriendU}Cure 4 de vida e ganhe {UltimatePower} <sprite="Point" name="Power">.'
+KgU53:
+  Name: Kogasa Tatara
+  Description: '{FriendS}Aplique 1 turno de |Fraca| ao alvo.
+
+    {FriendP}|Melhorar| uma carta aleatória na sua mão.'
+  UpgradedDescription: '{FriendS}Aplique 1 turno de |Fraca| ao alvo.
+
+    {FriendP}No início do turno, |Melhorar| uma carta aleatória na sua mão.'
+  ExtraDescription1: '{FriendA}Escolha uma carta na mão para |Melhorar|. Se for melhorada assim, aplique {ActiveVulnerable} turno(s) de |Vulnerável| a um inimigo aleatório.'
+  UpgradedExtraDescription1: '{FriendA}Escolha uma carta na mão para |Melhorar|. Se for melhorada assim, aplique {ActiveVulnerable} turno(s) de |Vulnerável| a um inimigo aleatório.'
+  ExtraDescription3: '{FriendU}|Melhorar| todas as outras cartas na sua mão. Aplique 1 turno de |Fraca| a cada inimigo.'
+  UpgradedExtraDescription3: '{FriendU}|Melhorar| todas as outras cartas na sua mão. Aplique 1 turno de |Fraca| a cada inimigo.'
+KgU54:
+  Name: Rumia
+  Description: '{FriendS}Perca 2 de vida e ganhe 1 de |Desvio|.
+
+    {FriendP}Se perdeu vida neste turno, cause {PassiveDamage} de dano ao inimigo com menos vida.'
+  UpgradedDescription: '{FriendS}Perca 2 de vida e ganhe 1 de |Desvio|.
+
+    {FriendP}Se perdeu vida neste turno, cause {PassiveDamage} de dano ao inimigo com menos vida.'
+  ExtraDescription1: '{FriendA}Perca 2 de vida e cause {ActiveDamage} de dano ao alvo.'
+  UpgradedExtraDescription1: '{FriendA}Perca 2 de vida e cause {ActiveDamage} de dano ao alvo.'
+  ExtraDescription2: '{FriendA2}Cause {SecondActiveDamage} de dano a cada inimigo. O dano aumenta em 1 para cada vida perdida neste turno.'
+  UpgradedExtraDescription2: '{FriendA2}Cause {SecondActiveDamage} de dano a cada inimigo. O dano aumenta em 2 para cada vida perdida neste turno e no turno passado.'
+  ExtraDescription3: '{FriendU}Todos os seus ataques têm |Roubo de vida| neste turno.'
+  UpgradedExtraDescription3: '{FriendU}Todos os seus ataques têm |Roubo de vida| neste turno.'
+KgU55:
+  Name: Medicine Melancholy
+  Description: '{FriendS}Aplique 3 de |Veneno| ao alvo.
+
+    {FriendP}Aplique 2 de |Veneno| a todas as unidades em combate.'
+  UpgradedDescription: '{FriendS}Aplique 3 de |Veneno| ao alvo.
+
+    {FriendP}Aplique 2 de |Veneno| a todas as unidades em combate, mais 1 de |Veneno| adicional a cada inimigo.'
+  ExtraDescription1: '{FriendA}Aplique 5 de |Veneno| a si mesma. No início do próximo turno, ganhe |Poder de Fogo| igual ao seu |Veneno| atual.'
+  UpgradedExtraDescription1: '{FriendA}Aplique 5 de |Veneno| a si mesma e cure 5 de vida. No início do próximo turno, ganhe |Poder de Fogo| igual ao seu |Veneno| atual.'
+  ExtraDescription3: '{FriendU}Transfira todo o seu |Veneno| igualmente para cada inimigo, ative imediatamente o |Veneno| de cada inimigo uma vez e cure vida igual a 100% do dano causado.'
+  UpgradedExtraDescription3: '{FriendU}Transfira todo o seu |Veneno| igualmente para cada inimigo, ative imediatamente o |Veneno| de cada inimigo uma vez e cure vida igual a 200% do dano causado.'
+KgU56:
+  Name: Wriggle Nightbug
+  Description: '{FriendS}|Prever| 2.
+
+    {FriendP}Se uma carta em |Reserva| foi entregue neste turno, |Prever| 2.'
+  UpgradedDescription: '{FriendS}|Prever| 2.
+
+    {FriendP}Se uma carta em |Reserva| foi entregue neste turno, |Prever| 2.'
+  ExtraDescription1: '{FriendA}Coloque em |Reserva| uma carta de Ataque, Defesa ou Habilidade. No início do próximo turno, adicione uma carta aleatória desse tipo da pilha de compra à mão; compre 1 se não houver.'
+  UpgradedExtraDescription1: '{FriendA}Coloque em |Reserva| uma carta de Ataque, Defesa ou Habilidade. No início do próximo turno, adicione uma carta aleatória desse tipo da pilha de compra à mão; compre 1 se não houver.'
+  ExtraDescription3: '{FriendU}Escolha até 2 cartas da pilha de compra e adicione à mão. |Prever| 3 no início do próximo turno.'
+  UpgradedExtraDescription3: '{FriendU}Escolha até 2 cartas da pilha de compra e adicione à mão. |Prever| 3 no início do próximo turno.'
+KgInsectAttack:
+  Name: Ataque
+  Description: Pedidos são entregues no início do seu próximo turno.
+KgInsectDefense:
+  Name: Defesa
+  Description: Pedidos são entregues no início do seu próximo turno.
+KgInsectSkill:
+  Name: Habilidade
+  Description: Pedidos são entregues no início do seu próximo turno.
+KgU57:
+  Name: Lua minguante tênue
+  Description: Compre 1 carta.
+  UpgradedDescription: Compre 1 carta.
+KgU58:
+  Name: Luar luminoso
+  Description: Compre 1 carta.
+  UpgradedDescription: Compre 1 carta.
+KgR31:
+  Name: Cena emprestada
+  Description: Escolha 1 de 3 cartas aleatórias entre as Habilidades Raras de Kagerou ou as 4 Habilidades Raras de outros mods e adicione à mão. Custa temporariamente 0 e ganha |Exilar| e |Etéreo|.
+  UpgradedDescription: Escolha 1 de 5 cartas aleatórias entre as Habilidades Raras de Kagerou ou as 4 Habilidades Raras de outros mods e adicione à mão. Custa temporariamente 0 e ganha |Exilar| e |Etéreo|.
+KgL01:
+  Name: 'Donzela do vento: Cavalgando a brisa'
+  Description: Ganhe 1 de |Desvio| e <sprite="ManaSprite" name="G">. Compre 1 carta.
+  UpgradedDescription: Ganhe 2 de |Desvio| e <sprite="ManaSprite" name="G">. Compre 1 carta.
+KgL02:
+  Name: 'Amanojaku: Lua invertida'
+  Description: '|Virada lunar|. Aplique 1 de |Vulnerável| a todos os inimigos.'
+  UpgradedDescription: '|Virada lunar|. Aplique 2 de |Vulnerável| a todos os inimigos.'
+KgL03:
+  Name: Comércio sob a lua
+  Description: Pague 50 de ouro. Escolha 1 de 3 cartas Raras aleatórias para adicionar à mão; seu custo vira 0 e ganha |Desvanecer|.
+  UpgradedDescription: Pague 25 de ouro. Escolha 1 de 5 cartas Raras aleatórias para adicionar à mão; seu custo vira 0 e ganha |Desvanecer|.
+KgL04:
+  Name: 'Celestial: Pedra-chave acalma-maré'
+  Description: Ganhe {Shield} de |Barreira|. Aplique 2 de |Redução Temporária de Poder de Fogo| a todos os inimigos.
+KgT11:
+  Name: Peixe grelhado
+  Description: ''
+  FlavorText: Você não comeria isso de verdade... comeria?
+KgT12:
+  Name: Yakitori
+  Description: ''
+  FlavorText: Você não comeria isso de verdade... comeria?
+KgU59:
+  Name: Não estou cansada!
+  Description: Pelo resto deste combate, envie automaticamente para |Exilar| todas as cópias de |Tomar fôlego|.
+  UpgradedDescription: Pelo resto deste combate, envie automaticamente para |Exilar| todas as cópias de |Tomar fôlego|.
+KgDispatchChoice:
+  Name: Lobo sombrio
+  Description: Força {Might}
+KgH01:
+  Name: Lobo solitário
+  Description: 'Mantenha apenas o lobo mais forte. Limite 1. Adicione 10 à Força atual e base dele. Dobre ganhos futuros de Força e o bônus de Força de Poder de Fogo.
+
+    Entre ativamente em Lua cheia.'
+  UpgradedDescription: 'Mantenha apenas o lobo mais forte. Limite 1. Adicione 10 à Força atual e base dele. Dobre ganhos futuros de Força e o bônus de Força de Poder de Fogo.
+
+    Entre ativamente em Lua cheia.'
+KgH02:
+  Name: Líder da matilha
+  Description: O lobo mais forte ganha 2 de Força. Envie o mais forte primeiro.
+  UpgradedDescription: O lobo mais forte ganha 2 de Força. Envie o mais forte primeiro.
+KgH03:
+  Name: Cão fiel
+  Description: 'O primeiro lobo a retornar a cada turno mantém sua Força.
+
+    |Virada lunar|.'
+  UpgradedDescription: 'O primeiro lobo a retornar a cada turno mantém sua Força.
+
+    |Virada lunar|.'
+KgH04:
+  Name: Reforços
+  Description: 'Recolha 1 lobo extra no início do turno.
+
+    Recolha 1 lobo.'
+  UpgradedDescription: 'Recolha 1 lobo extra no início do turno.
+
+    Recolha 1 lobo.'
+KgH05:
+  Name: Uivos contínuos
+  Description: Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 1 de Força.
+  UpgradedDescription: Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 1 de Força.
+KgH06:
+  Name: Sem favoritos
+  Description: No fim do turno, o lobo mais fraco ganha 3 de Força.
+  UpgradedDescription: No fim do turno, o lobo mais fraco ganha 3 de Força.
+KgH07:
+  Name: Passos ao luar
+  Description: 'Recolha um lobo no primeiro Desvio bem-sucedido de cada turno.
+
+    |Virada lunar|.'
+  UpgradedDescription: 'Recolha um lobo no primeiro Desvio bem-sucedido de cada turno.
+
+    |Virada lunar|.'
+KgH08:
+  Name: Uma abertura
+  Description: Em um Desvio bem-sucedido, o lobo mais fraco ganha 2 de Força.
+  UpgradedDescription: Em um Desvio bem-sucedido, o lobo mais fraco ganha 2 de Força.
+KgH09:
+  Name: Matilha evanescente
+  Description: 'Ganhe 1 de Desvio na primeira vez por turno que enviar seu último lobo.
+
+    Envie 1 lobo ao inimigo com menos vida.'
+  UpgradedDescription: 'Ganhe 1 de Desvio na primeira vez por turno que enviar seu último lobo.
+
+    Envie 1 lobo ao inimigo com menos vida.'
+KgH10:
+  Name: Favorito
+  Description: No fim do turno, o lobo mais forte ganha 2 de Força.
+  UpgradedDescription: No fim do turno, o lobo mais forte ganha 2 de Força.
+KgH11:
+  Name: Cercado
+  Description: 'Mordidas causam 2 de dano extra por outro lobo presente.
+
+    Envie 1 lobo ao inimigo com menos vida.'
+  UpgradedDescription: 'Mordidas causam 2 de dano extra por outro lobo presente.
+
+    Envie 1 lobo ao inimigo com menos vida.'
+KgH12:
+  Name: No passo
+  Description: 'Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.
+
+    |Virada lunar|.'
+  UpgradedDescription: 'Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.
+
+    |Virada lunar|.'
+KgH13:
+  Name: Acompanhar
+  Description: 'Lobos que retornam ganham 2 de Força.
+
+    Recolha 1 lobo.'
+  UpgradedDescription: 'Lobos que retornam ganham 2 de Força.
+
+    Recolha 1 lobo.'
+KgH14:
+  Name: Inscrição de presa
+  Description: Inscreva permanentemente |Presa| na fase atual.
+  UpgradedDescription: Inscreva permanentemente |Presa| na fase atual.
+KgH15:
+  Name: Inscrição de lar
+  Description: Inscreva permanentemente |Lar| na fase atual.
+  UpgradedDescription: Inscreva permanentemente |Lar| na fase atual.
+KgH16:
+  Name: Inscrição de luz
+  Description: Inscreva permanentemente |Luz| na fase atual.
+  UpgradedDescription: Inscreva permanentemente |Luz| na fase atual.
+KgH17:
+  Name: Segura aí!
+  Description: 'Cause {Damage} de dano.
+
+    Se um lobo for enviado, inflija 2 de Redução Temporária de Poder de Fogo.'
+  UpgradedDescription: 'Cause {Damage} de dano.
+
+    Se um lobo for enviado, inflija 2 de Redução Temporária de Poder de Fogo.'
+KgH18:
+  Name: Me cobre!
+  Description: Recue 1 lobo em postura de ataque para ganhar {Block} de Bloqueio.
+  UpgradedDescription: Recue 1 lobo em postura de ataque para ganhar {Block} de Bloqueio.
+KgH19:
+  Name: Nas sombras
+  Description: Recue 1 lobo em postura de ataque para ganhar 1 de Desvio.
+  UpgradedDescription: Recue 1 lobo em postura de ataque para ganhar 1 de Desvio.
+KgH20:
+  Name: Cercar
+  Description: 'Cause {Damage} de dano.
+
+    Envie todos os lobos em postura de ataque contra o alvo.'
+  UpgradedDescription: 'Cause {Damage} de dano.
+
+    Envie todos os lobos em postura de ataque contra o alvo.'
+KgH21:
+  Name: Mestre do micro
+  Description: Quando uma carta jogada da mão envia ou recua 1 lobo, escolha qual.
+  UpgradedDescription: Quando uma carta jogada da mão envia ou recua 1 lobo, escolha qual.
+KgH22:
+  Name: Matilha crescente
+  Description: 'Define o limite base de lobos para 4 e chama 1.
+
+    Sem efeito com Lobo solitário.'
+  UpgradedDescription: 'Define o limite base de lobos para 4 e chama 1.
+
+    Sem efeito com Lobo solitário.'
+KgH23:
+  Name: Golpe fatal
+  Description: 'O primeiro lobo enviado com pelo menos 10 de Força a cada turno morde mais uma vez.
+
+    Entre ativamente em Lua cheia.'
+  UpgradedDescription: 'O primeiro lobo enviado com pelo menos 10 de Força a cada turno morde mais uma vez.
+
+    Entre ativamente em Lua cheia.'
+KgH24:
+  Name: Primeiro da fila
+  Description: No limite de lobos com todos presentes, cada chamado excedente envia 1 lobo ao inimigo com menos vida.
+  UpgradedDescription: No limite de lobos com todos presentes, cada chamado excedente envia 1 lobo ao inimigo com menos vida.
+KgH25:
+  Name: Na sua sombra
+  Description: Uma vez por turno, quando um Ataque que não envia lobos acertar, o próximo lobo faz um ataque extra igual à sua Força e permanece.
+  UpgradedDescription: Uma vez por turno, quando um Ataque que não envia lobos acertar, o próximo lobo faz um ataque extra igual à sua Força e permanece.
+KgH26:
+  Name: Ficar de guarda
+  Description: 'O próximo lobo ganha 2 de Força e entra em postura de |Contra-ataque|.
+
+    Se todos os lobos presentes estiverem em |Contra-ataque|, prepare 1 para atacar em vez disso.'
+  UpgradedDescription: 'O próximo lobo ganha 2 de Força e entra em postura de |Contra-ataque|.
+
+    Se todos os lobos presentes estiverem em |Contra-ataque|, prepare 1 para atacar em vez disso.'
+KgH27:
+  Name: Vigília noturna
+  Description: Coloque até 2 lobos atacantes em postura de |Contra-ataque|.
+  UpgradedDescription: Coloque até 2 lobos atacantes em postura de |Contra-ataque|.
+KgH28:
+  Name: Presa por presa
+  Description: '|Contra-ataque| causa 3 de dano a mais.'
+  UpgradedDescription: '|Contra-ataque| causa 3 de dano a mais.'
+KgH29:
+  Name: Troca de guarda
+  Description: Recolha 1 lobo após o primeiro |Contra-ataque| de cada turno.
+  UpgradedDescription: Recolha 1 lobo após o primeiro |Contra-ataque| de cada turno.
+KgH30:
+  Name: Guarda atenta
+  Description: Após a primeira carta de Defesa jogada em cada turno, o próximo lobo entra em postura de |Contra-ataque|.
+  UpgradedDescription: Após a primeira carta de Defesa jogada em cada turno, o próximo lobo entra em postura de |Contra-ataque|.
+KgH31:
+  Name: Luar gêmeo
+  Description: Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe 1 de |Desvio| e compre 1 carta.
+  UpgradedDescription: Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe 1 de |Desvio| e compre 1 carta.
+KgH32:
+  Name: Atender ao chamado
+  Description: Após a primeira carta com |Chamado| jogada em cada turno, chame 1 lobo.
+  UpgradedDescription: Após a primeira carta com |Chamado| jogada em cada turno, chame 1 lobo.
+KgH33:
+  Name: Pós-imagem
+  Description: O primeiro lobo enviado a cada turno deixa um duplo em |Contra-ataque| com a mesma Força. Não ocupa espaço e desaparece no início do seu próximo turno.
+  UpgradedDescription: O primeiro lobo enviado a cada turno deixa um duplo em |Contra-ataque| com a mesma Força. Não ocupa espaço e desaparece no início do seu próximo turno.
+KgH34:
+  Name: Reunião ao luar
+  Description: Aumente o limite de lobos em 1 neste turno, até 5. Chame 1 lobo.
+  UpgradedDescription: Aumente o limite de lobos em 1 neste turno, até 5. Chame 1 lobo.
+KgH35:
+  Name: Mordidas dilacerantes
+  Description: Envie 1 lobo para morder o alvo 2 vezes.
+  UpgradedDescription: Envie 1 lobo para morder o alvo 3 vezes.
+KgH36:
+  Name: Comando de garra
+  Description: Dê permanentemente |Envio| a um Ataque do baralho.
+  UpgradedDescription: 'Dê permanentemente |Envio| a um Ataque do baralho.
+
+    Ganhe <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
+KgH37:
+  Name: Lado escuro da lua
+  Description: Após seu primeiro Desvio lunar ativo a cada turno, ative também o efeito base da fase oposta.
+  UpgradedDescription: Após seu primeiro Desvio lunar ativo a cada turno, ative também o efeito base da fase oposta.
+KgH38:
+  Name: Virar o jogo
+  Description: 'O próximo lobo entra em postura de |Contra-ataque|.
+
+    Após cada |Contra-ataque|, todos os lobos ganham 2 de Força neste combate.'
+  UpgradedDescription: 'O próximo lobo entra em postura de |Contra-ataque|.
+
+    Após cada |Contra-ataque|, todos os lobos ganham 2 de Força neste combate.'
+KgH39:
+  Name: Retaliação da matilha
+  Description: Após um |Contra-ataque|, cada lobo em postura de ataque dá um golpe extra contra o atacante.
+  UpgradedDescription: Após um |Contra-ataque|, cada lobo em postura de ataque dá um golpe extra contra o atacante.
+KgH40:
+  Name: Esperar o momento
+  Description: No fim do seu turno, o primeiro lobo que você enviar no próximo turno ganha 1 mordida extra por lobo em postura de ataque.
+  UpgradedDescription: No fim do seu turno, o primeiro lobo que você enviar no próximo turno ganha 1 mordida extra por lobo em postura de ataque.

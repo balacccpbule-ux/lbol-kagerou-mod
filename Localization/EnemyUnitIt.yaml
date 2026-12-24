@@ -1,0 +1,30 @@
+KgKagerouMirror:
+  Name: Kagerou Imaizumi (Specchio)
+  Move:
+  - Artigli lunari
+  - Guardia di bambù
+  - Trasformazione di luna piena
+  - Balzo
+  Title: Licantropa riflessa
+KgImaizumiKagerou:
+  Name: Kagerou Imaizumi
+  Title: Abitante della foresta di bambù sotto la luna piena
+  Move:
+  - Colpo d'artiglio
+  - Guardia di bambù
+  - Ululato di luna piena
+  - Balzo
+KgMalletChampion:
+  Name: Kagerou Imaizumi (Frenesia del Martello)
+  Title: Eco scatenata della luna piena
+  Move:
+  - Assalto d'artigli
+  - Guardia lupina
+  - Ululato di luna piena
+  - Ondata del Martello
+KgGrassrootsWitness:
+  Name: Sekibanki e Wakasagihime
+  Title: Rete Youkai di Base
+KgWriggleWitness:
+  Name: Wriggle Nightbug
+  Title: Luce che striscia nel buio

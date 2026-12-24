@@ -1,0 +1,76 @@
+KgWolfBlood:
+  Name: Wolfsblutlinie
+  Description: 'Fügt {BaseMana} zur Manabasis hinzu. Einige exklusive Karten von |Kagerou| werden dem Kartenpool hinzugefügt.
+
+    Nutze Wildheit zur Verwandlung.
+
+    Erhalte zu Beginn deines Zuges Temporäre Feuerkraft und nach dem Besiegen eines Gegners Ausweichen.
+
+    Zugbeginn: 1 Temporäre Feuerkraft. Gegner besiegt: 1 Ausweichen.'
+  FlavorText: Sanftmut aus Weisheit; Reißzähne für Zwischenfälle.
+  GuestDescription: 'Fügt {BaseMana} zur Manabasis und einige Karten von |Kagerou Imaizumi| dem Kartenpool hinzu.
+
+    Erhalte zu Beginn deines Zuges 1 Temporäre Feuerkraft. Erhalte 1 Ausweichen, wenn ein Gegner stirbt.
+
+    Verwandle dich bei 10 Wildheit. Jede Verwandlung erhöht die Schwelle um 2.'
+KgMoonMantle:
+  Name: Mantel der Jagd
+  Description: 'Fügt {BaseMana} zur Manabasis hinzu.
+
+    Beginne mit 2 Wölfen. Rufe jeden Zug 1 zurück.
+
+    Nur aktive Wechsel. Neumond ruft Wölfe, Erstes Viertel erhöht Macht, Vollmond gewährt <sprite="ManaSprite" name="P"> und verwandelt dich, Letztes Viertel gewährt Ausweichen.
+
+    Andere Phasen kombinieren schwächere Effekte beider Seiten.
+
+    Erhalte 2 Geist bei der ersten Verwandlung pro Kampf.
+
+    Nach deiner ersten Verwandlung pro Kampf kannst du 1 Karte auf der Hand für diesen Kampf |Ruf| verleihen.'
+  FlavorText: Der Mond wächst und schwindet; die Bambusschatten wissen es.
+  GuestDescription: 'Fügt {BaseMana} zur Manabasis und einige Karten von |Kagerou Imaizumi| dem Kartenpool hinzu.
+
+    Rücke nach dem Ausspielen einer Basis-Verteidigungskarte 1 Phase vor und erhalte ihre Belohnungen.
+
+    Natürliche Wechsel gewähren keine Belohnungen.'
+KgWolfFumo:
+  Name: Wolfs-Fumo
+  Description: Heile nach einer Heilung durch einen anderen Effekt {Value1} LP.
+  FlavorText: Wuff! Wuff!
+KgYuukaFumo:
+  Name: Yuuka-Kazami-Fumo
+  Description: 'Füge zu Kampfbeginn eine verbesserte Yuuka Kazami mit |Ätherisch| deiner Hand hinzu.
+
+    Ihre temporären Kosten betragen <sprite="ManaSprite" name="2">.
+
+    Solange eine beschworene Yuuka auf der Hand ist, ziehe zu Zugbeginn 1 zusätzliche Karte und füge dann bis zu 3 |Hochsommerblumen| hinzu (begrenzt durch Handplatz).
+
+    Zusätzlich gezogene Karten gehen ins |Exil| und werden durch Blumen ersetzt, solange sie bleibt.
+
+    Blumen haben |Ätherisch| und spielen sich automatisch beim Ziehen auf die Hand.
+
+    Jede gewährt {FlowerMana}, insgesamt höchstens 3-mal pro eigenem Zug.
+
+    Am Ende der Zugbeginn-Verarbeitung verliert jede beschworene Yuuka 2 Einheit und verlässt bei 0.'
+  FlavorText: „Blumenmeer“
+KgMalletEcho:
+  Name: Echo des Schlegels
+  Description: Erhalte zu Beginn jedes Kampfes {Value1} |Feuerkraft|, {Value1} |Geist|, {Value2} |Temporäre Feuerkraft| und {Value2} |Temporärer Geist|.
+KgEndlessDarkness:
+  Name: Endlose Finsternis
+  Description: 'Entferne beim Aufheben alle Verteidigungskarten aus deinem Deck; erhalte 10 maximale LP pro entfernter Karte.
+
+    Erhalte zu Beginn jedes Kampfes 10 |Feuerkraft|, verliere 10 |Geist| und spiele automatisch 3 zufällige seltene Fähigkeitskarten von Kagerou mit temporären Kosten 0.
+
+    Verliere zu Beginn jedes deiner Züge 10+n LP und 5+n maximale LP (n = aktuelle Zugzahl).
+
+    Immer wenn du persönlich einen Gegner besiegst, heile 10 LP und erhalte 10 maximale LP.'
+  FlavorText: Ich werde dich bestimmt finden.
+KgKogasaCharm:
+  Name: Grusel-Andenken
+  Description: Wende zu Beginn jedes deiner Züge zufällig |Verbesserung| auf {Value1} Karten deiner Hand an.
+  FlavorText: Selbst eine Werwölfin erschrak dabei — voller Erfolg!
+KgMoonMirror:
+  Name: Zwillingsmondspiegel
+  Description: 'Jede Mondphase erhält 1 zusätzlichen Inschriftenplatz.
+
+    Zwillingsmondlicht kann nun erscheinen.'

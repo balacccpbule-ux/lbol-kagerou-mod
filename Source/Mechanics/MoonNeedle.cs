@@ -20,7 +20,7 @@ namespace KagerouPrototype {
   public void Register(bool upgraded){copies.Add(new Copy{Every=upgraded?3:5});NotifyChanged();}
   public string Progress=>string.Join(" / ",copies.Select(c=>c.Progress+"/"+c.Every));
   public string ProgressDetail=>FormatProgress(Progress);
-  public static string FormatProgress(string progress)=>string.IsNullOrEmpty(progress)?"":Wolf055Text.Pick($"进度：{progress}。",$"進度：{progress}。",$"Progress: {progress}.",$"進捗：{progress}。",$"진행도: {progress}.");
+  public static string FormatProgress(string progress)=>string.IsNullOrEmpty(progress)?"":Wolf055Text.PickFormat($"进度：{progress}。",$"進度：{progress}。",$"Progress: {progress}.",$"進捗：{progress}。",$"진행도: {progress}.");
   public int Advance(){int triggers=0;foreach(var c in copies)if(++c.Progress>=c.Every){c.Progress=0;triggers++;}NotifyChanged();return triggers;}
  }
  public sealed partial class KgImaizumiKagerou {

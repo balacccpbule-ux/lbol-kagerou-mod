@@ -1,0 +1,30 @@
+KgKagerouMirror:
+  Name: Kagerou Imaizumi (Bóng Gương)
+  Move:
+  - Vuốt Ánh Trăng
+  - Thế Thủ Rừng Trúc
+  - Biến Hình Trăng Tròn
+  - Vồ Tới
+  Title: Người Sói Trong Gương
+KgImaizumiKagerou:
+  Name: Kagerou Imaizumi
+  Title: Cư dân rừng trúc dưới ánh trăng tròn
+  Move:
+  - Đòn Vuốt
+  - Thế Thủ Rừng Trúc
+  - Tiếng Hú Đêm Trăng Tròn
+  - Vồ Tới
+KgMalletChampion:
+  Name: Kagerou Imaizumi (Cuồng Nộ Vồ)
+  Title: Tiếng Vọng Trăng Tròn Bùng Nổ
+  Move:
+  - Tấn Công Bằng Vuốt
+  - Lang Vệ
+  - Tiếng Hú Trăng Tròn
+  - Làn Sóng Vồ
+KgGrassrootsWitness:
+  Name: Sekibanki và Wakasagihime
+  Title: Mạng Lưới Youkai Bình Dân
+KgWriggleWitness:
+  Name: Wriggle Nightbug
+  Title: Ánh Sáng Len Trong Bóng Tối
