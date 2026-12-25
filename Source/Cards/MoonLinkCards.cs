@@ -96,6 +96,9 @@ namespace KagerouPrototype
     public abstract class KgMoonLinkCard : KgTextCard
     {
         public override bool CanUse => Id == "KgL03" ? (GameRun != null && GameRun.Money >= (IsUpgraded ? 25 : 50)) : base.CanUse;
+        public override string CantUseMessage => Id == "KgL03"
+            ? Wolf055Text.Pick("金钱不足", "金錢不足", "Not enough money", "お金が足りない", "돈이 부족합니다")
+            : base.CantUseMessage;
 
         protected override IEnumerable<BattleAction> Actions(UnitSelector target,ManaGroup mana,Interaction precondition)
         {

@@ -41,7 +41,7 @@ namespace KagerouPrototype {
   bool Dispatch=>Id=="KgH36";
   Card[] Targets()=>GameRun?.BaseDeck.Where(c=>c.InstanceId!=InstanceId&&(Dispatch?KgDispatchImprints.Eligible(c):KgSummonImprints.Eligible(c)&&!KgSummonImprints.Permanent(c))).ToArray()??Array.Empty<Card>();
   public override bool CanUse=>(!Dispatch||GameRun?.Player is KgImaizumiKagerou p&&p.MoonMode)&&Targets().Length>0;
-  public override string CantUseMessage=>Dispatch?Wolf055Text.Pick("没有可赋予派遣的攻击牌","沒有可賦予派遣的攻擊牌","No Attack can gain Dispatch","派遣を付与できる攻撃カードがない","출격을 부여할 공격 카드가 없습니다"):KgLocale.Text("没有可永久刻印的其他牌","No other card can receive a permanent imprint");
+  public override string CantUseMessage=>Dispatch?Wolf055Text.Pick("没有可赋予派遣的攻击牌","沒有可賦予派遣的攻擊牌","No Attack can gain Dispatch","派遣を付与できる攻撃カードがない","출격을 부여할 공격 카드가 없습니다"):Wolf055Text.Pick("没有可永久刻印的其他牌","沒有可永久刻印的其他牌","No other card can receive a permanent imprint","永続刻印できる他のカードがない","영구 각인할 수 있는 다른 카드가 없습니다");
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){
    var options=Targets();if(options.Length==0)yield break;
    var pick=new SelectCardInteraction(1,1,options){Source=this};yield return new InteractionAction(pick);
@@ -62,7 +62,7 @@ namespace KagerouPrototype {
   bool Defensive=>Id=="KgU40";
   Card[] Targets()=>Battle?.HandZone.Where(c=>!ReferenceEquals(c,this)&&KgSummonImprints.Eligible(c)&&!KgSummonImprints.Has(c)).ToArray()??Array.Empty<Card>();
   public override bool CanUse=>Defensive||Targets().Length>0;
-  public override string CantUseMessage=>KgLocale.Text("手中没有可刻印的其他牌","No other hand card can receive an imprint");
+  public override string CantUseMessage=>Wolf055Text.Pick("手中没有可刻印的其他牌","手中沒有可刻印的其他牌","No other hand card can receive an imprint","手札に刻印できる他のカードがない","손패에 각인할 수 있는 다른 카드가 없습니다");
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){
    if(Defensive)yield return new CastBlockShieldAction(Battle.Player,Block);
    var options=Targets();if(options.Length==0||Battle.BattleShouldEnd)yield break;

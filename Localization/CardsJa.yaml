@@ -518,8 +518,8 @@ KgR12:
     |霊力|の補正を受けない。'
 KgR13:
   Name: 沸き立つ獣血
-  Description: '|狼化|するたび、追加で|臨時火力|{TextValue1}と<sprite="ManaSprite" name="R">を得て、カードを1枚引く。'
-  UpgradedDescription: '|狼化|するたび、追加で|臨時火力|{TextValue1}と<sprite="ManaSprite" name="P">を得て、カードを1枚引く。'
+  Description: '|狼化|するたび、追加で|臨時火力|{TextValue1}と<sprite="ManaSprite" name="R">を得て、カードを{TextValue3}枚引く。'
+  UpgradedDescription: '|狼化|するたび、追加で|臨時火力|{TextValue1}と<sprite="ManaSprite" name="P">を得て、カードを{TextValue3}枚引く。'
 KgR14:
   Name: 深く刻まれた月痕
   Description: '自分のターン中、|対向する月相|の組を完成させると、後から入った月相の基本報酬を再び得る。

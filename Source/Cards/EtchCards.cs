@@ -31,7 +31,7 @@ namespace KagerouPrototype {
    string Name(int i)=>i==1?Pick("牙","牙","Fang","牙","송곳니"):
                        i==2?Pick("归","歸","Home","帰","귀환"):Pick("明","明","Light","明","빛");
    string old=first==0?Name(last):marks.Slots==2?Name(first):Name(first)+" / "+Name(last);
-   return "\n<color=#FFBB72>"+Pick("替换「"+old+"」。","替換「"+old+"」。","Replaces "+old+".","「"+old+"」を上書き。",old+" 교체.")+"</color>";
+   return "\n<color=#FFBB72>"+PickFormat($"替换「{old}」。",$"替換「{old}」。",$"Replaces {old}.",$"「{old}」を上書き。",$"{old} 교체.")+"</color>";
   }
   protected override string GetBaseDescription(){
    string text=base.GetBaseDescription();

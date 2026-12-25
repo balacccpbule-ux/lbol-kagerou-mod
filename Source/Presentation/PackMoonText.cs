@@ -15,10 +15,17 @@ namespace KagerouPrototype {
    var lines=new System.Collections.Generic.List<string>(2);
    if(moon.Calls>0){
     int n=moon.Calls;
-    lines.Add(shortForm
-      ?PF($"召唤{n}只狼影",$"召喚{n}隻狼影",$"Call {n} {(n==1?"wolf":"wolves")}",$"狼影を{n}体召喚",$"늑대 {n}마리 소환")
+    if(n==1)
+     lines.Add(shortForm
+      ?P("召唤1只狼影","召喚1隻狼影","Call 1 wolf","狼影を1体召喚","늑대 1마리 소환")
+      :P("召唤1只狼影。达到上限后改为召回离场的狼影。","召喚1隻狼影。達到上限後改為召回離場的狼影。",
+         "Call 1 wolf. At capacity, recall absent wolves instead.",
+         "狼影を1体召喚する。上限に達した場合、代わりに離れた狼影を呼び戻す。","늑대 1마리를 소환한다. 상한에 도달하면 대신 떠난 늑대를 복귀시킨다."));
+    else
+     lines.Add(shortForm
+      ?PF($"召唤{n}只狼影",$"召喚{n}隻狼影",$"Call {n} wolves",$"狼影を{n}体召喚",$"늑대 {n}마리 소환")
       :PF($"召唤{n}只狼影。达到上限后改为召回离场的狼影。",$"召喚{n}隻狼影。達到上限後改為召回離場的狼影。",
-         $"Call {n} {(n==1?"wolf":"wolves")}. At capacity, recall absent wolves instead.",
+         $"Call {n} wolves. At capacity, recall absent wolves instead.",
          $"狼影を{n}体召喚する。上限に達した場合、代わりに離れた狼影を呼び戻す。",$"늑대 {n}마리를 소환한다. 상한에 도달하면 대신 떠난 늑대를 복귀시킨다."));
    }
    if(moon.Might>0){

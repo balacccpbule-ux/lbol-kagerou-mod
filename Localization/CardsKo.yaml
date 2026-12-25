@@ -510,8 +510,8 @@ KgR12:
     같은 양의 방어를 얻습니다. |영력|의 영향을 받지 않습니다.'
 KgR13:
   Name: 끓어오르는 짐승의 피
-  Description: '|늑대화|할 때마다 |일시 화력| {TextValue1} 및 <sprite="ManaSprite" name="R">를 추가로 얻고 카드를 1장 뽑습니다.'
-  UpgradedDescription: '|늑대화|할 때마다 |일시 화력| {TextValue1} 및 <sprite="ManaSprite" name="P">를 추가로 얻고 카드를 1장 뽑습니다.'
+  Description: '|늑대화|할 때마다 |일시 화력| {TextValue1} 및 <sprite="ManaSprite" name="R">를 추가로 얻고 카드를 {TextValue3}장 뽑습니다.'
+  UpgradedDescription: '|늑대화|할 때마다 |일시 화력| {TextValue1} 및 <sprite="ManaSprite" name="P">를 추가로 얻고 카드를 {TextValue3}장 뽑습니다.'
 KgR14:
   Name: 깊이 새긴 달의 흔적
   Description: '내 턴마다 |대립 월상| 한 쌍을 완성하면 나중에 진입한 월상의 기본 보상을 다시 받습니다.

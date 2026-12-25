@@ -19,7 +19,7 @@ namespace KagerouPrototype
 
             public DrawSpaceWord(int draw,int free)
             {
-                Description=KgTextStyle.Format(Pick(
+                Description=KgTextStyle.Format(PickFormat(
                     $"抽{draw}张，打出后空{free}格。",
                     $"抽{draw}張，打出後空{free}格。",
                     $"Draw {draw}. Free slots after play: {free}.",

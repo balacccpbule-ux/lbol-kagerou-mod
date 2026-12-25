@@ -26,7 +26,7 @@ namespace KagerouMpCompat {
  public sealed class Bridge : MonoBehaviour {
   const string Prefix=Plugin.Guid+".mp.v1.";
   const BindingFlags All=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
-  static readonly string[] NumericKeys={"Damage","Block","Shield","ActiveDamage","UltimateDamage","PassiveDamage","RoarPowerReduction","BloodFangStrikes","SecondActiveDamage","FurAvailable","JournalMaxHp","SummonShield","PassiveShield","ActiveBlock","UltimateShield"};
+  static readonly string[] NumericKeys={"Damage","Block","Shield","ActiveDamage","UltimateDamage","PassiveDamage","RoarPowerReduction","BloodFangStrikes","SecondActiveDamage","FurAvailable","JournalMaxHp","SummonShield","PassiveShield","ActiveBlock","UltimateShield","GrazeStrikePreview"};
   static readonly Regex SafeNumber=new Regex(@"^(?:<color=#[0-9a-fA-F]{6,8}>)?-?\d+(?:</color>)?$",RegexOptions.Compiled);
   sealed class ViewCache {public ViewSnapshot Data;public float At;}
   sealed class Tag {public int Owner;public string Key;public bool BaseCall,BasePermanent,BaseDispatch;}
@@ -77,6 +77,11 @@ namespace KagerouMpCompat {
     KgBalanceContext.RemoteHowlUpgrade=HowlOwner;
     KgBalanceContext.Multiplayer=MultiplayerBalance;
     KgPackShotText.RemoteShot=RemoteShot;
+    KgU50.RemotePhase=card=>{
+     if(!MpApi.IsMultiplayer||!CardTags.TryGetValue(card,out var tag))return null;
+     var v=ViewForOwner(tag.Owner);
+     return v==null||!v.InCombat?-2:(v.Phase>=0&&v.Phase<8?v.Phase:-1);
+    };
     KgEtchCard.RemoteWarning=(card,kind)=>{
      if(!MpApi.IsMultiplayer||!CardTags.TryGetValue(card,out var tag))return null;
      var v=ViewForOwner(tag.Owner);
@@ -104,7 +109,7 @@ namespace KagerouMpCompat {
   void Dispose(){
    if(disposed)return;disposed=true;enabled=false;
    if(ReferenceEquals(instance,this)){
-    instance=null;KgPackShotText.RemoteShot=null;KgEtchCard.RemoteWarning=null;
+    instance=null;KgPackShotText.RemoteShot=null;KgU50.RemotePhase=null;KgEtchCard.RemoteWarning=null;
     if(ReferenceEquals(KgBalanceContext.Multiplayer,MultiplayerBalance))KgBalanceContext.Multiplayer=previousBalance;
     if(ReferenceEquals(KgBalanceContext.RemoteHowlUpgrade,HowlOwner))KgBalanceContext.RemoteHowlUpgrade=previousHowlOwner;
    }
@@ -191,7 +196,8 @@ namespace KagerouMpCompat {
      if(key=="FurAvailable"&&card.Id!="KgR19")continue;
      if(key=="RoarPowerReduction"&&card.Id!="KgC05")continue;
      if(key=="BloodFangStrikes"&&card.Id!="KgC03")continue;
-     if(key=="SecondActiveDamage"&&card.Id!="KgU27")continue;
+     if(key=="SecondActiveDamage"&&card.Id!="KgU27"&&card.Id!="KgU54")continue;
+     if(key=="GrazeStrikePreview"&&card.Id!="KgU06")continue;
      if(key=="Damage"&&!card.Config.Damage.HasValue)continue;if(key=="Block"&&!card.Config.Block.HasValue)continue;if(key=="Shield"&&!card.Config.Shield.HasValue)continue;
      if((key=="ActiveDamage"||key=="UltimateDamage"||key=="PassiveDamage"||key=="SecondActiveDamage")&&!(card is KgFriendCard))continue;
      string value=(string)format.Invoke(formatWrapper.GetValue(card),new object[]{key,null});if(SafeNumber.IsMatch(value))values.Add(new NumericView{Key=key,Value=value});
@@ -288,12 +294,15 @@ namespace KagerouMpCompat {
    if(__instance.GetType().Assembly!=typeof(Plugin).Assembly)return;var view=ViewFor(__instance);if(view==null)return;var card=CardFor(__instance,view);if(card!=null&&ManaGroup.TryParse(card.Cost,out var cost)&&cost.Amount>=0&&cost.Amount<=999)__result=cost;
   }
   static void RemoteDescriptionKey(Card __instance, ref string key){
-   if(!(__instance is KgU48 || __instance is KgC05))return;
+   if(!(__instance is KgU48 || __instance is KgC05 || __instance is KgU06 || __instance is KgU50))return;
    if(key!="Description" && key!="NonbattleDescription" && key!="UpgradedDescription" && key!="UpgradedNonbattleDescription")return;
    if(!MpApi.IsMultiplayer || Owner(__instance)==MpApi.LocalPlayerId)return;
-   bool journal=__instance is KgU48;
    var view=ViewFor(__instance);
-   bool live=view!=null && (journal || view.InCombat) && CardFor(__instance,view)?.Values.Any(v=>v.Key==(journal?"JournalMaxHp":"RoarPowerReduction"))==true;
+   bool live;
+   if(__instance is KgU48)live=view!=null && CardFor(__instance,view)?.Values.Any(v=>v.Key=="JournalMaxHp")==true;
+   else if(__instance is KgC05)live=view!=null && view.InCombat && CardFor(__instance,view)?.Values.Any(v=>v.Key=="RoarPowerReduction")==true;
+   else if(__instance is KgU06)live=view!=null && view.InCombat && CardFor(__instance,view)?.Values.Any(v=>v.Key=="GrazeStrikePreview")==true;
+   else live=view!=null && view.InCombat;
    key=__instance.IsUpgraded
     ? (live?"UpgradedDescription":"UpgradedNonbattleDescription")
     : (live?"Description":"NonbattleDescription");
@@ -349,7 +358,7 @@ namespace KagerouMpCompat {
    if(view!=null){switch(key){case "InitialWildThreshold":number=BattleRules.InitialWild(view.CooperativeBalance);break;case "WildNeeded":number=view.WildNeeded;break;case "SpiritLoss":number=view.SpiritLoss;break;case "FuryMana":value=view.FuryMana??"";break;case "FuryBonus":number=view.FuryBonus;break;case "FuryDraw":number=view.FuryDraw;break;case "RetainedCount":number=view.Retained;break;case "FlowerTurns":number=view.FlowerTurns;break;
     case "CurrentMoon":value=view.InCombat&&view.Phase>=0?KgLocale.Text("当前月相：","Current phase: ")+KgVisibleState.PhaseNames[view.Phase]+" ("+view.Levels[view.Phase].Level+")":KgLocale.Text("当前无月相","No active moon phase");break;
     case "MoonDetail":value=view.InCombat&&view.Phase>=0?KgVisibleState.MoonLevelText(view.Levels[view.Phase],view.Rotation):"";break;
-    case "RotationDetail":value=KgLocale.Text("当前轮转储备：","Lunar Cycle charges: ")+view.Rotation;break;
+    case "RotationDetail":value="";break;
     case "WolfResourceDetail":value=view.InCombat?KgVisibleState.WolfSupplyText(view.WolfResourceUsed,0):"";break;
     case "MoonflipForecast":value=view.InCombat&&view.Levels?.Length==8?KgVisibleState.MoonflipText(BattleRules.PreviewSnapshot(view.MoonMode,view.HasMantle,view.Phase,view.NextWolfLevel,view.Rotation,view.Levels,view.WolfResourceUsed,view.Triangle,view.MoonExtraTurnUsed,view.WolfCount,view.PeakWolfCount,view.WildNeeded,view.RationalWolf,view.WolfTurns,view.CooperativeBalance),view.WolfMaxHp,view.ForcedWolfBarrier?100:0,view.ChasePower,view.ChaseDistance,MoonPairRules.FromSnapshot(view.ImprintSeen,view.ImprintCompleted),view.ImprintCopies):"";break;
     case "WolfDetail":value=Wolf055Text.FormCounter(view.TurnWolfCount,view.PeakWolfCount,view.WolfTurns);break;

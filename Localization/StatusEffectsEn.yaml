@@ -458,7 +458,7 @@ KgMalletChampionStatus:
   Name: Echo of Your Past Self
   Description: 'Archetype: {Archetype} ({MechanismState})
 
-    Plays using your last Mallet Echo Kagerou deck that defeated Seija (Draw {DrawCount} | Hand {HandCount} | Discard {DiscardCount} | Exile {ExileCount}).
+    Plays using your last Mallet Echo Kagerou deck that defeated Seija (Draw {DrawCount} · Hand {HandCount} · Discard {DiscardCount} · Exile {ExileCount}).
 
     Phase 1 scales 4/5/6 mana (4–5 plays) and gains +2 Firepower after every 2nd turn. At <=50% HP, Blood Moon Overdrive triggers: cleanses debuffs, gains 30 Block & 20 Shield, then enters 7 mana, 6 plays, and +2 Firepower every turn.
 

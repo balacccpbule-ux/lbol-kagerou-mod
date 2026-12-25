@@ -44,14 +44,21 @@ namespace KagerouPrototype
             return Route(1)+"\n"+Route(-1);
         }
 
+        internal static System.Func<Card,int?> RemotePhase;
         public string ForwardMoon=>AdjacentName(1);
         public string BackwardMoon=>AdjacentName(-1);
         string AdjacentName(int direction){
+            if(RemotePhase?.Invoke(this) is int remote)
+                return remote>=0&&remote<8?KgVisibleState.PhaseNames[AdjacentPhase(remote,direction)]:string.Empty;
             var rules=(Battle?.Player as KgImaizumiKagerou)?.Rules;
             return rules?.HasMoon==true?KgVisibleState.PhaseNames[AdjacentPhase(rules.Phase,direction)]:string.Empty;
         }
         protected override string GetBaseDescription(){
             var text=base.GetBaseDescription();
+            if(RemotePhase?.Invoke(this) is int remote){
+                if(remote<-1)return text;
+                return (remote>=0&&remote<8?RawExtraDescription2:RawExtraDescription1)+"\n"+text;
+            }
             if(!(Battle?.Player is KgImaizumiKagerou owner))return text;
             return (owner.Rules.HasMoon?RawExtraDescription2:RawExtraDescription1)+"\n"+text;
         }

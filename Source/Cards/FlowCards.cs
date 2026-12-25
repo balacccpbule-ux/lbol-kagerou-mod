@@ -61,6 +61,9 @@ namespace KagerouPrototype {
  public abstract class KgMoonVowCard : KgDisposableMarkCard {
   private KgImaizumiKagerou Owner=>Battle?.Player as KgImaizumiKagerou;
   public override bool CanUse=>Owner?.Pack!=null&&Enumerable.Range(0,8).Any(i=>!Owner.LunarProgress.HasMark(i,3));
+  public override string CantUseMessage=>Owner?.Pack==null
+   ?Wolf055Text.Pick("需要B机月下群猎","需要B機月下群獵","Requires Type B Moonlit Hunt","B機「月下の群猟」が必要","B기 달빛 사냥이 필요합니다")
+   :Wolf055Text.Pick("所有月相均已刻有此印","所有月相均已刻有此印","All moon phases already bear this mark","すべての月相にこの月刻がある","모든 월상에 이미 이 각인이 있습니다");
   protected override IEnumerable<BattleAction> Actions(UnitSelector selector,ManaGroup payment,Interaction precondition){
    var owner=Owner;
    if(owner?.Pack==null||IsPlayTwiceToken)yield break;
