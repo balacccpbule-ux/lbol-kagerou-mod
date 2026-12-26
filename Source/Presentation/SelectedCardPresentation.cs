@@ -54,7 +54,10 @@ namespace KagerouPrototype {
   public static bool IsolatingShot=>isolatedShots.Count>0;
   static void Observe(string value){try{Observed?.Invoke(value);}catch{}}
   static void Warn(string message){if(warnings.Add(message))Debug.LogWarning("[Kagerou presentation] "+message);Observe("error:"+message);}
-  public static string GunFor(string card,string fallback)=>plans.TryGetValue(card,out var p)&&p.Attack&&!p.Empty?(card=="KgT06"?"MasterSpark":"Instant.2"):fallback;
+  // These pack cards use the same opening slash as Joint Hunt. Keep the
+  // actual card id on the cue and the editor's confirmed catalogue intact.
+  static string PlanId(string id)=>id is "KgH17" or "KgH20"?"KgI03":id;
+  public static string GunFor(string card,string fallback)=>plans.TryGetValue(PlanId(card),out var p)&&p.Attack&&!p.Empty?(card=="KgT06"?"MasterSpark":"Instant.2"):fallback;
   static BattleAction CueAction(Cue cue){var action=PerformAction.Wait(0);cues.Add(action,cue);return action;}
   public static BattleAction Cast(string card,Unit player){
    // Cast cues never launch guns. Retaliation has a separate, real DamageAction entry below.
@@ -64,18 +67,20 @@ namespace KagerouPrototype {
   }
   public static BattleAction MoonShift(Unit player)=>Cast("KgI06",player);
   static IEnumerable<BattleAction> CardActions(Card card,IEnumerable<BattleAction> original){
-   var plan=plans[card.Id];int hits=0;
+   var plan=plans[PlanId(card.Id)];int hits=0;
    if(!plan.Attack&&card.CardType!=CardType.Friend&&card.Id!="KgU13"&&card.Id!="KgI06"){
     var cast=Cast(card.Id,card.Battle.Player);if(cast!=null)yield return cast;
    }
    if(card.Id=="KgR23")yield return CueAction(new Cue{Card=card.Id,Effects=new[]{"YukariKill"},Sounds=new[]{"MoonC"},Targets=new[]{card.Battle.Player},Player=card.Battle.Player});
    foreach(var action in original){
-    if(plan.Attack&&action is DamageAction)TagHit(card.Id,hits++,action);
+    // Encircle yields its follow-up wolf bites in this same iterator.
+    if(plan.Attack&&action is DamageAction damage&&damage.DealingArgs.DamageInfo.DamageType==DamageType.Attack)
+     TagHit(card.Id,hits++,action);
     yield return action;
    }
   }
   public static void TagHit(string card,int index,BattleAction action){
-   if(!(action is DamageAction damage)||!plans.TryGetValue(card,out var plan)||plan.Empty)return;
+   if(!(action is DamageAction damage)||!plans.TryGetValue(PlanId(card),out var plan)||plan.Empty)return;
    var effects=plan.Effects;
    if(alternating.Contains(card)||randomClaws.Contains(card)){
     var claws=effects.Where(x=>x.StartsWith("MeleeZhua",StringComparison.Ordinal)).ToArray();
@@ -314,7 +319,7 @@ namespace KagerouPrototype {
   static class PlanActions {
    [HarmonyPriority(Priority.Last)]
    static void Postfix(Card __instance,ref IEnumerable<BattleAction> __result){
-    if(__instance.Battle!=null&&plans.TryGetValue(__instance.Id,out var plan)&&!plan.Empty)__result=CardActions(__instance,__result);
+    if(__instance.Battle!=null&&plans.TryGetValue(PlanId(__instance.Id),out var plan)&&!plan.Empty)__result=CardActions(__instance,__result);
    }
   }
   [HarmonyPatch(typeof(GameDirector),"DamageActionViewer")]
