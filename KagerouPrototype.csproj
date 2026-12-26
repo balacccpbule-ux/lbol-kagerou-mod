@@ -11,6 +11,7 @@
     <SideloaderDir Condition="'$(SideloaderDir)' == ''">$(WorkshopDir)\3572815053</SideloaderDir>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Source\Presentation\SpineV4\*"><LogicalName>Kagerou.V4.%(Filename)%(Extension)</LogicalName></EmbeddedResource>
     <Compile Include="Source\**\*.cs" />
     <Reference Include="Unity.InputSystem"><HintPath>$(GameDir)\LBoL_Data\Managed\Unity.InputSystem.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Unity.TextMeshPro"><HintPath>$(GameDir)\LBoL_Data\Managed\Unity.TextMeshPro.dll</HintPath><Private>false</Private></Reference>

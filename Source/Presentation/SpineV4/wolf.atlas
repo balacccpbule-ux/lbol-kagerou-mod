@@ -1,0 +1,321 @@
+wolf-atlas.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pma: false
+hair_back
+  rotate: false
+  xy: 3, 3
+  size: 523, 729
+  orig: 523, 729
+  offset: 0, 0
+  index: -1
+skirt_red
+  rotate: false
+  xy: 533, 3
+  size: 795, 682
+  orig: 795, 682
+  offset: 0, 0
+  index: -1
+skirt_white
+  rotate: false
+  xy: 1335, 3
+  size: 570, 619
+  orig: 570, 619
+  offset: 0, 0
+  index: -1
+hair_outer
+  rotate: false
+  xy: 1335, 628
+  size: 335, 598
+  orig: 335, 598
+  offset: 0, 0
+  index: -1
+tail
+  rotate: false
+  xy: 533, 691
+  size: 629, 495
+  orig: 629, 495
+  offset: 0, 0
+  index: -1
+bodice
+  rotate: false
+  xy: 1677, 628
+  size: 243, 318
+  orig: 243, 318
+  offset: 0, 0
+  index: -1
+hair_tips
+  rotate: false
+  xy: 3, 738
+  size: 181, 302
+  orig: 181, 302
+  offset: 0, 0
+  index: -1
+skirt_black
+  rotate: false
+  xy: 3, 1192
+  size: 856, 296
+  orig: 856, 296
+  offset: 0, 0
+  index: -1
+hair_crown
+  rotate: false
+  xy: 1677, 952
+  size: 316, 270
+  orig: 316, 270
+  offset: 0, 0
+  index: -1
+face
+  rotate: false
+  xy: 865, 1192
+  size: 207, 269
+  orig: 207, 269
+  offset: 0, 0
+  index: -1
+bangs
+  rotate: false
+  xy: 1079, 1192
+  size: 202, 244
+  orig: 202, 244
+  offset: 0, 0
+  index: -1
+cuff_r
+  rotate: false
+  xy: 1677, 1228
+  size: 141, 239
+  orig: 141, 239
+  offset: 0, 0
+  index: -1
+bangs_l
+  rotate: false
+  xy: 1825, 1228
+  size: 137, 225
+  orig: 137, 225
+  offset: 0, 0
+  index: -1
+shoe_l
+  rotate: false
+  xy: 1287, 1232
+  size: 158, 222
+  orig: 158, 222
+  offset: 0, 0
+  index: -1
+cuff_l
+  rotate: false
+  xy: 1451, 1232
+  size: 156, 220
+  orig: 156, 220
+  offset: 0, 0
+  index: -1
+bangs_r
+  rotate: false
+  xy: 1079, 1442
+  size: 123, 214
+  orig: 123, 214
+  offset: 0, 0
+  index: -1
+ear_l
+  rotate: false
+  xy: 1451, 1458
+  size: 152, 197
+  orig: 152, 197
+  offset: 0, 0
+  index: -1
+cape
+  rotate: false
+  xy: 1609, 1473
+  size: 393, 190
+  orig: 393, 190
+  offset: 0, 0
+  index: -1
+shoe_r
+  rotate: false
+  xy: 1209, 1460
+  size: 208, 184
+  orig: 208, 184
+  offset: 0, 0
+  index: -1
+hair_side_r
+  rotate: false
+  xy: 865, 1467
+  size: 101, 179
+  orig: 101, 179
+  offset: 0, 0
+  index: -1
+sleeve_l
+  rotate: false
+  xy: 3, 1494
+  size: 152, 167
+  orig: 152, 167
+  offset: 0, 0
+  index: -1
+ear_r
+  rotate: false
+  xy: 161, 1494
+  size: 142, 161
+  orig: 142, 161
+  offset: 0, 0
+  index: -1
+wrist_r
+  rotate: false
+  xy: 309, 1494
+  size: 103, 161
+  orig: 103, 161
+  offset: 0, 0
+  index: -1
+tie_l
+  rotate: false
+  xy: 973, 1467
+  size: 75, 154
+  orig: 75, 154
+  offset: 0, 0
+  index: -1
+tie_r
+  rotate: false
+  xy: 419, 1494
+  size: 72, 147
+  orig: 72, 147
+  offset: 0, 0
+  index: -1
+hair_side_l
+  rotate: false
+  xy: 497, 1494
+  size: 69, 145
+  orig: 69, 145
+  offset: 0, 0
+  index: -1
+elbow_l
+  rotate: false
+  xy: 573, 1494
+  size: 120, 144
+  orig: 120, 144
+  offset: 0, 0
+  index: -1
+hand_r
+  rotate: false
+  xy: 699, 1494
+  size: 144, 143
+  orig: 144, 143
+  offset: 0, 0
+  index: -1
+hand_l
+  rotate: false
+  xy: 699, 1643
+  size: 129, 128
+  orig: 129, 128
+  offset: 0, 0
+  index: -1
+neck
+  rotate: false
+  xy: 973, 1627
+  size: 98, 126
+  orig: 98, 126
+  offset: 0, 0
+  index: -1
+elbow_r
+  rotate: false
+  xy: 573, 1644
+  size: 65, 120
+  orig: 65, 120
+  offset: 0, 0
+  index: -1
+sleeve_r
+  rotate: false
+  xy: 419, 1647
+  size: 83, 113
+  orig: 83, 113
+  offset: 0, 0
+  index: -1
+wrist_l
+  rotate: false
+  xy: 1209, 1650
+  size: 102, 105
+  orig: 102, 105
+  offset: 0, 0
+  index: -1
+claws_l
+  rotate: false
+  xy: 1317, 1650
+  size: 73, 90
+  orig: 73, 90
+  offset: 0, 0
+  index: -1
+claws_r
+  rotate: false
+  xy: 835, 1652
+  size: 91, 81
+  orig: 91, 81
+  offset: 0, 0
+  index: -1
+brooch
+  rotate: false
+  xy: 161, 1661
+  size: 60, 67
+  orig: 60, 67
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 227, 1661
+  size: 134, 64
+  orig: 134, 64
+  offset: 0, 0
+  index: -1
+eye_r
+  rotate: false
+  xy: 645, 1644
+  size: 46, 59
+  orig: 46, 59
+  offset: 0, 0
+  index: -1
+eye_l
+  rotate: false
+  xy: 1397, 1661
+  size: 90, 55
+  orig: 90, 55
+  offset: 0, 0
+  index: -1
+iris_r
+  rotate: false
+  xy: 2009, 3
+  size: 27, 47
+  orig: 27, 47
+  offset: 0, 0
+  index: -1
+iris_l
+  rotate: false
+  xy: 509, 1645
+  size: 41, 46
+  orig: 41, 46
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 1493, 1661
+  size: 67, 44
+  orig: 67, 44
+  offset: 0, 0
+  index: -1
+brow_l
+  rotate: false
+  xy: 1077, 1662
+  size: 88, 40
+  orig: 88, 40
+  offset: 0, 0
+  index: -1
+brow_r
+  rotate: false
+  xy: 367, 1661
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+fangs
+  rotate: false
+  xy: 3, 1667
+  size: 65, 24
+  orig: 65, 24
+  offset: 0, 0
+  index: -1
