@@ -272,8 +272,8 @@ KgFlowerDebt:
     이 체력 소실로 사망할 수 있습니다.'
 KgMoonMemory:
   Name: "달그림자의 극의"
-  Description: "직접 월상에 진입할 때마다 최저 위력의 늑대에게 위력 +1."
-  Brief: "직접 월상에 진입할 때마다 최저 위력의 늑대에게 위력 +1."
+  Description: "직접 월상에 진입할 때마다 필드의 모든 늑대 위력 +1."
+  Brief: "직접 월상에 진입할 때마다 필드의 모든 늑대 위력 +1."
 KgMoonShiftRule:
   Name: 월상 전환
   Description: '{ManualMoonForecast}
@@ -478,8 +478,8 @@ KgInscription:
   Description: "월상마다 각인 1종, 쌍월경 보유 시 2종. 가득 차면 가장 오래된 각인을 교체한다."
 KgAbilityR09:
   Name: "달그림자 극의"
-  Brief: "직접 월상에 진입할 때마다 최저 위력의 늑대에게 위력 +1."
-  Description: "직접 월상에 진입할 때마다 최저 위력의 늑대에게 위력 +1."
+  Brief: "직접 월상에 진입할 때마다 필드의 모든 늑대 위력 +1."
+  Description: "직접 월상에 진입할 때마다 필드의 모든 늑대 위력 +1."
 KgAbilityH01:
   Name: "고독한 늑대"
   Brief: "늑대 상한 1. 기본 위력 +10. 위력 증가량과 화력 보너스가 2배가 된다."
@@ -498,8 +498,8 @@ KgAbilityH04:
   Description: "턴 시작 시 늑대 1마리를 추가로 복귀시킨다."
 KgAbilityH05:
   Name: "메아리"
-  Brief: "출격할 때마다 남은 늑대 전원의 위력 +1."
-  Description: "출격할 때마다 남은 늑대 전원의 위력 +1."
+  Brief: "출격할 때마다 남은 늑대 전원의 위력 +2."
+  Description: "출격할 때마다 남은 늑대 전원의 위력 +2."
 KgAbilityH06:
   Name: "공평하게"
   Brief: "턴 종료 시 가장 약한 늑대의 위력 +3."
@@ -522,8 +522,8 @@ KgAbilityH10:
   Description: "턴 종료 시 가장 강한 늑대의 위력 +{MightBonus}."
 KgAbilityH11:
   Name: "포위망"
-  Brief: "다른 늑대가 1마리 있을 때마다 물기 피해 +2."
-  Description: "다른 늑대가 1마리 있을 때마다 물기 피해 +2."
+  Brief: "다른 늑대가 1마리 있을 때마다 물기 피해 +3."
+  Description: "다른 늑대가 1마리 있을 때마다 물기 피해 +3."
 KgAbilityH12:
   Name: "일사불란"
   Brief: "늑대가 2마리 이상이고 모두 위력이 같으면 한 번 더 문다."
@@ -538,8 +538,8 @@ KgAbilityH21:
   Description: "손에서 낸 카드로 늑대 1마리를 출격시키거나 물릴 때 직접 고른다."
 KgAbilityH22:
   Name: "무리 확장"
-  Brief: "늑대 상한은 4마리다. 고독한 늑대가 있으면 무효."
-  Description: "늑대 상한은 4마리다. 고독한 늑대가 있으면 무효."
+  Brief: "기본 상한 4마리. 매 턴 두 번째 출격 후 1마리를 복귀시키고 이번 전투 동안 모든 늑대의 위력을 2 올린다. 고독한 늑대일 때 무효."
+  Description: "기본 상한 4마리. 매 턴 두 번째 출격 후 1마리를 복귀시키고 이번 전투 동안 모든 늑대의 위력을 2 올린다. 고독한 늑대일 때 무효."
 KgAbilityH23:
   Name: "일격필살"
   Brief: "매 턴 처음 위력 10 이상인 늑대를 출격시키면 한 번 더 문다."
@@ -554,20 +554,20 @@ KgAbilityH25:
   Description: "턴마다 한 번, 늑대를 보내지 않는 공격 카드가 적중하면 다음 늑대가 위력만큼 추격 피해를 주고 남는다."
 KgAbilityH28:
   Name: "이에는 이"
-  Brief: "|방어 반격| 피해가 3 증가한다."
-  Description: "|방어 반격| 피해가 3 증가한다."
+  Brief: "|방어 반격| 피해가 5 증가한다.\n매 턴 첫 |방어 반격| 후 방어를 5 얻는다."
+  Description: "|방어 반격| 피해가 5 증가한다.\n매 턴 첫 |방어 반격| 후 방어를 5 얻는다."
 KgAbilityH29:
   Name: "교대 근무"
-  Brief: "매 턴 첫 |방어 반격| 후 늑대 1마리를 복귀시킨다."
-  Description: "매 턴 첫 |방어 반격| 후 늑대 1마리를 복귀시킨다."
+  Brief: "매 턴 처음 2회 |방어 반격| 후 늑대를 1마리씩 복귀시킨다."
+  Description: "매 턴 처음 2회 |방어 반격| 후 늑대를 1마리씩 복귀시킨다."
 KgAbilityH30:
   Name: "바람 읽기"
   Brief: "매 턴 첫 방어 카드 사용 후 다음 늑대가 |방어 반격| 태세가 된다."
   Description: "매 턴 첫 방어 카드 사용 후 다음 늑대가 |방어 반격| 태세가 된다."
 KgAbilityH31:
   Name: "두 달의 빛"
-  Brief: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 {Level} 얻고 카드를 {Level}장 뽑는다."
-  Description: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 {Level} 얻고 카드를 {Level}장 뽑는다."
+  Brief: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 {Level} 얻고 카드를 {MoonDraw}장 뽑는다."
+  Description: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 {Level} 얻고 카드를 {MoonDraw}장 뽑는다."
 KgAbilityH32:
   Name: "부름에 응답해"
   Brief: "매 턴 |호응|이 있는 카드를 처음 사용한 후 늑대 1마리를 소환한다."

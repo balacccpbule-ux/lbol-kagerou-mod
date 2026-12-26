@@ -280,8 +280,8 @@ KgFlowerDebt:
     失血可以致死。'
 KgMoonMemory:
   Name: "月影极意"
-  Description: "每次主动入相，威最低的狼影获得1点威。"
-  Brief: "每次主动入相，威最低的狼影获得1点威。"
+  Description: "每次主动入相，所有在场狼影获得1点威。"
+  Brief: "每次主动入相，所有在场狼影获得1点威。"
 KgMoonShiftRule:
   Name: 转月
   Description: '{ManualMoonForecast}
@@ -494,8 +494,8 @@ KgInscription:
   Description: "每个月相可刻入1种月刻，持有重月镜时为2种。满槽时替换最早刻入的一种。"
 KgAbilityR09:
   Name: "月影极意"
-  Brief: "每次主动入相，威最低的狼影获得1点威。"
-  Description: "每次主动入相，威最低的狼影获得1点威。"
+  Brief: "每次主动入相，所有在场狼影获得1点威。"
+  Description: "每次主动入相，所有在场狼影获得1点威。"
 KgAbilityH01:
   Name: "孤狼"
   Brief: "狼影上限为1，基础威+10。威的增长与火力对狼影的加成翻倍。"
@@ -514,8 +514,8 @@ KgAbilityH04:
   Description: "回合开始时，额外召回1只狼影。"
 KgAbilityH05:
   Name: "此起彼伏"
-  Brief: "每派遣1只狼影，其余在场狼影的威+1。"
-  Description: "每派遣1只狼影，其余在场狼影的威+1。"
+  Brief: "每派遣1只狼影，其余在场狼影的威+2。"
+  Description: "每派遣1只狼影，其余在场狼影的威+2。"
 KgAbilityH06:
   Name: "一视同仁"
   Brief: "回合结束时，威最低的狼影获得3点威。"
@@ -538,8 +538,8 @@ KgAbilityH10:
   Description: "回合结束时，威最高的狼影获得{MightBonus}点威。"
 KgAbilityH11:
   Name: "群狼环伺"
-  Brief: "派遣时，每有1只其他在场狼影，本次扑咬伤害+2。"
-  Description: "派遣时，每有1只其他在场狼影，本次扑咬伤害+2。"
+  Brief: "派遣时，每有1只其他在场狼影，本次扑咬伤害+3。"
+  Description: "派遣时，每有1只其他在场狼影，本次扑咬伤害+3。"
 KgAbilityH12:
   Name: "整齐划一"
   Brief: "派遣时，若在场至少2只狼影且威全部相同，额外扑咬1次。"
@@ -554,8 +554,8 @@ KgAbilityH21:
   Description: "用手牌派遣或撤回1只狼影时，可自行选择。"
 KgAbilityH22:
   Name: "狼群壮大"
-  Brief: "狼影上限为4。孤狼时无效。"
-  Description: "狼影上限为4。孤狼时无效。"
+  Brief: "狼影基础上限为4。每回合派遣第2只狼影后，召回1只，本场战斗所有狼影的威+2。孤狼时无效。"
+  Description: "狼影基础上限为4。每回合派遣第2只狼影后，召回1只，本场战斗所有狼影的威+2。孤狼时无效。"
 KgAbilityH23:
   Name: "一击毙命"
   Brief: "每回合首次派遣威至少为10的狼影时，额外扑咬1次。"
@@ -570,20 +570,20 @@ KgAbilityH25:
   Description: "每回合1次，不派遣狼影的攻击牌命中时，预备狼影追击，造成等同于威的伤害后留场。"
 KgAbilityH28:
   Name: "以牙还牙"
-  Brief: "|防反|额外造成3点伤害。"
-  Description: "|防反|额外造成3点伤害。"
+  Brief: "|防反|额外造成5点伤害。\n每回合首次|防反|后，获得5点格挡。"
+  Description: "|防反|额外造成5点伤害。\n每回合首次|防反|后，获得5点格挡。"
 KgAbilityH29:
   Name: "轮值"
-  Brief: "每回合首次|防反|后，召回1只狼影。"
-  Description: "每回合首次|防反|后，召回1只狼影。"
+  Brief: "每回合前2次|防反|后，各召回1只狼影。"
+  Description: "每回合前2次|防反|后，各召回1只狼影。"
 KgAbilityH30:
   Name: "听风辨位"
   Brief: "每回合首次打出防御牌后，预备狼影进入|防反|姿态。"
   Description: "每回合首次打出防御牌后，预备狼影进入|防反|姿态。"
 KgAbilityH31:
   Name: "双月交辉"
-  Brief: "每回合首次主动进入有2种月刻的月相时，获得{Level}层|闪避|，抽{Level}张牌。"
-  Description: "每回合首次主动进入有2种月刻的月相时，获得{Level}层|闪避|，抽{Level}张牌。"
+  Brief: "每回合首次主动进入有2种月刻的月相时，获得{Level}层|闪避|，抽{MoonDraw}张牌。"
+  Description: "每回合首次主动进入有2种月刻的月相时，获得{Level}层|闪避|，抽{MoonDraw}张牌。"
 KgAbilityH32:
   Name: "闻声而来"
   Brief: "每回合首次打出具有|召唤|的牌后，召唤1只狼影。"

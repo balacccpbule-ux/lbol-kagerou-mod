@@ -271,9 +271,9 @@ KgFlowerDebt:
 
     Lượng sinh lực mất này có thể gây tử vong.'
 KgMoonMemory:
-  Name: Tinh Thông Bóng Trăng
-  Description: Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
-  Brief: Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
+  Name: "Tinh Thông Bóng Trăng"
+  Description: "Khi chủ động vào một pha, sói đang có mặt nhận 1 Uy Lực."
+  Brief: "Khi chủ động vào một pha, sói đang có mặt nhận 1 Uy Lực."
 KgMoonShiftRule:
   Name: Chuyển Pha
   Description: '{ManualMoonForecast}
@@ -497,9 +497,9 @@ KgInscription:
   Brief: Mỗi pha giữ 1 dấu ấn (hoặc 2 với Gương Song Nguyệt). Đầy thì dấu cũ nhất bị thay.
   Description: Mỗi pha giữ 1 dấu ấn (hoặc 2 với Gương Song Nguyệt). Đầy thì dấu cũ nhất bị thay.
 KgAbilityR09:
-  Name: Nguyệt Đạo
-  Brief: Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
-  Description: Khi chủ động vào pha, sói yếu nhất của bạn nhận 1 Uy Lực.
+  Name: "Nguyệt Đạo"
+  Brief: "Khi chủ động vào một pha, sói đang có mặt nhận 1 Uy Lực."
+  Description: "Khi chủ động vào một pha, sói đang có mặt nhận 1 Uy Lực."
 KgAbilityH01:
   Name: Sói Cô Độc
   Brief: Giới hạn sói 1. Uy Lực cơ bản +10. Nhân đôi lượng Uy Lực tăng và thưởng từ Hỏa Lực.
@@ -517,9 +517,9 @@ KgAbilityH04:
   Brief: Triệu hồi lại thêm 1 sói đầu lượt.
   Description: Triệu hồi lại thêm 1 sói đầu lượt.
 KgAbilityH05:
-  Name: Hú Liên Hoàn
-  Brief: Mỗi khi phái sói, mọi sói còn lại nhận 1 Uy Lực.
-  Description: Mỗi khi phái sói, mọi sói còn lại nhận 1 Uy Lực.
+  Name: "Hú Liên Hoàn"
+  Brief: "Mỗi khi phái sói, mọi sói còn lại nhận 2 Uy Lực."
+  Description: "Mỗi khi phái sói, mọi sói còn lại nhận 2 Uy Lực."
 KgAbilityH06:
   Name: Không Thiên Vị
   Brief: Cuối lượt, sói yếu nhất nhận 3 Uy Lực.
@@ -541,9 +541,9 @@ KgAbilityH10:
   Brief: Cuối lượt, sói mạnh nhất nhận {MightBonus} Uy Lực.
   Description: Cuối lượt, sói mạnh nhất nhận {MightBonus} Uy Lực.
 KgAbilityH11:
-  Name: Bao Vây
-  Brief: Cú cắn gây thêm 2 sát thương cho mỗi sói khác có mặt.
-  Description: Cú cắn gây thêm 2 sát thương cho mỗi sói khác có mặt.
+  Name: "Bao Vây"
+  Brief: "Cú cắn gây thêm 3 sát thương cho mỗi sói khác có mặt."
+  Description: "Cú cắn gây thêm 3 sát thương cho mỗi sói khác có mặt."
 KgAbilityH12:
   Name: Đồng Điệu
   Brief: Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.
@@ -557,9 +557,9 @@ KgAbilityH21:
   Brief: Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.
   Description: Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.
 KgAbilityH22:
-  Name: Bầy Sói Lớn Dần
-  Brief: Giới hạn sói 4. Vô hiệu với Sói Cô Độc.
-  Description: Giới hạn sói 4. Vô hiệu với Sói Cô Độc.
+  Name: "Bầy Sói Lớn Dần"
+  Brief: "Giới hạn cơ bản là 4 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này. Không có tác dụng với Sói Cô Độc."
+  Description: "Giới hạn cơ bản là 4 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này. Không có tác dụng với Sói Cô Độc."
 KgAbilityH23:
   Name: Đòn Kết Liễu
   Brief: Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.
@@ -573,21 +573,21 @@ KgAbilityH25:
   Brief: Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.
   Description: Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.
 KgAbilityH28:
-  Name: Nanh Đổi Nanh
-  Brief: '|Phản Đòn| gây thêm 3 sát thương.'
-  Description: '|Phản Đòn| gây thêm 3 sát thương.'
+  Name: "Nanh Đổi Nanh"
+  Brief: "|Phản Đòn| gây thêm 5 sát thương.\nSau lần |Phản Đòn| đầu tiên mỗi lượt, nhận 5 Khiên Chắn."
+  Description: "|Phản Đòn| gây thêm 5 sát thương.\nSau lần |Phản Đòn| đầu tiên mỗi lượt, nhận 5 Khiên Chắn."
 KgAbilityH29:
-  Name: Đổi Gác
-  Brief: Triệu hồi lại 1 sói sau lần |Phản Đòn| đầu tiên mỗi lượt.
-  Description: Triệu hồi lại 1 sói sau lần |Phản Đòn| đầu tiên mỗi lượt.
+  Name: "Đổi Gác"
+  Brief: "Sau mỗi lần |Phản Đòn| trong 2 lần đầu của lượt, gọi 1 sói trở về."
+  Description: "Sau mỗi lần |Phản Đòn| trong 2 lần đầu của lượt, gọi 1 sói trở về."
 KgAbilityH30:
   Name: Vệ Binh Cảnh Giác
   Brief: Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.
   Description: Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.
 KgAbilityH31:
-  Name: Song Nguyệt
-  Brief: Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận {Level} |Né Tránh| và rút {Level} lá.
-  Description: Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận {Level} |Né Tránh| và rút {Level} lá.
+  Name: "Song Nguyệt"
+  Brief: "Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận {Level} |Né Tránh| và rút {MoonDraw} lá."
+  Description: "Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận {Level} |Né Tránh| và rút {MoonDraw} lá."
 KgAbilityH32:
   Name: Đáp Lại Tiếng Gọi
   Brief: Sau lá đầu tiên có |Hô Ứng| đánh mỗi lượt, gọi 1 sói.

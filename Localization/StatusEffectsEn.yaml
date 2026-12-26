@@ -272,8 +272,8 @@ KgFlowerDebt:
     This life loss can be lethal.'
 KgMoonMemory:
   Name: "Moonshadow Mastery"
-  Description: "On active phase entry, your weakest wolf gains 1 Might."
-  Brief: "On active phase entry, your weakest wolf gains 1 Might."
+  Description: "On active phase entry, all present wolves gain 1 Might."
+  Brief: "On active phase entry, all present wolves gain 1 Might."
 KgMoonShiftRule:
   Name: Moonshift
   Description: '{ManualMoonForecast}
@@ -478,8 +478,8 @@ KgInscription:
   Description: "Each phase holds 1 mark, or 2 with the Twin Moon Mirror. The oldest mark is replaced when full."
 KgAbilityR09:
   Name: "Moon Mastery"
-  Brief: "On active phase entry, your weakest wolf gains 1 Might."
-  Description: "On active phase entry, your weakest wolf gains 1 Might."
+  Brief: "On active phase entry, all present wolves gain 1 Might."
+  Description: "On active phase entry, all present wolves gain 1 Might."
 KgAbilityH01:
   Name: "Lone Wolf"
   Brief: "Wolf limit 1. Base Might +10. Double Might gains and the Might bonus from Firepower."
@@ -498,8 +498,8 @@ KgAbilityH04:
   Description: "Recall 1 extra wolf at turn start."
 KgAbilityH05:
   Name: "Rolling Howls"
-  Brief: "Whenever a wolf is sent, all wolves still here gain 1 Might."
-  Description: "Whenever a wolf is sent, all wolves still here gain 1 Might."
+  Brief: "Whenever a wolf is sent, all wolves still here gain 2 Might."
+  Description: "Whenever a wolf is sent, all wolves still here gain 2 Might."
 KgAbilityH06:
   Name: "No Favorites"
   Brief: "At turn end, the weakest wolf gains 3 Might."
@@ -522,8 +522,8 @@ KgAbilityH10:
   Description: "At turn end, the strongest wolf gains {MightBonus} Might."
 KgAbilityH11:
   Name: "Surrounded"
-  Brief: "Bites deal 2 extra damage per other wolf present."
-  Description: "Bites deal 2 extra damage per other wolf present."
+  Brief: "Bites deal 3 extra damage per other wolf present."
+  Description: "Bites deal 3 extra damage per other wolf present."
 KgAbilityH12:
   Name: "In Step"
   Brief: "With 2 or more wolves all at equal Might, sent wolves bite once more."
@@ -538,8 +538,8 @@ KgAbilityH21:
   Description: "When a card played from hand sends or withdraws 1 wolf, choose which one."
 KgAbilityH22:
   Name: "Growing Pack"
-  Brief: "Wolf limit 4. Inactive with Lone Wolf."
-  Description: "Wolf limit 4. Inactive with Lone Wolf."
+  Brief: "Base limit 4. After the second dispatch each turn, recall 1 wolf and give all wolves 2 Might for this combat. Inactive with Lone Wolf."
+  Description: "Base limit 4. After the second dispatch each turn, recall 1 wolf and give all wolves 2 Might for this combat. Inactive with Lone Wolf."
 KgAbilityH23:
   Name: "Killing Blow"
   Brief: "The first wolf sent with at least 10 Might each turn bites once more."
@@ -554,20 +554,20 @@ KgAbilityH25:
   Description: "Once per turn, when an Attack that sends no wolves hits, the next wolf makes a follow-up attack for damage equal to its Might and stays."
 KgAbilityH28:
   Name: "Fang for Fang"
-  Brief: "|Counter| deals 3 more damage."
-  Description: "|Counter| deals 3 more damage."
+  Brief: "|Counter| deals 5 more damage.\nGain 5 Block after the first |Counter| each turn."
+  Description: "|Counter| deals 5 more damage.\nGain 5 Block after the first |Counter| each turn."
 KgAbilityH29:
   Name: "Changing Watch"
-  Brief: "Recall 1 wolf after the first |Counter| each turn."
-  Description: "Recall 1 wolf after the first |Counter| each turn."
+  Brief: "Recall 1 wolf after each of the first 2 |Counter|s per turn."
+  Description: "Recall 1 wolf after each of the first 2 |Counter|s per turn."
 KgAbilityH30:
   Name: "Listening Guard"
   Brief: "After the first Defense card played each turn, the next wolf enters |Counter| stance."
   Description: "After the first Defense card played each turn, the next wolf enters |Counter| stance."
 KgAbilityH31:
   Name: "Twin Moonlight"
-  Brief: "The first time each turn you actively enter a phase with 2 marks, gain {Level} |Graze| and draw {Level} card."
-  Description: "The first time each turn you actively enter a phase with 2 marks, gain {Level} |Graze| and draw {Level} card."
+  Brief: "The first time each turn you actively enter a phase with 2 marks, gain {Level} |Graze| and draw {MoonDraw} cards."
+  Description: "The first time each turn you actively enter a phase with 2 marks, gain {Level} |Graze| and draw {MoonDraw} cards."
 KgAbilityH32:
   Name: "Answer the Call"
   Brief: "After the first card with |Call| played each turn, call 1 wolf."

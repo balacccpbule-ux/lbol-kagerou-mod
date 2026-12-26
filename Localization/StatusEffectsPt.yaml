@@ -271,9 +271,9 @@ KgFlowerDebt:
 
     Essa perda de vida pode ser letal.'
 KgMoonMemory:
-  Name: Maestria da sombra lunar
-  Description: Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
-  Brief: Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
+  Name: "Maestria da sombra lunar"
+  Description: "Ao entrar ativamente em uma fase, os lobos presentes ganham 1 de Força."
+  Brief: "Ao entrar ativamente em uma fase, os lobos presentes ganham 1 de Força."
 KgMoonShiftRule:
   Name: Desvio lunar
   Description: '{ManualMoonForecast}
@@ -497,9 +497,9 @@ KgInscription:
   Brief: Cada fase guarda 1 marca, ou 2 com o Espelho da lua gêmea. A marca mais antiga é substituída quando cheia.
   Description: Cada fase guarda 1 marca, ou 2 com o Espelho da lua gêmea. A marca mais antiga é substituída quando cheia.
 KgAbilityR09:
-  Name: Maestria lunar
-  Brief: Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
-  Description: Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
+  Name: "Maestria lunar"
+  Brief: "Ao entrar ativamente em uma fase, os lobos presentes ganham 1 de Força."
+  Description: "Ao entrar ativamente em uma fase, os lobos presentes ganham 1 de Força."
 KgAbilityH01:
   Name: Lobo solitário
   Brief: Limite de lobos 1. Força base +10. Dobra ganhos de Força e o bônus de Força de Poder de Fogo.
@@ -517,9 +517,9 @@ KgAbilityH04:
   Brief: Recolha 1 lobo extra no início do turno.
   Description: Recolha 1 lobo extra no início do turno.
 KgAbilityH05:
-  Name: Uivos contínuos
-  Brief: Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 1 de Força.
-  Description: Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 1 de Força.
+  Name: "Uivos contínuos"
+  Brief: "Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 2 de Força."
+  Description: "Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 2 de Força."
 KgAbilityH06:
   Name: Sem favoritos
   Brief: No fim do turno, o lobo mais fraco ganha 3 de Força.
@@ -541,9 +541,9 @@ KgAbilityH10:
   Brief: No fim do turno, o lobo mais forte ganha {MightBonus} de Força.
   Description: No fim do turno, o lobo mais forte ganha {MightBonus} de Força.
 KgAbilityH11:
-  Name: Cercado
-  Brief: Mordidas causam 2 de dano extra por outro lobo presente.
-  Description: Mordidas causam 2 de dano extra por outro lobo presente.
+  Name: "Cercado"
+  Brief: "Mordidas causam 3 de dano extra por outro lobo presente."
+  Description: "Mordidas causam 3 de dano extra por outro lobo presente."
 KgAbilityH12:
   Name: No passo
   Brief: Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.
@@ -557,9 +557,9 @@ KgAbilityH21:
   Brief: Quando uma carta jogada da mão envia ou recua 1 lobo, escolha qual.
   Description: Quando uma carta jogada da mão envia ou recua 1 lobo, escolha qual.
 KgAbilityH22:
-  Name: Matilha crescente
-  Brief: Limite de lobos 4. Inativo com Lobo solitário.
-  Description: Limite de lobos 4. Inativo com Lobo solitário.
+  Name: "Matilha crescente"
+  Brief: "Limite base de 4 lobos.\nApós o segundo envio de cada turno, traga 1 lobo de volta e dê a todos os lobos 2 de Força neste combate. Sem efeito com Lobo solitário."
+  Description: "Limite base de 4 lobos.\nApós o segundo envio de cada turno, traga 1 lobo de volta e dê a todos os lobos 2 de Força neste combate. Sem efeito com Lobo solitário."
 KgAbilityH23:
   Name: Golpe fatal
   Brief: O primeiro lobo enviado com pelo menos 10 de Força a cada turno morde mais uma vez.
@@ -573,21 +573,21 @@ KgAbilityH25:
   Brief: Uma vez por turno, quando um Ataque que não envia lobos acertar, o próximo lobo faz um ataque extra igual à sua Força e permanece.
   Description: Uma vez por turno, quando um Ataque que não envia lobos acertar, o próximo lobo faz um ataque extra igual à sua Força e permanece.
 KgAbilityH28:
-  Name: Presa por presa
-  Brief: '|Contra-ataque| causa 3 de dano a mais.'
-  Description: '|Contra-ataque| causa 3 de dano a mais.'
+  Name: "Presa por presa"
+  Brief: "|Contra-ataque| causa 5 de dano a mais.\nApós o primeiro |Contra-ataque| do turno, ganhe 5 de Bloqueio."
+  Description: "|Contra-ataque| causa 5 de dano a mais.\nApós o primeiro |Contra-ataque| do turno, ganhe 5 de Bloqueio."
 KgAbilityH29:
-  Name: Troca de guarda
-  Brief: Recolha 1 lobo após o primeiro |Contra-ataque| de cada turno.
-  Description: Recolha 1 lobo após o primeiro |Contra-ataque| de cada turno.
+  Name: "Troca de guarda"
+  Brief: "Traga 1 lobo de volta após cada um dos 2 primeiros |Contra-ataque| do turno."
+  Description: "Traga 1 lobo de volta após cada um dos 2 primeiros |Contra-ataque| do turno."
 KgAbilityH30:
   Name: Guarda atenta
   Brief: Após a primeira carta de Defesa jogada em cada turno, o próximo lobo entra em postura de |Contra-ataque|.
   Description: Após a primeira carta de Defesa jogada em cada turno, o próximo lobo entra em postura de |Contra-ataque|.
 KgAbilityH31:
-  Name: Luar gêmeo
-  Brief: Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe {Level} de |Desvio| e compre {Level} carta.
-  Description: Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe {Level} de |Desvio| e compre {Level} carta.
+  Name: "Luar gêmeo"
+  Brief: "Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe {Level} de |Desvio| e compre {MoonDraw} cartas."
+  Description: "Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe {Level} de |Desvio| e compre {MoonDraw} cartas."
 KgAbilityH32:
   Name: Atender ao chamado
   Brief: Após a primeira carta com |Chamado| jogada em cada turno, chame 1 lobo.

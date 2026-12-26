@@ -59,7 +59,9 @@ namespace KagerouPrototype {
     }
    }
    var moon=p.Etch(kind);
-   if(moon!=null)yield return moon;
+   if(moon==null)yield break;
+   yield return moon;
+   if(Mark>0)foreach(var act in p.ResolveMark(kind))yield return act;
   }
  }
 }

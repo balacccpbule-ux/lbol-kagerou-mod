@@ -71,7 +71,8 @@ namespace KagerouPrototype.Enemies {
    int k=Key(c.CardId);
    bool Send(int i){
     if(!Pack.CanSend(i))return false;
-    int damage=Pack.Send(i,out int hits,out bool graze);
+    int floor=k==35?Pack.BiteFloorBonus(i):0;
+    int damage=Pack.Send(i,out int hits,out bool graze)+floor;
     if(k==35)hits+=c.Upgraded?2:1;
     for(int n=0;n<hits;n++)r.Bites.Add(damage);
     if(graze)r.Graze++;
@@ -93,27 +94,34 @@ namespace KagerouPrototype.Enemies {
     Fire+=moon.Fire;r.Graze+=moon.Graze;
     if(moon.Full){EnteredFull=true;r.Mana++;}
     if(reflected)return;
-    if(Marks.OlderMarks[phase]>0&&DoubleMark>0&&Pack.Claim(31)){r.Graze+=DoubleMark;r.Draw+=DoubleMark;}
+    if(Marks.OlderMarks[phase]>0&&DoubleMark>0&&Pack.Claim(31)){r.Graze+=DoubleMark;r.Draw+=2*DoubleMark;}
     foreach(int mark in new[]{Marks.OlderMarks[phase],Marks.Marks[phase]}){
      if(mark==1)Pack.BoostLow(2);
      if(mark==2&&!Pack.Recall())Pack.Boost(Pack.Best(true),1);
      if(mark==3)r.Draw++;
     }
-    if(Pack.Knows(MoonPack.Mastery))Pack.BoostLow(1);
+    if(Pack.Knows(MoonPack.Mastery))Pack.BoostAll(1);
    }
-   if(k>=14&&k<=16)Marks.Etch(Phase,k-13);
-   else if(k==34){if(Pack.Expand())Call();}
+   if(k>=14&&k<=16){
+    if(Marks.Etch(Phase,k-13)){
+     if(k==14)Pack.BoostLow(2);
+     if(k==15&&!Pack.Recall())Pack.Boost(Pack.Best(true),1);
+     if(k==16)r.Draw++;
+    }
+   }
+   else if(k==34){if(Pack.Expand()){Call();Pack.BoostAll(2);}}
    else if(k==35){Send(Pack.Next);}
    else if(k==18||k==19){
     if(Pack.Depart(Pack.Next)&&k==19)r.Graze++;
    }else if(k==26){
-    if(!Pack.PrepareGuard(2)&&Pack.Guard>=0)Pack.SwitchNext();
+    if(!Pack.PrepareGuard(3)&&Pack.Guard>=0)Pack.SwitchNext();
    }else if(k==27){
-    Pack.PrepareGuard();Pack.PrepareGuard();
+    Pack.PrepareGuard(2);Pack.PrepareGuard(2);
    }else if(k>0&&k!=17&&k!=20){
-    Pack.Learn(k);if(k==10)Favorites++;if(k==31)DoubleMark++;
+    Pack.Learn(k);if(k==22){Call();Call();}else if(HuntOnPlay.For(k)==HuntOpening.Call)Call();else if(k==38){Call();Pack.PrepareGuard();}
+    if(k==10)Favorites++;if(k==31)DoubleMark++;
    }
-   if(c.CardId=="KgI04")Call();
+   if(c.CardId=="KgI04"){Call();r.Draw++;}
    if(c.CardId=="KgR08"){
     foreach(int kind in new[]{1,2,3})if(Marks.Etch(Phase,kind))break;
    }
@@ -124,7 +132,7 @@ namespace KagerouPrototype.Enemies {
    else if(c.Flip)Enter((Phase+4)%8);
    for(int n=0;n<c.MoonShifts;n++)Enter((Phase+1)%8);
    if(c.CardId=="KgC30")Pack.Rally();
-   if(c.CardId=="KgU32")Pack.BoostAll(c.PreviewCard?.Value2??1);
+   if(c.CardId=="KgU32")Pack.BoostForTurn(c.Upgraded?5:3);
    if(c.Dispatch&&k!=17&&c.CardId!="KgI03"&&c.CardId!="Shoot"){
     for(int n=0;n<c.HitCount&&Pack.Available>0;n++)Send(Pack.Next);
    }

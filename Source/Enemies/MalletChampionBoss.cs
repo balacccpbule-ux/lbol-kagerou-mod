@@ -269,7 +269,7 @@ namespace KagerouPrototype.Enemies
                 finally
                 {
                     pack.Depart(guard.Wolf);
-                    if (IsAlive && !battle.BattleShouldEnd && pack.Claim(29)) pack.Recall();
+                    if (IsAlive && !battle.BattleShouldEnd && pack.RotateWatch()) pack.Recall();
                     RefreshStatus();
                 }
             }

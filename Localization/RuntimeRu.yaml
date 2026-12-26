@@ -191,7 +191,7 @@ Cannot inscribe this mark here: Нельзя вписать эту печать 
 Cannot raise the wolf limit: Нельзя больше увеличить лимит волков
 'Charges: {0}; next entry consumes {1}': 'Заряды: {0}; следующий вход тратит {1}'
 Chase {0}: Погоня {0}
-Choose 1 Rare card to add to hand (0 cost, Vanish): Выберите 1 редкую карту в руку (стоимость 0, Исчезновение)
+Choose 1 Rare card to add to hand (0 cost, X unchanged, Vanish): Выберите 1 редкую карту в руку (стоимость 0, Исчезновение) (X без изменений)
 Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): Выберите 1 карту (из редких Навыков Кагэро или 4 совместных редких Навыков)
 Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Выберите 1 улучшенную редкую карту Кагэро в руку перед стартовым добором.
 Choose a Teammate to receive support.: Выберите Товарища для поддержки.

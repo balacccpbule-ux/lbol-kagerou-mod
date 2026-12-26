@@ -63,7 +63,7 @@ namespace KagerouPrototype {
             }finally{
                 pack.Depart(hit.Wolf);
                 if(Pack==pack){
-                    if(IsAlive&&!battle.BattleShouldEnd&&pack.Claim(29))pack.Recall();
+                    if(IsAlive&&!battle.BattleShouldEnd&&pack.RotateWatch())pack.Recall();
                     UpdatePack();
                 }
             }

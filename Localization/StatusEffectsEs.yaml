@@ -271,9 +271,9 @@ KgFlowerDebt:
 
     Esta pérdida de vida puede ser letal.'
 KgMoonMemory:
-  Name: Maestría de sombras lunares
-  Description: Al entrar activamente en una fase, tu lobo más débil gana 1 de Poderío.
-  Brief: Al entrar activamente en una fase, tu lobo más débil gana 1 de Poderío.
+  Name: "Maestría de sombras lunares"
+  Description: "Al entrar activamente en una fase, los lobos presentes ganan 1 de Poderío."
+  Brief: "Al entrar activamente en una fase, los lobos presentes ganan 1 de Poderío."
 KgMoonShiftRule:
   Name: Cambio lunar
   Description: '{ManualMoonForecast}
@@ -497,9 +497,9 @@ KgInscription:
   Brief: Cada fase guarda 1 marca, o 2 con el Espejo de luna gemela. La marca más antigua se reemplaza al llenarse.
   Description: Cada fase guarda 1 marca, o 2 con el Espejo de luna gemela. La marca más antigua se reemplaza al llenarse.
 KgAbilityR09:
-  Name: Maestría lunar
-  Brief: Al entrar activamente en una fase, tu lobo más débil gana 1 de Poderío.
-  Description: Al entrar activamente en una fase, tu lobo más débil gana 1 de Poderío.
+  Name: "Maestría lunar"
+  Brief: "Al entrar activamente en una fase, los lobos presentes ganan 1 de Poderío."
+  Description: "Al entrar activamente en una fase, los lobos presentes ganan 1 de Poderío."
 KgAbilityH01:
   Name: Lobo solitario
   Brief: Límite de lobos 1. Poderío base +10. Duplica ganancias de Poderío y la bonificación de Poderío del Poder.
@@ -517,9 +517,9 @@ KgAbilityH04:
   Brief: Reclama 1 lobo adicional al inicio del turno.
   Description: Reclama 1 lobo adicional al inicio del turno.
 KgAbilityH05:
-  Name: Aullidos sucesivos
-  Brief: Cada vez que se envía un lobo, todos los lobos que quedan ganan 1 de Poderío.
-  Description: Cada vez que se envía un lobo, todos los lobos que quedan ganan 1 de Poderío.
+  Name: "Aullidos sucesivos"
+  Brief: "Cada vez que se envía un lobo, todos los lobos que quedan ganan 2 de Poderío."
+  Description: "Cada vez que se envía un lobo, todos los lobos que quedan ganan 2 de Poderío."
 KgAbilityH06:
   Name: Sin favoritos
   Brief: Al final del turno, el lobo más débil gana 3 de Poderío.
@@ -541,9 +541,9 @@ KgAbilityH10:
   Brief: Al final del turno, el lobo más fuerte gana {MightBonus} de Poderío.
   Description: Al final del turno, el lobo más fuerte gana {MightBonus} de Poderío.
 KgAbilityH11:
-  Name: Rodeado
-  Brief: Los mordiscos infligen 2 de daño extra por cada otro lobo presente.
-  Description: Los mordiscos infligen 2 de daño extra por cada otro lobo presente.
+  Name: "Rodeado"
+  Brief: "Los mordiscos infligen 3 de daño extra por cada otro lobo presente."
+  Description: "Los mordiscos infligen 3 de daño extra por cada otro lobo presente."
 KgAbilityH12:
   Name: Al paso
   Brief: Con 2 o más lobos con el mismo Poderío, los lobos enviados muerden una vez más.
@@ -557,9 +557,9 @@ KgAbilityH21:
   Brief: Cuando una carta jugada desde la mano envía o retira 1 lobo, elige cuál.
   Description: Cuando una carta jugada desde la mano envía o retira 1 lobo, elige cuál.
 KgAbilityH22:
-  Name: Manada creciente
-  Brief: Límite de lobos 4. Inactivo con Lobo solitario.
-  Description: Límite de lobos 4. Inactivo con Lobo solitario.
+  Name: "Manada creciente"
+  Brief: "Límite base de 4 lobos.\nTras el segundo envío de cada turno, regresa 1 lobo y todos los lobos ganan 2 de Poderío en este combate. Sin efecto con Lobo solitario."
+  Description: "Límite base de 4 lobos.\nTras el segundo envío de cada turno, regresa 1 lobo y todos los lobos ganan 2 de Poderío en este combate. Sin efecto con Lobo solitario."
 KgAbilityH23:
   Name: Golpe letal
   Brief: El primer lobo enviado con al menos 10 de Poderío cada turno muerde una vez más.
@@ -573,21 +573,21 @@ KgAbilityH25:
   Brief: Una vez por turno, cuando acierta un Ataque que no envía lobos, el siguiente lobo realiza un ataque extra igual a su Poderío y se queda.
   Description: Una vez por turno, cuando acierta un Ataque que no envía lobos, el siguiente lobo realiza un ataque extra igual a su Poderío y se queda.
 KgAbilityH28:
-  Name: Colmillo por colmillo
-  Brief: '|Contraataque| inflige 3 de daño más.'
-  Description: '|Contraataque| inflige 3 de daño más.'
+  Name: "Colmillo por colmillo"
+  Brief: "|Contraataque| inflige 5 de daño más.\nTras el primer |Contraataque| de cada turno, obtén 5 de Bloqueo."
+  Description: "|Contraataque| inflige 5 de daño más.\nTras el primer |Contraataque| de cada turno, obtén 5 de Bloqueo."
 KgAbilityH29:
-  Name: Relevo de guardia
-  Brief: Reclama 1 lobo tras el primer |Contraataque| de cada turno.
-  Description: Reclama 1 lobo tras el primer |Contraataque| de cada turno.
+  Name: "Relevo de guardia"
+  Brief: "Haz regresar a 1 lobo tras cada uno de los 2 primeros |Contraataque| del turno."
+  Description: "Haz regresar a 1 lobo tras cada uno de los 2 primeros |Contraataque| del turno."
 KgAbilityH30:
   Name: Guardia atenta
   Brief: Tras la primera carta de Defensa jugada cada turno, el siguiente lobo entra en postura de |Contraataque|.
   Description: Tras la primera carta de Defensa jugada cada turno, el siguiente lobo entra en postura de |Contraataque|.
 KgAbilityH31:
-  Name: Luz lunar gemela
-  Brief: La primera vez en cada turno que entres activamente en una fase con 2 marcas, obtén {Level} de |Evasión| y roba {Level} carta.
-  Description: La primera vez en cada turno que entres activamente en una fase con 2 marcas, obtén {Level} de |Evasión| y roba {Level} carta.
+  Name: "Luz lunar gemela"
+  Brief: "La primera vez en cada turno que entres activamente en una fase con 2 marcas, obtén {Level} de |Evasión| y roba {MoonDraw} cartas."
+  Description: "La primera vez en cada turno que entres activamente en una fase con 2 marcas, obtén {Level} de |Evasión| y roba {MoonDraw} cartas."
 KgAbilityH32:
   Name: Responder al llamado
   Brief: Tras la primera carta con |Llamada| jugada cada turno, invoca 1 lobo.

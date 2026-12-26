@@ -108,7 +108,7 @@ namespace KagerouPrototype {
    for(int i=0;i<=entry.Extra;i++){
     if(!IsAlive||Battle.BattleShouldEnd)yield break;
     if(i==1){GetStatusEffect<KgAbilityR14>()?.NotifyActivating();Record("moon_pair_reward",entry.Reward.Phase.ToString(),entry.Extra);}
-    foreach(var a in Reward(entry.Reward,entry.WolfLevel,earned))yield return a;
+    foreach(var a in Reward(entry.Reward,entry.WolfLevel,earned,!natural))yield return a;
    }
    if(!entry.Reward.Valid||!IsAlive||Battle.BattleShouldEnd)yield break;
    // Only real entry earns these; mirror rewards above never re-enter the phase.

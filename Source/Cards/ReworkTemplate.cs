@@ -7,11 +7,11 @@ namespace KagerouPrototype {
   public int D,UD,H=1,UH=1,B,UB,S,US;
   static readonly Dictionary<string,CardNumbers> values=new Dictionary<string,CardNumbers>();
   static CardNumbers(){
-   Damage("U50",7,10);Damage("I01",10,14);Damage("I03",6,9);Damage("H17",4,4);Damage("H20",6,6);Block("H18",12,12);Damage("C01",5,7,2);Damage("C02",8,8);Damage("C03",1,1,3,4);Damage("C04",5,7,2);Damage("C06",1,1,5);
+   Damage("U50",7,10);Damage("I01",10,14);Damage("I03",8,11);Damage("H17",4,4);Damage("H20",6,6);Block("H18",12,12);Damage("C01",5,7,2);Damage("C02",8,8);Damage("C03",1,1,3,4);Damage("C04",5,7,2);Damage("C06",1,1,5);
    Damage("C21",10,15);Damage("U01",7,7,2);Damage("U02",5,7,2);Damage("U04",12,16);Damage("U05",8,10,2);Damage("U06",1,1);Damage("U07",8,12);Damage("U31",8,10);
    Damage("R01",6,8,2);Damage("R02",1,1);Damage("R03",0,0);Damage("R04",10,14);Damage("R23",5,5,2,3);
    Damage("C22",6,8);Damage("C23",7,10);Damage("C25",6,9);Damage("U33",8,11);Block("R10",5,8);
-   Block("I02",10,13);Block("I06",6,9);Block("C07",15,25);Block("C08",5,8);Block("C09",5,8);Block("C10",14,14);Block("C11",12,18);
+   Block("I02",10,13);Block("I06",8,12);Block("C07",15,25);Block("C08",5,8);Block("C09",5,8);Block("C10",14,14);Block("C11",12,18);
    Block("U09",6,9);Block("U11",10,14);Block("U12",8,12);Block("U13",12,16);Block("C18",5,10);
    Block("U10",6,9);Block("R06",6,8);Block("C20",6,9);Damage("T01",0,5);Damage("T06",5,5,1);
    Block("T02",6,8);Shield("T02",3,4);Block("T03",10,13);Shield("T03",5,7);Block("T04",14,18);Shield("T04",7,10);
@@ -81,6 +81,7 @@ namespace KagerouPrototype {
    // Changing wording or moving the keyword must never change that gameplay identity.
    if(d.Basic)kw|=Keyword.Basic;
    if(Slot=="I04")kw|=Keyword.Initial;
+   if(Slot=="H26")kw|=Keyword.Retain;
    if(Slot=="T02"||Slot=="T03"||Slot=="T04"||Slot=="C09"||Slot=="C11"||Slot=="R23")kw|=Keyword.Retain;
    if(Slot=="U07"||Slot=="R03"||Slot=="U31"||Slot=="R01"||Slot=="R04"||Slot=="C21")kw|=Keyword.Accuracy;
    if(Slot=="C03"||Slot=="U38")kw|=Keyword.Exile;

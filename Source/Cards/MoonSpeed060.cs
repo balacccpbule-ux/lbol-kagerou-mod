@@ -11,7 +11,7 @@ using LBoLEntitySideloader.Attributes;
 namespace KagerouPrototype {
  public abstract class KgMoonSpeedTemplate:KgReworkTemplate {
   protected override string Art=>base.Art;
-  public override CardConfig MakeConfig(){var c=base.MakeConfig();if(Slot=="C30"){ConfigAccess.Set(c,"Keywords",Keyword.Exile);ConfigAccess.Set(c,"UpgradedKeywords",Keyword.Exile);}ConfigAccess.Set(c,"RelativeEffects",KgRuleLinks.WithParents(Slot=="C30"?new[]{"KgHuntingPack","KgMoonShiftRule"}:new[]{"KgMoonShiftRule"}));ConfigAccess.Set(c,"UpgradedRelativeEffects",c.RelativeEffects);return c;}
+  public override CardConfig MakeConfig(){var c=base.MakeConfig();if(Slot=="C30"){ConfigAccess.Set(c,"Keywords",Keyword.Exile);ConfigAccess.Set(c,"UpgradedKeywords",Keyword.None);}ConfigAccess.Set(c,"RelativeEffects",KgRuleLinks.WithParents(Slot=="C30"?new[]{"KgHuntingPack","KgMoonShiftRule"}:new[]{"KgMoonShiftRule"}));ConfigAccess.Set(c,"UpgradedRelativeEffects",c.RelativeEffects);return c;}
  }
  public sealed class KgC30Def:KgMoonSpeedTemplate{protected override string Slot=>"C30";}
  public sealed class KgU45Def:KgMoonSpeedTemplate{protected override string Slot=>"U45";}

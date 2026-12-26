@@ -271,9 +271,9 @@ KgFlowerDebt:
 
     Questa perdita di vita può essere letale.'
 KgMoonMemory:
-  Name: Maestria dell'ombra lunare
-  Description: All'ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
-  Brief: All'ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
+  Name: "Maestria dell'ombra lunare"
+  Description: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza."
+  Brief: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza."
 KgMoonShiftRule:
   Name: Cambio lunare
   Description: '{ManualMoonForecast}
@@ -497,9 +497,9 @@ KgInscription:
   Brief: Ogni fase contiene 1 marchio, o 2 con lo Specchio della luna gemella. Il più vecchio viene sostituito quando è pieno.
   Description: Ogni fase contiene 1 marchio, o 2 con lo Specchio della luna gemella. Il più vecchio viene sostituito quando è pieno.
 KgAbilityR09:
-  Name: Maestria lunare
-  Brief: All'ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
-  Description: All'ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
+  Name: "Maestria lunare"
+  Brief: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza."
+  Description: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza."
 KgAbilityH01:
   Name: Lupo solitario
   Brief: Limite lupi 1. Forza base +10. Raddoppia i guadagni di Forza e il bonus di Forza da Potenza.
@@ -517,9 +517,9 @@ KgAbilityH04:
   Brief: Richiama 1 lupo extra all'inizio del turno.
   Description: Richiama 1 lupo extra all'inizio del turno.
 KgAbilityH05:
-  Name: Ululati a catena
-  Brief: Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 1 Forza.
-  Description: Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 1 Forza.
+  Name: "Ululati a catena"
+  Brief: "Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 2 Forza."
+  Description: "Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 2 Forza."
 KgAbilityH06:
   Name: Nessun preferito
   Brief: A fine turno, il lupo più debole ottiene 3 Forza.
@@ -541,9 +541,9 @@ KgAbilityH10:
   Brief: A fine turno, il lupo più forte ottiene {MightBonus} Forza.
   Description: A fine turno, il lupo più forte ottiene {MightBonus} Forza.
 KgAbilityH11:
-  Name: Circondato
-  Brief: I morsi infliggono 2 danni extra per ogni altro lupo presente.
-  Description: I morsi infliggono 2 danni extra per ogni altro lupo presente.
+  Name: "Circondato"
+  Brief: "I morsi infliggono 3 danni extra per ogni altro lupo presente."
+  Description: "I morsi infliggono 3 danni extra per ogni altro lupo presente."
 KgAbilityH12:
   Name: Al passo
   Brief: Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.
@@ -557,9 +557,9 @@ KgAbilityH21:
   Brief: Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.
   Description: Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.
 KgAbilityH22:
-  Name: Branco crescente
-  Brief: Limite lupi 4. Inattivo con Lupo solitario.
-  Description: Limite lupi 4. Inattivo con Lupo solitario.
+  Name: "Branco crescente"
+  Brief: "Limite base di 4 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario."
+  Description: "Limite base di 4 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario."
 KgAbilityH23:
   Name: Colpo mortale
   Brief: Il primo lupo inviato con almeno 10 Forza ogni turno morde una volta in più.
@@ -573,21 +573,21 @@ KgAbilityH25:
   Brief: Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.
   Description: Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.
 KgAbilityH28:
-  Name: Zanna per zanna
-  Brief: '|Contrattacco| infligge 3 danni in più.'
-  Description: '|Contrattacco| infligge 3 danni in più.'
+  Name: "Zanna per zanna"
+  Brief: "|Contrattacco| infligge 5 danni in più.\nDopo il primo |Contrattacco| del turno, ottieni 5 Blocco."
+  Description: "|Contrattacco| infligge 5 danni in più.\nDopo il primo |Contrattacco| del turno, ottieni 5 Blocco."
 KgAbilityH29:
-  Name: Cambio della guardia
-  Brief: Richiama 1 lupo dopo il primo |Contrattacco| di ogni turno.
-  Description: Richiama 1 lupo dopo il primo |Contrattacco| di ogni turno.
+  Name: "Cambio della guardia"
+  Brief: "Richiama 1 lupo dopo ciascuno dei primi 2 |Contrattacco| del turno."
+  Description: "Richiama 1 lupo dopo ciascuno dei primi 2 |Contrattacco| del turno."
 KgAbilityH30:
   Name: Guardia vigile
   Brief: Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.
   Description: Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.
 KgAbilityH31:
-  Name: Doppio chiaro di luna
-  Brief: La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni {Level} |Schivata| e pesca {Level} carta.
-  Description: La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni {Level} |Schivata| e pesca {Level} carta.
+  Name: "Doppio chiaro di luna"
+  Brief: "La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni {Level} |Schivata| e pesca {MoonDraw} carte."
+  Description: "La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni {Level} |Schivata| e pesca {MoonDraw} carte."
 KgAbilityH32:
   Name: Rispondere al richiamo
   Brief: Dopo la prima carta con |Richiamo| giocata ogni turno, chiama 1 lupo.

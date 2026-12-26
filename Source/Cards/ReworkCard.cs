@@ -137,7 +137,9 @@ namespace KagerouPrototype {
      if(!Battle.BattleShouldEnd)yield return Buff<TempFirepower>(ThornFirepower);
      break;
     case "I04":
-     if(p!=null){foreach(var a in p.CallWolves(1))yield return a;foreach(var a in p.Moonflip())yield return a;}break;
+     if(p!=null){foreach(var a in p.CallWolves(1))yield return a;
+       if(!Battle.BattleShouldEnd)yield return new DrawManyCardAction(1);
+       if(!Battle.BattleShouldEnd)foreach(var a in p.Moonflip())yield return a;}break;
     case "I05":yield return Buff<TempFirepower>(N(2,3));if(IsUpgraded){foreach(var a in DrawAttack(1))yield return a;}else yield return new DrawManyCardAction(1);break;
     case "I07":yield return LoseLifeAction(1);if(IsUpgraded)yield return LoseLifeAction(1);yield return new DrawManyCardAction(N(2,3));break;
     case "C04":

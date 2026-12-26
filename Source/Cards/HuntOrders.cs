@@ -74,7 +74,15 @@ namespace KagerouPrototype {
             if(!apply.IsCanceled&&p.GetStatusEffect(effect)!=null&&!pack.Knows(id)){
                 pack.Learn(id);p.UpdatePack();
                 if(!p.IsAlive||Battle.BattleShouldEnd)yield break;
+                if(id==22||id==38){
+                    foreach(var action in p.CallWolves(id==22?2:1))yield return action;
+                    if(!p.IsAlive||Battle.BattleShouldEnd)yield break;
+                    if(id==38){pack.PrepareGuard();p.UpdatePack();}
+                }
                 switch(HuntOnPlay.For(id)){
+                 case HuntOpening.Call:
+                    foreach(var action in p.CallWolves(1))yield return action;
+                    break;
                  case HuntOpening.Full:
                     foreach(var action in p.MoveMoon(target:4))yield return action;
                     break;
@@ -99,30 +107,34 @@ namespace KagerouPrototype {
         if(id==34){
             if(pack?.Expand()==true){
                 foreach(var a in p.CallWolves(1))yield return a;
-                p.UpdatePack();
+                pack.BoostAll(2);p.UpdatePack();
             }
             yield break;
         }
         if(id==26||id==27){
             if(pack==null)yield break;
             if(id==26){
-                if(!pack.PrepareGuard(2)&&pack.Guard>=0)pack.SwitchNext();
+                if(!pack.PrepareGuard(3)&&pack.Guard>=0)pack.SwitchNext();
             }else{
-                for(int j=0;j<2;j++)if(!pack.PrepareGuard())break;
+                for(int j=0;j<2;j++)if(!pack.PrepareGuard(2))break;
             }
             p.UpdatePack();yield break;
         }
         var target=CardType==CardType.Attack||id==35?selector.GetEnemy(Battle):null;
         if(target!=null&&id!=35){
             foreach(var a in Shoot(selector,1))yield return a;
-            if(id==0||id==17||Battle.BattleShouldEnd||!target.IsAlive)yield break;
+            if(id==0||id==17||Battle.BattleShouldEnd||(!target.IsAlive&&id!=20))yield break;
         }
         if(pack==null||pack.Available==0)yield break;
         if(id==20){
             int[] group=Enumerable.Range(0,pack.Count).Where(pack.CanSend).ToArray();
+            // A dead focus cannot cancel the other wolves. The roster is fixed before the volley.
             foreach(int index in group){
-                if(!target.IsAlive||Battle.BattleShouldEnd)yield break;
-                if(pack.CanSend(index))foreach(var a in p.Dispatch(target,index))yield return a;
+                if(Battle.BattleShouldEnd||!p.IsAlive)yield break;
+                if(!pack.CanSend(index))continue;
+                if(!target.IsAlive)target=Battle.AllAliveEnemies.OrderBy(e=>e.Hp).FirstOrDefault();
+                if(target==null)yield break;
+                foreach(var a in p.Encircle(target,index))yield return a;
             }
             yield break;
         }
@@ -136,7 +148,7 @@ namespace KagerouPrototype {
             yield break;
         }
         if(target==null||!target.IsAlive||!pack.CanSend(chosen))yield break;
-        foreach(var a in p.Dispatch(target,chosen,extraBites:id==35?N(1,2):0))yield return a;
+        foreach(var a in p.Dispatch(target,chosen,biteBonus:id==35?pack.BiteFloorBonus(chosen):0,extraBites:id==35?N(1,2):0))yield return a;
 
     }
  }

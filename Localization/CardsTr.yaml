@@ -11,13 +11,9 @@ KgI03:
   Description: '{Damage} hasar ver.'
   UpgradedDescription: '{Damage} hasar ver.'
 KgI04:
-  Name: Sürü Çağrısı
-  Description: '1 kurt çağır.
-
-    |Ay Dönüşü|.'
-  UpgradedDescription: '1 kurt çağır.
-
-    |Ay Dönüşü|.'
+  Name: "Sürü Çağrısı"
+  Description: "1 kurt çağır.\n1 kart çek.\n|Ay Dönüşü|."
+  UpgradedDescription: "1 kurt çağır.\n1 kart çek.\n|Ay Dönüşü|."
 KgI05:
   Name: Pençe Bile
   Description: '2 |Geçici Ateşgücü| kazan.
@@ -509,13 +505,9 @@ KgR08:
   Description: Mevcut evreye kalıcı olarak |Diş|, |Yuva| veya |Işık| nakşet.
   UpgradedDescription: Mevcut evreye kalıcı olarak |Diş|, |Yuva| veya |Işık| nakşet.
 KgR09:
-  Name: Ay Gölgesi Ustalığı
-  Description: 'Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
-
-    |Ay Dönüşü|.'
-  UpgradedDescription: 'Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
-
-    |Ay Dönüşü|.'
+  Name: "Ay Gölgesi Ustalığı"
+  Description: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır.\n|Ay Dönüşü|."
+  UpgradedDescription: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır.\n|Ay Dönüşü|."
 KgR10:
   Name: Bambu Arasında Bir Nefes
   Description: '{TextValue1} kadar |Ruh Biriktir|.
@@ -809,13 +801,9 @@ KgC25:
 
     |Ay Kayışı| {TextValue1}.'
 KgU32:
-  Name: Ay ve Gölge Birlikte
-  Description: '|Ay Kayışı| 1.
-
-    Mevcut kurtlar {TextValue2} Güç kazanır.'
-  UpgradedDescription: '|Ay Kayışı| 1.
-
-    Mevcut kurtlar {TextValue2} Güç kazanır.'
+  Name: "Ay ve Gölge Birlikte"
+  Description: "|Ay Kayışı| 1.\nBu tur, mevcut kurtlar {TextValue2} Güç kazanır."
+  UpgradedDescription: "|Ay Kayışı| 1.\nBu tur, mevcut kurtlar {TextValue2} Güç kazanır."
 KgU33:
   Name: Ay Kıran Darbe
   Description: 'Puan başına hasarı {TextValue1} artırmak için tüm |Geçici Ruh| değerini harca.
@@ -1344,8 +1332,8 @@ KgL02:
   UpgradedDescription: '|Ay Dönüşü|. Tüm düşmanlara 2 |Savunmasız| uygula.'
 KgL03:
   Name: Mehtaplı Ticaret
-  Description: 50 Altın öde. Eline eklemek için rastgele 3 Nadir karttan 1'ini seç; bedeli 0 olur ve |Yok Olma| kazanır.
-  UpgradedDescription: 25 Altın öde. Eline eklemek için rastgele 5 Nadir karttan 1'ini seç; bedeli 0 olur ve |Yok Olma| kazanır.
+  Description: 50 Altın öde. Eline eklemek için rastgele 3 Nadir karttan 1'ini seç; bedeli 0 (X değişmez) olur ve |Yok Olma| kazanır.
+  UpgradedDescription: 25 Altın öde. Eline eklemek için rastgele 5 Nadir karttan 1'ini seç; bedeli 0 (X değişmez) olur ve |Yok Olma| kazanır.
 KgL04:
   Name: 'Göksel: Gelgit Yatıştıran Kilit Taşı'
   Description: '{Shield} |Bariyer| kazan. Tüm düşmanlara 2 |Geçici Azalan Ateşgücü| uygula.'
@@ -1373,9 +1361,9 @@ KgH01:
 
     Aktif olarak Dolunaya gir.'
 KgH02:
-  Name: Sürü Lideri
-  Description: En güçlü kurt 2 Güç kazanır. Önce en güçlüsünü gönder.
-  UpgradedDescription: En güçlü kurt 2 Güç kazanır. Önce en güçlüsünü gönder.
+  Name: "Sürü Lideri"
+  Description: "En güçlü kurt 4 Güç kazanır. Önce en güçlüsünü gönder."
+  UpgradedDescription: "En güçlü kurt 4 Güç kazanır. Önce en güçlüsünü gönder."
 KgH03:
   Name: Sadık Tazı
   Description: 'Her tur dönen ilk kurt Gücünü korur.
@@ -1393,9 +1381,9 @@ KgH04:
 
     1 kurt geri çağır.'
 KgH05:
-  Name: Yankılanan Ulumalar
-  Description: Bir kurt gönderildiğinde burada kalan tüm kurtlar 1 Güç kazanır.
-  UpgradedDescription: Bir kurt gönderildiğinde burada kalan tüm kurtlar 1 Güç kazanır.
+  Name: "Yankılanan Ulumalar"
+  Description: "Bir kurt gönderildiğinde burada kalan tüm kurtlar 2 Güç kazanır."
+  UpgradedDescription: "Bir kurt gönderildiğinde burada kalan tüm kurtlar 2 Güç kazanır."
 KgH06:
   Name: Favori Yok
   Description: Tur sonunda en zayıf kurt 3 Güç kazanır.
@@ -1421,17 +1409,13 @@ KgH09:
 
     En düşük canlı düşmana 1 kurt gönder.'
 KgH10:
-  Name: Gözde
-  Description: Tur sonunda en güçlü kurt 2 Güç kazanır.
-  UpgradedDescription: Tur sonunda en güçlü kurt 2 Güç kazanır.
+  Name: "Gözde"
+  Description: "Tur sonunda en güçlü kurt 3 Güç kazanır."
+  UpgradedDescription: "Tur sonunda en güçlü kurt 3 Güç kazanır."
 KgH11:
-  Name: Kuşatılmış
-  Description: 'Isırıklar mevcut diğer her kurt başına 2 ek hasar verir.
-
-    En düşük canlı düşmana 1 kurt gönder.'
-  UpgradedDescription: 'Isırıklar mevcut diğer her kurt başına 2 ek hasar verir.
-
-    En düşük canlı düşmana 1 kurt gönder.'
+  Name: "Kuşatılmış"
+  Description: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir.\n1 kurt çağır."
+  UpgradedDescription: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir.\n1 kurt çağır."
 KgH12:
   Name: Aynı Adımda
   Description: 'Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
@@ -1449,17 +1433,17 @@ KgH13:
 
     1 kurt geri çağır.'
 KgH14:
-  Name: Diş Nakşı
-  Description: Mevcut evreye kalıcı olarak |Diş| nakşet.
-  UpgradedDescription: Mevcut evreye kalıcı olarak |Diş| nakşet.
+  Name: "Diş Nakşı"
+  Description: "Mevcut evreye kalıcı olarak |Diş| nakşet.\nBu işareti hemen tetikle."
+  UpgradedDescription: "Mevcut evreye kalıcı olarak |Diş| nakşet.\nBu işareti hemen tetikle."
 KgH15:
-  Name: Yuva Nakşı
-  Description: Mevcut evreye kalıcı olarak |Yuva| nakşet.
-  UpgradedDescription: Mevcut evreye kalıcı olarak |Yuva| nakşet.
+  Name: "Yuva Nakşı"
+  Description: "Mevcut evreye kalıcı olarak |Yuva| nakşet.\nBu işareti hemen tetikle."
+  UpgradedDescription: "Mevcut evreye kalıcı olarak |Yuva| nakşet.\nBu işareti hemen tetikle."
 KgH16:
-  Name: Işık Nakşı
-  Description: Mevcut evreye kalıcı olarak |Işık| nakşet.
-  UpgradedDescription: Mevcut evreye kalıcı olarak |Işık| nakşet.
+  Name: "Işık Nakşı"
+  Description: "Mevcut evreye kalıcı olarak |Işık| nakşet.\nBu işareti hemen tetikle."
+  UpgradedDescription: "Mevcut evreye kalıcı olarak |Işık| nakşet.\nBu işareti hemen tetikle."
 KgH17:
   Name: Dur!
   Description: '{Damage} hasar ver.
@@ -1477,25 +1461,17 @@ KgH19:
   Description: 1 Sıyrılma kazanmak için saldırı duruşundaki 1 kurdu geri çek.
   UpgradedDescription: 1 Sıyrılma kazanmak için saldırı duruşundaki 1 kurdu geri çek.
 KgH20:
-  Name: Kuşat
-  Description: '{Damage} hasar ver.
-
-    Saldırı duruşundaki tüm kurtları hedefe gönder.'
-  UpgradedDescription: '{Damage} hasar ver.
-
-    Saldırı duruşundaki tüm kurtları hedefe gönder.'
+  Name: "Kuşat"
+  Description: "{Damage} hasar ver.\nSaldırı duruşundaki tüm kurtları hedefe gönder.\nHer kurdun ilk ısırığı tüm düşmanlara isabet eder."
+  UpgradedDescription: "{Damage} hasar ver.\nSaldırı duruşundaki tüm kurtları hedefe gönder.\nHer kurdun ilk ısırığı tüm düşmanlara isabet eder."
 KgH21:
   Name: Mikro Ustası
   Description: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
   UpgradedDescription: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
 KgH22:
-  Name: Büyüyen Sürü
-  Description: 'Taban kurt sınırını 4 yap ve 1 tane çağır.
-
-    Yalnız Kurt ile etkisizdir.'
-  UpgradedDescription: 'Taban kurt sınırını 4 yap ve 1 tane çağır.
-
-    Yalnız Kurt ile etkisizdir.'
+  Name: "Büyüyen Sürü"
+  Description: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir."
+  UpgradedDescription: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir."
 KgH23:
   Name: Öldürücü Darbe
   Description: 'Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.
@@ -1513,33 +1489,29 @@ KgH25:
   Description: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
   UpgradedDescription: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
 KgH26:
-  Name: Nöbet Tut
-  Description: 'Sıradaki kurt 2 Güç kazanır ve |Karşılık| duruşuna geçer.
-
-    Mevcut tüm kurtlar |Karşılık| duruşundaysa bunun yerine 1 tanesini saldırıya hazırla.'
-  UpgradedDescription: 'Sıradaki kurt 2 Güç kazanır ve |Karşılık| duruşuna geçer.
-
-    Mevcut tüm kurtlar |Karşılık| duruşundaysa bunun yerine 1 tanesini saldırıya hazırla.'
+  Name: "Nöbet Tut"
+  Description: "Sıradaki kurt 3 Güç kazanır ve |Karşılık| duruşuna geçer.\nMevcut tüm kurtlar |Karşılık| duruşundaysa bunun yerine 1 tanesini saldırıya hazırla."
+  UpgradedDescription: "Sıradaki kurt 3 Güç kazanır ve |Karşılık| duruşuna geçer.\nMevcut tüm kurtlar |Karşılık| duruşundaysa bunun yerine 1 tanesini saldırıya hazırla."
 KgH27:
-  Name: Gece Nöbeti
-  Description: En fazla 2 saldıran kurdu |Karşılık| duruşuna al.
-  UpgradedDescription: En fazla 2 saldıran kurdu |Karşılık| duruşuna al.
+  Name: "Gece Nöbeti"
+  Description: "En fazla 2 saldırı kurdu 2 Güç kazanır ve |Karşılık| duruşuna geçer."
+  UpgradedDescription: "En fazla 2 saldırı kurdu 2 Güç kazanır ve |Karşılık| duruşuna geçer."
 KgH28:
-  Name: Dişe Diş
-  Description: '|Karşılık| 3 daha fazla hasar verir.'
-  UpgradedDescription: '|Karşılık| 3 daha fazla hasar verir.'
+  Name: "Dişe Diş"
+  Description: "|Karşılık| 5 daha fazla hasar verir.\nHer turun ilk |Karşılık| etkisinden sonra 5 Blok kazan."
+  UpgradedDescription: "|Karşılık| 5 daha fazla hasar verir.\nHer turun ilk |Karşılık| etkisinden sonra 5 Blok kazan."
 KgH29:
-  Name: Nöbet Değişimi
-  Description: Her tur ilk |Karşılık| sonrasında 1 kurt geri çağır.
-  UpgradedDescription: Her tur ilk |Karşılık| sonrasında 1 kurt geri çağır.
+  Name: "Nöbet Değişimi"
+  Description: "Her tur ilk 2 |Karşılık| etkisinin ardından birer kurt geri çağır."
+  UpgradedDescription: "Her tur ilk 2 |Karşılık| etkisinin ardından birer kurt geri çağır."
 KgH30:
   Name: Tetikte Muhafız
   Description: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
   UpgradedDescription: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
 KgH31:
-  Name: İkiz Mehtap
-  Description: Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde 1 |Sıyrılma| kazan ve 1 kart çek.
-  UpgradedDescription: Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde 1 |Sıyrılma| kazan ve 1 kart çek.
+  Name: "İkiz Mehtap"
+  Description: "Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde 1 |Sıyrılma| kazan ve 2 kart çek."
+  UpgradedDescription: "Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde 1 |Sıyrılma| kazan ve 2 kart çek."
 KgH32:
   Name: Çağrıya Yanıt Ver
   Description: Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.
@@ -1549,13 +1521,13 @@ KgH33:
   Description: Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.
   UpgradedDescription: Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.
 KgH34:
-  Name: Mehtap Toplanışı
-  Description: Bu tur kurt sınırını 1 artır (en fazla 5). 1 kurt çağır.
-  UpgradedDescription: Bu tur kurt sınırını 1 artır (en fazla 5). 1 kurt çağır.
+  Name: "Mehtap Toplanışı"
+  Description: "Bir sonraki turunun başına kadar kurt sınırını 1 artır (en fazla 5).\n1 kurt çağır. Mevcut kurtlar 2 Güç kazanır."
+  UpgradedDescription: "Bir sonraki turunun başına kadar kurt sınırını 1 artır (en fazla 5).\n1 kurt çağır. Mevcut kurtlar 2 Güç kazanır."
 KgH35:
-  Name: Parçalayan Isırıklar
-  Description: Hedefi 2 kez ısırması için 1 kurt gönder.
-  UpgradedDescription: Hedefi 3 kez ısırması için 1 kurt gönder.
+  Name: "Parçalayan Isırıklar"
+  Description: "Hedefi 2 kez ısırması için 1 kurt gönder.\nBu ısırıklar için Güç en az 6 sayılır."
+  UpgradedDescription: "Hedefi 3 kez ısırması için 1 kurt gönder.\nBu ısırıklar için Güç en az 6 sayılır."
 KgH36:
   Name: Pençe Emri
   Description: Destede bir Saldırıya kalıcı olarak |Sevk| ver.
@@ -1567,13 +1539,9 @@ KgH37:
   Description: Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.
   UpgradedDescription: Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.
 KgH38:
-  Name: Roller Değişsin
-  Description: 'Sıradaki kurt |Karşılık| duruşuna geçer.
-
-    Her |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır.'
-  UpgradedDescription: 'Sıradaki kurt |Karşılık| duruşuna geçer.
-
-    Her |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır.'
+  Name: "Roller Değişsin"
+  Description: "1 kurt çağır.\nSıradaki kurt |Karşılık| duruşuna geçer.\nHer |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır."
+  UpgradedDescription: "1 kurt çağır.\nSıradaki kurt |Karşılık| duruşuna geçer.\nHer |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır."
 KgH39:
   Name: Sürü Misillemesi
   Description: Bir |Karşılık| sonrasında saldırı duruşundaki her kurt saldırgana bir kez daha saldırır.

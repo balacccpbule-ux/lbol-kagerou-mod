@@ -191,7 +191,7 @@ Cannot inscribe this mark here: Impossible d'inscrire cette marque ici
 Cannot raise the wolf limit: Impossible d'augmenter la limite de loups
 'Charges: {0}; next entry consumes {1}': 'Charges : {0} ; la prochaine entrée consomme {1}'
 Chase {0}: Poursuite {0}
-Choose 1 Rare card to add to hand (0 cost, Vanish): Choisissez 1 carte Rare à ajouter en main (coût 0, Disparition)
+Choose 1 Rare card to add to hand (0 cost, X unchanged, Vanish): Choisissez 1 carte Rare à ajouter en main (coût 0, Disparition) (X inchangé)
 Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): Choisissez 1 carte (parmi les Compétences Rares de Kagerou ou 4 Compétences Rares inter-mods)
 Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Choisissez 1 carte Rare de Kagerou améliorée à ajouter en main avant de piocher votre main de départ.
 Choose a Teammate to receive support.: Choisissez une Alliée pour recevoir du soutien.

@@ -11,13 +11,9 @@ KgI03:
   Description: Cause {Damage} de dano.
   UpgradedDescription: Cause {Damage} de dano.
 KgI04:
-  Name: Chamado da matilha
-  Description: 'Chame 1 lobo.
-
-    |Virada lunar|.'
-  UpgradedDescription: 'Chame 1 lobo.
-
-    |Virada lunar|.'
+  Name: "Chamado da matilha"
+  Description: "Chame 1 lobo.\nCompre 1 carta.\n|Virada lunar|."
+  UpgradedDescription: "Chame 1 lobo.\nCompre 1 carta.\n|Virada lunar|."
 KgI05:
   Name: Afiar garras
   Description: 'Ganhe 2 de |Poder de Fogo Temporário|.
@@ -509,13 +505,9 @@ KgR08:
   Description: Inscreva permanentemente |Presa|, |Lar| ou |Luz| na fase atual.
   UpgradedDescription: Inscreva permanentemente |Presa|, |Lar| ou |Luz| na fase atual.
 KgR09:
-  Name: Maestria da sombra lunar
-  Description: 'Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
-
-    |Virada lunar|.'
-  UpgradedDescription: 'Ao entrar ativamente em uma fase, seu lobo mais fraco ganha 1 de Força.
-
-    |Virada lunar|.'
+  Name: "Maestria da sombra lunar"
+  Description: "Ao entrar ativamente em uma fase, os lobos presentes ganham 1 de Força.\n|Virada lunar|."
+  UpgradedDescription: "Ao entrar ativamente em uma fase, os lobos presentes ganham 1 de Força.\n|Virada lunar|."
 KgR10:
   Name: Um fôlego entre o bambu
   Description: '|Guardar Espírito| até {TextValue1}.
@@ -809,13 +801,9 @@ KgC25:
 
     |Desvio lunar| {TextValue1}.'
 KgU32:
-  Name: Lua e sombra juntas
-  Description: '|Desvio lunar| 1.
-
-    Os lobos presentes ganham {TextValue2} de Força.'
-  UpgradedDescription: '|Desvio lunar| 1.
-
-    Os lobos presentes ganham {TextValue2} de Força.'
+  Name: "Lua e sombra juntas"
+  Description: "|Desvio lunar| 1.\nNeste turno, os lobos presentes ganham {TextValue2} de Força."
+  UpgradedDescription: "|Desvio lunar| 1.\nNeste turno, os lobos presentes ganham {TextValue2} de Força."
 KgU33:
   Name: Golpe quebra-lua
   Description: 'Gaste todo o |Espírito Temporário| para aumentar o dano em {TextValue1} por ponto.
@@ -1344,8 +1332,8 @@ KgL02:
   UpgradedDescription: '|Virada lunar|. Aplique 2 de |Vulnerável| a todos os inimigos.'
 KgL03:
   Name: Comércio sob a lua
-  Description: Pague 50 de ouro. Escolha 1 de 3 cartas Raras aleatórias para adicionar à mão; seu custo vira 0 e ganha |Desvanecer|.
-  UpgradedDescription: Pague 25 de ouro. Escolha 1 de 5 cartas Raras aleatórias para adicionar à mão; seu custo vira 0 e ganha |Desvanecer|.
+  Description: Pague 50 de ouro. Escolha 1 de 3 cartas Raras aleatórias para adicionar à mão; seu custo vira 0 (X inalterado) e ganha |Desvanecer|.
+  UpgradedDescription: Pague 25 de ouro. Escolha 1 de 5 cartas Raras aleatórias para adicionar à mão; seu custo vira 0 (X inalterado) e ganha |Desvanecer|.
 KgL04:
   Name: 'Celestial: Pedra-chave acalma-maré'
   Description: Ganhe {Shield} de |Barreira|. Aplique 2 de |Redução Temporária de Poder de Fogo| a todos os inimigos.
@@ -1373,9 +1361,9 @@ KgH01:
 
     Entre ativamente em Lua cheia.'
 KgH02:
-  Name: Líder da matilha
-  Description: O lobo mais forte ganha 2 de Força. Envie o mais forte primeiro.
-  UpgradedDescription: O lobo mais forte ganha 2 de Força. Envie o mais forte primeiro.
+  Name: "Líder da matilha"
+  Description: "O lobo mais forte ganha 4 de Força. Envie o mais forte primeiro."
+  UpgradedDescription: "O lobo mais forte ganha 4 de Força. Envie o mais forte primeiro."
 KgH03:
   Name: Cão fiel
   Description: 'O primeiro lobo a retornar a cada turno mantém sua Força.
@@ -1393,9 +1381,9 @@ KgH04:
 
     Recolha 1 lobo.'
 KgH05:
-  Name: Uivos contínuos
-  Description: Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 1 de Força.
-  UpgradedDescription: Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 1 de Força.
+  Name: "Uivos contínuos"
+  Description: "Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 2 de Força."
+  UpgradedDescription: "Sempre que um lobo for enviado, todos os lobos ainda aqui ganham 2 de Força."
 KgH06:
   Name: Sem favoritos
   Description: No fim do turno, o lobo mais fraco ganha 3 de Força.
@@ -1421,17 +1409,13 @@ KgH09:
 
     Envie 1 lobo ao inimigo com menos vida.'
 KgH10:
-  Name: Favorito
-  Description: No fim do turno, o lobo mais forte ganha 2 de Força.
-  UpgradedDescription: No fim do turno, o lobo mais forte ganha 2 de Força.
+  Name: "Favorito"
+  Description: "No fim do turno, o lobo mais forte ganha 3 de Força."
+  UpgradedDescription: "No fim do turno, o lobo mais forte ganha 3 de Força."
 KgH11:
-  Name: Cercado
-  Description: 'Mordidas causam 2 de dano extra por outro lobo presente.
-
-    Envie 1 lobo ao inimigo com menos vida.'
-  UpgradedDescription: 'Mordidas causam 2 de dano extra por outro lobo presente.
-
-    Envie 1 lobo ao inimigo com menos vida.'
+  Name: "Cercado"
+  Description: "Mordidas causam 3 de dano extra por outro lobo presente.\nChame 1 lobo."
+  UpgradedDescription: "Mordidas causam 3 de dano extra por outro lobo presente.\nChame 1 lobo."
 KgH12:
   Name: No passo
   Description: 'Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.
@@ -1449,17 +1433,17 @@ KgH13:
 
     Recolha 1 lobo.'
 KgH14:
-  Name: Inscrição de presa
-  Description: Inscreva permanentemente |Presa| na fase atual.
-  UpgradedDescription: Inscreva permanentemente |Presa| na fase atual.
+  Name: "Inscrição de presa"
+  Description: "Inscreva permanentemente |Presa| na fase atual.\nAtive a nova marca imediatamente."
+  UpgradedDescription: "Inscreva permanentemente |Presa| na fase atual.\nAtive a nova marca imediatamente."
 KgH15:
-  Name: Inscrição de lar
-  Description: Inscreva permanentemente |Lar| na fase atual.
-  UpgradedDescription: Inscreva permanentemente |Lar| na fase atual.
+  Name: "Inscrição de lar"
+  Description: "Inscreva permanentemente |Lar| na fase atual.\nAtive a nova marca imediatamente."
+  UpgradedDescription: "Inscreva permanentemente |Lar| na fase atual.\nAtive a nova marca imediatamente."
 KgH16:
-  Name: Inscrição de luz
-  Description: Inscreva permanentemente |Luz| na fase atual.
-  UpgradedDescription: Inscreva permanentemente |Luz| na fase atual.
+  Name: "Inscrição de luz"
+  Description: "Inscreva permanentemente |Luz| na fase atual.\nAtive a nova marca imediatamente."
+  UpgradedDescription: "Inscreva permanentemente |Luz| na fase atual.\nAtive a nova marca imediatamente."
 KgH17:
   Name: Segura aí!
   Description: 'Cause {Damage} de dano.
@@ -1477,25 +1461,17 @@ KgH19:
   Description: Recue 1 lobo em postura de ataque para ganhar 1 de Desvio.
   UpgradedDescription: Recue 1 lobo em postura de ataque para ganhar 1 de Desvio.
 KgH20:
-  Name: Cercar
-  Description: 'Cause {Damage} de dano.
-
-    Envie todos os lobos em postura de ataque contra o alvo.'
-  UpgradedDescription: 'Cause {Damage} de dano.
-
-    Envie todos os lobos em postura de ataque contra o alvo.'
+  Name: "Cercar"
+  Description: "Cause {Damage} de dano.\nEnvie todos os lobos em postura de ataque contra o alvo.\nA primeira mordida de cada lobo atinge todos os inimigos."
+  UpgradedDescription: "Cause {Damage} de dano.\nEnvie todos os lobos em postura de ataque contra o alvo.\nA primeira mordida de cada lobo atinge todos os inimigos."
 KgH21:
   Name: Mestre do micro
   Description: Quando uma carta jogada da mão envia ou recua 1 lobo, escolha qual.
   UpgradedDescription: Quando uma carta jogada da mão envia ou recua 1 lobo, escolha qual.
 KgH22:
-  Name: Matilha crescente
-  Description: 'Define o limite base de lobos para 4 e chama 1.
-
-    Sem efeito com Lobo solitário.'
-  UpgradedDescription: 'Define o limite base de lobos para 4 e chama 1.
-
-    Sem efeito com Lobo solitário.'
+  Name: "Matilha crescente"
+  Description: "Limite base de 4 lobos. Chame 2 lobos.\nApós o segundo envio de cada turno, traga 1 lobo de volta e dê a todos os lobos 2 de Força neste combate. Sem efeito com Lobo solitário."
+  UpgradedDescription: "Limite base de 4 lobos. Chame 2 lobos.\nApós o segundo envio de cada turno, traga 1 lobo de volta e dê a todos os lobos 2 de Força neste combate. Sem efeito com Lobo solitário."
 KgH23:
   Name: Golpe fatal
   Description: 'O primeiro lobo enviado com pelo menos 10 de Força a cada turno morde mais uma vez.
@@ -1513,33 +1489,29 @@ KgH25:
   Description: Uma vez por turno, quando um Ataque que não envia lobos acertar, o próximo lobo faz um ataque extra igual à sua Força e permanece.
   UpgradedDescription: Uma vez por turno, quando um Ataque que não envia lobos acertar, o próximo lobo faz um ataque extra igual à sua Força e permanece.
 KgH26:
-  Name: Ficar de guarda
-  Description: 'O próximo lobo ganha 2 de Força e entra em postura de |Contra-ataque|.
-
-    Se todos os lobos presentes estiverem em |Contra-ataque|, prepare 1 para atacar em vez disso.'
-  UpgradedDescription: 'O próximo lobo ganha 2 de Força e entra em postura de |Contra-ataque|.
-
-    Se todos os lobos presentes estiverem em |Contra-ataque|, prepare 1 para atacar em vez disso.'
+  Name: "Ficar de guarda"
+  Description: "O próximo lobo ganha 3 de Força e entra em postura de |Contra-ataque|.\nSe todos os lobos presentes estiverem em |Contra-ataque|, prepare 1 para atacar em vez disso."
+  UpgradedDescription: "O próximo lobo ganha 3 de Força e entra em postura de |Contra-ataque|.\nSe todos os lobos presentes estiverem em |Contra-ataque|, prepare 1 para atacar em vez disso."
 KgH27:
-  Name: Vigília noturna
-  Description: Coloque até 2 lobos atacantes em postura de |Contra-ataque|.
-  UpgradedDescription: Coloque até 2 lobos atacantes em postura de |Contra-ataque|.
+  Name: "Vigília noturna"
+  Description: "Até 2 lobos em ataque ganham 2 de Força e assumem a postura de |Contra-ataque|."
+  UpgradedDescription: "Até 2 lobos em ataque ganham 2 de Força e assumem a postura de |Contra-ataque|."
 KgH28:
-  Name: Presa por presa
-  Description: '|Contra-ataque| causa 3 de dano a mais.'
-  UpgradedDescription: '|Contra-ataque| causa 3 de dano a mais.'
+  Name: "Presa por presa"
+  Description: "|Contra-ataque| causa 5 de dano a mais.\nApós o primeiro |Contra-ataque| do turno, ganhe 5 de Bloqueio."
+  UpgradedDescription: "|Contra-ataque| causa 5 de dano a mais.\nApós o primeiro |Contra-ataque| do turno, ganhe 5 de Bloqueio."
 KgH29:
-  Name: Troca de guarda
-  Description: Recolha 1 lobo após o primeiro |Contra-ataque| de cada turno.
-  UpgradedDescription: Recolha 1 lobo após o primeiro |Contra-ataque| de cada turno.
+  Name: "Troca de guarda"
+  Description: "Traga 1 lobo de volta após cada um dos 2 primeiros |Contra-ataque| do turno."
+  UpgradedDescription: "Traga 1 lobo de volta após cada um dos 2 primeiros |Contra-ataque| do turno."
 KgH30:
   Name: Guarda atenta
   Description: Após a primeira carta de Defesa jogada em cada turno, o próximo lobo entra em postura de |Contra-ataque|.
   UpgradedDescription: Após a primeira carta de Defesa jogada em cada turno, o próximo lobo entra em postura de |Contra-ataque|.
 KgH31:
-  Name: Luar gêmeo
-  Description: Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe 1 de |Desvio| e compre 1 carta.
-  UpgradedDescription: Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe 1 de |Desvio| e compre 1 carta.
+  Name: "Luar gêmeo"
+  Description: "Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe 1 de |Desvio| e compre 2 cartas."
+  UpgradedDescription: "Na primeira vez por turno que entrar ativamente em uma fase com 2 marcas, ganhe 1 de |Desvio| e compre 2 cartas."
 KgH32:
   Name: Atender ao chamado
   Description: Após a primeira carta com |Chamado| jogada em cada turno, chame 1 lobo.
@@ -1549,13 +1521,13 @@ KgH33:
   Description: O primeiro lobo enviado a cada turno deixa um duplo em |Contra-ataque| com a mesma Força. Não ocupa espaço e desaparece no início do seu próximo turno.
   UpgradedDescription: O primeiro lobo enviado a cada turno deixa um duplo em |Contra-ataque| com a mesma Força. Não ocupa espaço e desaparece no início do seu próximo turno.
 KgH34:
-  Name: Reunião ao luar
-  Description: Aumente o limite de lobos em 1 neste turno, até 5. Chame 1 lobo.
-  UpgradedDescription: Aumente o limite de lobos em 1 neste turno, até 5. Chame 1 lobo.
+  Name: "Reunião ao luar"
+  Description: "Aumente o limite de lobos em 1 (máx. 5) até o início do seu próximo turno.\nChame 1 lobo. Os lobos presentes ganham 2 de Força."
+  UpgradedDescription: "Aumente o limite de lobos em 1 (máx. 5) até o início do seu próximo turno.\nChame 1 lobo. Os lobos presentes ganham 2 de Força."
 KgH35:
-  Name: Mordidas dilacerantes
-  Description: Envie 1 lobo para morder o alvo 2 vezes.
-  UpgradedDescription: Envie 1 lobo para morder o alvo 3 vezes.
+  Name: "Mordidas dilacerantes"
+  Description: "Envie 1 lobo para morder o alvo 2 vezes.\nForça mínima de 6 para essas mordidas."
+  UpgradedDescription: "Envie 1 lobo para morder o alvo 3 vezes.\nForça mínima de 6 para essas mordidas."
 KgH36:
   Name: Comando de garra
   Description: Dê permanentemente |Envio| a um Ataque do baralho.
@@ -1567,13 +1539,9 @@ KgH37:
   Description: Após seu primeiro Desvio lunar ativo a cada turno, ative também o efeito base da fase oposta.
   UpgradedDescription: Após seu primeiro Desvio lunar ativo a cada turno, ative também o efeito base da fase oposta.
 KgH38:
-  Name: Virar o jogo
-  Description: 'O próximo lobo entra em postura de |Contra-ataque|.
-
-    Após cada |Contra-ataque|, todos os lobos ganham 2 de Força neste combate.'
-  UpgradedDescription: 'O próximo lobo entra em postura de |Contra-ataque|.
-
-    Após cada |Contra-ataque|, todos os lobos ganham 2 de Força neste combate.'
+  Name: "Virar o jogo"
+  Description: "Chame 1 lobo.\nO próximo lobo entra em postura de |Contra-ataque|.\nApós cada |Contra-ataque|, todos os lobos ganham 2 de Força neste combate."
+  UpgradedDescription: "Chame 1 lobo.\nO próximo lobo entra em postura de |Contra-ataque|.\nApós cada |Contra-ataque|, todos os lobos ganham 2 de Força neste combate."
 KgH39:
   Name: Retaliação da matilha
   Description: Após um |Contra-ataque|, cada lobo em postura de ataque dá um golpe extra contra o atacante.

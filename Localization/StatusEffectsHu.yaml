@@ -271,9 +271,9 @@ KgFlowerDebt:
 
     Ez az életvesztés halálos lehet.'
 KgMoonMemory:
-  Name: Holdárny-mesterség
-  Description: Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
-  Brief: Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
+  Name: "Holdárny-mesterség"
+  Description: "Aktív fázisváltáskor, a jelenlévő farkasok 1 Erőt kapnak."
+  Brief: "Aktív fázisváltáskor, a jelenlévő farkasok 1 Erőt kapnak."
 KgMoonShiftRule:
   Name: Holdváltás
   Description: '{ManualMoonForecast}
@@ -497,9 +497,9 @@ KgInscription:
   Brief: Minden fázis 1 jelet tárol (Ikerhold tükörrel 2-t). Ha megtelt, a legrégebbi lecserélődik.
   Description: Minden fázis 1 jelet tárol (Ikerhold tükörrel 2-t). Ha megtelt, a legrégebbi lecserélődik.
 KgAbilityR09:
-  Name: Holdmesterség
-  Brief: Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
-  Description: Aktív fázisba lépéskor leggyengébb farkasod 1 Erőt kap.
+  Name: "Holdmesterség"
+  Brief: "Aktív fázisváltáskor, a jelenlévő farkasok 1 Erőt kapnak."
+  Description: "Aktív fázisváltáskor, a jelenlévő farkasok 1 Erőt kapnak."
 KgAbilityH01:
   Name: Magányos farkas
   Brief: Farkaskorlát 1. Alap Erő +10. Megduplázza az Erő-nyereséget és a Tűzerőből származó Erő-bónuszt.
@@ -517,9 +517,9 @@ KgAbilityH04:
   Brief: Hívj vissza 1 extra farkast kör elején.
   Description: Hívj vissza 1 extra farkast kör elején.
 KgAbilityH05:
-  Name: Gördülő üvöltések
-  Brief: Amikor egy farkast elküldesz, az összes itt maradó farkas 1 Erőt kap.
-  Description: Amikor egy farkast elküldesz, az összes itt maradó farkas 1 Erőt kap.
+  Name: "Gördülő üvöltések"
+  Brief: "Amikor egy farkast elküldesz, az összes itt maradó farkas 2 Erőt kap."
+  Description: "Amikor egy farkast elküldesz, az összes itt maradó farkas 2 Erőt kap."
 KgAbilityH06:
   Name: Nincs kedvenc
   Brief: Kör végén a leggyengébb farkas 3 Erőt kap.
@@ -541,9 +541,9 @@ KgAbilityH10:
   Brief: Kör végén a legerősebb farkas {MightBonus} Erőt kap.
   Description: Kör végén a legerősebb farkas {MightBonus} Erőt kap.
 KgAbilityH11:
-  Name: Bekerítve
-  Brief: A harapások minden más jelenlévő farkas után 2 extra sebzést okoznak.
-  Description: A harapások minden más jelenlévő farkas után 2 extra sebzést okoznak.
+  Name: "Bekerítve"
+  Brief: "A harapások minden más jelenlévő farkas után 3 extra sebzést okoznak."
+  Description: "A harapások minden más jelenlévő farkas után 3 extra sebzést okoznak."
 KgAbilityH12:
   Name: Lépést tartva
   Brief: Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.
@@ -557,9 +557,9 @@ KgAbilityH21:
   Brief: Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.
   Description: Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.
 KgAbilityH22:
-  Name: Növekvő falka
-  Brief: Farkaskorlát 4. Magányos farkassal inaktív.
-  Description: Farkaskorlát 4. Magányos farkassal inaktív.
+  Name: "Növekvő falka"
+  Brief: "Az alapkorlát 4 farkas.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra. Magányos farkassal nincs hatása."
+  Description: "Az alapkorlát 4 farkas.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra. Magányos farkassal nincs hatása."
 KgAbilityH23:
   Name: Halálos csapás
   Brief: A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.
@@ -573,21 +573,21 @@ KgAbilityH25:
   Brief: Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.
   Description: Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.
 KgAbilityH28:
-  Name: Fogat fogért
-  Brief: Az |Ellentámadás| 3-mal több sebzést okoz.
-  Description: Az |Ellentámadás| 3-mal több sebzést okoz.
+  Name: "Fogat fogért"
+  Brief: "Az |Ellentámadás| 5-tel több sebzést okoz.\nA kör első |Ellentámadás| akciója után kapsz 5 Blokkot."
+  Description: "Az |Ellentámadás| 5-tel több sebzést okoz.\nA kör első |Ellentámadás| akciója után kapsz 5 Blokkot."
 KgAbilityH29:
-  Name: Őrségváltás
-  Brief: Hívj vissza 1 farkast körönként az első |Ellentámadás| után.
-  Description: Hívj vissza 1 farkast körönként az első |Ellentámadás| után.
+  Name: "Őrségváltás"
+  Brief: "A kör első 2 |Ellentámadás| akciója után egyenként 1 farkast hívj vissza."
+  Description: "A kör első 2 |Ellentámadás| akciója után egyenként 1 farkast hívj vissza."
 KgAbilityH30:
   Name: Figyelő őr
   Brief: Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.
   Description: Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.
 KgAbilityH31:
-  Name: Ikertelihold
-  Brief: Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz {Level} |Kitérés|-t és húzz {Level} lapot.
-  Description: Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz {Level} |Kitérés|-t és húzz {Level} lapot.
+  Name: "Ikertelihold"
+  Brief: "Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz {Level} |Kitérés|-t és húzz {MoonDraw} lapot."
+  Description: "Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz {Level} |Kitérés|-t és húzz {MoonDraw} lapot."
 KgAbilityH32:
   Name: Válasz a hívásra
   Brief: Körönként az első |Hívás|-os lap után hívj 1 farkast.

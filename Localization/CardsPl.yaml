@@ -11,13 +11,9 @@ KgI03:
   Description: Zadaj {Damage} obrażeń.
   UpgradedDescription: Zadaj {Damage} obrażeń.
 KgI04:
-  Name: Zew watahy
-  Description: 'Wezwij 1 wilka.
-
-    |Zwrot księżyca|.'
-  UpgradedDescription: 'Wezwij 1 wilka.
-
-    |Zwrot księżyca|.'
+  Name: "Zew watahy"
+  Description: "Wezwij 1 wilka.\nDobierz 1 kartę.\n|Zwrot księżyca|."
+  UpgradedDescription: "Wezwij 1 wilka.\nDobierz 1 kartę.\n|Zwrot księżyca|."
 KgI05:
   Name: Ostrzenie pazurów
   Description: 'Zyskaj 2 |Tymczasowa Moc|.
@@ -509,13 +505,9 @@ KgR08:
   Description: Trwale wyryj |Kieł|, |Dom| lub |Światło| na bieżącej fazie.
   UpgradedDescription: Trwale wyryj |Kieł|, |Dom| lub |Światło| na bieżącej fazie.
 KgR09:
-  Name: Mistrzostwo cienia księżyca
-  Description: 'Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
-
-    |Zwrot księżyca|.'
-  UpgradedDescription: 'Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
-
-    |Zwrot księżyca|.'
+  Name: "Mistrzostwo cienia księżyca"
+  Description: "Przy aktywnym wejściu w fazę, obecne wilki zyskują 1 Siły.\n|Zwrot księżyca|."
+  UpgradedDescription: "Przy aktywnym wejściu w fazę, obecne wilki zyskują 1 Siły.\n|Zwrot księżyca|."
 KgR10:
   Name: Oddech między bambusami
   Description: '|Zmagazynuj Uduchowienie| do {TextValue1}.
@@ -809,13 +801,9 @@ KgC25:
 
     |Zmiana fazy| {TextValue1}.'
 KgU32:
-  Name: Księżyc i cień razem
-  Description: '|Zmiana fazy| 1.
-
-    Obecne wilki zyskują {TextValue2} Siły.'
-  UpgradedDescription: '|Zmiana fazy| 1.
-
-    Obecne wilki zyskują {TextValue2} Siły.'
+  Name: "Księżyc i cień razem"
+  Description: "|Zmiana fazy| 1.\nW tej turze, obecne wilki zyskują {TextValue2} Siły."
+  UpgradedDescription: "|Zmiana fazy| 1.\nW tej turze, obecne wilki zyskują {TextValue2} Siły."
 KgU33:
   Name: Cios łamiący księżyc
   Description: 'Wydaj całe |Tymczasowe Uduchowienie|, aby zwiększyć obrażenia o {TextValue1} za punkt.
@@ -1344,8 +1332,8 @@ KgL02:
   UpgradedDescription: '|Zwrot księżyca|. Nałóż 2 |Wrażliwy| na wszystkich wrogów.'
 KgL03:
   Name: Księżycowy handel
-  Description: Zapłać 50 złota. Wybierz 1 z 3 losowych Rzadkich kart do ręki; jej koszt wynosi 0 i zyskuje |Zanik|.
-  UpgradedDescription: Zapłać 25 złota. Wybierz 1 z 5 losowych Rzadkich kart do ręki; jej koszt wynosi 0 i zyskuje |Zanik|.
+  Description: Zapłać 50 złota. Wybierz 1 z 3 losowych Rzadkich kart do ręki; jej koszt wynosi 0 (X bez zmian) i zyskuje |Zanik|.
+  UpgradedDescription: Zapłać 25 złota. Wybierz 1 z 5 losowych Rzadkich kart do ręki; jej koszt wynosi 0 (X bez zmian) i zyskuje |Zanik|.
 KgL04:
   Name: 'Niebianka: Kamień węgielny uspokajający przypływ'
   Description: Zyskaj {Shield} |Bariera|. Nałóż 2 |Tymczasowa Utrata Mocy| na wszystkich wrogów.
@@ -1373,9 +1361,9 @@ KgH01:
 
     Wejdź aktywnie w Pełnię.'
 KgH02:
-  Name: Przewodnik stada
-  Description: Najsilniejszy wilk zyskuje 2 Siły. Wyślij najsilniejszego pierwszego.
-  UpgradedDescription: Najsilniejszy wilk zyskuje 2 Siły. Wyślij najsilniejszego pierwszego.
+  Name: "Przewodnik stada"
+  Description: "Najsilniejszy wilk zyskuje 4 Siły. Wyślij najsilniejszego pierwszego."
+  UpgradedDescription: "Najsilniejszy wilk zyskuje 4 Siły. Wyślij najsilniejszego pierwszego."
 KgH03:
   Name: Wierny pies
   Description: 'Pierwszy wilk wracający co turę zachowuje Siłę.
@@ -1393,9 +1381,9 @@ KgH04:
 
     Odwołaj 1 wilka.'
 KgH05:
-  Name: Fala wycia
-  Description: Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 1 Siły.
-  UpgradedDescription: Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 1 Siły.
+  Name: "Fala wycia"
+  Description: "Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 2 Siły."
+  UpgradedDescription: "Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 2 Siły."
 KgH06:
   Name: Bez ulubieńców
   Description: Na końcu tury najsłabszy wilk zyskuje 3 Siły.
@@ -1421,17 +1409,13 @@ KgH09:
 
     Wyślij 1 wilka na wroga z najmniejszym życiem.'
 KgH10:
-  Name: Ulubieniec
-  Description: Na końcu tury najsilniejszy wilk zyskuje 2 Siły.
-  UpgradedDescription: Na końcu tury najsilniejszy wilk zyskuje 2 Siły.
+  Name: "Ulubieniec"
+  Description: "Na końcu tury najsilniejszy wilk zyskuje 3 Siły."
+  UpgradedDescription: "Na końcu tury najsilniejszy wilk zyskuje 3 Siły."
 KgH11:
-  Name: Okrążony
-  Description: 'Ugryzienia zadają 2 dodatkowe obrażenia za każdego innego obecnego wilka.
-
-    Wyślij 1 wilka na wroga z najmniejszym życiem.'
-  UpgradedDescription: 'Ugryzienia zadają 2 dodatkowe obrażenia za każdego innego obecnego wilka.
-
-    Wyślij 1 wilka na wroga z najmniejszym życiem.'
+  Name: "Okrążony"
+  Description: "Ugryzienia zadają 3 dodatkowe obrażenia za każdego innego obecnego wilka.\nWezwij 1 wilka."
+  UpgradedDescription: "Ugryzienia zadają 3 dodatkowe obrażenia za każdego innego obecnego wilka.\nWezwij 1 wilka."
 KgH12:
   Name: Równym krokiem
   Description: 'Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.
@@ -1449,17 +1433,17 @@ KgH13:
 
     Odwołaj 1 wilka.'
 KgH14:
-  Name: Inskrypcja kła
-  Description: Trwale wyryj |Kieł| na bieżącej fazie.
-  UpgradedDescription: Trwale wyryj |Kieł| na bieżącej fazie.
+  Name: "Inskrypcja kła"
+  Description: "Trwale wyryj |Kieł| na bieżącej fazie.\nNatychmiast aktywuj ten znak."
+  UpgradedDescription: "Trwale wyryj |Kieł| na bieżącej fazie.\nNatychmiast aktywuj ten znak."
 KgH15:
-  Name: Inskrypcja domu
-  Description: Trwale wyryj |Dom| na bieżącej fazie.
-  UpgradedDescription: Trwale wyryj |Dom| na bieżącej fazie.
+  Name: "Inskrypcja domu"
+  Description: "Trwale wyryj |Dom| na bieżącej fazie.\nNatychmiast aktywuj ten znak."
+  UpgradedDescription: "Trwale wyryj |Dom| na bieżącej fazie.\nNatychmiast aktywuj ten znak."
 KgH16:
-  Name: Inskrypcja światła
-  Description: Trwale wyryj |Światło| na bieżącej fazie.
-  UpgradedDescription: Trwale wyryj |Światło| na bieżącej fazie.
+  Name: "Inskrypcja światła"
+  Description: "Trwale wyryj |Światło| na bieżącej fazie.\nNatychmiast aktywuj ten znak."
+  UpgradedDescription: "Trwale wyryj |Światło| na bieżącej fazie.\nNatychmiast aktywuj ten znak."
 KgH17:
   Name: Stój!
   Description: 'Zadaj {Damage} obrażeń.
@@ -1477,25 +1461,17 @@ KgH19:
   Description: Wycofaj 1 wilka w postawie ataku, aby zyskać 1 Unik.
   UpgradedDescription: Wycofaj 1 wilka w postawie ataku, aby zyskać 1 Unik.
 KgH20:
-  Name: Okrążenie
-  Description: 'Zadaj {Damage} obrażeń.
-
-    Wyślij wszystkie wilki w postawie ataku na cel.'
-  UpgradedDescription: 'Zadaj {Damage} obrażeń.
-
-    Wyślij wszystkie wilki w postawie ataku na cel.'
+  Name: "Okrążenie"
+  Description: "Zadaj {Damage} obrażeń.\nWyślij wszystkie wilki w postawie ataku na cel.\nPierwsze ugryzienie każdego wilka trafia wszystkich wrogów."
+  UpgradedDescription: "Zadaj {Damage} obrażeń.\nWyślij wszystkie wilki w postawie ataku na cel.\nPierwsze ugryzienie każdego wilka trafia wszystkich wrogów."
 KgH21:
   Name: Mistrz mikro
   Description: Gdy karta zagrana z ręki wysyła lub wycofuje 1 wilka, wybierz którego.
   UpgradedDescription: Gdy karta zagrana z ręki wysyła lub wycofuje 1 wilka, wybierz którego.
 KgH22:
-  Name: Rosnąca wataha
-  Description: 'Ustawia bazowy limit wilków na 4 i wzywa 1.
-
-    Brak efektu z Samotnym wilkiem.'
-  UpgradedDescription: 'Ustawia bazowy limit wilków na 4 i wzywa 1.
-
-    Brak efektu z Samotnym wilkiem.'
+  Name: "Rosnąca wataha"
+  Description: "Podstawowy limit to 4 wilki. Wezwij 2 wilki.\nPo drugiej wysyłce w turze przywołaj z powrotem 1 wilka i daj wszystkim wilkom 2 Siły na tę walkę. Brak efektu z Samotnym wilkiem."
+  UpgradedDescription: "Podstawowy limit to 4 wilki. Wezwij 2 wilki.\nPo drugiej wysyłce w turze przywołaj z powrotem 1 wilka i daj wszystkim wilkom 2 Siły na tę walkę. Brak efektu z Samotnym wilkiem."
 KgH23:
   Name: Zabójczy cios
   Description: 'Pierwszy wilk wysłany z co najmniej 10 Siły w turze gryzie raz dodatkowo.
@@ -1513,33 +1489,29 @@ KgH25:
   Description: Raz na turę, gdy Atak niewysyłający wilków trafi, następny wilk wykonuje dodatkowy atak równy swojej Sile i zostaje.
   UpgradedDescription: Raz na turę, gdy Atak niewysyłający wilków trafi, następny wilk wykonuje dodatkowy atak równy swojej Sile i zostaje.
 KgH26:
-  Name: Stań na warcie
-  Description: 'Następny wilk zyskuje 2 Siły i przyjmuje postawę |Kontra|.
-
-    Jeśli wszystkie obecne wilki są w postawie |Kontra|, zamiast tego przygotuj 1 do ataku.'
-  UpgradedDescription: 'Następny wilk zyskuje 2 Siły i przyjmuje postawę |Kontra|.
-
-    Jeśli wszystkie obecne wilki są w postawie |Kontra|, zamiast tego przygotuj 1 do ataku.'
+  Name: "Stań na warcie"
+  Description: "Następny wilk zyskuje 3 Siły i przyjmuje postawę |Kontra|.\nJeśli wszystkie obecne wilki są w postawie |Kontra|, zamiast tego przygotuj 1 do ataku."
+  UpgradedDescription: "Następny wilk zyskuje 3 Siły i przyjmuje postawę |Kontra|.\nJeśli wszystkie obecne wilki są w postawie |Kontra|, zamiast tego przygotuj 1 do ataku."
 KgH27:
-  Name: Nocna warta
-  Description: Przestaw do 2 atakujących wilków w postawę |Kontra|.
-  UpgradedDescription: Przestaw do 2 atakujących wilków w postawę |Kontra|.
+  Name: "Nocna warta"
+  Description: "Do 2 atakujących wilków zyskuje 2 Siły i przyjmuje postawę |Kontra|."
+  UpgradedDescription: "Do 2 atakujących wilków zyskuje 2 Siły i przyjmuje postawę |Kontra|."
 KgH28:
-  Name: Kieł za kieł
-  Description: '|Kontra| zadaje 3 więcej obrażeń.'
-  UpgradedDescription: '|Kontra| zadaje 3 więcej obrażeń.'
+  Name: "Kieł za kieł"
+  Description: "|Kontra| zadaje 5 więcej obrażeń.\nPo pierwszej akcji |Kontra| w turze zyskaj 5 Bloku."
+  UpgradedDescription: "|Kontra| zadaje 5 więcej obrażeń.\nPo pierwszej akcji |Kontra| w turze zyskaj 5 Bloku."
 KgH29:
-  Name: Zmiana warty
-  Description: Odwołaj 1 wilka po pierwszej |Kontra| w każdej turze.
-  UpgradedDescription: Odwołaj 1 wilka po pierwszej |Kontra| w każdej turze.
+  Name: "Zmiana warty"
+  Description: "Po każdej z pierwszych 2 akcji |Kontra| w turze przywołaj z powrotem 1 wilka."
+  UpgradedDescription: "Po każdej z pierwszych 2 akcji |Kontra| w turze przywołaj z powrotem 1 wilka."
 KgH30:
   Name: Czujna straż
   Description: Po pierwszej karcie Obrony zagranej w każdej turze następny wilk przyjmuje postawę |Kontra|.
   UpgradedDescription: Po pierwszej karcie Obrony zagranej w każdej turze następny wilk przyjmuje postawę |Kontra|.
 KgH31:
-  Name: Podwójny blask księżyca
-  Description: Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj 1 |Unik| i dobierz 1 kartę.
-  UpgradedDescription: Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj 1 |Unik| i dobierz 1 kartę.
+  Name: "Podwójny blask księżyca"
+  Description: "Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj 1 |Unik| i dobierz 2 karty."
+  UpgradedDescription: "Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj 1 |Unik| i dobierz 2 karty."
 KgH32:
   Name: Odpowiedzieć na zew
   Description: Po pierwszej karcie z |Wezwanie| zagranej w turze wezwij 1 wilka.
@@ -1549,13 +1521,13 @@ KgH33:
   Description: Pierwszy wysłany wilk w turze zostawia sobowtóra |Kontra| o tej samej Sile. Nie zajmuje miejsca i znika na początku następnej tury.
   UpgradedDescription: Pierwszy wysłany wilk w turze zostawia sobowtóra |Kontra| o tej samej Sile. Nie zajmuje miejsca i znika na początku następnej tury.
 KgH34:
-  Name: Księżycowa zbiórka
-  Description: Podnieś limit wilków o 1 w tej turze, maksymalnie do 5. Wezwij 1 wilka.
-  UpgradedDescription: Podnieś limit wilków o 1 w tej turze, maksymalnie do 5. Wezwij 1 wilka.
+  Name: "Księżycowa zbiórka"
+  Description: "Do początku twojej następnej tury zwiększ limit wilków o 1 (maks. 5).\nWezwij 1 wilka. Obecne wilki zyskują 2 Siły."
+  UpgradedDescription: "Do początku twojej następnej tury zwiększ limit wilków o 1 (maks. 5).\nWezwij 1 wilka. Obecne wilki zyskują 2 Siły."
 KgH35:
-  Name: Rozdzierające ugryzienia
-  Description: Wyślij 1 wilka, aby ugryzł cel 2 razy.
-  UpgradedDescription: Wyślij 1 wilka, aby ugryzł cel 3 razy.
+  Name: "Rozdzierające ugryzienia"
+  Description: "Wyślij 1 wilka, aby ugryzł cel 2 razy.\nSiła tych ugryzień wynosi co najmniej 6."
+  UpgradedDescription: "Wyślij 1 wilka, aby ugryzł cel 3 razy.\nSiła tych ugryzień wynosi co najmniej 6."
 KgH36:
   Name: Rozkaz pazura
   Description: Trwale nadaj |Wysyłka| Atakowi w talii.
@@ -1567,13 +1539,9 @@ KgH37:
   Description: Po pierwszej aktywnej Zmianie fazy w turze wywołaj też bazowy efekt przeciwnej fazy.
   UpgradedDescription: Po pierwszej aktywnej Zmianie fazy w turze wywołaj też bazowy efekt przeciwnej fazy.
 KgH38:
-  Name: Odwrócić losy
-  Description: 'Następny wilk przyjmuje postawę |Kontra|.
-
-    Po każdej |Kontra| wszystkie wilki zyskują 2 Siły w tej walce.'
-  UpgradedDescription: 'Następny wilk przyjmuje postawę |Kontra|.
-
-    Po każdej |Kontra| wszystkie wilki zyskują 2 Siły w tej walce.'
+  Name: "Odwrócić losy"
+  Description: "Wezwij 1 wilka.\nNastępny wilk przyjmuje postawę |Kontra|.\nPo każdej |Kontra| wszystkie wilki zyskują 2 Siły w tej walce."
+  UpgradedDescription: "Wezwij 1 wilka.\nNastępny wilk przyjmuje postawę |Kontra|.\nPo każdej |Kontra| wszystkie wilki zyskują 2 Siły w tej walce."
 KgH39:
   Name: Odwet watahy
   Description: Po |Kontra| każdy wilk w postawie ataku wykonuje dodatkowy cios w napastnika.

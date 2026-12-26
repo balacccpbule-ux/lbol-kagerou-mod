@@ -11,13 +11,9 @@ KgI03:
   Description: Inflige {Damage} points de dégâts.
   UpgradedDescription: Inflige {Damage} points de dégâts.
 KgI04:
-  Name: Appel de la meute
-  Description: 'Appelez 1 loup.
-
-    |Bascule lunaire|.'
-  UpgradedDescription: 'Appelez 1 loup.
-
-    |Bascule lunaire|.'
+  Name: "Appel de la meute"
+  Description: "Appelez 1 loup.\nPiochez 1 carte.\n|Bascule lunaire|."
+  UpgradedDescription: "Appelez 1 loup.\nPiochez 1 carte.\n|Bascule lunaire|."
 KgI05:
   Name: Aiguiser les griffes
   Description: 'Gagnez 2 de |Puissance Temporaire|.
@@ -509,13 +505,9 @@ KgR08:
   Description: Inscrivez de façon permanente |Croc|, |Foyer| ou |Lumière| sur la phase actuelle.
   UpgradedDescription: Inscrivez de façon permanente |Croc|, |Foyer| ou |Lumière| sur la phase actuelle.
 KgR09:
-  Name: Maîtrise de l'ombre lunaire
-  Description: 'Lors d''une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
-
-    |Bascule lunaire|.'
-  UpgradedDescription: 'Lors d''une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
-
-    |Bascule lunaire|.'
+  Name: "Maîtrise de l'ombre lunaire"
+  Description: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur.\n|Bascule lunaire|."
+  UpgradedDescription: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur.\n|Bascule lunaire|."
 KgR10:
   Name: Un souffle entre les bambous
   Description: '|Stocker l''Esprit| jusqu''à {TextValue1}.
@@ -809,13 +801,9 @@ KgC25:
 
     |Glissement lunaire| {TextValue1}.'
 KgU32:
-  Name: Lune et ombre réunies
-  Description: '|Glissement lunaire| 1.
-
-    Les loups présents gagnent {TextValue2} de Vigueur.'
-  UpgradedDescription: '|Glissement lunaire| 1.
-
-    Les loups présents gagnent {TextValue2} de Vigueur.'
+  Name: "Lune et ombre réunies"
+  Description: "|Glissement lunaire| 1.\nCe tour-ci, les loups présents gagnent {TextValue2} de Vigueur."
+  UpgradedDescription: "|Glissement lunaire| 1.\nCe tour-ci, les loups présents gagnent {TextValue2} de Vigueur."
 KgU33:
   Name: Frappe brise-lune
   Description: 'Dépense tout votre |Esprit Temporaire| pour augmenter les dégâts de {TextValue1} par point.
@@ -1344,8 +1332,8 @@ KgL02:
   UpgradedDescription: '|Bascule lunaire|. Applique 2 |Vulnérable| à tous les ennemis.'
 KgL03:
   Name: Commerce sous la lune
-  Description: Payez 50 pièces d'or. Choisissez 1 carte Rare parmi 3 aléatoires à ajouter en main ; son coût devient 0 et elle gagne |Disparition|.
-  UpgradedDescription: Payez 25 pièces d'or. Choisissez 1 carte Rare parmi 5 aléatoires à ajouter en main ; son coût devient 0 et elle gagne |Disparition|.
+  Description: Payez 50 pièces d'or. Choisissez 1 carte Rare parmi 3 aléatoires à ajouter en main ; son coût devient 0 (X inchangé) et elle gagne |Disparition|.
+  UpgradedDescription: Payez 25 pièces d'or. Choisissez 1 carte Rare parmi 5 aléatoires à ajouter en main ; son coût devient 0 (X inchangé) et elle gagne |Disparition|.
 KgL04:
   Name: 'Céleste : Clé de voûte apaisante'
   Description: Gagnez {Shield} de |Barrière|. Applique 2 de |Diminution Temporaire de Puissance| à tous les ennemis.
@@ -1373,9 +1361,9 @@ KgH01:
 
     Entrez activement en Pleine lune.'
 KgH02:
-  Name: Chef de meute
-  Description: Le loup le plus fort gagne 2 de Vigueur. Envoyez le plus fort en premier.
-  UpgradedDescription: Le loup le plus fort gagne 2 de Vigueur. Envoyez le plus fort en premier.
+  Name: "Chef de meute"
+  Description: "Le loup le plus fort gagne 4 de Vigueur. Envoyez le plus fort en premier."
+  UpgradedDescription: "Le loup le plus fort gagne 4 de Vigueur. Envoyez le plus fort en premier."
 KgH03:
   Name: Chien fidèle
   Description: 'Le premier loup à revenir chaque tour conserve sa Vigueur.
@@ -1393,9 +1381,9 @@ KgH04:
 
     Rappelez 1 loup.'
 KgH05:
-  Name: Hurlements en chaîne
-  Description: Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 1 de Vigueur.
-  UpgradedDescription: Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 1 de Vigueur.
+  Name: "Hurlements en chaîne"
+  Description: "Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 2 de Vigueur."
+  UpgradedDescription: "Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 2 de Vigueur."
 KgH06:
   Name: Pas de favoris
   Description: À la fin du tour, le loup le plus faible gagne 3 de Vigueur.
@@ -1421,17 +1409,13 @@ KgH09:
 
     Envoyez 1 loup sur l''ennemi ayant le moins de PV.'
 KgH10:
-  Name: Favori
-  Description: À la fin du tour, le loup le plus fort gagne 2 de Vigueur.
-  UpgradedDescription: À la fin du tour, le loup le plus fort gagne 2 de Vigueur.
+  Name: "Favori"
+  Description: "À la fin du tour, le loup le plus fort gagne 3 de Vigueur."
+  UpgradedDescription: "À la fin du tour, le loup le plus fort gagne 3 de Vigueur."
 KgH11:
-  Name: Encerclé
-  Description: 'Les morsures infligent 2 dégâts supplémentaires par autre loup présent.
-
-    Envoyez 1 loup sur l''ennemi ayant le moins de PV.'
-  UpgradedDescription: 'Les morsures infligent 2 dégâts supplémentaires par autre loup présent.
-
-    Envoyez 1 loup sur l''ennemi ayant le moins de PV.'
+  Name: "Encerclé"
+  Description: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent.\nAppelez 1 loup."
+  UpgradedDescription: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent.\nAppelez 1 loup."
 KgH12:
   Name: Au pas
   Description: 'Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
@@ -1449,17 +1433,17 @@ KgH13:
 
     Rappelez 1 loup.'
 KgH14:
-  Name: Inscription de croc
-  Description: Inscrivez définitivement |Croc| sur la phase actuelle.
-  UpgradedDescription: Inscrivez définitivement |Croc| sur la phase actuelle.
+  Name: "Inscription de croc"
+  Description: "Inscrivez définitivement |Croc| sur la phase actuelle.\nActivez aussitôt cette marque."
+  UpgradedDescription: "Inscrivez définitivement |Croc| sur la phase actuelle.\nActivez aussitôt cette marque."
 KgH15:
-  Name: Inscription de foyer
-  Description: Inscrivez définitivement |Foyer| sur la phase actuelle.
-  UpgradedDescription: Inscrivez définitivement |Foyer| sur la phase actuelle.
+  Name: "Inscription de foyer"
+  Description: "Inscrivez définitivement |Foyer| sur la phase actuelle.\nActivez aussitôt cette marque."
+  UpgradedDescription: "Inscrivez définitivement |Foyer| sur la phase actuelle.\nActivez aussitôt cette marque."
 KgH16:
-  Name: Inscription de lumière
-  Description: Inscrivez définitivement |Lumière| sur la phase actuelle.
-  UpgradedDescription: Inscrivez définitivement |Lumière| sur la phase actuelle.
+  Name: "Inscription de lumière"
+  Description: "Inscrivez définitivement |Lumière| sur la phase actuelle.\nActivez aussitôt cette marque."
+  UpgradedDescription: "Inscrivez définitivement |Lumière| sur la phase actuelle.\nActivez aussitôt cette marque."
 KgH17:
   Name: Arrête !
   Description: 'Inflige {Damage} points de dégâts.
@@ -1477,25 +1461,17 @@ KgH19:
   Description: Retirez 1 loup en posture d'attaque pour gagner 1 d'Esquive.
   UpgradedDescription: Retirez 1 loup en posture d'attaque pour gagner 1 d'Esquive.
 KgH20:
-  Name: Encerclement
-  Description: 'Inflige {Damage} points de dégâts.
-
-    Envoyez tous les loups en posture d''attaque sur la cible.'
-  UpgradedDescription: 'Inflige {Damage} points de dégâts.
-
-    Envoyez tous les loups en posture d''attaque sur la cible.'
+  Name: "Encerclement"
+  Description: "Inflige {Damage} points de dégâts.\nEnvoyez tous les loups en posture d'attaque sur la cible.\nLa première morsure de chaque loup touche tous les ennemis."
+  UpgradedDescription: "Inflige {Damage} points de dégâts.\nEnvoyez tous les loups en posture d'attaque sur la cible.\nLa première morsure de chaque loup touche tous les ennemis."
 KgH21:
   Name: Maître du micro
   Description: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
   UpgradedDescription: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
 KgH22:
-  Name: Meute grandissante
-  Description: 'Fixe la limite de base des loups à 4 et en appelle 1.
-
-    Sans effet avec Loup solitaire.'
-  UpgradedDescription: 'Fixe la limite de base des loups à 4 et en appelle 1.
-
-    Sans effet avec Loup solitaire.'
+  Name: "Meute grandissante"
+  Description: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire."
+  UpgradedDescription: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire."
 KgH23:
   Name: Coup fatal
   Description: 'Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.
@@ -1513,33 +1489,29 @@ KgH25:
   Description: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
   UpgradedDescription: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
 KgH26:
-  Name: Monter la garde
-  Description: 'Le loup suivant gagne 2 de Vigueur et adopte la posture |Contre|.
-
-    Si tous les loups présents sont en posture |Contre|, préparez-en 1 à attaquer à la place.'
-  UpgradedDescription: 'Le loup suivant gagne 2 de Vigueur et adopte la posture |Contre|.
-
-    Si tous les loups présents sont en posture |Contre|, préparez-en 1 à attaquer à la place.'
+  Name: "Monter la garde"
+  Description: "Le loup suivant gagne 3 de Vigueur et adopte la posture |Contre|.\nSi tous les loups présents sont en posture |Contre|, préparez-en 1 à attaquer à la place."
+  UpgradedDescription: "Le loup suivant gagne 3 de Vigueur et adopte la posture |Contre|.\nSi tous les loups présents sont en posture |Contre|, préparez-en 1 à attaquer à la place."
 KgH27:
-  Name: Garde de nuit
-  Description: Placez jusqu'à 2 loups attaquants en posture |Contre|.
-  UpgradedDescription: Placez jusqu'à 2 loups attaquants en posture |Contre|.
+  Name: "Garde de nuit"
+  Description: "Jusqu’à 2 loups en attaque gagnent 2 de Vigueur et passent en posture |Contre|."
+  UpgradedDescription: "Jusqu’à 2 loups en attaque gagnent 2 de Vigueur et passent en posture |Contre|."
 KgH28:
-  Name: Croc pour croc
-  Description: '|Contre| inflige 3 points de dégâts supplémentaires.'
-  UpgradedDescription: '|Contre| inflige 3 points de dégâts supplémentaires.'
+  Name: "Croc pour croc"
+  Description: "|Contre| inflige 5 points de dégâts supplémentaires.\nAprès le premier |Contre| du tour, gagnez 5 de Blocage."
+  UpgradedDescription: "|Contre| inflige 5 points de dégâts supplémentaires.\nAprès le premier |Contre| du tour, gagnez 5 de Blocage."
 KgH29:
-  Name: Relève de la garde
-  Description: Rappelez 1 loup après le premier |Contre| de chaque tour.
-  UpgradedDescription: Rappelez 1 loup après le premier |Contre| de chaque tour.
+  Name: "Relève de la garde"
+  Description: "Rappelez 1 loup après chacun des 2 premiers |Contre| du tour."
+  UpgradedDescription: "Rappelez 1 loup après chacun des 2 premiers |Contre| du tour."
 KgH30:
   Name: Garde attentive
   Description: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
   UpgradedDescription: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
 KgH31:
-  Name: Double clair de lune
-  Description: La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez 1 d'|Esquive| et piochez 1 carte.
-  UpgradedDescription: La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez 1 d'|Esquive| et piochez 1 carte.
+  Name: "Double clair de lune"
+  Description: "La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez 1 d'|Esquive| et piochez 2 cartes."
+  UpgradedDescription: "La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez 1 d'|Esquive| et piochez 2 cartes."
 KgH32:
   Name: Répondre à l'appel
   Description: Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.
@@ -1549,13 +1521,13 @@ KgH33:
   Description: Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.
   UpgradedDescription: Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.
 KgH34:
-  Name: Rassemblement lunaire
-  Description: Augmente la limite de loups de 1 ce tour, jusqu'à 5. Appelez 1 loup.
-  UpgradedDescription: Augmente la limite de loups de 1 ce tour, jusqu'à 5. Appelez 1 loup.
+  Name: "Rassemblement lunaire"
+  Description: "Augmentez la limite de loups de 1 (max. 5) jusqu’au début de votre prochain tour.\nAppelez 1 loup. Les loups présents gagnent 2 de Vigueur."
+  UpgradedDescription: "Augmentez la limite de loups de 1 (max. 5) jusqu’au début de votre prochain tour.\nAppelez 1 loup. Les loups présents gagnent 2 de Vigueur."
 KgH35:
-  Name: Morsures déchirantes
-  Description: Envoyez 1 loup mordre la cible 2 fois.
-  UpgradedDescription: Envoyez 1 loup mordre la cible 3 fois.
+  Name: "Morsures déchirantes"
+  Description: "Envoyez 1 loup mordre la cible 2 fois.\nVigueur minimale de 6 pour ces morsures."
+  UpgradedDescription: "Envoyez 1 loup mordre la cible 3 fois.\nVigueur minimale de 6 pour ces morsures."
 KgH36:
   Name: Ordre de griffe
   Description: Donnez définitivement |Envoi| à une Attaque de la pioche.
@@ -1567,13 +1539,9 @@ KgH37:
   Description: Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.
   UpgradedDescription: Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.
 KgH38:
-  Name: Renverser la situation
-  Description: 'Le loup suivant adopte la posture |Contre|.
-
-    Après chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat.'
-  UpgradedDescription: 'Le loup suivant adopte la posture |Contre|.
-
-    Après chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat.'
+  Name: "Renverser la situation"
+  Description: "Appelez 1 loup.\nLe loup suivant adopte la posture |Contre|.\nAprès chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat."
+  UpgradedDescription: "Appelez 1 loup.\nLe loup suivant adopte la posture |Contre|.\nAprès chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat."
 KgH39:
   Name: Représailles de la meute
   Description: Après un |Contre|, chaque loup en posture d'attaque enchaîne une fois contre l'attaquant.

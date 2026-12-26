@@ -12,8 +12,8 @@ KgI03:
   UpgradedDescription: "피해를 {Damage} 준다."
 KgI04:
   Name: "무리 소집"
-  Description: "늑대 1마리를 소환한다.\n|명암 전환|."
-  UpgradedDescription: "늑대 1마리를 소환한다.\n|명암 전환|."
+  Description: "늑대 1마리를 소환한다.\n카드를 1장 뽑는다.\n|명암 전환|."
+  UpgradedDescription: "늑대 1마리를 소환한다.\n카드를 1장 뽑는다.\n|명암 전환|."
 KgI05:
   Name: 발톱 갈기
   Description: '|일시 화력|을 2 얻습니다.
@@ -482,8 +482,8 @@ KgR08:
   UpgradedDescription: "현재 월상에 |송곳니|, |귀환|, |빛| 중 하나 각인을 영구히 새긴다."
 KgR09:
   Name: "달그림자의 극의"
-  Description: "직접 월상에 진입할 때마다 최저 위력의 늑대에게 위력 +1.\n|명암 전환|."
-  UpgradedDescription: "직접 월상에 진입할 때마다 최저 위력의 늑대에게 위력 +1.\n|명암 전환|."
+  Description: "직접 월상에 진입할 때마다 필드의 모든 늑대 위력 +1.\n|명암 전환|."
+  UpgradedDescription: "직접 월상에 진입할 때마다 필드의 모든 늑대 위력 +1.\n|명암 전환|."
 KgR10:
   Name: 대나무 사이의 한숨
   Description: '|영력 비축| 최대 {TextValue1}.
@@ -766,8 +766,8 @@ KgC25:
     |월상 전환| {TextValue1}.'
 KgU32:
   Name: "달과 그림자 함께"
-  Description: "|월상 전환| 1.\n현재 늑대 전원의 위력 +{TextValue2}."
-  UpgradedDescription: "|월상 전환| 1.\n현재 늑대 전원의 위력 +{TextValue2}."
+  Description: "|월상 전환| 1.\n이번 턴 동안 현재 늑대 전원의 위력 +{TextValue2}."
+  UpgradedDescription: "|월상 전환| 1.\n이번 턴 동안 현재 늑대 전원의 위력 +{TextValue2}."
 KgU33:
   Name: 달을 가르는 일격
   Description: '|일시 영력|을 전부 소모합니다. 1마다 피해가 {TextValue1} 증가합니다.
@@ -1276,8 +1276,8 @@ KgL02:
   UpgradedDescription: '|명암 전환|. 모든 적에게 |취약| 2를 부여합니다.'
 KgL03:
   Name: 월하 거래
-  Description: 금화를 50 지불합니다. 무작위 희귀 카드 3장 중 1장을 선택해 손에 추가하며, 비용이 0이 되고 |일회성|을 얻습니다.
-  UpgradedDescription: 금화를 25 지불합니다. 무작위 희귀 카드 5장 중 1장을 선택해 손에 추가하며, 비용이 0이 되고 |일회성|을 얻습니다.
+  Description: 금화를 50 지불합니다. 무작위 희귀 카드 3장 중 1장을 선택해 손에 추가하며, 비용이 0 (X 비용 유지)이 되고 |일회성|을 얻습니다.
+  UpgradedDescription: 금화를 25 지불합니다. 무작위 희귀 카드 5장 중 1장을 선택해 손에 추가하며, 비용이 0 (X 비용 유지)이 되고 |일회성|을 얻습니다.
 KgL04:
   Name: 천인 · 진조 요석
   Description: '|보호막|을 {Shield} 얻고 모든 적에게 |일시 화력 감소| 2를 부여합니다.'
@@ -1302,8 +1302,8 @@ KgH01:
   UpgradedDescription: "가장 강한 늑대만 남기고 상한을 1로 만든다. 현재 및 기본 위력 +10. 이후 위력 증가량과 화력에 따른 위력 보너스가 2배가 된다.\n보름달에 직접 진입한다."
 KgH02:
   Name: "우두머리"
-  Description: "최강의 늑대 위력 +2. 가장 강한 늑대부터 출격한다."
-  UpgradedDescription: "최강의 늑대 위력 +2. 가장 강한 늑대부터 출격한다."
+  Description: "최강의 늑대 위력 +4. 가장 강한 늑대부터 출격한다."
+  UpgradedDescription: "최강의 늑대 위력 +4. 가장 강한 늑대부터 출격한다."
 KgH03:
   Name: "충견"
   Description: "매 턴 처음 복귀한 늑대는 위력을 유지한다.\n|명암 전환|."
@@ -1314,8 +1314,8 @@ KgH04:
   UpgradedDescription: "턴 시작 시 늑대 1마리를 추가로 복귀시킨다.\n늑대 1마리를 복귀시킨다."
 KgH05:
   Name: "메아리"
-  Description: "출격할 때마다 남은 늑대 전원의 위력 +1."
-  UpgradedDescription: "출격할 때마다 남은 늑대 전원의 위력 +1."
+  Description: "출격할 때마다 남은 늑대 전원의 위력 +2."
+  UpgradedDescription: "출격할 때마다 남은 늑대 전원의 위력 +2."
 KgH06:
   Name: "공평하게"
   Description: "턴 종료 시 가장 약한 늑대의 위력 +3."
@@ -1334,12 +1334,12 @@ KgH09:
   UpgradedDescription: "매 턴 처음 마지막 늑대를 출격시키면 그레이즈를 1 얻는다.\n체력이 가장 낮은 적에게 늑대 1마리를 출격시킨다."
 KgH10:
   Name: "편애"
-  Description: "턴 종료 시 가장 강한 늑대의 위력 +2."
-  UpgradedDescription: "턴 종료 시 가장 강한 늑대의 위력 +2."
+  Description: "턴 종료 시 가장 강한 늑대의 위력 +3."
+  UpgradedDescription: "턴 종료 시 가장 강한 늑대의 위력 +3."
 KgH11:
   Name: "포위망"
-  Description: "다른 늑대가 1마리 있을 때마다 물기 피해 +2.\n체력이 가장 낮은 적에게 늑대 1마리를 출격시킨다."
-  UpgradedDescription: "다른 늑대가 1마리 있을 때마다 물기 피해 +2.\n체력이 가장 낮은 적에게 늑대 1마리를 출격시킨다."
+  Description: "다른 늑대가 1마리 있을 때마다 물기 피해 +3.\n늑대 1마리를 소환한다."
+  UpgradedDescription: "다른 늑대가 1마리 있을 때마다 물기 피해 +3.\n늑대 1마리를 소환한다."
 KgH12:
   Name: "일사불란"
   Description: "늑대가 2마리 이상이고 모두 위력이 같으면 한 번 더 문다.\n|명암 전환|."
@@ -1350,16 +1350,16 @@ KgH13:
   UpgradedDescription: "복귀하는 늑대의 위력 +2.\n늑대 1마리를 복귀시킨다."
 KgH14:
   Name: "달각인·송곳니"
-  Description: "현재 월상에 |송곳니| 각인을 영구히 새긴다."
-  UpgradedDescription: "현재 월상에 |송곳니| 각인을 영구히 새긴다."
+  Description: "현재 월상에 |송곳니| 각인을 영구히 새긴다.\n이 각인을 즉시 발동한다."
+  UpgradedDescription: "현재 월상에 |송곳니| 각인을 영구히 새긴다.\n이 각인을 즉시 발동한다."
 KgH15:
   Name: "달각인·귀환"
-  Description: "현재 월상에 |귀환| 각인을 영구히 새긴다."
-  UpgradedDescription: "현재 월상에 |귀환| 각인을 영구히 새긴다."
+  Description: "현재 월상에 |귀환| 각인을 영구히 새긴다.\n이 각인을 즉시 발동한다."
+  UpgradedDescription: "현재 월상에 |귀환| 각인을 영구히 새긴다.\n이 각인을 즉시 발동한다."
 KgH16:
   Name: "달각인·빛"
-  Description: "현재 월상에 |빛| 각인을 영구히 새긴다."
-  UpgradedDescription: "현재 월상에 |빛| 각인을 영구히 새긴다."
+  Description: "현재 월상에 |빛| 각인을 영구히 새긴다.\n이 각인을 즉시 발동한다."
+  UpgradedDescription: "현재 월상에 |빛| 각인을 영구히 새긴다.\n이 각인을 즉시 발동한다."
 KgH17:
   Name: "물어!"
   Description: "피해를 {Damage} 준다.\n출격에 성공하면 대상의 일시 화력을 2 감소시킨다."
@@ -1374,16 +1374,16 @@ KgH19:
   UpgradedDescription: "공격 태세인 늑대 1마리를 물리고 그레이즈를 1 얻는다."
 KgH20:
   Name: "몰이사냥"
-  Description: "피해를 {Damage} 준다.\n대상에게 공격 태세인 늑대를 모두 출격시킨다."
-  UpgradedDescription: "피해를 {Damage} 준다.\n대상에게 공격 태세인 늑대를 모두 출격시킨다."
+  Description: "피해를 {Damage} 준다.\n대상에게 공격 태세인 늑대를 모두 출격시킨다.\n각 늑대의 첫 물기는 모든 적을 공격한다."
+  UpgradedDescription: "피해를 {Damage} 준다.\n대상에게 공격 태세인 늑대를 모두 출격시킨다.\n각 늑대의 첫 물기는 모든 적을 공격한다."
 KgH21:
   Name: "컨트롤의 달인"
   Description: "손에서 낸 카드로 늑대 1마리를 출격시키거나 물릴 때 직접 고른다."
   UpgradedDescription: "손에서 낸 카드로 늑대 1마리를 출격시키거나 물릴 때 직접 고른다."
 KgH22:
   Name: "무리 확장"
-  Description: "늑대 기본 상한을 4로 하고 1마리를 부른다.\n고독한 늑대에겐 무효."
-  UpgradedDescription: "늑대 기본 상한을 4로 하고 1마리를 부른다.\n고독한 늑대에겐 무효."
+  Description: "늑대 기본 상한을 4로 하고 2마리를 소환한다.\n매 턴 두 번째 출격 후 1마리를 복귀시키고 이번 전투 동안 모든 늑대의 위력을 2 올린다. 고독한 늑대일 때 무효."
+  UpgradedDescription: "늑대 기본 상한을 4로 하고 2마리를 소환한다.\n매 턴 두 번째 출격 후 1마리를 복귀시키고 이번 전투 동안 모든 늑대의 위력을 2 올린다. 고독한 늑대일 때 무효."
 KgH23:
   Name: "일격필살"
   Description: "매 턴 처음 위력 10 이상인 늑대를 출격시키면 한 번 더 문다.\n보름달에 직접 진입한다."
@@ -1398,28 +1398,28 @@ KgH25:
   UpgradedDescription: "턴마다 한 번, 늑대를 보내지 않는 공격 카드가 적중하면 다음 늑대가 위력만큼 추격 피해를 주고 남는다."
 KgH26:
   Name: "경계"
-  Description: "다음 늑대의 위력을 2 올리고 |방어 반격| 태세로 바꾼다.\n전원 |방어 반격| 중이면 대신 1마리를 공격 태세로 바꾼다."
-  UpgradedDescription: "다음 늑대의 위력을 2 올리고 |방어 반격| 태세로 바꾼다.\n전원 |방어 반격| 중이면 대신 1마리를 공격 태세로 바꾼다."
+  Description: "다음 늑대의 위력을 3 올리고 |방어 반격| 태세로 바꾼다.\n전원 |방어 반격| 중이면 대신 1마리를 공격 태세로 바꾼다."
+  UpgradedDescription: "다음 늑대의 위력을 3 올리고 |방어 반격| 태세로 바꾼다.\n전원 |방어 반격| 중이면 대신 1마리를 공격 태세로 바꾼다."
 KgH27:
   Name: "함께 서는 보초"
-  Description: "공격 태세 늑대 최대 2마리를 |방어 반격| 태세로 바꾼다."
-  UpgradedDescription: "공격 태세 늑대 최대 2마리를 |방어 반격| 태세로 바꾼다."
+  Description: "공격 태세 늑대 최대 2마리의 위력을 2 올리고 |방어 반격| 태세로 바꾼다."
+  UpgradedDescription: "공격 태세 늑대 최대 2마리의 위력을 2 올리고 |방어 반격| 태세로 바꾼다."
 KgH28:
   Name: "이에는 이"
-  Description: "|방어 반격| 피해가 3 증가한다."
-  UpgradedDescription: "|방어 반격| 피해가 3 증가한다."
+  Description: "|방어 반격| 피해가 5 증가한다.\n매 턴 첫 |방어 반격| 후 방어를 5 얻는다."
+  UpgradedDescription: "|방어 반격| 피해가 5 증가한다.\n매 턴 첫 |방어 반격| 후 방어를 5 얻는다."
 KgH29:
   Name: "교대 근무"
-  Description: "매 턴 첫 |방어 반격| 후 늑대 1마리를 복귀시킨다."
-  UpgradedDescription: "매 턴 첫 |방어 반격| 후 늑대 1마리를 복귀시킨다."
+  Description: "매 턴 처음 2회 |방어 반격| 후 늑대를 1마리씩 복귀시킨다."
+  UpgradedDescription: "매 턴 처음 2회 |방어 반격| 후 늑대를 1마리씩 복귀시킨다."
 KgH30:
   Name: "바람 읽기"
   Description: "매 턴 첫 방어 카드 사용 후 다음 늑대가 |방어 반격| 태세가 된다."
   UpgradedDescription: "매 턴 첫 방어 카드 사용 후 다음 늑대가 |방어 반격| 태세가 된다."
 KgH31:
   Name: "두 달의 빛"
-  Description: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 1 얻고 카드를 1장 뽑는다."
-  UpgradedDescription: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 1 얻고 카드를 1장 뽑는다."
+  Description: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 1 얻고 카드를 2장 뽑는다."
+  UpgradedDescription: "매 턴 처음으로 각인 2종이 있는 월상에 직접 진입하면 |그레이즈|를 1 얻고 카드를 2장 뽑는다."
 KgH32:
   Name: "부름에 응답해"
   Description: "매 턴 |호응|이 있는 카드를 처음 사용한 후 늑대 1마리를 소환한다."
@@ -1430,12 +1430,12 @@ KgH33:
   UpgradedDescription: "매 턴 처음 출격한 늑대가 같은 위력의 |방어 반격| 분신을 남긴다. 슬롯을 차지하지 않으며 다음 턴 시작 시 사라진다."
 KgH34:
   Name: "달빛 집결"
-  Description: "이번 턴에 늑대 상한이 1 증가한다(최대 5). 늑대 1마리를 소환한다."
-  UpgradedDescription: "이번 턴에 늑대 상한이 1 증가한다(최대 5). 늑대 1마리를 소환한다."
+  Description: "다음 내 턴이 시작될 때까지 늑대 상한이 1 증가한다(최대 5).\n늑대 1마리를 소환한다. 현재 늑대 전원의 위력 +2."
+  UpgradedDescription: "다음 내 턴이 시작될 때까지 늑대 상한이 1 증가한다(최대 5).\n늑대 1마리를 소환한다. 현재 늑대 전원의 위력 +2."
 KgH35:
   Name: "연속 물기"
-  Description: "늑대 1마리를 출격시켜 대상을 2회 연속 문다."
-  UpgradedDescription: "늑대 1마리를 출격시켜 대상을 3회 연속 문다."
+  Description: "늑대 1마리를 출격시켜 대상을 2회 연속 문다.\n이번 물기에서 위력을 최소 6으로 취급한다."
+  UpgradedDescription: "늑대 1마리를 출격시켜 대상을 3회 연속 문다.\n이번 물기에서 위력을 최소 6으로 취급한다."
 KgH36:
   Name: "발톱의 명령"
   Description: "덱의 공격 카드 1장에 |출격|을 영구 부여한다."
@@ -1446,8 +1446,8 @@ KgH37:
   UpgradedDescription: "매 턴 처음 직접 월상을 전환한 후, 반대쪽 월상의 기본 효과도 발동한다."
 KgH38:
   Name: "공수 전환"
-  Description: "다음 늑대가 |방어 반격| 태세를 취한다.\n|방어 반격| 후마다 이번 전투 동안 모든 늑대의 위력이 2 증가한다."
-  UpgradedDescription: "다음 늑대가 |방어 반격| 태세를 취한다.\n|방어 반격| 후마다 이번 전투 동안 모든 늑대의 위력이 2 증가한다."
+  Description: "늑대 1마리를 소환한다.\n다음 늑대가 |방어 반격| 태세를 취한다.\n|방어 반격| 후마다 이번 전투 동안 모든 늑대의 위력이 2 증가한다."
+  UpgradedDescription: "늑대 1마리를 소환한다.\n다음 늑대가 |방어 반격| 태세를 취한다.\n|방어 반격| 후마다 이번 전투 동안 모든 늑대의 위력이 2 증가한다."
 KgH39:
   Name: "무리의 역습"
   Description: "|방어 반격| 후 공격 태세인 늑대가 각각 공격자를 1회 추격한다."

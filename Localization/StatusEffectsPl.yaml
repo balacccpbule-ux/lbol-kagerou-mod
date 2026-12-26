@@ -271,9 +271,9 @@ KgFlowerDebt:
 
     Ta utrata życia może być śmiertelna.'
 KgMoonMemory:
-  Name: Mistrzostwo cienia księżyca
-  Description: Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
-  Brief: Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
+  Name: "Mistrzostwo cienia księżyca"
+  Description: "Przy aktywnym wejściu w fazę, obecne wilki zyskują 1 Siły."
+  Brief: "Przy aktywnym wejściu w fazę, obecne wilki zyskują 1 Siły."
 KgMoonShiftRule:
   Name: Zmiana fazy
   Description: '{ManualMoonForecast}
@@ -497,9 +497,9 @@ KgInscription:
   Brief: Każda faza mieści 1 znak (lub 2 z Lustrem bliźniaczego księżyca). Najstarszy znak jest zastępowany po zapełnieniu.
   Description: Każda faza mieści 1 znak (lub 2 z Lustrem bliźniaczego księżyca). Najstarszy znak jest zastępowany po zapełnieniu.
 KgAbilityR09:
-  Name: Mistrzostwo księżyca
-  Brief: Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
-  Description: Przy aktywnym wejściu w fazę twój najsłabszy wilk zyskuje 1 Siły.
+  Name: "Mistrzostwo księżyca"
+  Brief: "Przy aktywnym wejściu w fazę, obecne wilki zyskują 1 Siły."
+  Description: "Przy aktywnym wejściu w fazę, obecne wilki zyskują 1 Siły."
 KgAbilityH01:
   Name: Samotny wilk
   Brief: Limit wilków 1. Bazowa Siła +10. Podwaja zyski Siły i premię Siły z Mocy.
@@ -517,9 +517,9 @@ KgAbilityH04:
   Brief: Odwołaj 1 dodatkowego wilka na początku tury.
   Description: Odwołaj 1 dodatkowego wilka na początku tury.
 KgAbilityH05:
-  Name: Fala wycia
-  Brief: Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 1 Siły.
-  Description: Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 1 Siły.
+  Name: "Fala wycia"
+  Brief: "Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 2 Siły."
+  Description: "Ilekroć wilk jest wysyłany, wszystkie obecne wilki zyskują 2 Siły."
 KgAbilityH06:
   Name: Bez ulubieńców
   Brief: Na końcu tury najsłabszy wilk zyskuje 3 Siły.
@@ -541,9 +541,9 @@ KgAbilityH10:
   Brief: Na końcu tury najsilniejszy wilk zyskuje {MightBonus} Siły.
   Description: Na końcu tury najsilniejszy wilk zyskuje {MightBonus} Siły.
 KgAbilityH11:
-  Name: Okrążony
-  Brief: Ugryzienia zadają 2 dodatkowe obrażenia za każdego innego obecnego wilka.
-  Description: Ugryzienia zadają 2 dodatkowe obrażenia za każdego innego obecnego wilka.
+  Name: "Okrążony"
+  Brief: "Ugryzienia zadają 3 dodatkowe obrażenia za każdego innego obecnego wilka."
+  Description: "Ugryzienia zadają 3 dodatkowe obrażenia za każdego innego obecnego wilka."
 KgAbilityH12:
   Name: Równym krokiem
   Brief: Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.
@@ -557,9 +557,9 @@ KgAbilityH21:
   Brief: Gdy karta zagrana z ręki wysyła lub wycofuje 1 wilka, wybierz którego.
   Description: Gdy karta zagrana z ręki wysyła lub wycofuje 1 wilka, wybierz którego.
 KgAbilityH22:
-  Name: Rosnąca wataha
-  Brief: Limit wilków 4. Nieaktywne z Samotnym wilkiem.
-  Description: Limit wilków 4. Nieaktywne z Samotnym wilkiem.
+  Name: "Rosnąca wataha"
+  Brief: "Podstawowy limit to 4 wilki.\nPo drugiej wysyłce w turze przywołaj z powrotem 1 wilka i daj wszystkim wilkom 2 Siły na tę walkę. Brak efektu z Samotnym wilkiem."
+  Description: "Podstawowy limit to 4 wilki.\nPo drugiej wysyłce w turze przywołaj z powrotem 1 wilka i daj wszystkim wilkom 2 Siły na tę walkę. Brak efektu z Samotnym wilkiem."
 KgAbilityH23:
   Name: Zabójczy cios
   Brief: Pierwszy wilk wysłany z co najmniej 10 Siły w turze gryzie raz dodatkowo.
@@ -573,21 +573,21 @@ KgAbilityH25:
   Brief: Raz na turę, gdy Atak niewysyłający wilków trafi, następny wilk wykonuje dodatkowy atak równy swojej Sile i zostaje.
   Description: Raz na turę, gdy Atak niewysyłający wilków trafi, następny wilk wykonuje dodatkowy atak równy swojej Sile i zostaje.
 KgAbilityH28:
-  Name: Kieł za kieł
-  Brief: '|Kontra| zadaje 3 więcej obrażeń.'
-  Description: '|Kontra| zadaje 3 więcej obrażeń.'
+  Name: "Kieł za kieł"
+  Brief: "|Kontra| zadaje 5 więcej obrażeń.\nPo pierwszej akcji |Kontra| w turze zyskaj 5 Bloku."
+  Description: "|Kontra| zadaje 5 więcej obrażeń.\nPo pierwszej akcji |Kontra| w turze zyskaj 5 Bloku."
 KgAbilityH29:
-  Name: Zmiana warty
-  Brief: Odwołaj 1 wilka po pierwszej |Kontra| w każdej turze.
-  Description: Odwołaj 1 wilka po pierwszej |Kontra| w każdej turze.
+  Name: "Zmiana warty"
+  Brief: "Po każdej z pierwszych 2 akcji |Kontra| w turze przywołaj z powrotem 1 wilka."
+  Description: "Po każdej z pierwszych 2 akcji |Kontra| w turze przywołaj z powrotem 1 wilka."
 KgAbilityH30:
   Name: Czujna straż
   Brief: Po pierwszej karcie Obrony zagranej w każdej turze następny wilk przyjmuje postawę |Kontra|.
   Description: Po pierwszej karcie Obrony zagranej w każdej turze następny wilk przyjmuje postawę |Kontra|.
 KgAbilityH31:
-  Name: Podwójny blask księżyca
-  Brief: Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj {Level} |Unik| i dobierz {Level} kartę.
-  Description: Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj {Level} |Unik| i dobierz {Level} kartę.
+  Name: "Podwójny blask księżyca"
+  Brief: "Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj {Level} |Unik| i dobierz {MoonDraw} karty."
+  Description: "Pierwszy raz w turze, gdy aktywnie wchodzisz w fazę z 2 znakami, zyskaj {Level} |Unik| i dobierz {MoonDraw} karty."
 KgAbilityH32:
   Name: Odpowiedzieć na zew
   Brief: Po pierwszej karcie z |Wezwanie| zagranej w turze wezwij 1 wilka.

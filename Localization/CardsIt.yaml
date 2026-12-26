@@ -11,13 +11,9 @@ KgI03:
   Description: Infligge {Damage} danni.
   UpgradedDescription: Infligge {Damage} danni.
 KgI04:
-  Name: Richiamo del branco
-  Description: 'Chiama 1 lupo.
-
-    |Ribaltamento lunare|.'
-  UpgradedDescription: 'Chiama 1 lupo.
-
-    |Ribaltamento lunare|.'
+  Name: "Richiamo del branco"
+  Description: "Chiama 1 lupo.\nPesca 1 carta.\n|Ribaltamento lunare|."
+  UpgradedDescription: "Chiama 1 lupo.\nPesca 1 carta.\n|Ribaltamento lunare|."
 KgI05:
   Name: Affilare gli artigli
   Description: 'Ottieni 2 |Potenza Temporanea|.
@@ -509,13 +505,9 @@ KgR08:
   Description: Incidi permanentemente |Zanna|, |Casa| o |Luce| sulla fase attuale.
   UpgradedDescription: Incidi permanentemente |Zanna|, |Casa| o |Luce| sulla fase attuale.
 KgR09:
-  Name: Maestria dell'ombra lunare
-  Description: 'All''ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
-
-    |Ribaltamento lunare|.'
-  UpgradedDescription: 'All''ingresso attivo in una fase, il tuo lupo più debole ottiene 1 Forza.
-
-    |Ribaltamento lunare|.'
+  Name: "Maestria dell'ombra lunare"
+  Description: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza.\n|Ribaltamento lunare|."
+  UpgradedDescription: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza.\n|Ribaltamento lunare|."
 KgR10:
   Name: Un respiro tra il bambù
   Description: '|Accumula Spirito| fino a {TextValue1}.
@@ -809,13 +801,9 @@ KgC25:
 
     |Cambio lunare| {TextValue1}.'
 KgU32:
-  Name: Luna e ombra insieme
-  Description: '|Cambio lunare| 1.
-
-    I lupi presenti ottengono {TextValue2} Forza.'
-  UpgradedDescription: '|Cambio lunare| 1.
-
-    I lupi presenti ottengono {TextValue2} Forza.'
+  Name: "Luna e ombra insieme"
+  Description: "|Cambio lunare| 1.\nIn questo turno, i lupi presenti ottengono {TextValue2} Forza."
+  UpgradedDescription: "|Cambio lunare| 1.\nIn questo turno, i lupi presenti ottengono {TextValue2} Forza."
 KgU33:
   Name: Colpo spezzaluna
   Description: 'Spendi tutto lo |Spirito Temporaneo| per aumentare i danni di {TextValue1} per punto.
@@ -1344,8 +1332,8 @@ KgL02:
   UpgradedDescription: '|Ribaltamento lunare|. Applica 2 |Vulnerabile| a tutti i nemici.'
 KgL03:
   Name: Scambio al chiaro di luna
-  Description: Paga 50 oro. Scegli 1 di 3 carte Rare casuali da aggiungere alla mano; il suo costo diventa 0 e ottiene |Svanisci|.
-  UpgradedDescription: Paga 25 oro. Scegli 1 di 5 carte Rare casuali da aggiungere alla mano; il suo costo diventa 0 e ottiene |Svanisci|.
+  Description: Paga 50 oro. Scegli 1 di 3 carte Rare casuali da aggiungere alla mano; il suo costo diventa 0 (X invariato) e ottiene |Svanisci|.
+  UpgradedDescription: Paga 25 oro. Scegli 1 di 5 carte Rare casuali da aggiungere alla mano; il suo costo diventa 0 (X invariato) e ottiene |Svanisci|.
 KgL04:
   Name: 'Celeste: Chiave di volta placa-maree'
   Description: Ottieni {Shield} |Barriera|. Applica 2 |Diminuzione Temporanea di Potenza| a tutti i nemici.
@@ -1373,9 +1361,9 @@ KgH01:
 
     Entra attivamente in Luna piena.'
 KgH02:
-  Name: Capobranco
-  Description: Il lupo più forte ottiene 2 Forza. Invia per primo il più forte.
-  UpgradedDescription: Il lupo più forte ottiene 2 Forza. Invia per primo il più forte.
+  Name: "Capobranco"
+  Description: "Il lupo più forte ottiene 4 Forza. Invia per primo il più forte."
+  UpgradedDescription: "Il lupo più forte ottiene 4 Forza. Invia per primo il più forte."
 KgH03:
   Name: Segugio fedele
   Description: 'Il primo lupo che rientra ogni turno mantiene la Forza.
@@ -1393,9 +1381,9 @@ KgH04:
 
     Richiama 1 lupo.'
 KgH05:
-  Name: Ululati a catena
-  Description: Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 1 Forza.
-  UpgradedDescription: Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 1 Forza.
+  Name: "Ululati a catena"
+  Description: "Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 2 Forza."
+  UpgradedDescription: "Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 2 Forza."
 KgH06:
   Name: Nessun preferito
   Description: A fine turno, il lupo più debole ottiene 3 Forza.
@@ -1421,17 +1409,13 @@ KgH09:
 
     Invia 1 lupo al nemico con meno vita.'
 KgH10:
-  Name: Preferito
-  Description: A fine turno, il lupo più forte ottiene 2 Forza.
-  UpgradedDescription: A fine turno, il lupo più forte ottiene 2 Forza.
+  Name: "Preferito"
+  Description: "A fine turno, il lupo più forte ottiene 3 Forza."
+  UpgradedDescription: "A fine turno, il lupo più forte ottiene 3 Forza."
 KgH11:
-  Name: Circondato
-  Description: 'I morsi infliggono 2 danni extra per ogni altro lupo presente.
-
-    Invia 1 lupo al nemico con meno vita.'
-  UpgradedDescription: 'I morsi infliggono 2 danni extra per ogni altro lupo presente.
-
-    Invia 1 lupo al nemico con meno vita.'
+  Name: "Circondato"
+  Description: "I morsi infliggono 3 danni extra per ogni altro lupo presente.\nChiama 1 lupo."
+  UpgradedDescription: "I morsi infliggono 3 danni extra per ogni altro lupo presente.\nChiama 1 lupo."
 KgH12:
   Name: Al passo
   Description: 'Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.
@@ -1449,17 +1433,17 @@ KgH13:
 
     Richiama 1 lupo.'
 KgH14:
-  Name: Iscrizione zanna
-  Description: Incidi permanentemente |Zanna| sulla fase attuale.
-  UpgradedDescription: Incidi permanentemente |Zanna| sulla fase attuale.
+  Name: "Iscrizione zanna"
+  Description: "Incidi permanentemente |Zanna| sulla fase attuale.\nAttiva subito il nuovo marchio."
+  UpgradedDescription: "Incidi permanentemente |Zanna| sulla fase attuale.\nAttiva subito il nuovo marchio."
 KgH15:
-  Name: Iscrizione casa
-  Description: Incidi permanentemente |Casa| sulla fase attuale.
-  UpgradedDescription: Incidi permanentemente |Casa| sulla fase attuale.
+  Name: "Iscrizione casa"
+  Description: "Incidi permanentemente |Casa| sulla fase attuale.\nAttiva subito il nuovo marchio."
+  UpgradedDescription: "Incidi permanentemente |Casa| sulla fase attuale.\nAttiva subito il nuovo marchio."
 KgH16:
-  Name: Iscrizione luce
-  Description: Incidi permanentemente |Luce| sulla fase attuale.
-  UpgradedDescription: Incidi permanentemente |Luce| sulla fase attuale.
+  Name: "Iscrizione luce"
+  Description: "Incidi permanentemente |Luce| sulla fase attuale.\nAttiva subito il nuovo marchio."
+  UpgradedDescription: "Incidi permanentemente |Luce| sulla fase attuale.\nAttiva subito il nuovo marchio."
 KgH17:
   Name: Fermo!
   Description: 'Infligge {Damage} danni.
@@ -1477,25 +1461,17 @@ KgH19:
   Description: Ritira 1 lupo in posizione d'attacco per ottenere 1 Schivata.
   UpgradedDescription: Ritira 1 lupo in posizione d'attacco per ottenere 1 Schivata.
 KgH20:
-  Name: Accerchiamento
-  Description: 'Infligge {Damage} danni.
-
-    Invia tutti i lupi in posizione d''attacco contro il bersaglio.'
-  UpgradedDescription: 'Infligge {Damage} danni.
-
-    Invia tutti i lupi in posizione d''attacco contro il bersaglio.'
+  Name: "Accerchiamento"
+  Description: "Infligge {Damage} danni.\nInvia tutti i lupi in posizione d'attacco contro il bersaglio.\nIl primo morso di ogni lupo colpisce tutti i nemici."
+  UpgradedDescription: "Infligge {Damage} danni.\nInvia tutti i lupi in posizione d'attacco contro il bersaglio.\nIl primo morso di ogni lupo colpisce tutti i nemici."
 KgH21:
   Name: Maestro del micro
   Description: Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.
   UpgradedDescription: Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.
 KgH22:
-  Name: Branco crescente
-  Description: 'Imposta il limite base dei lupi a 4 e ne chiama 1.
-
-    Nessun effetto con Lupo solitario.'
-  UpgradedDescription: 'Imposta il limite base dei lupi a 4 e ne chiama 1.
-
-    Nessun effetto con Lupo solitario.'
+  Name: "Branco crescente"
+  Description: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario."
+  UpgradedDescription: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario."
 KgH23:
   Name: Colpo mortale
   Description: 'Il primo lupo inviato con almeno 10 Forza ogni turno morde una volta in più.
@@ -1513,33 +1489,29 @@ KgH25:
   Description: Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.
   UpgradedDescription: Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.
 KgH26:
-  Name: Stare di guardia
-  Description: 'Il prossimo lupo ottiene 2 Forza ed entra in posizione |Contrattacco|.
-
-    Se tutti i lupi presenti sono in |Contrattacco|, preparane invece 1 ad attaccare.'
-  UpgradedDescription: 'Il prossimo lupo ottiene 2 Forza ed entra in posizione |Contrattacco|.
-
-    Se tutti i lupi presenti sono in |Contrattacco|, preparane invece 1 ad attaccare.'
+  Name: "Stare di guardia"
+  Description: "Il prossimo lupo ottiene 3 Forza ed entra in posizione |Contrattacco|.\nSe tutti i lupi presenti sono in |Contrattacco|, preparane invece 1 ad attaccare."
+  UpgradedDescription: "Il prossimo lupo ottiene 3 Forza ed entra in posizione |Contrattacco|.\nSe tutti i lupi presenti sono in |Contrattacco|, preparane invece 1 ad attaccare."
 KgH27:
-  Name: Guardia notturna
-  Description: Metti fino a 2 lupi attaccanti in posizione |Contrattacco|.
-  UpgradedDescription: Metti fino a 2 lupi attaccanti in posizione |Contrattacco|.
+  Name: "Guardia notturna"
+  Description: "Fino a 2 lupi in attacco ottengono 2 Forza e passano in posizione |Contrattacco|."
+  UpgradedDescription: "Fino a 2 lupi in attacco ottengono 2 Forza e passano in posizione |Contrattacco|."
 KgH28:
-  Name: Zanna per zanna
-  Description: '|Contrattacco| infligge 3 danni in più.'
-  UpgradedDescription: '|Contrattacco| infligge 3 danni in più.'
+  Name: "Zanna per zanna"
+  Description: "|Contrattacco| infligge 5 danni in più.\nDopo il primo |Contrattacco| del turno, ottieni 5 Blocco."
+  UpgradedDescription: "|Contrattacco| infligge 5 danni in più.\nDopo il primo |Contrattacco| del turno, ottieni 5 Blocco."
 KgH29:
-  Name: Cambio della guardia
-  Description: Richiama 1 lupo dopo il primo |Contrattacco| di ogni turno.
-  UpgradedDescription: Richiama 1 lupo dopo il primo |Contrattacco| di ogni turno.
+  Name: "Cambio della guardia"
+  Description: "Richiama 1 lupo dopo ciascuno dei primi 2 |Contrattacco| del turno."
+  UpgradedDescription: "Richiama 1 lupo dopo ciascuno dei primi 2 |Contrattacco| del turno."
 KgH30:
   Name: Guardia vigile
   Description: Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.
   UpgradedDescription: Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.
 KgH31:
-  Name: Doppio chiaro di luna
-  Description: La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni 1 |Schivata| e pesca 1 carta.
-  UpgradedDescription: La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni 1 |Schivata| e pesca 1 carta.
+  Name: "Doppio chiaro di luna"
+  Description: "La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni 1 |Schivata| e pesca 2 carte."
+  UpgradedDescription: "La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni 1 |Schivata| e pesca 2 carte."
 KgH32:
   Name: Rispondere al richiamo
   Description: Dopo la prima carta con |Richiamo| giocata ogni turno, chiama 1 lupo.
@@ -1549,13 +1521,13 @@ KgH33:
   Description: Il primo lupo inviato ogni turno lascia un sosia in |Contrattacco| con la stessa Forza. Non occupa slot e svanisce all'inizio del prossimo turno.
   UpgradedDescription: Il primo lupo inviato ogni turno lascia un sosia in |Contrattacco| con la stessa Forza. Non occupa slot e svanisce all'inizio del prossimo turno.
 KgH34:
-  Name: Raduno lunare
-  Description: Aumenta il limite lupi di 1 questo turno, fino a 5. Chiama 1 lupo.
-  UpgradedDescription: Aumenta il limite lupi di 1 questo turno, fino a 5. Chiama 1 lupo.
+  Name: "Raduno lunare"
+  Description: "Aumenta il limite di lupi di 1 (max 5) fino all’inizio del tuo prossimo turno.\nChiama 1 lupo. I lupi presenti ottengono 2 Forza."
+  UpgradedDescription: "Aumenta il limite di lupi di 1 (max 5) fino all’inizio del tuo prossimo turno.\nChiama 1 lupo. I lupi presenti ottengono 2 Forza."
 KgH35:
-  Name: Morsi strazianti
-  Description: Invia 1 lupo a mordere il bersaglio 2 volte.
-  UpgradedDescription: Invia 1 lupo a mordere il bersaglio 3 volte.
+  Name: "Morsi strazianti"
+  Description: "Invia 1 lupo a mordere il bersaglio 2 volte.\nPer questi morsi, la Forza minima è 6."
+  UpgradedDescription: "Invia 1 lupo a mordere il bersaglio 3 volte.\nPer questi morsi, la Forza minima è 6."
 KgH36:
   Name: Comando d'artiglio
   Description: Conferisci permanentemente |Invio| a un Attacco nel mazzo.
@@ -1567,13 +1539,9 @@ KgH37:
   Description: Dopo il primo Cambio lunare attivo di ogni turno, attiva anche l'effetto base della fase opposta.
   UpgradedDescription: Dopo il primo Cambio lunare attivo di ogni turno, attiva anche l'effetto base della fase opposta.
 KgH38:
-  Name: Ribaltare la situazione
-  Description: 'Il prossimo lupo entra in posizione |Contrattacco|.
-
-    Dopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento.'
-  UpgradedDescription: 'Il prossimo lupo entra in posizione |Contrattacco|.
-
-    Dopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento.'
+  Name: "Ribaltare la situazione"
+  Description: "Chiama 1 lupo.\nIl prossimo lupo entra in posizione |Contrattacco|.\nDopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento."
+  UpgradedDescription: "Chiama 1 lupo.\nIl prossimo lupo entra in posizione |Contrattacco|.\nDopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento."
 KgH39:
   Name: Rappresaglia del branco
   Description: Dopo un |Contrattacco|, ogni lupo in posizione d'attacco colpisce una volta in più l'attaccante.

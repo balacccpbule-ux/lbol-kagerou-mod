@@ -12,8 +12,8 @@ KgI03:
   UpgradedDescription: "造成{Damage}點傷害。"
 KgI04:
   Name: "呼羣"
-  Description: "召喚1隻狼影。\n|光影變換|。"
-  UpgradedDescription: "召喚1隻狼影。\n|光影變換|。"
+  Description: "召喚1隻狼影。\n抽1張牌。\n|光影變換|。"
+  UpgradedDescription: "召喚1隻狼影。\n抽1張牌。\n|光影變換|。"
 KgI05:
   Name: 磨爪
   Description: '獲得2點|暫得火力|。
@@ -490,8 +490,8 @@ KgR08:
   UpgradedDescription: "爲當前月相永久刻入|牙|、|歸|或|明|。"
 KgR09:
   Name: "月影極意"
-  Description: "每次主動入相，威最低的狼影獲得1點威。\n|光影變換|。"
-  UpgradedDescription: "每次主動入相，威最低的狼影獲得1點威。\n|光影變換|。"
+  Description: "每次主動入相，所有在場狼影獲得1點威。\n|光影變換|。"
+  UpgradedDescription: "每次主動入相，所有在場狼影獲得1點威。\n|光影變換|。"
 KgR10:
   Name: 竹隙調息
   Description: '|留息|至多 {TextValue1} 點。
@@ -766,8 +766,8 @@ KgC25:
     |轉月| {TextValue1} 。'
 KgU32:
   Name: "月影相隨"
-  Description: "|轉月|1。\n在場狼影的威+{TextValue2}。"
-  UpgradedDescription: "|轉月|1。\n在場狼影的威+{TextValue2}。"
+  Description: "|轉月|1。\n本回合在場狼影的威+{TextValue2}。"
+  UpgradedDescription: "|轉月|1。\n本回合在場狼影的威+{TextValue2}。"
 KgU33:
   Name: 折月擊
   Description: '消耗所有|暫得靈力|，每點使傷害增加{TextValue1}點。
@@ -1281,8 +1281,8 @@ KgL02:
   UpgradedDescription: '|光影變換|。對所有敵人施加2回合|易傷|。'
 KgL03:
   Name: 月下交易
-  Description: 支付50點金錢，從3張隨機稀有牌中選擇1張加入手牌，使其費用變為0並具有|一次性|。
-  UpgradedDescription: 支付25點金錢，從5張隨機稀有牌中選擇1張加入手牌，使其費用變為0並具有|一次性|。
+  Description: 支付50點金錢，從3張隨機稀有牌中選擇1張加入手牌，使其費用變為0（X費不變）並具有|一次性|。
+  UpgradedDescription: 支付25點金錢，從5張隨機稀有牌中選擇1張加入手牌，使其費用變為0（X費不變）並具有|一次性|。
 KgL04:
   Name: 天人·鎮潮要石
   Description: 獲得{Shield}點|護盾|，對所有敵人施加2層|暫失火力|。
@@ -1307,8 +1307,8 @@ KgH01:
   UpgradedDescription: "僅保留威最高的狼影，上限變爲1。其當前威和基礎威+10。此後獲得的威和火力對狼影的加成翻倍。\n主動進入|滿月|。"
 KgH02:
   Name: "頭狼"
-  Description: "威最高的狼影獲得2點威。優先派遣威最高的狼影。"
-  UpgradedDescription: "威最高的狼影獲得2點威。優先派遣威最高的狼影。"
+  Description: "威最高的狼影獲得4點威。優先派遣威最高的狼影。"
+  UpgradedDescription: "威最高的狼影獲得4點威。優先派遣威最高的狼影。"
 KgH03:
   Name: "忠犬"
   Description: "每回合首隻歸隊的狼影保留離場時的威。\n|光影變換|。"
@@ -1319,8 +1319,8 @@ KgH04:
   UpgradedDescription: "回合開始時，額外召回1只狼影。\n召回1隻狼影。"
 KgH05:
   Name: "此起彼伏"
-  Description: "每派遣1只狼影，其餘在場狼影的威+1。"
-  UpgradedDescription: "每派遣1只狼影，其餘在場狼影的威+1。"
+  Description: "每派遣1隻狼影，其餘在場狼影的威+2。"
+  UpgradedDescription: "每派遣1隻狼影，其餘在場狼影的威+2。"
 KgH06:
   Name: "一視同仁"
   Description: "回合結束時，威最低的狼影獲得3點威。"
@@ -1339,12 +1339,12 @@ KgH09:
   UpgradedDescription: "每回合首次派遣最後1只狼影時，獲得1層閃避。\n向生命最低的敵人派遣1隻狼影。"
 KgH10:
   Name: "偏愛"
-  Description: "回合結束時，威最高的狼影獲得2點威。"
-  UpgradedDescription: "回合結束時，威最高的狼影獲得2點威。"
+  Description: "回合結束時，威最高的狼影獲得3點威。"
+  UpgradedDescription: "回合結束時，威最高的狼影獲得3點威。"
 KgH11:
   Name: "羣狼環伺"
-  Description: "派遣時，每有1只其他在場狼影，本次撲咬傷害+2。\n向生命最低的敵人派遣1隻狼影。"
-  UpgradedDescription: "派遣時，每有1只其他在場狼影，本次撲咬傷害+2。\n向生命最低的敵人派遣1隻狼影。"
+  Description: "派遣時，每有1隻其他在場狼影，本次撲咬傷害+3。\n召喚1隻狼影。"
+  UpgradedDescription: "派遣時，每有1隻其他在場狼影，本次撲咬傷害+3。\n召喚1隻狼影。"
 KgH12:
   Name: "整齊劃一"
   Description: "派遣時，若在場至少2只狼影且威全部相同，額外撲咬1次。\n|光影變換|。"
@@ -1355,16 +1355,16 @@ KgH13:
   UpgradedDescription: "狼影歸隊時，獲得2點威。\n召回1隻狼影。"
 KgH14:
   Name: "月刻·牙"
-  Description: "爲當前月相永久刻入|牙|。"
-  UpgradedDescription: "爲當前月相永久刻入|牙|。"
+  Description: "爲當前月相永久刻入|牙|。\n立即觸發此月刻。"
+  UpgradedDescription: "爲當前月相永久刻入|牙|。\n立即觸發此月刻。"
 KgH15:
   Name: "月刻·歸"
-  Description: "爲當前月相永久刻入|歸|。"
-  UpgradedDescription: "爲當前月相永久刻入|歸|。"
+  Description: "爲當前月相永久刻入|歸|。\n立即觸發此月刻。"
+  UpgradedDescription: "爲當前月相永久刻入|歸|。\n立即觸發此月刻。"
 KgH16:
   Name: "月刻·明"
-  Description: "爲當前月相永久刻入|明|。"
-  UpgradedDescription: "爲當前月相永久刻入|明|。"
+  Description: "爲當前月相永久刻入|明|。\n立即觸發此月刻。"
+  UpgradedDescription: "爲當前月相永久刻入|明|。\n立即觸發此月刻。"
 KgH17:
   Name: "咬住它！"
   Description: "造成{Damage}點傷害。\n派遣成功時，對目標施加2點暫失火力。"
@@ -1379,16 +1379,16 @@ KgH19:
   UpgradedDescription: "令1只攻擊姿態的狼影離場，獲得1層閃避。"
 KgH20:
   Name: "圍獵"
-  Description: "造成{Damage}點傷害。\n對目標派遣所有攻擊姿態的狼影。"
-  UpgradedDescription: "造成{Damage}點傷害。\n對目標派遣所有攻擊姿態的狼影。"
+  Description: "造成{Damage}點傷害。\n對目標派遣所有攻擊姿態的狼影。\n每隻狼影的首次撲咬攻擊所有敵人。"
+  UpgradedDescription: "造成{Damage}點傷害。\n對目標派遣所有攻擊姿態的狼影。\n每隻狼影的首次撲咬攻擊所有敵人。"
 KgH21:
   Name: "微操大師"
   Description: "用手牌派遣或撤回1只狼影時，可自行選擇。"
   UpgradedDescription: "用手牌派遣或撤回1只狼影時，可自行選擇。"
 KgH22:
   Name: "狼羣壯大"
-  Description: "狼影基礎上限變爲4，召喚1只狼影。\n孤狼時無效。"
-  UpgradedDescription: "狼影基礎上限變爲4，召喚1只狼影。\n孤狼時無效。"
+  Description: "狼影基礎上限變爲4，召喚2隻狼影。\n每回合派遣第2隻狼影後，召回1隻，本場戰鬥所有狼影的威+2。孤狼時無效。"
+  UpgradedDescription: "狼影基礎上限變爲4，召喚2隻狼影。\n每回合派遣第2隻狼影後，召回1隻，本場戰鬥所有狼影的威+2。孤狼時無效。"
 KgH23:
   Name: "一擊斃命"
   Description: "每回合首次派遣威至少爲10的狼影時，額外撲咬1次。\n主動進入|滿月|。"
@@ -1403,28 +1403,28 @@ KgH25:
   UpgradedDescription: "每回合1次，不派遣狼影的攻擊牌命中時，預備狼影追擊，造成等同於威的傷害後留場。"
 KgH26:
   Name: "戒備"
-  Description: "預備狼影獲得2點威，進入|防反|姿態。\n若在場狼影均爲|防反|姿態，改爲讓1只轉爲攻擊姿態。"
-  UpgradedDescription: "預備狼影獲得2點威，進入|防反|姿態。\n若在場狼影均爲|防反|姿態，改爲讓1只轉爲攻擊姿態。"
+  Description: "預備狼影獲得3點威，進入|防反|姿態。\n若在場狼影均爲|防反|姿態，改爲讓1隻轉爲攻擊姿態。"
+  UpgradedDescription: "預備狼影獲得3點威，進入|防反|姿態。\n若在場狼影均爲|防反|姿態，改爲讓1隻轉爲攻擊姿態。"
 KgH27:
   Name: "並肩守夜"
-  Description: "使至多2只攻擊姿態的狼影進入|防反|姿態。"
-  UpgradedDescription: "使至多2只攻擊姿態的狼影進入|防反|姿態。"
+  Description: "使至多2隻攻擊姿態的狼影獲得2點威，進入|防反|姿態。"
+  UpgradedDescription: "使至多2隻攻擊姿態的狼影獲得2點威，進入|防反|姿態。"
 KgH28:
   Name: "以牙還牙"
-  Description: "|防反|額外造成3點傷害。"
-  UpgradedDescription: "|防反|額外造成3點傷害。"
+  Description: "|防反|額外造成5點傷害。\n每回合首次|防反|後，獲得5點格擋。"
+  UpgradedDescription: "|防反|額外造成5點傷害。\n每回合首次|防反|後，獲得5點格擋。"
 KgH29:
   Name: "輪值"
-  Description: "每回合首次|防反|後，召回1只狼影。"
-  UpgradedDescription: "每回合首次|防反|後，召回1只狼影。"
+  Description: "每回合前2次|防反|後，各召回1隻狼影。"
+  UpgradedDescription: "每回合前2次|防反|後，各召回1隻狼影。"
 KgH30:
   Name: "聽風辨位"
   Description: "每回合首次打出防禦牌後，預備狼影進入|防反|姿態。"
   UpgradedDescription: "每回合首次打出防禦牌後，預備狼影進入|防反|姿態。"
 KgH31:
   Name: "雙月交輝"
-  Description: "每回合首次主動進入有2種月刻的月相時，獲得1層|閃避|，抽1張牌。"
-  UpgradedDescription: "每回合首次主動進入有2種月刻的月相時，獲得1層|閃避|，抽1張牌。"
+  Description: "每回合首次主動進入有2種月刻的月相時，獲得1層|閃避|，抽2張牌。"
+  UpgradedDescription: "每回合首次主動進入有2種月刻的月相時，獲得1層|閃避|，抽2張牌。"
 KgH32:
   Name: "聞聲而來"
   Description: "每回合首次打出具有|召喚|的牌後，召喚1只狼影。"
@@ -1435,12 +1435,12 @@ KgH33:
   UpgradedDescription: "每回合首次派遣狼影時，留下1個威相同的|防反|分身。分身不佔槽位，下回合開始時消失。"
 KgH34:
   Name: "月下集結"
-  Description: "本回合狼影上限+1，最多5隻。召喚1隻狼影。"
-  UpgradedDescription: "本回合狼影上限+1，最多5隻。召喚1隻狼影。"
+  Description: "直到下回合開始，狼影上限+1（最多5隻）。\n召喚1隻狼影。在場狼影的威+2。"
+  UpgradedDescription: "直到下回合開始，狼影上限+1（最多5隻）。\n召喚1隻狼影。在場狼影的威+2。"
 KgH35:
   Name: "連咬"
-  Description: "派遣1只狼影，對目標連續撲咬2次。"
-  UpgradedDescription: "派遣1只狼影，對目標連續撲咬3次。"
+  Description: "派遣1隻狼影，對目標連續撲咬2次。\n本次撲咬的威最低爲6。"
+  UpgradedDescription: "派遣1隻狼影，對目標連續撲咬3次。\n本次撲咬的威最低爲6。"
 KgH36:
   Name: "以爪爲令"
   Description: "永久賦予牌組中的1張攻擊牌|派遣|。"
@@ -1451,8 +1451,8 @@ KgH37:
   UpgradedDescription: "每回合首次主動轉月後，再觸發對面月相的基礎效果。"
 KgH38:
   Name: "攻守易形"
-  Description: "預備狼影進入|防反|姿態。\n每次|防反|後，本場戰鬥所有狼影的威+2。"
-  UpgradedDescription: "預備狼影進入|防反|姿態。\n每次|防反|後，本場戰鬥所有狼影的威+2。"
+  Description: "召喚1隻狼影。\n預備狼影進入|防反|姿態。\n每次|防反|後，本場戰鬥所有狼影的威+2。"
+  UpgradedDescription: "召喚1隻狼影。\n預備狼影進入|防反|姿態。\n每次|防反|後，本場戰鬥所有狼影的威+2。"
 KgH39:
   Name: "羣起反撲"
   Description: "|防反|後，所有攻擊姿態的狼影各追擊攻擊者1次。"

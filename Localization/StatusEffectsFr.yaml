@@ -271,9 +271,9 @@ KgFlowerDebt:
 
     Cette perte de PV peut être mortelle.'
 KgMoonMemory:
-  Name: Maîtrise de l'ombre lunaire
-  Description: Lors d'une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
-  Brief: Lors d'une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
+  Name: "Maîtrise de l'ombre lunaire"
+  Description: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur."
+  Brief: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur."
 KgMoonShiftRule:
   Name: Glissement lunaire
   Description: '{ManualMoonForecast}
@@ -497,9 +497,9 @@ KgInscription:
   Brief: Chaque phase contient 1 marque, ou 2 avec le Miroir des lunes jumelles. La plus ancienne est remplacée lorsque c'est plein.
   Description: Chaque phase contient 1 marque, ou 2 avec le Miroir des lunes jumelles. La plus ancienne est remplacée lorsque c'est plein.
 KgAbilityR09:
-  Name: Maîtrise lunaire
-  Brief: Lors d'une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
-  Description: Lors d'une entrée active en phase, votre loup le plus faible gagne 1 de Vigueur.
+  Name: "Maîtrise lunaire"
+  Brief: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur."
+  Description: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur."
 KgAbilityH01:
   Name: Loup solitaire
   Brief: Limite de loups 1. Vigueur de base +10. Double les gains de Vigueur et le bonus de Vigueur de la Puissance.
@@ -517,9 +517,9 @@ KgAbilityH04:
   Brief: Rappelez 1 loup supplémentaire au début du tour.
   Description: Rappelez 1 loup supplémentaire au début du tour.
 KgAbilityH05:
-  Name: Hurlements en chaîne
-  Brief: Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 1 de Vigueur.
-  Description: Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 1 de Vigueur.
+  Name: "Hurlements en chaîne"
+  Brief: "Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 2 de Vigueur."
+  Description: "Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 2 de Vigueur."
 KgAbilityH06:
   Name: Pas de favoris
   Brief: À la fin du tour, le loup le plus faible gagne 3 de Vigueur.
@@ -541,9 +541,9 @@ KgAbilityH10:
   Brief: À la fin du tour, le loup le plus fort gagne {MightBonus} de Vigueur.
   Description: À la fin du tour, le loup le plus fort gagne {MightBonus} de Vigueur.
 KgAbilityH11:
-  Name: Encerclé
-  Brief: Les morsures infligent 2 dégâts supplémentaires par autre loup présent.
-  Description: Les morsures infligent 2 dégâts supplémentaires par autre loup présent.
+  Name: "Encerclé"
+  Brief: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent."
+  Description: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent."
 KgAbilityH12:
   Name: Au pas
   Brief: Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
@@ -557,9 +557,9 @@ KgAbilityH21:
   Brief: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
   Description: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
 KgAbilityH22:
-  Name: Meute grandissante
-  Brief: Limite de loups 4. Inactif avec Loup solitaire.
-  Description: Limite de loups 4. Inactif avec Loup solitaire.
+  Name: "Meute grandissante"
+  Brief: "Limite de base de 4 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire."
+  Description: "Limite de base de 4 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire."
 KgAbilityH23:
   Name: Coup fatal
   Brief: Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.
@@ -573,21 +573,21 @@ KgAbilityH25:
   Brief: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
   Description: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
 KgAbilityH28:
-  Name: Croc pour croc
-  Brief: '|Contre| inflige 3 points de dégâts supplémentaires.'
-  Description: '|Contre| inflige 3 points de dégâts supplémentaires.'
+  Name: "Croc pour croc"
+  Brief: "|Contre| inflige 5 points de dégâts supplémentaires.\nAprès le premier |Contre| du tour, gagnez 5 de Blocage."
+  Description: "|Contre| inflige 5 points de dégâts supplémentaires.\nAprès le premier |Contre| du tour, gagnez 5 de Blocage."
 KgAbilityH29:
-  Name: Relève de la garde
-  Brief: Rappelez 1 loup après le premier |Contre| de chaque tour.
-  Description: Rappelez 1 loup après le premier |Contre| de chaque tour.
+  Name: "Relève de la garde"
+  Brief: "Rappelez 1 loup après chacun des 2 premiers |Contre| du tour."
+  Description: "Rappelez 1 loup après chacun des 2 premiers |Contre| du tour."
 KgAbilityH30:
   Name: Garde attentive
   Brief: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
   Description: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
 KgAbilityH31:
-  Name: Double clair de lune
-  Brief: La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez {Level} d'|Esquive| et piochez {Level} carte.
-  Description: La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez {Level} d'|Esquive| et piochez {Level} carte.
+  Name: "Double clair de lune"
+  Brief: "La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez {Level} d'|Esquive| et piochez {MoonDraw} cartes."
+  Description: "La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez {Level} d'|Esquive| et piochez {MoonDraw} cartes."
 KgAbilityH32:
   Name: Répondre à l'appel
   Brief: Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.

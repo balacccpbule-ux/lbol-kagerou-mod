@@ -12,8 +12,8 @@ KgI03:
   UpgradedDescription: "Deal {Damage} damage."
 KgI04:
   Name: "Pack Call"
-  Description: "Call 1 wolf.\n|Moonflip|."
-  UpgradedDescription: "Call 1 wolf.\n|Moonflip|."
+  Description: "Call 1 wolf.\nDraw 1 card.\n|Moonflip|."
+  UpgradedDescription: "Call 1 wolf.\nDraw 1 card.\n|Moonflip|."
 KgI05:
   Name: Sharpen Claws
   Description: 'Gain 2 |Temporary Firepower|.
@@ -484,8 +484,8 @@ KgR08:
   UpgradedDescription: "Permanently inscribe |Fang|, |Home| or |Light| on the current phase."
 KgR09:
   Name: "Moonshadow Mastery"
-  Description: "On active phase entry, your weakest wolf gains 1 Might.\n|Moonflip|."
-  UpgradedDescription: "On active phase entry, your weakest wolf gains 1 Might.\n|Moonflip|."
+  Description: "On active phase entry, all present wolves gain 1 Might.\n|Moonflip|."
+  UpgradedDescription: "On active phase entry, all present wolves gain 1 Might.\n|Moonflip|."
 KgR10:
   Name: A Breath Between Bamboo
   Description: '|Bank Spirit| up to {TextValue1}.
@@ -777,8 +777,8 @@ KgC25:
     |Moonshift| {TextValue1}.'
 KgU32:
   Name: "Moon and Shadow Together"
-  Description: "|Moonshift| 1.\nPresent wolves gain {TextValue2} Might."
-  UpgradedDescription: "|Moonshift| 1.\nPresent wolves gain {TextValue2} Might."
+  Description: "|Moonshift| 1.\nPresent wolves gain {TextValue2} Might this turn."
+  UpgradedDescription: "|Moonshift| 1.\nPresent wolves gain {TextValue2} Might this turn."
 KgU33:
   Name: Moonbreaking Strike
   Description: 'Spend all |Temporary Spirit| to increase damage by {TextValue1} per point.
@@ -1292,8 +1292,8 @@ KgL02:
   UpgradedDescription: '|Moonflip|. Apply 2 |Vulnerable| to all enemies.'
 KgL03:
   Name: Moonlit Trade
-  Description: Pay 50 Gold. Choose 1 of 3 random Rare cards to add to hand; its cost becomes 0 and it gains |Vanish|.
-  UpgradedDescription: Pay 25 Gold. Choose 1 of 5 random Rare cards to add to hand; its cost becomes 0 and it gains |Vanish|.
+  Description: Pay 50 Gold. Choose 1 of 3 random Rare cards to add to hand; its cost becomes 0 (X unchanged) and it gains |Vanish|.
+  UpgradedDescription: Pay 25 Gold. Choose 1 of 5 random Rare cards to add to hand; its cost becomes 0 (X unchanged) and it gains |Vanish|.
 KgL04:
   Name: 'Celestial: Tide-Calming Keystone'
   Description: Gain {Shield} |Barrier|. Apply 2 |Temporary Firepower Down| to all enemies.
@@ -1318,8 +1318,8 @@ KgH01:
   UpgradedDescription: "Keep only the strongest wolf. Limit 1. Add 10 to its current and base Might. Double further Might gains and the Might bonus from Firepower.\nEnter Full Moon actively."
 KgH02:
   Name: "Pack Leader"
-  Description: "Strongest wolf gains 2 Might. Send the strongest first."
-  UpgradedDescription: "Strongest wolf gains 2 Might. Send the strongest first."
+  Description: "Strongest wolf gains 4 Might. Send the strongest first."
+  UpgradedDescription: "Strongest wolf gains 4 Might. Send the strongest first."
 KgH03:
   Name: "Faithful Hound"
   Description: "The first wolf to return each turn keeps its Might.\n|Moonflip|."
@@ -1330,8 +1330,8 @@ KgH04:
   UpgradedDescription: "Recall 1 extra wolf at turn start.\nRecall 1 wolf."
 KgH05:
   Name: "Rolling Howls"
-  Description: "Whenever a wolf is sent, all wolves still here gain 1 Might."
-  UpgradedDescription: "Whenever a wolf is sent, all wolves still here gain 1 Might."
+  Description: "Whenever a wolf is sent, all wolves still here gain 2 Might."
+  UpgradedDescription: "Whenever a wolf is sent, all wolves still here gain 2 Might."
 KgH06:
   Name: "No Favorites"
   Description: "At turn end, the weakest wolf gains 3 Might."
@@ -1350,12 +1350,12 @@ KgH09:
   UpgradedDescription: "Gain 1 Graze the first time each turn you send your last wolf.\nSend 1 wolf to the enemy with the least life."
 KgH10:
   Name: "Favorite"
-  Description: "At turn end, the strongest wolf gains 2 Might."
-  UpgradedDescription: "At turn end, the strongest wolf gains 2 Might."
+  Description: "At turn end, the strongest wolf gains 3 Might."
+  UpgradedDescription: "At turn end, the strongest wolf gains 3 Might."
 KgH11:
   Name: "Surrounded"
-  Description: "Bites deal 2 extra damage per other wolf present.\nSend 1 wolf to the enemy with the least life."
-  UpgradedDescription: "Bites deal 2 extra damage per other wolf present.\nSend 1 wolf to the enemy with the least life."
+  Description: "Bites deal 3 extra damage per other wolf present.\nCall 1 wolf."
+  UpgradedDescription: "Bites deal 3 extra damage per other wolf present.\nCall 1 wolf."
 KgH12:
   Name: "In Step"
   Description: "With 2 or more wolves all at equal Might, sent wolves bite once more.\n|Moonflip|."
@@ -1366,16 +1366,16 @@ KgH13:
   UpgradedDescription: "Returning wolves gain 2 Might.\nRecall 1 wolf."
 KgH14:
   Name: "Fang Inscription"
-  Description: "Permanently inscribe |Fang| on the current phase."
-  UpgradedDescription: "Permanently inscribe |Fang| on the current phase."
+  Description: "Permanently inscribe |Fang| on the current phase.\nTrigger this mark immediately."
+  UpgradedDescription: "Permanently inscribe |Fang| on the current phase.\nTrigger this mark immediately."
 KgH15:
   Name: "Home Inscription"
-  Description: "Permanently inscribe |Home| on the current phase."
-  UpgradedDescription: "Permanently inscribe |Home| on the current phase."
+  Description: "Permanently inscribe |Home| on the current phase.\nTrigger this mark immediately."
+  UpgradedDescription: "Permanently inscribe |Home| on the current phase.\nTrigger this mark immediately."
 KgH16:
   Name: "Light Inscription"
-  Description: "Permanently inscribe |Light| on the current phase."
-  UpgradedDescription: "Permanently inscribe |Light| on the current phase."
+  Description: "Permanently inscribe |Light| on the current phase.\nTrigger this mark immediately."
+  UpgradedDescription: "Permanently inscribe |Light| on the current phase.\nTrigger this mark immediately."
 KgH17:
   Name: "Hold It!"
   Description: "Deal {Damage} damage.\nIf a wolf is sent, inflict 2 Temporary Firepower Down."
@@ -1390,16 +1390,16 @@ KgH19:
   UpgradedDescription: "Withdraw 1 wolf in attack stance to gain 1 Graze."
 KgH20:
   Name: "Encircle"
-  Description: "Deal {Damage} damage.\nSend all wolves in attack stance against the target."
-  UpgradedDescription: "Deal {Damage} damage.\nSend all wolves in attack stance against the target."
+  Description: "Deal {Damage} damage.\nSend all wolves in attack stance against the target.\nEach wolf’s first bite hits all enemies."
+  UpgradedDescription: "Deal {Damage} damage.\nSend all wolves in attack stance against the target.\nEach wolf’s first bite hits all enemies."
 KgH21:
   Name: "Micro Master"
   Description: "When a card played from hand sends or withdraws 1 wolf, choose which one."
   UpgradedDescription: "When a card played from hand sends or withdraws 1 wolf, choose which one."
 KgH22:
   Name: "Growing Pack"
-  Description: "Set the base wolf limit to 4 and call 1.\nNo effect with Lone Wolf."
-  UpgradedDescription: "Set the base wolf limit to 4 and call 1.\nNo effect with Lone Wolf."
+  Description: "Set the base wolf limit to 4. Call 2 wolves.\nAfter the second dispatch each turn, recall 1 wolf and give all wolves 2 Might for this combat. Inactive with Lone Wolf."
+  UpgradedDescription: "Set the base wolf limit to 4. Call 2 wolves.\nAfter the second dispatch each turn, recall 1 wolf and give all wolves 2 Might for this combat. Inactive with Lone Wolf."
 KgH23:
   Name: "Killing Blow"
   Description: "The first wolf sent with at least 10 Might each turn bites once more.\nEnter Full Moon actively."
@@ -1414,28 +1414,28 @@ KgH25:
   UpgradedDescription: "Once per turn, when an Attack that sends no wolves hits, the next wolf makes a follow-up attack for damage equal to its Might and stays."
 KgH26:
   Name: "Stand Guard"
-  Description: "The next wolf gains 2 Might and enters |Counter| stance.\nIf all present wolves are in |Counter| stance, ready 1 for attack instead."
-  UpgradedDescription: "The next wolf gains 2 Might and enters |Counter| stance.\nIf all present wolves are in |Counter| stance, ready 1 for attack instead."
+  Description: "The next wolf gains 3 Might and enters |Counter| stance.\nIf all present wolves are in |Counter| stance, ready 1 for attack instead."
+  UpgradedDescription: "The next wolf gains 3 Might and enters |Counter| stance.\nIf all present wolves are in |Counter| stance, ready 1 for attack instead."
 KgH27:
   Name: "Night Watch"
-  Description: "Put up to 2 attacking wolves into |Counter| stance."
-  UpgradedDescription: "Put up to 2 attacking wolves into |Counter| stance."
+  Description: "Up to 2 attacking wolves gain 2 Might and enter |Counter| stance."
+  UpgradedDescription: "Up to 2 attacking wolves gain 2 Might and enter |Counter| stance."
 KgH28:
   Name: "Fang for Fang"
-  Description: "|Counter| deals 3 more damage."
-  UpgradedDescription: "|Counter| deals 3 more damage."
+  Description: "|Counter| deals 5 more damage.\nGain 5 Block after the first |Counter| each turn."
+  UpgradedDescription: "|Counter| deals 5 more damage.\nGain 5 Block after the first |Counter| each turn."
 KgH29:
   Name: "Changing Watch"
-  Description: "Recall 1 wolf after the first |Counter| each turn."
-  UpgradedDescription: "Recall 1 wolf after the first |Counter| each turn."
+  Description: "Recall 1 wolf after each of the first 2 |Counter|s per turn."
+  UpgradedDescription: "Recall 1 wolf after each of the first 2 |Counter|s per turn."
 KgH30:
   Name: "Listening Guard"
   Description: "After the first Defense card played each turn, the next wolf enters |Counter| stance."
   UpgradedDescription: "After the first Defense card played each turn, the next wolf enters |Counter| stance."
 KgH31:
   Name: "Twin Moonlight"
-  Description: "The first time each turn you actively enter a phase with 2 marks, gain 1 |Graze| and draw 1 card."
-  UpgradedDescription: "The first time each turn you actively enter a phase with 2 marks, gain 1 |Graze| and draw 1 card."
+  Description: "The first time each turn you actively enter a phase with 2 marks, gain 1 |Graze| and draw 2 cards."
+  UpgradedDescription: "The first time each turn you actively enter a phase with 2 marks, gain 1 |Graze| and draw 2 cards."
 KgH32:
   Name: "Answer the Call"
   Description: "After the first card with |Call| played each turn, call 1 wolf."
@@ -1446,12 +1446,12 @@ KgH33:
   UpgradedDescription: "The first wolf sent each turn leaves a |Counter| double with the same Might. It takes no slot and fades at the start of your next turn."
 KgH34:
   Name: "Moonlit Muster"
-  Description: "Raise the wolf limit by 1 this turn, up to 5. Call 1 wolf."
-  UpgradedDescription: "Raise the wolf limit by 1 this turn, up to 5. Call 1 wolf."
+  Description: "Raise the wolf limit by 1 (max 5) until the start of your next turn.\nCall 1 wolf. Present wolves gain 2 Might."
+  UpgradedDescription: "Raise the wolf limit by 1 (max 5) until the start of your next turn.\nCall 1 wolf. Present wolves gain 2 Might."
 KgH35:
   Name: "Rending Bites"
-  Description: "Send 1 wolf to bite the target 2 times."
-  UpgradedDescription: "Send 1 wolf to bite the target 3 times."
+  Description: "Send 1 wolf to bite the target 2 times.\nTreat its Might as at least 6 for these bites."
+  UpgradedDescription: "Send 1 wolf to bite the target 3 times.\nTreat its Might as at least 6 for these bites."
 KgH36:
   Name: "Claw Command"
   Description: "Permanently give |Dispatch| to an Attack in the deck."
@@ -1462,8 +1462,8 @@ KgH37:
   UpgradedDescription: "After your first active Moonshift each turn, also trigger the opposite phase's base effect."
 KgH38:
   Name: "Turn the Tables"
-  Description: "The next wolf enters |Counter| stance.\nAfter each |Counter|, all wolves gain 2 Might for this combat."
-  UpgradedDescription: "The next wolf enters |Counter| stance.\nAfter each |Counter|, all wolves gain 2 Might for this combat."
+  Description: "Call 1 wolf.\nThe next wolf enters |Counter| stance.\nAfter each |Counter|, all wolves gain 2 Might for this combat."
+  UpgradedDescription: "Call 1 wolf.\nThe next wolf enters |Counter| stance.\nAfter each |Counter|, all wolves gain 2 Might for this combat."
 KgH39:
   Name: "Pack Retaliation"
   Description: "After a |Counter|, each wolf in attack stance follows up once against the attacker."

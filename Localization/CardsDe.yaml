@@ -11,13 +11,9 @@ KgI03:
   Description: Füge {Damage} Schaden zu.
   UpgradedDescription: Füge {Damage} Schaden zu.
 KgI04:
-  Name: Ruf des Rudels
-  Description: 'Rufe 1 Wolf.
-
-    |Mondwechsel|.'
-  UpgradedDescription: 'Rufe 1 Wolf.
-
-    |Mondwechsel|.'
+  Name: "Ruf des Rudels"
+  Description: "Rufe 1 Wolf.\nZiehe 1 Karte.\n|Mondwechsel|."
+  UpgradedDescription: "Rufe 1 Wolf.\nZiehe 1 Karte.\n|Mondwechsel|."
 KgI05:
   Name: Krallen schärfen
   Description: 'Erhalte 2 |Temporäre Feuerkraft|.
@@ -509,13 +505,9 @@ KgR08:
   Description: Ritze dauerhaft |Zahn|, |Heim| oder |Licht| in die aktuelle Phase ein.
   UpgradedDescription: Ritze dauerhaft |Zahn|, |Heim| oder |Licht| in die aktuelle Phase ein.
 KgR09:
-  Name: Meisterschaft des Mondschattens
-  Description: 'Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
-
-    |Mondwechsel|.'
-  UpgradedDescription: 'Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
-
-    |Mondwechsel|.'
+  Name: "Meisterschaft des Mondschattens"
+  Description: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht.\n|Mondwechsel|."
+  UpgradedDescription: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht.\n|Mondwechsel|."
 KgR10:
   Name: Ein Atemzug im Bambus
   Description: '|Geist speichern| bis zu {TextValue1}.
@@ -809,13 +801,9 @@ KgC25:
 
     |Mondverschiebung| {TextValue1}.'
 KgU32:
-  Name: Mond und Schatten vereint
-  Description: '|Mondverschiebung| 1.
-
-    Anwesende Wölfe erhalten {TextValue2} Macht.'
-  UpgradedDescription: '|Mondverschiebung| 1.
-
-    Anwesende Wölfe erhalten {TextValue2} Macht.'
+  Name: "Mond und Schatten vereint"
+  Description: "|Mondverschiebung| 1.\nIn diesem Zug, anwesende Wölfe erhalten {TextValue2} Macht."
+  UpgradedDescription: "|Mondverschiebung| 1.\nIn diesem Zug, anwesende Wölfe erhalten {TextValue2} Macht."
 KgU33:
   Name: Mondbrechender Schlag
   Description: 'Verbrauche sämtlichen |Temporärer Geist|, um den Schaden um {TextValue1} pro Punkt zu erhöhen.
@@ -1344,8 +1332,8 @@ KgL02:
   UpgradedDescription: '|Mondwechsel|. Wende 2 |Verwundbar| auf alle Gegner an.'
 KgL03:
   Name: Mondlicht-Handel
-  Description: Zahle 50 Gold. Wähle 1 von 3 zufälligen seltenen Karten für deine Hand; ihre Kosten werden zu 0 und sie erhält |Verschwinden|.
-  UpgradedDescription: Zahle 25 Gold. Wähle 1 von 5 zufälligen seltenen Karten für deine Hand; ihre Kosten werden zu 0 und sie erhält |Verschwinden|.
+  Description: Zahle 50 Gold. Wähle 1 von 3 zufälligen seltenen Karten für deine Hand; ihre Kosten werden zu 0 (X bleibt) und sie erhält |Verschwinden|.
+  UpgradedDescription: Zahle 25 Gold. Wähle 1 von 5 zufälligen seltenen Karten für deine Hand; ihre Kosten werden zu 0 (X bleibt) und sie erhält |Verschwinden|.
 KgL04:
   Name: 'Himmlische: Gezeitenberuhigender Schlussstein'
   Description: Erhalte {Shield} |Barriere|. Wende 2 |Temporär Feuerkraft Senken| auf alle Gegner an.
@@ -1373,9 +1361,9 @@ KgH01:
 
     Betritt aktiv den Vollmond.'
 KgH02:
-  Name: Rudelführer
-  Description: Der stärkste Wolf erhält 2 Macht. Sende zuerst den stärksten.
-  UpgradedDescription: Der stärkste Wolf erhält 2 Macht. Sende zuerst den stärksten.
+  Name: "Rudelführer"
+  Description: "Der stärkste Wolf erhält 4 Macht. Sende zuerst den stärksten."
+  UpgradedDescription: "Der stärkste Wolf erhält 4 Macht. Sende zuerst den stärksten."
 KgH03:
   Name: Treuer Hund
   Description: 'Der erste zurückkehrende Wolf pro Zug behält seine Macht.
@@ -1393,9 +1381,9 @@ KgH04:
 
     Rufe 1 Wolf zurück.'
 KgH05:
-  Name: Rollendes Heulen
-  Description: Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 1 Macht.
-  UpgradedDescription: Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 1 Macht.
+  Name: "Rollendes Heulen"
+  Description: "Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 2 Macht."
+  UpgradedDescription: "Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 2 Macht."
 KgH06:
   Name: Keine Lieblinge
   Description: Am Zugende erhält der schwächste Wolf 3 Macht.
@@ -1421,17 +1409,13 @@ KgH09:
 
     Entsende 1 Wolf auf den Gegner mit den wenigsten LP.'
 KgH10:
-  Name: Liebling
-  Description: Am Zugende erhält der stärkste Wolf 2 Macht.
-  UpgradedDescription: Am Zugende erhält der stärkste Wolf 2 Macht.
+  Name: "Liebling"
+  Description: "Am Zugende erhält der stärkste Wolf 3 Macht."
+  UpgradedDescription: "Am Zugende erhält der stärkste Wolf 3 Macht."
 KgH11:
-  Name: Umzingelt
-  Description: 'Bisse verursachen 2 zusätzlichen Schaden pro weiterem anwesenden Wolf.
-
-    Entsende 1 Wolf auf den Gegner mit den wenigsten LP.'
-  UpgradedDescription: 'Bisse verursachen 2 zusätzlichen Schaden pro weiterem anwesenden Wolf.
-
-    Entsende 1 Wolf auf den Gegner mit den wenigsten LP.'
+  Name: "Umzingelt"
+  Description: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf.\nRufe 1 Wolf."
+  UpgradedDescription: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf.\nRufe 1 Wolf."
 KgH12:
   Name: Im Gleichschritt
   Description: 'Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
@@ -1449,17 +1433,17 @@ KgH13:
 
     Rufe 1 Wolf zurück.'
 KgH14:
-  Name: Zahninschrift
-  Description: Ritze dauerhaft |Zahn| in die aktuelle Phase ein.
-  UpgradedDescription: Ritze dauerhaft |Zahn| in die aktuelle Phase ein.
+  Name: "Zahninschrift"
+  Description: "Ritze dauerhaft |Zahn| in die aktuelle Phase ein.\nAktiviere die neue Marke sofort."
+  UpgradedDescription: "Ritze dauerhaft |Zahn| in die aktuelle Phase ein.\nAktiviere die neue Marke sofort."
 KgH15:
-  Name: Heiminschrift
-  Description: Ritze dauerhaft |Heim| in die aktuelle Phase ein.
-  UpgradedDescription: Ritze dauerhaft |Heim| in die aktuelle Phase ein.
+  Name: "Heiminschrift"
+  Description: "Ritze dauerhaft |Heim| in die aktuelle Phase ein.\nAktiviere die neue Marke sofort."
+  UpgradedDescription: "Ritze dauerhaft |Heim| in die aktuelle Phase ein.\nAktiviere die neue Marke sofort."
 KgH16:
-  Name: Lichtinschrift
-  Description: Ritze dauerhaft |Licht| in die aktuelle Phase ein.
-  UpgradedDescription: Ritze dauerhaft |Licht| in die aktuelle Phase ein.
+  Name: "Lichtinschrift"
+  Description: "Ritze dauerhaft |Licht| in die aktuelle Phase ein.\nAktiviere die neue Marke sofort."
+  UpgradedDescription: "Ritze dauerhaft |Licht| in die aktuelle Phase ein.\nAktiviere die neue Marke sofort."
 KgH17:
   Name: Halt!
   Description: 'Füge {Damage} Schaden zu.
@@ -1477,25 +1461,17 @@ KgH19:
   Description: Ziehe 1 Wolf in Angriffsstellung zurück, um 1 Ausweichen zu erhalten.
   UpgradedDescription: Ziehe 1 Wolf in Angriffsstellung zurück, um 1 Ausweichen zu erhalten.
 KgH20:
-  Name: Einkreisen
-  Description: 'Füge {Damage} Schaden zu.
-
-    Entsende alle Wölfe in Angriffsstellung auf das Ziel.'
-  UpgradedDescription: 'Füge {Damage} Schaden zu.
-
-    Entsende alle Wölfe in Angriffsstellung auf das Ziel.'
+  Name: "Einkreisen"
+  Description: "Füge {Damage} Schaden zu.\nEntsende alle Wölfe in Angriffsstellung auf das Ziel.\nDer erste Biss jedes Wolfs trifft alle Gegner."
+  UpgradedDescription: "Füge {Damage} Schaden zu.\nEntsende alle Wölfe in Angriffsstellung auf das Ziel.\nDer erste Biss jedes Wolfs trifft alle Gegner."
 KgH21:
   Name: Mikromeister
   Description: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
   UpgradedDescription: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
 KgH22:
-  Name: Wachsendes Rudel
-  Description: 'Setzt das Basis-Wolfslimit auf 4 und ruft 1.
-
-    Ohne Wirkung mit Einsamer Wolf.'
-  UpgradedDescription: 'Setzt das Basis-Wolfslimit auf 4 und ruft 1.
-
-    Ohne Wirkung mit Einsamer Wolf.'
+  Name: "Wachsendes Rudel"
+  Description: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf."
+  UpgradedDescription: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf."
 KgH23:
   Name: Todesstoß
   Description: 'Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.
@@ -1513,33 +1489,29 @@ KgH25:
   Description: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
   UpgradedDescription: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
 KgH26:
-  Name: Wache stehen
-  Description: 'Der nächste Wolf erhält 2 Macht und geht in |Konter|-Haltung.
-
-    Wenn alle anwesenden Wölfe in |Konter|-Haltung sind, mache stattdessen 1 angriffsbereit.'
-  UpgradedDescription: 'Der nächste Wolf erhält 2 Macht und geht in |Konter|-Haltung.
-
-    Wenn alle anwesenden Wölfe in |Konter|-Haltung sind, mache stattdessen 1 angriffsbereit.'
+  Name: "Wache stehen"
+  Description: "Der nächste Wolf erhält 3 Macht und geht in |Konter|-Haltung.\nWenn alle anwesenden Wölfe in |Konter|-Haltung sind, mache stattdessen 1 angriffsbereit."
+  UpgradedDescription: "Der nächste Wolf erhält 3 Macht und geht in |Konter|-Haltung.\nWenn alle anwesenden Wölfe in |Konter|-Haltung sind, mache stattdessen 1 angriffsbereit."
 KgH27:
-  Name: Nachtwache
-  Description: Versetze bis zu 2 angreifende Wölfe in |Konter|-Haltung.
-  UpgradedDescription: Versetze bis zu 2 angreifende Wölfe in |Konter|-Haltung.
+  Name: "Nachtwache"
+  Description: "Bis zu 2 angreifende Wölfe erhalten 2 Macht und wechseln zu |Konter|."
+  UpgradedDescription: "Bis zu 2 angreifende Wölfe erhalten 2 Macht und wechseln zu |Konter|."
 KgH28:
-  Name: Zahn um Zahn
-  Description: '|Konter| verursacht 3 zusätzlichen Schaden.'
-  UpgradedDescription: '|Konter| verursacht 3 zusätzlichen Schaden.'
+  Name: "Zahn um Zahn"
+  Description: "|Konter| verursacht 5 zusätzlichen Schaden.\nErhalte nach dem ersten |Konter| pro Zug 5 Block."
+  UpgradedDescription: "|Konter| verursacht 5 zusätzlichen Schaden.\nErhalte nach dem ersten |Konter| pro Zug 5 Block."
 KgH29:
-  Name: Wachablösung
-  Description: Rufe nach dem ersten |Konter| pro Zug 1 Wolf zurück.
-  UpgradedDescription: Rufe nach dem ersten |Konter| pro Zug 1 Wolf zurück.
+  Name: "Wachablösung"
+  Description: "Rufe nach den ersten 2 |Konter| pro Zug je 1 Wolf zurück."
+  UpgradedDescription: "Rufe nach den ersten 2 |Konter| pro Zug je 1 Wolf zurück."
 KgH30:
   Name: Wachsame Garde
   Description: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
   UpgradedDescription: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
 KgH31:
-  Name: Zwillingsmondlicht
-  Description: Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte 1 |Ausweichen| und ziehe 1 Karte.
-  UpgradedDescription: Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte 1 |Ausweichen| und ziehe 1 Karte.
+  Name: "Zwillingsmondlicht"
+  Description: "Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte 1 |Ausweichen| und ziehe 2 Karten."
+  UpgradedDescription: "Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte 1 |Ausweichen| und ziehe 2 Karten."
 KgH32:
   Name: Dem Ruf folgen
   Description: Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.
@@ -1549,13 +1521,13 @@ KgH33:
   Description: Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.
   UpgradedDescription: Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.
 KgH34:
-  Name: Mondschein-Sammlung
-  Description: Erhöhe das Wolfslimit in diesem Zug um 1, bis zu 5. Rufe 1 Wolf.
-  UpgradedDescription: Erhöhe das Wolfslimit in diesem Zug um 1, bis zu 5. Rufe 1 Wolf.
+  Name: "Mondschein-Sammlung"
+  Description: "Erhöhe das Wolfslimit bis zum Beginn deines nächsten Zugs um 1 (max. 5).\nRufe 1 Wolf. Anwesende Wölfe erhalten 2 Macht."
+  UpgradedDescription: "Erhöhe das Wolfslimit bis zum Beginn deines nächsten Zugs um 1 (max. 5).\nRufe 1 Wolf. Anwesende Wölfe erhalten 2 Macht."
 KgH35:
-  Name: Reißende Bisse
-  Description: Entsende 1 Wolf, um das Ziel 2-mal zu beißen.
-  UpgradedDescription: Entsende 1 Wolf, um das Ziel 3-mal zu beißen.
+  Name: "Reißende Bisse"
+  Description: "Entsende 1 Wolf, um das Ziel 2-mal zu beißen.\nFür diese Bisse gilt mindestens 6 Macht."
+  UpgradedDescription: "Entsende 1 Wolf, um das Ziel 3-mal zu beißen.\nFür diese Bisse gilt mindestens 6 Macht."
 KgH36:
   Name: Krallenbefehl
   Description: Verleihe einem Angriff im Deck dauerhaft |Entsenden|.
@@ -1567,13 +1539,9 @@ KgH37:
   Description: Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.
   UpgradedDescription: Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.
 KgH38:
-  Name: Das Blatt wenden
-  Description: 'Der nächste Wolf geht in |Konter|-Haltung.
-
-    Nach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht.'
-  UpgradedDescription: 'Der nächste Wolf geht in |Konter|-Haltung.
-
-    Nach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht.'
+  Name: "Das Blatt wenden"
+  Description: "Rufe 1 Wolf.\nDer nächste Wolf geht in |Konter|-Haltung.\nNach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht."
+  UpgradedDescription: "Rufe 1 Wolf.\nDer nächste Wolf geht in |Konter|-Haltung.\nNach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht."
 KgH39:
   Name: Rache des Rudels
   Description: Nach einem |Konter| setzt jeder Wolf in Angriffsstellung einmal gegen den Angreifer nach.

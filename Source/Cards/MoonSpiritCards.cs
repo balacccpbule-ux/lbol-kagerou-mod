@@ -56,7 +56,7 @@ namespace KagerouPrototype {
      case "U32":
       if(p!=null){
        foreach(var a in p.MoveMoon())yield return a;
-       p.Pack?.BoostAll(N(2,3));p.UpdatePack();
+       p.Pack?.BoostForTurn(N(3,5));p.UpdatePack();
       }break;
      case "U33":{
       if(p!=null)foreach(var a in p.SpendSpirit(p.TemporarySpiritAmount,v=>spent=v,allTemporary:true))yield return a;

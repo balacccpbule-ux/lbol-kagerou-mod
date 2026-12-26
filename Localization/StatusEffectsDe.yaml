@@ -271,9 +271,9 @@ KgFlowerDebt:
 
     Dieser LP-Verlust kann tödlich sein.'
 KgMoonMemory:
-  Name: Meisterschaft des Mondschattens
-  Description: Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
-  Brief: Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
+  Name: "Meisterschaft des Mondschattens"
+  Description: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht."
+  Brief: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht."
 KgMoonShiftRule:
   Name: Mondverschiebung
   Description: '{ManualMoonForecast}
@@ -497,9 +497,9 @@ KgInscription:
   Brief: Jede Phase hält 1 Marke (oder 2 mit Zwillingsmondspiegel). Die älteste Marke wird ersetzt, wenn sie voll ist.
   Description: Jede Phase hält 1 Marke (oder 2 mit Zwillingsmondspiegel). Die älteste Marke wird ersetzt, wenn sie voll ist.
 KgAbilityR09:
-  Name: Mondmeisterschaft
-  Brief: Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
-  Description: Beim aktiven Phasenwechsel erhält dein schwächster Wolf 1 Macht.
+  Name: "Mondmeisterschaft"
+  Brief: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht."
+  Description: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht."
 KgAbilityH01:
   Name: Einsamer Wolf
   Brief: Wolfslimit 1. Basismacht +10. Verdoppelt Machtgewinne und den Machtbonus durch Feuerkraft.
@@ -517,9 +517,9 @@ KgAbilityH04:
   Brief: Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.
   Description: Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.
 KgAbilityH05:
-  Name: Rollendes Heulen
-  Brief: Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 1 Macht.
-  Description: Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 1 Macht.
+  Name: "Rollendes Heulen"
+  Brief: "Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 2 Macht."
+  Description: "Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 2 Macht."
 KgAbilityH06:
   Name: Keine Lieblinge
   Brief: Am Zugende erhält der schwächste Wolf 3 Macht.
@@ -541,9 +541,9 @@ KgAbilityH10:
   Brief: Am Zugende erhält der stärkste Wolf {MightBonus} Macht.
   Description: Am Zugende erhält der stärkste Wolf {MightBonus} Macht.
 KgAbilityH11:
-  Name: Umzingelt
-  Brief: Bisse verursachen 2 zusätzlichen Schaden pro weiterem anwesenden Wolf.
-  Description: Bisse verursachen 2 zusätzlichen Schaden pro weiterem anwesenden Wolf.
+  Name: "Umzingelt"
+  Brief: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf."
+  Description: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf."
 KgAbilityH12:
   Name: Im Gleichschritt
   Brief: Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
@@ -557,9 +557,9 @@ KgAbilityH21:
   Brief: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
   Description: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
 KgAbilityH22:
-  Name: Wachsendes Rudel
-  Brief: Wolfslimit 4. Inaktiv mit Einsamer Wolf.
-  Description: Wolfslimit 4. Inaktiv mit Einsamer Wolf.
+  Name: "Wachsendes Rudel"
+  Brief: "Grundlimit 4.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf."
+  Description: "Grundlimit 4.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf."
 KgAbilityH23:
   Name: Todesstoß
   Brief: Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.
@@ -573,21 +573,21 @@ KgAbilityH25:
   Brief: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
   Description: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
 KgAbilityH28:
-  Name: Zahn um Zahn
-  Brief: '|Konter| verursacht 3 zusätzlichen Schaden.'
-  Description: '|Konter| verursacht 3 zusätzlichen Schaden.'
+  Name: "Zahn um Zahn"
+  Brief: "|Konter| verursacht 5 zusätzlichen Schaden.\nErhalte nach dem ersten |Konter| pro Zug 5 Block."
+  Description: "|Konter| verursacht 5 zusätzlichen Schaden.\nErhalte nach dem ersten |Konter| pro Zug 5 Block."
 KgAbilityH29:
-  Name: Wachablösung
-  Brief: Rufe nach dem ersten |Konter| pro Zug 1 Wolf zurück.
-  Description: Rufe nach dem ersten |Konter| pro Zug 1 Wolf zurück.
+  Name: "Wachablösung"
+  Brief: "Rufe nach den ersten 2 |Konter| pro Zug je 1 Wolf zurück."
+  Description: "Rufe nach den ersten 2 |Konter| pro Zug je 1 Wolf zurück."
 KgAbilityH30:
   Name: Wachsame Garde
   Brief: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
   Description: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
 KgAbilityH31:
-  Name: Zwillingsmondlicht
-  Brief: Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte {Level} |Ausweichen| und ziehe {Level} Karte.
-  Description: Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte {Level} |Ausweichen| und ziehe {Level} Karte.
+  Name: "Zwillingsmondlicht"
+  Brief: "Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte {Level} |Ausweichen| und ziehe {MoonDraw} Karten."
+  Description: "Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte {Level} |Ausweichen| und ziehe {MoonDraw} Karten."
 KgAbilityH32:
   Name: Dem Ruf folgen
   Brief: Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.

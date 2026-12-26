@@ -271,9 +271,9 @@ KgFlowerDebt:
 
     Bu can kaybı ölümcül olabilir.'
 KgMoonMemory:
-  Name: Ay Gölgesi Ustalığı
-  Description: Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
-  Brief: Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
+  Name: "Ay Gölgesi Ustalığı"
+  Description: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır."
+  Brief: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır."
 KgMoonShiftRule:
   Name: Ay Kayışı
   Description: '{ManualMoonForecast}
@@ -497,9 +497,9 @@ KgInscription:
   Brief: Her evre 1 işaret tutar (İkiz Ay Aynasıyla 2). Dolduğunda en eski işaret değişir.
   Description: Her evre 1 işaret tutar (İkiz Ay Aynasıyla 2). Dolduğunda en eski işaret değişir.
 KgAbilityR09:
-  Name: Ay Ustalığı
-  Brief: Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
-  Description: Aktif evre girişinde en zayıf kurdun 1 Güç kazanır.
+  Name: "Ay Ustalığı"
+  Brief: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır."
+  Description: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır."
 KgAbilityH01:
   Name: Yalnız Kurt
   Brief: Kurt sınırı 1. Taban Güç +10. Güç kazançlarını ve Ateşgücünden gelen Güç bonusunu ikiye katlar.
@@ -517,9 +517,9 @@ KgAbilityH04:
   Brief: Tur başında 1 ek kurt geri çağır.
   Description: Tur başında 1 ek kurt geri çağır.
 KgAbilityH05:
-  Name: Yankılanan Ulumalar
-  Brief: Bir kurt gönderildiğinde burada kalan tüm kurtlar 1 Güç kazanır.
-  Description: Bir kurt gönderildiğinde burada kalan tüm kurtlar 1 Güç kazanır.
+  Name: "Yankılanan Ulumalar"
+  Brief: "Bir kurt gönderildiğinde burada kalan tüm kurtlar 2 Güç kazanır."
+  Description: "Bir kurt gönderildiğinde burada kalan tüm kurtlar 2 Güç kazanır."
 KgAbilityH06:
   Name: Favori Yok
   Brief: Tur sonunda en zayıf kurt 3 Güç kazanır.
@@ -541,9 +541,9 @@ KgAbilityH10:
   Brief: Tur sonunda en güçlü kurt {MightBonus} Güç kazanır.
   Description: Tur sonunda en güçlü kurt {MightBonus} Güç kazanır.
 KgAbilityH11:
-  Name: Kuşatılmış
-  Brief: Isırıklar mevcut diğer her kurt başına 2 ek hasar verir.
-  Description: Isırıklar mevcut diğer her kurt başına 2 ek hasar verir.
+  Name: "Kuşatılmış"
+  Brief: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir."
+  Description: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir."
 KgAbilityH12:
   Name: Aynı Adımda
   Brief: Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
@@ -557,9 +557,9 @@ KgAbilityH21:
   Brief: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
   Description: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
 KgAbilityH22:
-  Name: Büyüyen Sürü
-  Brief: Kurt sınırı 4. Yalnız Kurt ile etkisiz.
-  Description: Kurt sınırı 4. Yalnız Kurt ile etkisiz.
+  Name: "Büyüyen Sürü"
+  Brief: "Temel kurt sınırı 4 olur.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir."
+  Description: "Temel kurt sınırı 4 olur.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir."
 KgAbilityH23:
   Name: Öldürücü Darbe
   Brief: Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.
@@ -573,21 +573,21 @@ KgAbilityH25:
   Brief: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
   Description: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
 KgAbilityH28:
-  Name: Dişe Diş
-  Brief: '|Karşılık| 3 daha fazla hasar verir.'
-  Description: '|Karşılık| 3 daha fazla hasar verir.'
+  Name: "Dişe Diş"
+  Brief: "|Karşılık| 5 daha fazla hasar verir.\nHer turun ilk |Karşılık| etkisinden sonra 5 Blok kazan."
+  Description: "|Karşılık| 5 daha fazla hasar verir.\nHer turun ilk |Karşılık| etkisinden sonra 5 Blok kazan."
 KgAbilityH29:
-  Name: Nöbet Değişimi
-  Brief: Her tur ilk |Karşılık| sonrasında 1 kurt geri çağır.
-  Description: Her tur ilk |Karşılık| sonrasında 1 kurt geri çağır.
+  Name: "Nöbet Değişimi"
+  Brief: "Her tur ilk 2 |Karşılık| etkisinin ardından birer kurt geri çağır."
+  Description: "Her tur ilk 2 |Karşılık| etkisinin ardından birer kurt geri çağır."
 KgAbilityH30:
   Name: Tetikte Muhafız
   Brief: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
   Description: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
 KgAbilityH31:
-  Name: İkiz Mehtap
-  Brief: Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde {Level} |Sıyrılma| kazan ve {Level} kart çek.
-  Description: Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde {Level} |Sıyrılma| kazan ve {Level} kart çek.
+  Name: "İkiz Mehtap"
+  Brief: "Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde {Level} |Sıyrılma| kazan ve {MoonDraw} kart çek."
+  Description: "Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde {Level} |Sıyrılma| kazan ve {MoonDraw} kart çek."
 KgAbilityH32:
   Name: Çağrıya Yanıt Ver
   Brief: Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.

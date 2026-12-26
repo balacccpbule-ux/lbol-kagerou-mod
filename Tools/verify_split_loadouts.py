@@ -17,7 +17,7 @@ for key, color in [('WolfBlood','Green'),('MoonMantle','Black')]:
 check(len(cards)==len(approved['cards'])==183 and all(cards['H'+str(i)]['pool']=='月相' for i in (25,37,38,39,40)),'new card count or pool')
 check(cards['H38']['rarity']=='罕见' and cards['H39']['rarity']=='稀有','counter powers')
 check(cards["H36"]["pool"]=="月相" and cards["R29"]["pool"]=="野性","kit-specific imprint")
-for cid,a,b in [('I04','B','0'),('I05','G','G'),('H25','1B','B'),('H37','1UB','UB'),('H38','1U','U'),('H39','1RB','RB'),('H40','1B','B'),('U36','G','G'),('U37','G','G')]:
+for cid,a,b in [('I04','B','0'),('I05','G','G'),('H25','1B','B'),('H37','1UB','UB'),('H38','1U','U'),('H39','RB','1B'),('H03','1B','B'),('H22','1B','B'),('H40','1B','B'),('U36','G','G'),('U37','G','G')]:
     x=cards[cid]
     check(x['cost']==a and x['upgraded_cost']==b,cid+' costs')
 for cid in ('C24','U12','R10','U23'):

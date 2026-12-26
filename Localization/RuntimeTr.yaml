@@ -191,7 +191,7 @@ Cannot inscribe this mark here: Bu işaret buraya nakşedilemez
 Cannot raise the wolf limit: Kurt sınırı artırılamaz
 'Charges: {0}; next entry consumes {1}': 'Yükler: {0}; sonraki giriş {1} harcar'
 Chase {0}: Takip {0}
-Choose 1 Rare card to add to hand (0 cost, Vanish): Ele eklenecek 1 Nadir kart seç (0 bedel, Yok Olma)
+Choose 1 Rare card to add to hand (0 cost, X unchanged, Vanish): Ele eklenecek 1 Nadir kart seç (0 bedel, Yok Olma) (X değişmez)
 Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): 1 kart seç (Kagerou Nadir Becerileri veya 4 çapraz mod Nadir Becerisinden)
 Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Açılış elini çekmeden önce eline eklenecek yükseltilmiş 1 Nadir Kagerou kartı seç.
 Choose a Teammate to receive support.: Destek alacak bir Takım Arkadaşı seç.

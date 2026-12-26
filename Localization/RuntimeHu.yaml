@@ -191,7 +191,7 @@ Cannot inscribe this mark here: Ezt a jelet ide nem lehet bevésni
 Cannot raise the wolf limit: A farkaskorlát nem növelhető
 'Charges: {0}; next entry consumes {1}': 'Töltetek: {0}; következő belépés {1}-t fogyaszt'
 Chase {0}: Üldözés {0}
-Choose 1 Rare card to add to hand (0 cost, Vanish): Válassz 1 Ritka lapot a kezedbe (0 költség, Eltűnés)
+Choose 1 Rare card to add to hand (0 cost, X unchanged, Vanish): Válassz 1 Ritka lapot a kezedbe (0 költség, Eltűnés) (X változatlan)
 Choose 1 card (from Kagerou Rare Skills or 4 cross-mod Rare Skills): Válassz 1 lapot (Kagerou Ritka Képességeiből vagy 4 cross-mod Ritka Képességből)
 Choose 1 upgraded Rare Kagerou card to add to your hand before drawing your opening hand.: Válassz 1 fejlesztett Ritka Kagerou lapot a kezedbe a kezdőkéz húzása előtt.
 Choose a Teammate to receive support.: Válassz egy Szövetségest a támogatás fogadására.

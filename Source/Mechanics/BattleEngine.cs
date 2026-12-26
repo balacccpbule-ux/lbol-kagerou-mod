@@ -196,11 +196,11 @@ namespace KagerouPrototype {
   public static Card OriginalCard(Card source){while(source?.PlayTwiceSourceCard!=null)source=source.PlayTwiceSourceCard;return source;}
   public IEnumerable<BattleAction> ExtendMoon(int turns,Card source){yield break;}
   private int achievementMoonMask;
-  private IEnumerable<BattleAction> Reward(MoonReward r,int wolfLevel,System.Action earned=null){
+  private IEnumerable<BattleAction> Reward(MoonReward r,int wolfLevel,System.Action earned=null,bool activeEntry=true){
    if(!r.Valid)yield break;int level=r.Grade+1;
    achievementMoonMask|=1<<r.Phase;
    if(achievementMoonMask==255)KagerouAchievement.Award(GameRun,KagerouAchievement.Cycle);
-   if(Pack!=null){foreach(var a in PackMoon(r.Phase,wolfLevel,earned))yield return a;yield break;}
+   if(Pack!=null){foreach(var a in PackMoon(r.Phase,wolfLevel,earned,activeEntry))yield return a;yield break;}
    switch(r.Phase){
     case 0:
      yield return new ApplyStatusEffectAction<TempSpirit>(this,MoonBenefits.LunarStat(level));

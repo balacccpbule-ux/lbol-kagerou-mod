@@ -139,20 +139,20 @@ namespace KagerouPrototype
                 case "KgL03":
                     int price = IsUpgraded ? 25 : 50;
                     if(GameRun.Money < price) yield break;
-                    yield return new ConsumeMoneyAction(price);
                     var rolled = Battle.RollCardsWithoutManaLimit(
                         new CardWeightTable(RarityWeightTable.OnlyRare, OwnerWeightTable.AllOnes, CardTypeWeightTable.CanBeLoot),
                         IsUpgraded ? 5 : 3,
                         c => c.Id != Id && !c.HideMesuem && c.FindInBattle);
                     if(rolled.Length == 0) yield break;
+                    yield return new ConsumeMoneyAction(price);
                     var pick = new MiniSelectCardInteraction(rolled) {
                         Source = this,
                         Description = Wolf055Text.Pick(
-                            "选择1张稀有牌加入手牌（0费、一次性）",
-                            "選擇1張稀有牌加入手牌（0費、一次性）",
-                            "Choose 1 Rare card to add to hand (0 cost, Vanish)",
-                            "手札に加えるレアカードを1枚選択（コスト0・消尽）",
-                            "손에 추가할 희귀 카드 1장 선택 (비용 0, 일회성)")
+                            "选择1张稀有牌加入手牌（0费、一次性，X费不变）",
+                            "選擇1張稀有牌加入手牌（0費、一次性，X費不變）",
+                            "Choose 1 Rare card to add to hand (0 cost, X unchanged, Vanish)",
+                            "手札に加えるレアカードを1枚選択（コスト0・Xは変化なし・消尽）",
+                            "손에 추가할 희귀 카드 1장 선택 (비용 0, X 비용 유지, 일회성)")
                     };
                     yield return new InteractionAction(pick);
                     var chosen = pick.SelectedCard;

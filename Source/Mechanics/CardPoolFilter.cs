@@ -1,5 +1,7 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
+using LBoL.Core.Randoms;
 using HarmonyLib;
 using LBoL.ConfigData;
 using LBoL.Core;
@@ -56,8 +58,53 @@ namespace KagerouPrototype
                 throw new MissingMethodException("找不到 GameRunController.CreateValidCardsPool，牌池筛选未安装。");
             }
             var prefix = AccessTools.Method(typeof(CardPoolFilter), nameof(Prefix));
-            harmony.Patch(target, prefix: new HarmonyMethod(prefix));
+            var postfix = AccessTools.Method(typeof(CardPoolFilter), nameof(AdjustPackOffers));
+            harmony.Patch(target, prefix: new HarmonyMethod(prefix), postfix: new HarmonyMethod(postfix));
             _harmony = harmony;
+        }
+
+        // Reweight only eligible Kagerou cards within their native rarity.
+        // The game still owns the random draw, discounts, exclusions and handout size.
+        internal static float PackFactor(string id, HashSet<string> deck)
+        {
+            if (deck.Contains(id) || deck.Contains("KgH01")) return 1f;
+            bool building = deck.Contains("KgH22") || deck.Contains("KgH11") || deck.Contains("KgH12") ||
+                            deck.Contains("KgH20") || deck.Contains("KgH34") || deck.Contains("KgH40");
+            switch (id)
+            {
+                case "KgH22": case "KgH11": return building ? 7f : 4f;
+                case "KgH20": return building ? 4f : 3f;
+                case "KgH34": return building ? 3.5f : 2.5f;
+                case "KgH12": case "KgH40": return building ? 2.5f : 1.5f;
+                default: return 1f;
+            }
+        }
+
+        private static void AdjustPackOffers(GameRunController __instance, bool applyFactors,
+            bool battleRolling, ref UniqueRandomPool<Type> __result)
+        {
+            if (!applyFactors || battleRolling || __result == null || __result.IsEmpty ||
+                __instance.PlayerType != PlayerType.TypeB || !(__instance.Player is KgImaizumiKagerou) ||
+                __instance.BaseDeck == null) return;
+            var deck = new HashSet<string>(__instance.BaseDeck.Select(c => c.Id), StringComparer.Ordinal);
+            if (deck.Contains("KgH01")) return;
+
+            var adjusted = new Dictionary<Type, float>();
+            var eligible = __result.Where(e => e.Weight > 0 && e.Elem?.Assembly == typeof(Plugin).Assembly &&
+                e.Elem.Name.StartsWith("Kg", StringComparison.Ordinal) && CardConfig.FromId(e.Elem.Name)?.Owner == Plugin.CharacterId);
+            foreach (var group in eligible.GroupBy(e => CardConfig.FromId(e.Elem.Name).Rarity))
+            {
+                double total = group.Sum(e => (double)e.Weight);
+                double raised = group.Sum(e => (double)e.Weight * PackFactor(e.Elem.Name, deck));
+                if (!(raised > total) || double.IsInfinity(raised)) continue;
+                foreach (var e in group)
+                    adjusted[e.Elem] = (float)(e.Weight * (double)PackFactor(e.Elem.Name, deck) * total / raised);
+            }
+            if (adjusted.Count == 0) return;
+            var result = new UniqueRandomPool<Type>();
+            foreach (var e in __result)
+                result.Add(e.Elem, adjusted.TryGetValue(e.Elem, out float weight) ? weight : e.Weight);
+            __result = result;
         }
 
         /// <summary>包装原 filter，不覆盖它的判定结果。</summary>
