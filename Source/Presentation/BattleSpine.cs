@@ -58,7 +58,10 @@ namespace KagerouPrototype
             var data = model.GetSkeletonData(false);
             if (data == null || data.Bones.Count != (index == 0 ? 58 : 60))
                 throw new InvalidDataException(form + " skeleton");
-            var actions = "idle shoot cross sweep guard hit dodge invoke " + (index == 0 ? "scratch" : "pounce howl");
+            var actions = "idle shoot cross sweep guard hit dodge invoke " +
+                "rush orbit rend slip cleave hone roar inscribe watch rally " +
+                "dive lead fang constellation needle salvo salvo12 cloak sidestep pulse groom listen moonreach " +
+                (index == 0 ? "scratch" : "pounce howl");
             foreach (var id in actions.Split(' '))
                 if (data.FindAnimation(id) == null) throw new InvalidDataException(form + " clip " + id);
             return models[index] = model;
@@ -140,17 +143,34 @@ namespace KagerouPrototype
             }
         }
 
-        void OnUsed(CardUsingEventArgs e)
+        void OnUsing(CardUsingEventArgs e) => Gesture(e, true);
+        void OnUsed(CardUsingEventArgs e) => Gesture(e, false);
+
+        void Gesture(CardUsingEventArgs e, bool starting)
         {
             var card = e.Card;
-            if (e.IsCanceled || !isActiveAndEnabled || !Personal(card)) return;
-            // Only a real cast, never a shared MoonU particle or an ally's passive.
-            if (card.Id is "KgC15" or "KgC26" or "KgH19")
-                Cue(GetComponent<UnitView>(), "dodge", .37f);
-            else if (card.CardType == CardType.Ability || card.Id is "KgI04" or "KgI05" or
-                "KgC05" or "KgC16" or "KgC30" or "KgU14" or "KgU34" or "KgR07" or "KgR08" or
-                "KgH14" or "KgH15" or "KgH16" or "KgH26" or "KgH27" or "KgH34" or "KgH36" or "KgR09")
-                Cue(GetComponent<UnitView>(), "invoke", .61f);
+            if (e.IsCanceled || !isActiveAndEnabled || card == null) return;
+            // Start with the card's own effect. Defer choices and a possible
+            // transformation until resolution. Only one of these events may play it.
+            var (clip, atStart) = card.Id switch
+            {
+                "KgI05" => ("hone", true),
+                "KgC05" or "KgU14" => ("roar", true),
+                "KgH14" or "KgH15" or "KgH16" => ("inscribe", true),
+                "KgH26" or "KgH27" => ("watch", true),
+                "KgI04" or "KgC30" or "KgH04" or "KgH34" => ("rally", true),
+                "KgR08" or "KgU34" => ("inscribe", false),
+                "KgR07" => ("roar", false),
+                "KgC15" or "KgC26" or "KgH19" or "KgH07" => ("sidestep", true),
+                "KgI07" or "KgU25" or "KgR13" => ("pulse", true),
+                "KgC19" or "KgU29" or "KgR22" => ("groom", true),
+                "KgH30" or "KgH32" or "KgH40" => ("listen", true),
+                "KgC16" or "KgU15" => ("moonreach", true),
+                "KgH36" => ("invoke", false),
+                _ => (card.CardType == CardType.Ability ? "invoke" : null, false)
+            };
+            if (clip != null && starting == atStart && Personal(card))
+                Cue(GetComponent<UnitView>(), clip, clip == "invoke" ? .61f : (float?)null);
         }
 
         void Attach(SpriteRenderer sprite, BattleController owner)
@@ -166,6 +186,8 @@ namespace KagerouPrototype
             Tick(0);
             battle = owner;
             attached.Add(battle, this);
+            battle.CardUsing.AddHandler(OnUsing, GameEventPriority.Lowest);
+            battle.CardPlaying.AddHandler(OnUsing, GameEventPriority.Lowest);
             battle.CardUsed.AddHandler(OnUsed, GameEventPriority.Lowest);
             battle.CardPlayed.AddHandler(OnUsed, GameEventPriority.Lowest);
         }
@@ -182,6 +204,8 @@ namespace KagerouPrototype
 
         void Release(Exception error = null)
         {
+            battle?.CardUsing.RemoveHandler(OnUsing, GameEventPriority.Lowest);
+            battle?.CardPlaying.RemoveHandler(OnUsing, GameEventPriority.Lowest);
             battle?.CardUsed.RemoveHandler(OnUsed, GameEventPriority.Lowest);
             battle?.CardPlayed.RemoveHandler(OnUsed, GameEventPriority.Lowest);
             if (battle != null && attached.TryGetValue(battle, out var owner) && owner == this) attached.Remove(battle);
@@ -211,14 +235,18 @@ namespace KagerouPrototype
             return true;
         }
 
-        void Play(string clip, float seconds, float extra = 0)
+        void Play(string clip, float? seconds = null, float extra = 0)
         {
             var state = Active.AnimationState;
             var current = state.GetCurrent(0);
             travel = extra;
             var track = state.SetAnimation(0, clip, seconds == 0);
             track.MixDuration = current != null && !current.IsComplete ? .075f : 0;
-            speed = PlaybackRate * (seconds > 0 ? track.Animation.Duration / seconds : 1);
+            // New clips use game seconds on the timeline, composed at the 0.5x
+            // setting. Legacy clips have an explicit duration before slowdown.
+            speed = seconds.HasValue
+                ? PlaybackRate * (seconds > 0 ? track.Animation.Duration / seconds.Value : 1f)
+                : PlaybackRate / .5f;
         }
 
         void Tick(float dt)
@@ -255,14 +283,25 @@ namespace KagerouPrototype
         {
             switch (id)
             {
-                case "Shoot": case "KgU47": case "KgR02": return "shoot";
+                case "Shoot": return "shoot";
+                case "KgU47": return "needle";
+                case "KgR02": return "salvo";
+                case "KgI01": return "dive";
+                case "KgI03": case "KgH17": case "KgH20": return "lead";
+                case "KgC03": return "fang";
+                case "KgC06": return "constellation";
                 case "KgC02": case "KgC22": case "KgU04": case "KgR04": return "sweep";
-                case "KgC01": case "KgC04": case "KgU01": case "KgU02": case "KgU05": case "KgR01":
+                case "KgC04": return "rush";
+                case "KgU05": return "orbit";
+                case "KgU01": return "rend";
+                case "KgU06": return "slip";
+                case "KgU33": return "cleave";
+                case "KgC01": case "KgU02": case "KgR01":
                     return "cross";
-                case "KgC06": case "KgR23": return "invoke";
-                case "KgI01": case "KgI03": case "KgC03": case "KgC21": case "KgC23": case "KgC25":
-                case "KgU06": case "KgU07": case "KgU08": case "KgU31": case "KgU33": case "KgU44":
-                case "KgU50": case "KgR03": case "KgH17": case "KgH20":
+                case "KgR23": return "invoke";
+                case "KgC21": case "KgC23": case "KgC25":
+                case "KgU07": case "KgU08": case "KgU31": case "KgU44":
+                case "KgU50": case "KgR03":
                     return form == 0 ? "scratch" : "pounce";
                 default: return null;
             }
@@ -283,9 +322,28 @@ namespace KagerouPrototype
             if (clip == null) return 0;
             if (motion.Hits++ > 0)
             {
-                if (motion.Hits == 2 && motion.Track == Active.AnimationState.GetCurrent(0) &&
-                    motion.Track?.Animation.Name == "cross") return Contact(motion.Track, 1);
+                var track = motion.Track;
+                if (track == null || track != Active.AnimationState.GetCurrent(0) || track.Animation.Name != clip) return 0;
+                // Blood Fang's heal separates impacts. Reuse only the close-range
+                // part of the stroke, once per real damage action beyond hit two.
+                // No additional viewer wait, launch or effect is scheduled.
+                if (clip == "fang")
+                {
+                    if (motion.Hits >= 3)
+                        track.TrackTime = Contact(track, 1) - .20f;
+                    return 0;
+                }
+                // Native barrages drive their own shot cadence.
+                if (motion.Hits == 2 && clip is "cross" or "rush" or "orbit" or "rend")
+                    return Contact(track, 1);
                 return 0;
+            }
+            if (clip is "needle" or "salvo" or "constellation")
+            {
+                if (clip == "salvo" && motion.Card.IsUpgraded) clip = "salvo12";
+                Play(clip);
+                motion.Track = Active.AnimationState.GetCurrent(0);
+                return clip == "constellation" ? 0 : Contact(motion.Track, 0);
             }
             if (clip == "shoot" || clip == "invoke")
             {
@@ -294,8 +352,8 @@ namespace KagerouPrototype
                 return clip == "shoot" ? Contact(motion.Track, 0) : 0;
             }
             // The game has measured the damage before invoking the viewer.
-            if (clip == "cross" && hit.Target.Hp <= 0) clip = form == 0 ? "scratch" : "pounce";
-            bool cross = clip == "cross";
+            if (hit.Target.Hp <= 0 && clip is "cross" or "rush" or "orbit" or "rend" or "fang")
+                clip = form == 0 ? "scratch" : "pounce";
             var foe = GameDirector.GetUnit(hit.Target);
             float extra = 0;
             if (foe && clip != "sweep")
@@ -304,10 +362,21 @@ namespace KagerouPrototype
                 var renderer = target ? target.GetComponent<MeshRenderer>() : null;
                 var center = renderer ? renderer.bounds.center : foe.transform.position;
                 float gap = direction * original.transform.InverseTransformPoint(center).x * Ppu;
-                float reach = cross ? 760 : form == 0 ? 735 : 790;
+                float reach = clip switch
+                {
+                    "cross" => 760, "rush" => 805, "orbit" => 710, "rend" => 750,
+                    "dive" => 710, "lead" => 830, "fang" => 720,
+                    "slip" or "cleave" => form == 0 ? 690 : 745,
+                    _ => form == 0 ? 735 : 790
+                };
                 extra = Mathf.Clamp((gap - reach) / 1000f - 1, -1, 5);
             }
-            Play(clip, cross ? .54f : .42f, extra);
+            Play(clip, clip switch
+            {
+                "cross" => .54f,
+                "scratch" or "pounce" or "sweep" => .42f,
+                _ => (float?)null
+            }, extra);
             motion.Track = Active.AnimationState.GetCurrent(0);
             return Contact(motion.Track, 0);
         }
@@ -330,14 +399,15 @@ namespace KagerouPrototype
             return component && component.isActiveAndEnabled ? component : null;
         }
 
-        static void Cue(UnitView view, string clip, float time)
+        static void Cue(UnitView view, string clip, float? time)
         {
             var model = Find(view);
             if (!model) return;
             try
             {
                 if (!model.SelectForm()) return;
-                if (clip == "invoke" && model.Active.AnimationState.GetCurrent(0)?.Animation.Name == "howl") return;
+                // Let a new full moon finish its howl even when the last card grants a gesture.
+                if (clip is not ("hit" or "guard" or "dodge") && model.Active.AnimationState.GetCurrent(0)?.Animation.Name == "howl") return;
                 model.Play(clip, time);
             }
             catch (Exception e) { model.Release(e); }
@@ -408,7 +478,10 @@ namespace KagerouPrototype
                     motion.Guarded || motion.Hits != 0 || motion.Card.CardType == CardType.Attack ||
                     action.Args.Block <= 0 && action.Args.Shield <= 0) return;
                 motion.Guarded = true;
-                Cue(__instance, "guard", .4f);
+                if (motion.Card.Id is "KgI02" or "KgR05")
+                    Cue(__instance, "cloak", null);
+                else
+                    Cue(__instance, "guard", .4f);
             }
         }
 

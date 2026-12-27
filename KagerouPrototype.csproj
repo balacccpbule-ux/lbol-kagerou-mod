@@ -1,5 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <Version>1.0.8</Version>
     <TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion>
     <AssemblyName>KagerouPrototype</AssemblyName><RootNamespace>KagerouPrototype</RootNamespace>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
@@ -10,6 +11,14 @@
     <WorkshopDir Condition="'$(WorkshopDir)' == ''">Q:\SteamLibrary\steamapps\workshop\content\1140150</WorkshopDir>
     <SideloaderDir Condition="'$(SideloaderDir)' == ''">$(WorkshopDir)\3572815053</SideloaderDir>
   </PropertyGroup>
+  <!-- Thunderstore uses the same MP source as the standalone Workshop bridge. -->
+  <PropertyGroup Condition="'$(KagerouSingleDll)' == 'true'">
+    <DefineConstants>$(DefineConstants);KAGEROU_SINGLE_DLL</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(KagerouSingleDll)' == 'true'">
+    <Compile Include="Integration\MP\*.cs" />
+    <Reference Include="LBOLMP"><HintPath>$(WorkshopDir)\3784495171\LBOLMP.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Source\Presentation\SpineV4\*"><LogicalName>Kagerou.V4.%(Filename)%(Extension)</LogicalName></EmbeddedResource>
     <Compile Include="Source\**\*.cs" />
