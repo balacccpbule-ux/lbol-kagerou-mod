@@ -506,8 +506,8 @@ KgR08:
   UpgradedDescription: Mevcut evreye kalıcı olarak |Diş|, |Yuva| veya |Işık| nakşet.
 KgR09:
   Name: "Ay Gölgesi Ustalığı"
-  Description: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır.\n|Ay Dönüşü|."
-  UpgradedDescription: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır.\n|Ay Dönüşü|."
+  Description: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır.\n|Ay Dönüşü|.\nBirikmez."
+  UpgradedDescription: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır.\n|Ay Dönüşü|.\nBirikmez."
 KgR10:
   Name: Bambu Arasında Bir Nefes
   Description: '{TextValue1} kadar |Ruh Biriktir|.
@@ -717,57 +717,21 @@ KgC21:
 
     {SelfName} bir düşmanı yendiğinde {SelfName} hasarını kalıcı olarak {TextValue1} artır.'
 KgR24:
-  Name: Gölgelerde Ayı Kovalamak
-  Description: 'Bir ay evresine her girdiğinde {TextValue1} |Geçici Ateşgücü| kazan.
-
-    Manuel |Ay Kayışı| sonrasında {TextValue2} daha |Ay Kayışı|.
-
-    |Ay Kayışı| 1.'
-  UpgradedDescription: 'Bir ay evresine her girdiğinde {TextValue1} |Geçici Ateşgücü| kazan.
-
-    Manuel |Ay Kayışı| sonrasında {TextValue2} daha |Ay Kayışı|.
-
-    |Ay Kayışı| 1.'
+  Name: "Gölgelerde Ayı Kovalamak"
+  Description: "Bir ay evresine her girdiğinde {TextValue1} |Geçici Ateşgücü| kazan.\nManuel |Ay Kayışı| sonrasında {TextValue2} daha |Ay Kayışı|.\n|Ay Kayışı| 1.\nEk ay evresi değişimi birikmez."
+  UpgradedDescription: "Bir ay evresine her girdiğinde {TextValue1} |Geçici Ateşgücü| kazan.\nManuel |Ay Kayışı| sonrasında {TextValue2} daha |Ay Kayışı|.\n|Ay Kayışı| 1.\nEk ay evresi değişimi birikmez."
 KgR25:
-  Name: Üçgen Diş
-  Description: 'Şimdi ve her turunun başında |Kurt Formu|na gir.
-
-    |Vahşet| kazancı ikiye katlanır; dönüşümlerin tetiklenme sınırı yoktur.
-
-    Yeni kazanılan |Kurt Kürkü| kartlarını hemen |Sürgün| et ve kart başına 1 |Geçici Ateşgücü| kazan.
-
-    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> kazan ve 2 kart çek.
-
-    Çözümlendikten sonra |Vahşet| eşiğini {InitialWildThreshold} değerine sıfırla.
-
-    Bu tur dahil ikinci turunun sonunda kendine azami canının %{ExpiryDamagePercent} kadarı |İsabetli| hasar ver.'
-  UpgradedDescription: 'Şimdi ve her turunun başında |Kurt Formu|na gir.
-
-    |Vahşet| kazancı ikiye katlanır; dönüşümlerin tetiklenme sınırı yoktur.
-
-    Yeni kazanılan |Kurt Kürkü| kartlarını hemen |Sürgün| et ve kart başına 1 |Geçici Ateşgücü| kazan.
-
-    <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> kazan ve 2 kart çek.
-
-    Çözümlendikten sonra |Vahşet| eşiğini {InitialWildThreshold} değerine sıfırla.
-
-    Bu tur dahil üçüncü turunun sonunda kendine azami canının %{ExpiryDamagePercent} kadarı |İsabetli| hasar ver.'
+  Name: "Üçgen Diş"
+  Description: "Oynandıktan sonra bu kart %{FangLossChance} olasılıkla destenden kalıcı olarak kaldırılır.\nŞimdi ve her turunun başında |Kurt Formu|na gir.\n|Vahşet| kazancı ikiye katlanır; dönüşümlerin tetiklenme sınırı yoktur.\nYeni kazanılan |Kurt Kürkü| kartlarını hemen |Sürgün| et ve kart başına 1 |Geçici Ateşgücü| kazan.\n<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> kazan ve 2 kart çek.\nÇözümlendikten sonra |Vahşet| eşiğini {InitialWildThreshold} değerine sıfırla.\nBu tur dahil ikinci turunun sonunda kendine azami canının %{ExpiryDamagePercent} kadarı |İsabetli| hasar ver.\nSürekli etkiler birikmez."
+  UpgradedDescription: "Oynandıktan sonra bu kart %{FangLossChance} olasılıkla destenden kalıcı olarak kaldırılır.\nŞimdi ve her turunun başında |Kurt Formu|na gir.\n|Vahşet| kazancı ikiye katlanır; dönüşümlerin tetiklenme sınırı yoktur.\nYeni kazanılan |Kurt Kürkü| kartlarını hemen |Sürgün| et ve kart başına 1 |Geçici Ateşgücü| kazan.\n<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> kazan ve 2 kart çek.\nÇözümlendikten sonra |Vahşet| eşiğini {InitialWildThreshold} değerine sıfırla.\nBu tur dahil üçüncü turunun sonunda kendine azami canının %{ExpiryDamagePercent} kadarı |İsabetli| hasar ver.\nSürekli etkiler birikmez."
 KgR26:
-  Name: Sınırsız Ay Gölgesi
-  Description: 'Her turunun başında |Dolunay| evresine gir.
-
-    Bu savaşta tüm |Kurt Kürkü| kartları 0 bedellidir.
-
-    Bir |Kurt Kürkü| her oynadığında 1 |Ruh| kazan.'
-  UpgradedDescription: 'Her turunun başında |Dolunay| evresine gir.
-
-    Bu savaşta tüm |Kurt Kürkü| kartları 0 bedellidir.
-
-    Bir |Kurt Kürkü| her oynadığında 1 |Ruh| kazan.'
+  Name: "Sınırsız Ay Gölgesi"
+  Description: "Her turunun başında |Dolunay| evresine gir.\nBu savaşta tüm |Kurt Kürkü| kartları 0 bedellidir.\nBir |Kurt Kürkü| her oynadığında 1 |Ruh| kazan.\nBirikmez."
+  UpgradedDescription: "Her turunun başında |Dolunay| evresine gir.\nBu savaşta tüm |Kurt Kürkü| kartları 0 bedellidir.\nBir |Kurt Kürkü| her oynadığında 1 |Ruh| kazan.\nBirikmez."
 KgR27:
-  Name: Kusursuz Soğukkanlılık
-  Description: '|Kurt Formu|na girdiğinde eline bunun yerine |Nefes Al (Bariyer)| ekle.'
-  UpgradedDescription: '|Kurt Formu|na girdiğinde eline bunun yerine |Nefes Al (Bariyer)| ekle.'
+  Name: "Kusursuz Soğukkanlılık"
+  Description: "|Kurt Formu|na girdiğinde eline bunun yerine |Nefes Al (Bariyer)| ekle.\nBirikmez."
+  UpgradedDescription: "|Kurt Formu|na girdiğinde eline bunun yerine |Nefes Al (Bariyer)| ekle.\nBirikmez."
 KgC22:
   Name: Berrak Ay Pençesi
   Description: 'Her düşmana {Damage} hasar ver.
@@ -1081,13 +1045,9 @@ KgU40:
 
     Elindeki başka bir kart bu savaşta |Çağrı| kazanır.'
 KgU41:
-  Name: Mantıklı Bir Kurt Kadın
-  Description: '|Kurt Formu| 2 turun boyunca sürer ve |Kurt Kürkü| üretmez.
-
-    Dönüşüm halindeyken |Vahşet| eşiğine ulaşamaz. Etkin bir Nadir Kurt Formu yeteneği bu kısıtı kaldırır.'
-  UpgradedDescription: '|Kurt Formu| 2 turun boyunca sürer ve |Kurt Kürkü| üretmez.
-
-    Dönüşüm halindeyken |Vahşet| eşiğine ulaşamaz. Etkin bir Nadir Kurt Formu yeteneği bu kısıtı kaldırır.'
+  Name: "Mantıklı Bir Kurt Kadın"
+  Description: "|Kurt Formu| 2 turun boyunca sürer ve |Kurt Kürkü| üretmez.\nDönüşüm halindeyken |Vahşet| eşiğine ulaşamaz. Etkin bir Nadir Kurt Formu yeteneği bu kısıtı kaldırır.\nBirikmez."
+  UpgradedDescription: "|Kurt Formu| 2 turun boyunca sürer ve |Kurt Kürkü| üretmez.\nDönüşüm halindeyken |Vahşet| eşiğine ulaşamaz. Etkin bir Nadir Kurt Formu yeteneği bu kısıtı kaldırır.\nBirikmez."
 KgR30:
   Name: Dönen Vahşet
   Description: 'Çekim adımı dışında çekildiğinde geçici olarak {FreeMana} tutar.
@@ -1225,9 +1185,9 @@ KgT09:
 
     {Value1} |Geçici Azalan Ateşgücü| ve {Value2} |Geçici Ruh| kazan.'
 KgU51:
-  Name: Dayan
-  Description: Bu savaşın geri kalanında tüm |Nefes Al| kopyaları |yükseltilmiş| olur.
-  UpgradedDescription: Bu savaşın geri kalanında tüm |Nefes Al| kopyaları |yükseltilmiş| olur.
+  Name: "Dayan"
+  Description: "Bu savaşın geri kalanında tüm |Nefes Al| kopyaları |yükseltilmiş| olur.\nBirikmez."
+  UpgradedDescription: "Bu savaşın geri kalanında tüm |Nefes Al| kopyaları |yükseltilmiş| olur.\nBirikmez."
 KgT10:
   Name: Nefes Al (Bariyer)
   Description: '{Shield} |Bariyer| kazan.
@@ -1346,92 +1306,64 @@ KgT12:
   Description: ''
   FlavorText: Bunu gerçekten yemezsin... değil mi?
 KgU59:
-  Name: Yorgun Değilim!
-  Description: Bu savaşın geri kalanında tüm |Nefes Al| kopyalarını otomatik olarak |Sürgün| et.
-  UpgradedDescription: Bu savaşın geri kalanında tüm |Nefes Al| kopyalarını otomatik olarak |Sürgün| et.
+  Name: "Yorgun Değilim!"
+  Description: "Bu savaşın geri kalanında tüm |Nefes Al| kopyalarını otomatik olarak |Sürgün| et.\nBirikmez."
+  UpgradedDescription: "Bu savaşın geri kalanında tüm |Nefes Al| kopyalarını otomatik olarak |Sürgün| et.\nBirikmez."
 KgDispatchChoice:
   Name: Gölge Kurt
   Description: Güç {Might}
 KgH01:
-  Name: Yalnız Kurt
-  Description: 'Yalnızca en güçlü kurdu tut. Sınır 1. Mevcut ve taban Gücüne 10 ekle. Sonraki Güç kazançlarını ve Ateşgücünden gelen Güç bonusunu ikiye katla.
-
-    Aktif olarak Dolunaya gir.'
-  UpgradedDescription: 'Yalnızca en güçlü kurdu tut. Sınır 1. Mevcut ve taban Gücüne 10 ekle. Sonraki Güç kazançlarını ve Ateşgücünden gelen Güç bonusunu ikiye katla.
-
-    Aktif olarak Dolunaya gir.'
+  Name: "Yalnız Kurt"
+  Description: "Yalnızca en güçlü kurdu tut. Sınır 1. Mevcut ve taban Gücüne 10 ekle. Sonraki Güç kazançlarını ve Ateşgücünden gelen Güç bonusunu ikiye katla.\nAktif olarak Dolunaya gir.\nBirikmez."
+  UpgradedDescription: "Yalnızca en güçlü kurdu tut. Sınır 1. Mevcut ve taban Gücüne 10 ekle. Sonraki Güç kazançlarını ve Ateşgücünden gelen Güç bonusunu ikiye katla.\nAktif olarak Dolunaya gir.\nBirikmez."
 KgH02:
   Name: "Sürü Lideri"
-  Description: "En güçlü kurt 4 Güç kazanır. Önce en güçlüsünü gönder."
-  UpgradedDescription: "En güçlü kurt 4 Güç kazanır. Önce en güçlüsünü gönder."
+  Description: "En güçlü kurt 4 Güç kazanır. Önce en güçlüsünü gönder.\nBirikmez."
+  UpgradedDescription: "En güçlü kurt 4 Güç kazanır. Önce en güçlüsünü gönder.\nBirikmez."
 KgH03:
-  Name: Sadık Tazı
-  Description: 'Her tur dönen ilk kurt Gücünü korur.
-
-    |Ay Dönüşü|.'
-  UpgradedDescription: 'Her tur dönen ilk kurt Gücünü korur.
-
-    |Ay Dönüşü|.'
+  Name: "Sadık Tazı"
+  Description: "Her tur dönen ilk kurt Gücünü korur.\n|Ay Dönüşü|.\nBirikmez."
+  UpgradedDescription: "Her tur dönen ilk kurt Gücünü korur.\n|Ay Dönüşü|.\nBirikmez."
 KgH04:
-  Name: Takviye
-  Description: 'Tur başında 1 ek kurt geri çağır.
-
-    1 kurt geri çağır.'
-  UpgradedDescription: 'Tur başında 1 ek kurt geri çağır.
-
-    1 kurt geri çağır.'
+  Name: "Takviye"
+  Description: "Tur başında 1 ek kurt geri çağır.\n1 kurt geri çağır.\nBirikmez."
+  UpgradedDescription: "Tur başında 1 ek kurt geri çağır.\n1 kurt geri çağır.\nBirikmez."
 KgH05:
   Name: "Yankılanan Ulumalar"
-  Description: "Bir kurt gönderildiğinde burada kalan tüm kurtlar 2 Güç kazanır."
-  UpgradedDescription: "Bir kurt gönderildiğinde burada kalan tüm kurtlar 2 Güç kazanır."
+  Description: "Bir kurt gönderildiğinde burada kalan tüm kurtlar 2 Güç kazanır.\nBirikmez."
+  UpgradedDescription: "Bir kurt gönderildiğinde burada kalan tüm kurtlar 2 Güç kazanır.\nBirikmez."
 KgH06:
-  Name: Favori Yok
-  Description: Tur sonunda en zayıf kurt 3 Güç kazanır.
-  UpgradedDescription: Tur sonunda en zayıf kurt 3 Güç kazanır.
+  Name: "Favori Yok"
+  Description: "Tur sonunda en zayıf kurt 3 Güç kazanır.\nBirikmez."
+  UpgradedDescription: "Tur sonunda en zayıf kurt 3 Güç kazanır.\nBirikmez."
 KgH07:
-  Name: Mehtap Adımları
-  Description: 'Her tur ilk başarılı Sıyrılmada 1 kurt geri çağır.
-
-    |Ay Dönüşü|.'
-  UpgradedDescription: 'Her tur ilk başarılı Sıyrılmada 1 kurt geri çağır.
-
-    |Ay Dönüşü|.'
+  Name: "Mehtap Adımları"
+  Description: "Her tur ilk başarılı Sıyrılmada 1 kurt geri çağır.\n|Ay Dönüşü|.\nBirikmez."
+  UpgradedDescription: "Her tur ilk başarılı Sıyrılmada 1 kurt geri çağır.\n|Ay Dönüşü|.\nBirikmez."
 KgH08:
-  Name: Bir Açık
-  Description: Başarılı Sıyrılmada en zayıf kurt 2 Güç kazanır.
-  UpgradedDescription: Başarılı Sıyrılmada en zayıf kurt 2 Güç kazanır.
+  Name: "Bir Açık"
+  Description: "Başarılı Sıyrılmada en zayıf kurt 2 Güç kazanır.\nBirikmez."
+  UpgradedDescription: "Başarılı Sıyrılmada en zayıf kurt 2 Güç kazanır.\nBirikmez."
 KgH09:
-  Name: Kaybolan Sürü
-  Description: 'Her tur son kurdunu gönderdiğin ilk seferde 1 Sıyrılma kazan.
-
-    En düşük canlı düşmana 1 kurt gönder.'
-  UpgradedDescription: 'Her tur son kurdunu gönderdiğin ilk seferde 1 Sıyrılma kazan.
-
-    En düşük canlı düşmana 1 kurt gönder.'
+  Name: "Kaybolan Sürü"
+  Description: "Her tur son kurdunu gönderdiğin ilk seferde 1 Sıyrılma kazan.\nEn düşük canlı düşmana 1 kurt gönder.\nBirikmez."
+  UpgradedDescription: "Her tur son kurdunu gönderdiğin ilk seferde 1 Sıyrılma kazan.\nEn düşük canlı düşmana 1 kurt gönder.\nBirikmez."
 KgH10:
   Name: "Gözde"
   Description: "Tur sonunda en güçlü kurt 3 Güç kazanır."
   UpgradedDescription: "Tur sonunda en güçlü kurt 3 Güç kazanır."
 KgH11:
   Name: "Kuşatılmış"
-  Description: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir.\n1 kurt çağır."
-  UpgradedDescription: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir.\n1 kurt çağır."
+  Description: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir.\n1 kurt çağır.\nBirikmez."
+  UpgradedDescription: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir.\n1 kurt çağır.\nBirikmez."
 KgH12:
-  Name: Aynı Adımda
-  Description: 'Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
-
-    |Ay Dönüşü|.'
-  UpgradedDescription: 'Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
-
-    |Ay Dönüşü|.'
+  Name: "Aynı Adımda"
+  Description: "Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.\n|Ay Dönüşü|.\nBirikmez."
+  UpgradedDescription: "Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.\n|Ay Dönüşü|.\nBirikmez."
 KgH13:
-  Name: Ayak Uydur
-  Description: 'Dönen kurtlar 2 Güç kazanır.
-
-    1 kurt geri çağır.'
-  UpgradedDescription: 'Dönen kurtlar 2 Güç kazanır.
-
-    1 kurt geri çağır.'
+  Name: "Ayak Uydur"
+  Description: "Dönen kurtlar 2 Güç kazanır.\n1 kurt geri çağır.\nBirikmez."
+  UpgradedDescription: "Dönen kurtlar 2 Güç kazanır.\n1 kurt geri çağır.\nBirikmez."
 KgH14:
   Name: "Diş Nakşı"
   Description: "Mevcut evreye kalıcı olarak |Diş| nakşet.\nBu işareti hemen tetikle."
@@ -1465,29 +1397,25 @@ KgH20:
   Description: "{Damage} hasar ver.\nSaldırı duruşundaki tüm kurtları hedefe gönder.\nHer kurdun ilk ısırığı tüm düşmanlara isabet eder."
   UpgradedDescription: "{Damage} hasar ver.\nSaldırı duruşundaki tüm kurtları hedefe gönder.\nHer kurdun ilk ısırığı tüm düşmanlara isabet eder."
 KgH21:
-  Name: Mikro Ustası
-  Description: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
-  UpgradedDescription: Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.
+  Name: "Mikro Ustası"
+  Description: "Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.\nBirikmez."
+  UpgradedDescription: "Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.\nBirikmez."
 KgH22:
   Name: "Büyüyen Sürü"
-  Description: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir."
-  UpgradedDescription: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir."
+  Description: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir.\nBirikmez."
+  UpgradedDescription: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir.\nBirikmez."
 KgH23:
-  Name: Öldürücü Darbe
-  Description: 'Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.
-
-    Aktif olarak Dolunaya gir.'
-  UpgradedDescription: 'Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.
-
-    Aktif olarak Dolunaya gir.'
+  Name: "Öldürücü Darbe"
+  Description: "Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.\nAktif olarak Dolunaya gir.\nBirikmez."
+  UpgradedDescription: "Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.\nAktif olarak Dolunaya gir.\nBirikmez."
 KgH24:
-  Name: Sırada İlk
-  Description: Tüm kurtlar mevcutken kurt sınırında yapılan her fazla çağrı, en düşük canlı düşmana 1 kurt gönderir.
-  UpgradedDescription: Tüm kurtlar mevcutken kurt sınırında yapılan her fazla çağrı, en düşük canlı düşmana 1 kurt gönderir.
+  Name: "Sırada İlk"
+  Description: "Tüm kurtlar mevcutken kurt sınırında yapılan her fazla çağrı, en düşük canlı düşmana 1 kurt gönderir.\nBirikmez."
+  UpgradedDescription: "Tüm kurtlar mevcutken kurt sınırında yapılan her fazla çağrı, en düşük canlı düşmana 1 kurt gönderir.\nBirikmez."
 KgH25:
-  Name: Gölgende
-  Description: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
-  UpgradedDescription: Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.
+  Name: "Gölgende"
+  Description: "Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.\nBirikmez."
+  UpgradedDescription: "Tur başına bir kez, kurt göndermeyen bir Saldırı isabet ettiğinde sıradaki kurt Gücü kadar ek saldırı yapar ve kalır.\nBirikmez."
 KgH26:
   Name: "Nöbet Tut"
   Description: "Sıradaki kurt 3 Güç kazanır ve |Karşılık| duruşuna geçer.\nMevcut tüm kurtlar |Karşılık| duruşundaysa bunun yerine 1 tanesini saldırıya hazırla."
@@ -1498,28 +1426,28 @@ KgH27:
   UpgradedDescription: "En fazla 2 saldırı kurdu 2 Güç kazanır ve |Karşılık| duruşuna geçer."
 KgH28:
   Name: "Dişe Diş"
-  Description: "|Karşılık| 5 daha fazla hasar verir.\nHer turun ilk |Karşılık| etkisinden sonra 5 Blok kazan."
-  UpgradedDescription: "|Karşılık| 5 daha fazla hasar verir.\nHer turun ilk |Karşılık| etkisinden sonra 5 Blok kazan."
+  Description: "|Karşılık| 5 daha fazla hasar verir.\nHer turun ilk |Karşılık| etkisinden sonra 5 Blok kazan.\nBirikmez."
+  UpgradedDescription: "|Karşılık| 5 daha fazla hasar verir.\nHer turun ilk |Karşılık| etkisinden sonra 5 Blok kazan.\nBirikmez."
 KgH29:
   Name: "Nöbet Değişimi"
-  Description: "Her tur ilk 2 |Karşılık| etkisinin ardından birer kurt geri çağır."
-  UpgradedDescription: "Her tur ilk 2 |Karşılık| etkisinin ardından birer kurt geri çağır."
+  Description: "Her tur ilk 2 |Karşılık| etkisinin ardından birer kurt geri çağır.\nBirikmez."
+  UpgradedDescription: "Her tur ilk 2 |Karşılık| etkisinin ardından birer kurt geri çağır.\nBirikmez."
 KgH30:
-  Name: Tetikte Muhafız
-  Description: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
-  UpgradedDescription: Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.
+  Name: "Tetikte Muhafız"
+  Description: "Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.\nBirikmez."
+  UpgradedDescription: "Her tur oynanan ilk Savunma kartından sonra sıradaki kurt |Karşılık| duruşuna geçer.\nBirikmez."
 KgH31:
   Name: "İkiz Mehtap"
   Description: "Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde 1 |Sıyrılma| kazan ve 2 kart çek."
   UpgradedDescription: "Her tur 2 işaretli bir evreye aktif olarak ilk girdiğinde 1 |Sıyrılma| kazan ve 2 kart çek."
 KgH32:
-  Name: Çağrıya Yanıt Ver
-  Description: Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.
-  UpgradedDescription: Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.
+  Name: "Çağrıya Yanıt Ver"
+  Description: "Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.\nBirikmez."
+  UpgradedDescription: "Her tur |Çağrı| özelliği olan ilk karttan sonra 1 kurt çağır.\nBirikmez."
 KgH33:
-  Name: Ardıl Görüntü
-  Description: Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.
-  UpgradedDescription: Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.
+  Name: "Ardıl Görüntü"
+  Description: "Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.\nBirikmez."
+  UpgradedDescription: "Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.\nBirikmez."
 KgH34:
   Name: "Mehtap Toplanışı"
   Description: "Bir sonraki turunun başına kadar kurt sınırını 1 artır (en fazla 5).\n1 kurt çağır. Mevcut kurtlar 2 Güç kazanır."
@@ -1535,18 +1463,38 @@ KgH36:
 
     <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> kazan.'
 KgH37:
-  Name: Ayın Karanlık Yüzü
-  Description: Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.
-  UpgradedDescription: Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.
+  Name: "Ayın Karanlık Yüzü"
+  Description: "Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.\nBirikmez."
+  UpgradedDescription: "Her tur ilk aktif Ay Kayışından sonra karşıt evrenin temel etkisini de tetikle.\nBirikmez."
 KgH38:
   Name: "Roller Değişsin"
-  Description: "1 kurt çağır.\nSıradaki kurt |Karşılık| duruşuna geçer.\nHer |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır."
-  UpgradedDescription: "1 kurt çağır.\nSıradaki kurt |Karşılık| duruşuna geçer.\nHer |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır."
+  Description: "1 kurt çağır.\nSıradaki kurt |Karşılık| duruşuna geçer.\nHer |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır.\nBirikmez."
+  UpgradedDescription: "1 kurt çağır.\nSıradaki kurt |Karşılık| duruşuna geçer.\nHer |Karşılık| sonrasında tüm kurtlar bu savaşta 2 Güç kazanır.\nBirikmez."
 KgH39:
-  Name: Sürü Misillemesi
-  Description: Bir |Karşılık| sonrasında saldırı duruşundaki her kurt saldırgana bir kez daha saldırır.
-  UpgradedDescription: Bir |Karşılık| sonrasında saldırı duruşundaki her kurt saldırgana bir kez daha saldırır.
+  Name: "Sürü Misillemesi"
+  Description: "Bir |Karşılık| sonrasında saldırı duruşundaki her kurt saldırgana bir kez daha saldırır.\nBirikmez."
+  UpgradedDescription: "Bir |Karşılık| sonrasında saldırı duruşundaki her kurt saldırgana bir kez daha saldırır.\nBirikmez."
 KgH40:
-  Name: Fırsat Kolla
-  Description: Turunun sonunda, sonraki tur göndereceğin ilk kurt saldırı duruşundaki her kurt başına 1 ek ısırık kazanır.
-  UpgradedDescription: Turunun sonunda, sonraki tur göndereceğin ilk kurt saldırı duruşundaki her kurt başına 1 ek ısırık kazanır.
+  Name: "Fırsat Kolla"
+  Description: "Turunun sonunda, sonraki tur göndereceğin ilk kurt saldırı duruşundaki her kurt başına 1 ek ısırık kazanır.\nBirikmez."
+  UpgradedDescription: "Turunun sonunda, sonraki tur göndereceğin ilk kurt saldırı duruşundaki her kurt başına 1 ek ısırık kazanır.\nBirikmez."
+KgN01:
+  Name: "Yenimdeki Ateş Böceği"
+  Description: "{ReturnMana} kazan. |Kurt Formu| etkinse ek olarak {ReturnMana} kazan.\n{FireflyDraw} kart çek."
+  UpgradedDescription: "{ReturnMana} kazan. |Kurt Formu| etkinse ek olarak {ReturnMana} kazan.\n{FireflyDraw} kart çek."
+KgN02:
+  Name: "Göğe Sıçrayış"
+  Description: "{Block} |Blok| ve 1 |Sıyrılma| kazan.\nBu tur bir saldırı oynadıysan 1 |Sıyrılma| daha kazan."
+  UpgradedDescription: "{Block} |Blok| ve 1 |Sıyrılma| kazan.\nBu tur bir saldırı oynadıysan 1 |Sıyrılma| daha kazan."
+KgN03:
+  Name: "Kış Şekeri"
+  Description: "{CandyHealing} can yenile.\n{CandyBuff} |Ateşgücü| ve {CandyBuff} |Ruh| kazan."
+  UpgradedDescription: "{CandyHealing} can yenile.\n{CandyBuff} |Ateşgücü| ve {CandyBuff} |Ruh| kazan."
+KgN04:
+  Name: "Alacakaranlık Geçidi"
+  Description: "Atılanlardan X bedelli olmayan en fazla {FerryLimit} kartı eline geri al. Elinden çıkana kadar bedelleri {FreeMana} olur."
+  UpgradedDescription: "Atılanlardan X bedelli olmayan en fazla {FerryLimit} kartı eline geri al. Elinden çıkana kadar bedelleri {FreeMana} olur."
+KgN05:
+  Name: "Şafak Hücumu"
+  Description: "1 |Savunmasız| uygula.\n{Hits} kez {Damage} hasar ver. Kartı oynarken |Kurt Formu| etkinse bunun yerine {WolfHits} kez vur."
+  UpgradedDescription: "1 |Savunmasız| uygula.\n{Hits} kez {Damage} hasar ver. Kartı oynarken |Kurt Formu| etkinse bunun yerine {WolfHits} kez vur."

@@ -490,8 +490,8 @@ KgR08:
   UpgradedDescription: "爲當前月相永久刻入|牙|、|歸|或|明|。"
 KgR09:
   Name: "月影極意"
-  Description: "每次主動入相，所有在場狼影獲得1點威。\n|光影變換|。"
-  UpgradedDescription: "每次主動入相，所有在場狼影獲得1點威。\n|光影變換|。"
+  Description: "每次主動入相，所有在場狼影獲得1點威。\n|光影變換|。\n不能疊加。"
+  UpgradedDescription: "每次主動入相，所有在場狼影獲得1點威。\n|光影變換|。\n不能疊加。"
 KgR10:
   Name: 竹隙調息
   Description: '|留息|至多 {TextValue1} 點。
@@ -685,57 +685,21 @@ KgC21:
 
     {SelfName}擊敗一名敵人時，{SelfName}傷害永久增加 {TextValue1} 點。'
 KgR24:
-  Name: 踏影追月
-  Description: '每次入相獲得{TextValue1}點|暫得火力|。
-
-    主動|轉月|後，再|轉月|{TextValue2}。
-
-    |轉月|1。'
-  UpgradedDescription: '每次入相獲得{TextValue1}點|暫得火力|。
-
-    主動|轉月|後，再|轉月|{TextValue2}。
-
-    |轉月|1。'
+  Name: "踏影追月"
+  Description: "每次入相獲得{TextValue1}點|暫得火力|。\n主動|轉月|後，再|轉月|{TextValue2}。\n|轉月|1。\n追加轉月不能疊加。"
+  UpgradedDescription: "每次入相獲得{TextValue1}點|暫得火力|。\n主動|轉月|後，再|轉月|{TextValue2}。\n|轉月|1。\n追加轉月不能疊加。"
 KgR25:
-  Name: 『Triangle Fang』
-  Description: '立即|狼化|；每個自己的回合開始時狼化。
-
-    |野性|獲取翻倍，狼化觸發次數不限。
-
-    新獲得的|狼毛|立即|放逐|，每張獲得1點|暫得火力|。
-
-    獲得<sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">，抽2張牌。
-
-    結算後，|野性|閾值重置為{InitialWildThreshold}。
-
-    第2個自己的回合結束時（含當前回合），對自己造成最大生命值 {ExpiryDamagePercent}% 的|精準|傷害。'
-  UpgradedDescription: '立即|狼化|；每個自己的回合開始時狼化。
-
-    |野性|獲取翻倍，狼化觸發次數不限。
-
-    新獲得的|狼毛|立即|放逐|，每張獲得1點|暫得火力|。
-
-    獲得<sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">，抽2張牌。
-
-    結算後，|野性|閾值重置為{InitialWildThreshold}。
-
-    第3個自己的回合結束時（含當前回合），對自己造成最大生命值 {ExpiryDamagePercent}% 的|精準|傷害。'
+  Name: "『Triangle Fang』"
+  Description: "打出後有{FangLossChance}%機率從牌庫中永久移除此牌。\n立即|狼化|；每個自己的回合開始時狼化。\n|野性|獲取翻倍，狼化觸發次數不限。\n新獲得的|狼毛|立即|放逐|，每張獲得1點|暫得火力|。\n獲得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">，抽2張牌。\n結算後，|野性|閾值重置為{InitialWildThreshold}。\n第2個自己的回合結束時（含當前回合），對自己造成最大生命值 {ExpiryDamagePercent}% 的|精準|傷害。\n持續效果不能疊加。"
+  UpgradedDescription: "打出後有{FangLossChance}%機率從牌庫中永久移除此牌。\n立即|狼化|；每個自己的回合開始時狼化。\n|野性|獲取翻倍，狼化觸發次數不限。\n新獲得的|狼毛|立即|放逐|，每張獲得1點|暫得火力|。\n獲得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">，抽2張牌。\n結算後，|野性|閾值重置為{InitialWildThreshold}。\n第3個自己的回合結束時（含當前回合），對自己造成最大生命值 {ExpiryDamagePercent}% 的|精準|傷害。\n持續效果不能疊加。"
 KgR26:
-  Name: 無邊月影
-  Description: '每個自己的回合開始時，進入|滿月|。
-
-    本場戰鬥中，所有|狼毛|費用爲0。
-
-    每打出一張|狼毛|，獲得1點|靈力|。'
-  UpgradedDescription: '每個自己的回合開始時，進入|滿月|。
-
-    本場戰鬥中，所有|狼毛|費用爲0。
-
-    每打出一張|狼毛|，獲得1點|靈力|。'
+  Name: "無邊月影"
+  Description: "每個自己的回合開始時，進入|滿月|。\n本場戰鬥中，所有|狼毛|費用爲0。\n每打出一張|狼毛|，獲得1點|靈力|。\n不能疊加。"
+  UpgradedDescription: "每個自己的回合開始時，進入|滿月|。\n本場戰鬥中，所有|狼毛|費用爲0。\n每打出一張|狼毛|，獲得1點|靈力|。\n不能疊加。"
 KgR27:
-  Name: 至臻心境
-  Description: '|狼化|時，改為將|休息一下（護盾）|加入手牌。'
-  UpgradedDescription: '|狼化|時，改為將|休息一下（護盾）|加入手牌。'
+  Name: "至臻心境"
+  Description: "|狼化|時，改為將|休息一下（護盾）|加入手牌。\n不能疊加。"
+  UpgradedDescription: "|狼化|時，改為將|休息一下（護盾）|加入手牌。\n不能疊加。"
 KgC22:
   Name: 澄月爪
   Description: '對所有敵人造成{Damage}點傷害。
@@ -1042,17 +1006,9 @@ KgU40:
 
     本場戰鬥，賦予另一張手牌|召喚|。'
 KgU41:
-  Name: 理性的狼女
-  Description: '|狼化|持續2個自己的回合。
-
-    狼化不再產生|狼毛|。
-
-    狼化期間，|野性|無法達到閾值；稀有狼化能力生效時忽略此限制。'
-  UpgradedDescription: '|狼化|持續2個自己的回合。
-
-    狼化不再產生|狼毛|。
-
-    狼化期間，|野性|無法達到閾值；稀有狼化能力生效時忽略此限制。'
+  Name: "理性的狼女"
+  Description: "|狼化|持續2個自己的回合。\n狼化不再產生|狼毛|。\n狼化期間，|野性|無法達到閾值；稀有狼化能力生效時忽略此限制。\n不能疊加。"
+  UpgradedDescription: "|狼化|持續2個自己的回合。\n狼化不再產生|狼毛|。\n狼化期間，|野性|無法達到閾值；稀有狼化能力生效時忽略此限制。\n不能疊加。"
 KgR30:
   Name: 野性回流
   Description: |-
@@ -1173,10 +1129,9 @@ KgT09:
   Description: "獲得 {Block} 點|格擋|。\n獲得 {Value1} 點|暫失火力|和 {Value2} 點|暫得靈力|。"
   UpgradedDescription: "獲得 {Block} 點|格擋|。\n獲得 {Value1} 點|暫失火力|和 {Value2} 點|暫得靈力|。"
 KgU51:
-  Name: 狗住
-  Description: 本場戰鬥中，所有|休息一下|都會|升級|。
-  UpgradedDescription: 本場戰鬥中，所有|休息一下|都會|升級|。
-
+  Name: "狗住"
+  Description: "本場戰鬥中，所有|休息一下|都會|升級|。\n不能疊加。"
+  UpgradedDescription: "本場戰鬥中，所有|休息一下|都會|升級|。\n不能疊加。"
 KgT10:
   Name: 休息一下（護盾）
   Description: |-
@@ -1295,64 +1250,64 @@ KgT12:
   Description: ''
   FlavorText: 難道你要吃嗎......
 KgU59:
-  Name: 我不累！
-  Description: 本場戰鬥中，自動|放逐|所有|休息一下|。
-  UpgradedDescription: 本場戰鬥中，自動|放逐|所有|休息一下|。
+  Name: "我不累！"
+  Description: "本場戰鬥中，自動|放逐|所有|休息一下|。\n不能疊加。"
+  UpgradedDescription: "本場戰鬥中，自動|放逐|所有|休息一下|。\n不能疊加。"
 KgDispatchChoice:
   Name: "狼影"
   Description: "威 {Might}"
 KgH01:
   Name: "孤狼"
-  Description: "僅保留威最高的狼影，上限變爲1。其當前威和基礎威+10。此後獲得的威和火力對狼影的加成翻倍。\n主動進入|滿月|。"
-  UpgradedDescription: "僅保留威最高的狼影，上限變爲1。其當前威和基礎威+10。此後獲得的威和火力對狼影的加成翻倍。\n主動進入|滿月|。"
+  Description: "僅保留威最高的狼影，上限變爲1。其當前威和基礎威+10。此後獲得的威和火力對狼影的加成翻倍。\n主動進入|滿月|。\n不能疊加。"
+  UpgradedDescription: "僅保留威最高的狼影，上限變爲1。其當前威和基礎威+10。此後獲得的威和火力對狼影的加成翻倍。\n主動進入|滿月|。\n不能疊加。"
 KgH02:
   Name: "頭狼"
-  Description: "威最高的狼影獲得4點威。優先派遣威最高的狼影。"
-  UpgradedDescription: "威最高的狼影獲得4點威。優先派遣威最高的狼影。"
+  Description: "威最高的狼影獲得4點威。優先派遣威最高的狼影。\n不能疊加。"
+  UpgradedDescription: "威最高的狼影獲得4點威。優先派遣威最高的狼影。\n不能疊加。"
 KgH03:
   Name: "忠犬"
-  Description: "每回合首隻歸隊的狼影保留離場時的威。\n|光影變換|。"
-  UpgradedDescription: "每回合首隻歸隊的狼影保留離場時的威。\n|光影變換|。"
+  Description: "每回合首隻歸隊的狼影保留離場時的威。\n|光影變換|。\n不能疊加。"
+  UpgradedDescription: "每回合首隻歸隊的狼影保留離場時的威。\n|光影變換|。\n不能疊加。"
 KgH04:
   Name: "前赴後繼"
-  Description: "回合開始時，額外召回1只狼影。\n召回1隻狼影。"
-  UpgradedDescription: "回合開始時，額外召回1只狼影。\n召回1隻狼影。"
+  Description: "回合開始時，額外召回1只狼影。\n召回1隻狼影。\n不能疊加。"
+  UpgradedDescription: "回合開始時，額外召回1只狼影。\n召回1隻狼影。\n不能疊加。"
 KgH05:
   Name: "此起彼伏"
-  Description: "每派遣1隻狼影，其餘在場狼影的威+2。"
-  UpgradedDescription: "每派遣1隻狼影，其餘在場狼影的威+2。"
+  Description: "每派遣1隻狼影，其餘在場狼影的威+2。\n不能疊加。"
+  UpgradedDescription: "每派遣1隻狼影，其餘在場狼影的威+2。\n不能疊加。"
 KgH06:
   Name: "一視同仁"
-  Description: "回合結束時，威最低的狼影獲得3點威。"
-  UpgradedDescription: "回合結束時，威最低的狼影獲得3點威。"
+  Description: "回合結束時，威最低的狼影獲得3點威。\n不能疊加。"
+  UpgradedDescription: "回合結束時，威最低的狼影獲得3點威。\n不能疊加。"
 KgH07:
   Name: "月下舞步"
-  Description: "每回合首次成功閃避攻擊時，召回1只狼影。\n|光影變換|。"
-  UpgradedDescription: "每回合首次成功閃避攻擊時，召回1只狼影。\n|光影變換|。"
+  Description: "每回合首次成功閃避攻擊時，召回1只狼影。\n|光影變換|。\n不能疊加。"
+  UpgradedDescription: "每回合首次成功閃避攻擊時，召回1只狼影。\n|光影變換|。\n不能疊加。"
 KgH08:
   Name: "趁虛而入"
-  Description: "成功閃避攻擊時，威最低的狼影獲得2點威。"
-  UpgradedDescription: "成功閃避攻擊時，威最低的狼影獲得2點威。"
+  Description: "成功閃避攻擊時，威最低的狼影獲得2點威。\n不能疊加。"
+  UpgradedDescription: "成功閃避攻擊時，威最低的狼影獲得2點威。\n不能疊加。"
 KgH09:
   Name: "狼煙四起"
-  Description: "每回合首次派遣最後1只狼影時，獲得1層閃避。\n向生命最低的敵人派遣1隻狼影。"
-  UpgradedDescription: "每回合首次派遣最後1只狼影時，獲得1層閃避。\n向生命最低的敵人派遣1隻狼影。"
+  Description: "每回合首次派遣最後1只狼影時，獲得1層閃避。\n向生命最低的敵人派遣1隻狼影。\n不能疊加。"
+  UpgradedDescription: "每回合首次派遣最後1只狼影時，獲得1層閃避。\n向生命最低的敵人派遣1隻狼影。\n不能疊加。"
 KgH10:
   Name: "偏愛"
   Description: "回合結束時，威最高的狼影獲得3點威。"
   UpgradedDescription: "回合結束時，威最高的狼影獲得3點威。"
 KgH11:
   Name: "羣狼環伺"
-  Description: "派遣時，每有1隻其他在場狼影，本次撲咬傷害+3。\n召喚1隻狼影。"
-  UpgradedDescription: "派遣時，每有1隻其他在場狼影，本次撲咬傷害+3。\n召喚1隻狼影。"
+  Description: "派遣時，每有1隻其他在場狼影，本次撲咬傷害+3。\n召喚1隻狼影。\n不能疊加。"
+  UpgradedDescription: "派遣時，每有1隻其他在場狼影，本次撲咬傷害+3。\n召喚1隻狼影。\n不能疊加。"
 KgH12:
   Name: "整齊劃一"
-  Description: "派遣時，若在場至少2只狼影且威全部相同，額外撲咬1次。\n|光影變換|。"
-  UpgradedDescription: "派遣時，若在場至少2只狼影且威全部相同，額外撲咬1次。\n|光影變換|。"
+  Description: "派遣時，若在場至少2只狼影且威全部相同，額外撲咬1次。\n|光影變換|。\n不能疊加。"
+  UpgradedDescription: "派遣時，若在場至少2只狼影且威全部相同，額外撲咬1次。\n|光影變換|。\n不能疊加。"
 KgH13:
   Name: "不許掉隊"
-  Description: "狼影歸隊時，獲得2點威。\n召回1隻狼影。"
-  UpgradedDescription: "狼影歸隊時，獲得2點威。\n召回1隻狼影。"
+  Description: "狼影歸隊時，獲得2點威。\n召回1隻狼影。\n不能疊加。"
+  UpgradedDescription: "狼影歸隊時，獲得2點威。\n召回1隻狼影。\n不能疊加。"
 KgH14:
   Name: "月刻·牙"
   Description: "爲當前月相永久刻入|牙|。\n立即觸發此月刻。"
@@ -1383,24 +1338,24 @@ KgH20:
   UpgradedDescription: "造成{Damage}點傷害。\n對目標派遣所有攻擊姿態的狼影。\n每隻狼影的首次撲咬攻擊所有敵人。"
 KgH21:
   Name: "微操大師"
-  Description: "用手牌派遣或撤回1只狼影時，可自行選擇。"
-  UpgradedDescription: "用手牌派遣或撤回1只狼影時，可自行選擇。"
+  Description: "用手牌派遣或撤回1只狼影時，可自行選擇。\n不能疊加。"
+  UpgradedDescription: "用手牌派遣或撤回1只狼影時，可自行選擇。\n不能疊加。"
 KgH22:
   Name: "狼羣壯大"
-  Description: "狼影基礎上限變爲4，召喚2隻狼影。\n每回合派遣第2隻狼影後，召回1隻，本場戰鬥所有狼影的威+2。孤狼時無效。"
-  UpgradedDescription: "狼影基礎上限變爲4，召喚2隻狼影。\n每回合派遣第2隻狼影後，召回1隻，本場戰鬥所有狼影的威+2。孤狼時無效。"
+  Description: "狼影基礎上限變爲4，召喚2隻狼影。\n每回合派遣第2隻狼影後，召回1隻，本場戰鬥所有狼影的威+2。孤狼時無效。\n不能疊加。"
+  UpgradedDescription: "狼影基礎上限變爲4，召喚2隻狼影。\n每回合派遣第2隻狼影後，召回1隻，本場戰鬥所有狼影的威+2。孤狼時無效。\n不能疊加。"
 KgH23:
   Name: "一擊斃命"
-  Description: "每回合首次派遣威至少爲10的狼影時，額外撲咬1次。\n主動進入|滿月|。"
-  UpgradedDescription: "每回合首次派遣威至少爲10的狼影時，額外撲咬1次。\n主動進入|滿月|。"
+  Description: "每回合首次派遣威至少爲10的狼影時，額外撲咬1次。\n主動進入|滿月|。\n不能疊加。"
+  UpgradedDescription: "每回合首次派遣威至少爲10的狼影時，額外撲咬1次。\n主動進入|滿月|。\n不能疊加。"
 KgH24:
   Name: "爭先恐後"
-  Description: "狼影已達上限且全部在場時，每多召喚1只狼影，對生命最低的敵人派遣1只狼影。"
-  UpgradedDescription: "狼影已達上限且全部在場時，每多召喚1只狼影，對生命最低的敵人派遣1只狼影。"
+  Description: "狼影達到上限且全員在場時，每多召喚1隻，就派遣1隻攻擊生命最低的敵人。\n不能疊加。"
+  UpgradedDescription: "狼影達到上限且全員在場時，每多召喚1隻，就派遣1隻攻擊生命最低的敵人。\n不能疊加。"
 KgH25:
   Name: "如影隨形"
-  Description: "每回合1次，不派遣狼影的攻擊牌命中時，預備狼影追擊，造成等同於威的傷害後留場。"
-  UpgradedDescription: "每回合1次，不派遣狼影的攻擊牌命中時，預備狼影追擊，造成等同於威的傷害後留場。"
+  Description: "每回合1次，不派遣狼影的攻擊牌命中時，預備狼影追擊，造成等同於威的傷害後留場。\n不能疊加。"
+  UpgradedDescription: "每回合1次，不派遣狼影的攻擊牌命中時，預備狼影追擊，造成等同於威的傷害後留場。\n不能疊加。"
 KgH26:
   Name: "戒備"
   Description: "預備狼影獲得3點威，進入|防反|姿態。\n若在場狼影均爲|防反|姿態，改爲讓1隻轉爲攻擊姿態。"
@@ -1411,28 +1366,28 @@ KgH27:
   UpgradedDescription: "使至多2隻攻擊姿態的狼影獲得2點威，進入|防反|姿態。"
 KgH28:
   Name: "以牙還牙"
-  Description: "|防反|額外造成5點傷害。\n每回合首次|防反|後，獲得5點格擋。"
-  UpgradedDescription: "|防反|額外造成5點傷害。\n每回合首次|防反|後，獲得5點格擋。"
+  Description: "|防反|額外造成5點傷害。\n每回合首次|防反|後，獲得5點格擋。\n不能疊加。"
+  UpgradedDescription: "|防反|額外造成5點傷害。\n每回合首次|防反|後，獲得5點格擋。\n不能疊加。"
 KgH29:
   Name: "輪值"
-  Description: "每回合前2次|防反|後，各召回1隻狼影。"
-  UpgradedDescription: "每回合前2次|防反|後，各召回1隻狼影。"
+  Description: "每回合前2次|防反|後，各召回1隻狼影。\n不能疊加。"
+  UpgradedDescription: "每回合前2次|防反|後，各召回1隻狼影。\n不能疊加。"
 KgH30:
   Name: "聽風辨位"
-  Description: "每回合首次打出防禦牌後，預備狼影進入|防反|姿態。"
-  UpgradedDescription: "每回合首次打出防禦牌後，預備狼影進入|防反|姿態。"
+  Description: "每回合首次打出防禦牌後，預備狼影進入|防反|姿態。\n不能疊加。"
+  UpgradedDescription: "每回合首次打出防禦牌後，預備狼影進入|防反|姿態。\n不能疊加。"
 KgH31:
   Name: "雙月交輝"
   Description: "每回合首次主動進入有2種月刻的月相時，獲得1層|閃避|，抽2張牌。"
   UpgradedDescription: "每回合首次主動進入有2種月刻的月相時，獲得1層|閃避|，抽2張牌。"
 KgH32:
   Name: "聞聲而來"
-  Description: "每回合首次打出具有|召喚|的牌後，召喚1只狼影。"
-  UpgradedDescription: "每回合首次打出具有|召喚|的牌後，召喚1只狼影。"
+  Description: "每回合首次打出具有|召喚|的牌後，召喚1只狼影。\n不能疊加。"
+  UpgradedDescription: "每回合首次打出具有|召喚|的牌後，召喚1只狼影。\n不能疊加。"
 KgH33:
   Name: "殘影"
-  Description: "每回合首次派遣狼影時，留下1個威相同的|防反|分身。分身不佔槽位，下回合開始時消失。"
-  UpgradedDescription: "每回合首次派遣狼影時，留下1個威相同的|防反|分身。分身不佔槽位，下回合開始時消失。"
+  Description: "每回合首次派遣狼影時，留下1個威相同的|防反|分身。分身不佔槽位，下回合開始時消失。\n不能疊加。"
+  UpgradedDescription: "每回合首次派遣狼影時，留下1個威相同的|防反|分身。分身不佔槽位，下回合開始時消失。\n不能疊加。"
 KgH34:
   Name: "月下集結"
   Description: "直到下回合開始，狼影上限+1（最多5隻）。\n召喚1隻狼影。在場狼影的威+2。"
@@ -1447,17 +1402,37 @@ KgH36:
   UpgradedDescription: "永久賦予牌組中的1張攻擊牌|派遣|。\n獲得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">。"
 KgH37:
   Name: "月之暗面"
-  Description: "每回合首次主動轉月後，再觸發對面月相的基礎效果。"
-  UpgradedDescription: "每回合首次主動轉月後，再觸發對面月相的基礎效果。"
+  Description: "每回合首次主動轉月後，再觸發對面月相的基礎效果。\n不能疊加。"
+  UpgradedDescription: "每回合首次主動轉月後，再觸發對面月相的基礎效果。\n不能疊加。"
 KgH38:
   Name: "攻守易形"
-  Description: "召喚1隻狼影。\n預備狼影進入|防反|姿態。\n每次|防反|後，本場戰鬥所有狼影的威+2。"
-  UpgradedDescription: "召喚1隻狼影。\n預備狼影進入|防反|姿態。\n每次|防反|後，本場戰鬥所有狼影的威+2。"
+  Description: "召喚1隻狼影。\n預備狼影進入|防反|姿態。\n每次|防反|後，本場戰鬥所有狼影的威+2。\n不能疊加。"
+  UpgradedDescription: "召喚1隻狼影。\n預備狼影進入|防反|姿態。\n每次|防反|後，本場戰鬥所有狼影的威+2。\n不能疊加。"
 KgH39:
   Name: "羣起反撲"
-  Description: "|防反|後，所有攻擊姿態的狼影各追擊攻擊者1次。"
-  UpgradedDescription: "|防反|後，所有攻擊姿態的狼影各追擊攻擊者1次。"
+  Description: "|防反|後，所有攻擊姿態的狼影各追擊攻擊者1次。\n不能疊加。"
+  UpgradedDescription: "|防反|後，所有攻擊姿態的狼影各追擊攻擊者1次。\n不能疊加。"
 KgH40:
   Name: "伺機而動"
-  Description: "回合結束時，每有1只攻擊姿態的狼影，下回合首次派遣的狼影就額外撲咬1次。"
-  UpgradedDescription: "回合結束時，每有1只攻擊姿態的狼影，下回合首次派遣的狼影就額外撲咬1次。"
+  Description: "回合結束時，每有1只攻擊姿態的狼影，下回合首次派遣的狼影就額外撲咬1次。\n不能疊加。"
+  UpgradedDescription: "回合結束時，每有1只攻擊姿態的狼影，下回合首次派遣的狼影就額外撲咬1次。\n不能疊加。"
+KgN01:
+  Name: "流螢入袖"
+  Description: "獲得{ReturnMana}。處於|狼化|時，額外獲得{ReturnMana}。\n抽{FireflyDraw}張牌。"
+  UpgradedDescription: "獲得{ReturnMana}。處於|狼化|時，額外獲得{ReturnMana}。\n抽{FireflyDraw}張牌。"
+KgN02:
+  Name: "晴空一躍"
+  Description: "獲得{Block}點|格擋|和1層|閃避|。\n本回合打出過攻擊牌時，額外獲得1層|閃避|。"
+  UpgradedDescription: "獲得{Block}點|格擋|和1層|閃避|。\n本回合打出過攻擊牌時，額外獲得1層|閃避|。"
+KgN03:
+  Name: "雪夜糖衣"
+  Description: "恢復{CandyHealing}點生命。\n獲得{CandyBuff}點|火力|和{CandyBuff}點|靈力|。"
+  UpgradedDescription: "恢復{CandyHealing}點生命。\n獲得{CandyBuff}點|火力|和{CandyBuff}點|靈力|。"
+KgN04:
+  Name: "薄暮渡川"
+  Description: "將棄牌堆中至多{FerryLimit}張非X費用牌移回手中，|暫塑|為{FreeMana}。"
+  UpgradedDescription: "將棄牌堆中至多{FerryLimit}張非X費用牌移回手中，|暫塑|為{FreeMana}。"
+KgN05:
+  Name: "拂曉破陣"
+  Description: "施加1回合|易傷|。\n造成{Damage}點傷害{Hits}次。\n打出時處於|狼化|則改為{WolfHits}次。"
+  UpgradedDescription: "施加1回合|易傷|。\n造成{Damage}點傷害{Hits}次。\n打出時處於|狼化|則改為{WolfHits}次。"

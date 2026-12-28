@@ -506,8 +506,8 @@ KgR08:
   UpgradedDescription: Incidi permanentemente |Zanna|, |Casa| o |Luce| sulla fase attuale.
 KgR09:
   Name: "Maestria dell'ombra lunare"
-  Description: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza.\n|Ribaltamento lunare|."
-  UpgradedDescription: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza.\n|Ribaltamento lunare|."
+  Description: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza.\n|Ribaltamento lunare|.\nNon cumulabile."
+  UpgradedDescription: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza.\n|Ribaltamento lunare|.\nNon cumulabile."
 KgR10:
   Name: Un respiro tra il bambù
   Description: '|Accumula Spirito| fino a {TextValue1}.
@@ -717,57 +717,21 @@ KgC21:
 
     Dopo che {SelfName} sconfigge un nemico, aumenta permanentemente i danni di {SelfName} di {TextValue1}.'
 KgR24:
-  Name: Inseguire la luna tra le ombre
-  Description: 'Ogni volta che entri in una fase lunare, ottieni {TextValue1} |Potenza Temporanea|.
-
-    Dopo un |Cambio lunare| manuale, |Cambio lunare| {TextValue2} in più.
-
-    |Cambio lunare| 1.'
-  UpgradedDescription: 'Ogni volta che entri in una fase lunare, ottieni {TextValue1} |Potenza Temporanea|.
-
-    Dopo un |Cambio lunare| manuale, |Cambio lunare| {TextValue2} in più.
-
-    |Cambio lunare| 1.'
+  Name: "Inseguire la luna tra le ombre"
+  Description: "Ogni volta che entri in una fase lunare, ottieni {TextValue1} |Potenza Temporanea|.\nDopo un |Cambio lunare| manuale, |Cambio lunare| {TextValue2} in più.\n|Cambio lunare| 1.\nIl cambio di fase aggiuntivo non si accumula."
+  UpgradedDescription: "Ogni volta che entri in una fase lunare, ottieni {TextValue1} |Potenza Temporanea|.\nDopo un |Cambio lunare| manuale, |Cambio lunare| {TextValue2} in più.\n|Cambio lunare| 1.\nIl cambio di fase aggiuntivo non si accumula."
 KgR25:
-  Name: Zanna triangolare
-  Description: 'Entra in |Forma di lupo| ora e all''inizio di ogni tuo turno.
-
-    Raddoppia la |Ferocia| ottenuta; le trasformazioni non hanno limite.
-
-    Manda subito in |Esilia| ogni nuovo |Pelo di lupo| e ottieni 1 |Potenza Temporanea| per carta.
-
-    Ottieni <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> e pesca 2 carte.
-
-    Dopo la risoluzione, reimposta la soglia di |Ferocia| a {InitialWildThreshold}.
-
-    Alla fine del tuo secondo turno (contando questo), autoinfliggiti danni |Preciso| pari al {ExpiryDamagePercent}% della vita massima.'
-  UpgradedDescription: 'Entra in |Forma di lupo| ora e all''inizio di ogni tuo turno.
-
-    Raddoppia la |Ferocia| ottenuta; le trasformazioni non hanno limite.
-
-    Manda subito in |Esilia| ogni nuovo |Pelo di lupo| e ottieni 1 |Potenza Temporanea| per carta.
-
-    Ottieni <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> e pesca 2 carte.
-
-    Dopo la risoluzione, reimposta la soglia di |Ferocia| a {InitialWildThreshold}.
-
-    Alla fine del tuo terzo turno (contando questo), autoinfliggiti danni |Preciso| pari al {ExpiryDamagePercent}% della vita massima.'
+  Name: "Zanna triangolare"
+  Description: "Dopo averla giocata, c’è il {FangLossChance}% di probabilità che questa carta venga rimossa definitivamente dal mazzo.\nEntra in |Forma di lupo| ora e all'inizio di ogni tuo turno.\nRaddoppia la |Ferocia| ottenuta; le trasformazioni non hanno limite.\nManda subito in |Esilia| ogni nuovo |Pelo di lupo| e ottieni 1 |Potenza Temporanea| per carta.\nOttieni <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> e pesca 2 carte.\nDopo la risoluzione, reimposta la soglia di |Ferocia| a {InitialWildThreshold}.\nAlla fine del tuo secondo turno (contando questo), autoinfliggiti danni |Preciso| pari al {ExpiryDamagePercent}% della vita massima.\nGli effetti continui non si accumulano."
+  UpgradedDescription: "Dopo averla giocata, c’è il {FangLossChance}% di probabilità che questa carta venga rimossa definitivamente dal mazzo.\nEntra in |Forma di lupo| ora e all'inizio di ogni tuo turno.\nRaddoppia la |Ferocia| ottenuta; le trasformazioni non hanno limite.\nManda subito in |Esilia| ogni nuovo |Pelo di lupo| e ottieni 1 |Potenza Temporanea| per carta.\nOttieni <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> e pesca 2 carte.\nDopo la risoluzione, reimposta la soglia di |Ferocia| a {InitialWildThreshold}.\nAlla fine del tuo terzo turno (contando questo), autoinfliggiti danni |Preciso| pari al {ExpiryDamagePercent}% della vita massima.\nGli effetti continui non si accumulano."
 KgR26:
-  Name: Ombra lunare sconfinata
-  Description: 'All''inizio di ogni tuo turno, entra in |Luna piena|.
-
-    Tutto il |Pelo di lupo| costa 0 in questo combattimento.
-
-    Ogni volta che giochi un |Pelo di lupo|, ottieni 1 |Spirito|.'
-  UpgradedDescription: 'All''inizio di ogni tuo turno, entra in |Luna piena|.
-
-    Tutto il |Pelo di lupo| costa 0 in questo combattimento.
-
-    Ogni volta che giochi un |Pelo di lupo|, ottieni 1 |Spirito|.'
+  Name: "Ombra lunare sconfinata"
+  Description: "All'inizio di ogni tuo turno, entra in |Luna piena|.\nTutto il |Pelo di lupo| costa 0 in questo combattimento.\nOgni volta che giochi un |Pelo di lupo|, ottieni 1 |Spirito|.\nNon cumulabile."
+  UpgradedDescription: "All'inizio di ogni tuo turno, entra in |Luna piena|.\nTutto il |Pelo di lupo| costa 0 in questo combattimento.\nOgni volta che giochi un |Pelo di lupo|, ottieni 1 |Spirito|.\nNon cumulabile."
 KgR27:
-  Name: Compostezza perfetta
-  Description: Quando entri in |Forma di lupo|, aggiungi invece |Prendere fiato (Barriera)| alla mano.
-  UpgradedDescription: Quando entri in |Forma di lupo|, aggiungi invece |Prendere fiato (Barriera)| alla mano.
+  Name: "Compostezza perfetta"
+  Description: "Quando entri in |Forma di lupo|, aggiungi invece |Prendere fiato (Barriera)| alla mano.\nNon cumulabile."
+  UpgradedDescription: "Quando entri in |Forma di lupo|, aggiungi invece |Prendere fiato (Barriera)| alla mano.\nNon cumulabile."
 KgC22:
   Name: Artiglio di luna chiara
   Description: 'Infligge {Damage} danni a ogni nemico.
@@ -1081,13 +1045,9 @@ KgU40:
 
     Un''altra carta nella tua mano ottiene |Richiamo| per questo combattimento.'
 KgU41:
-  Name: Una licantropa razionale
-  Description: '|Forma di lupo| dura 2 dei tuoi turni e non genera |Pelo di lupo|.
-
-    Mentre sei trasformata, |Ferocia| non può raggiungere la soglia. Un''abilità rara di Forma di lupo attiva annulla questo limite.'
-  UpgradedDescription: '|Forma di lupo| dura 2 dei tuoi turni e non genera |Pelo di lupo|.
-
-    Mentre sei trasformata, |Ferocia| non può raggiungere la soglia. Un''abilità rara di Forma di lupo attiva annulla questo limite.'
+  Name: "Una licantropa razionale"
+  Description: "|Forma di lupo| dura 2 dei tuoi turni e non genera |Pelo di lupo|.\nMentre sei trasformata, |Ferocia| non può raggiungere la soglia. Un'abilità rara di Forma di lupo attiva annulla questo limite.\nNon cumulabile."
+  UpgradedDescription: "|Forma di lupo| dura 2 dei tuoi turni e non genera |Pelo di lupo|.\nMentre sei trasformata, |Ferocia| non può raggiungere la soglia. Un'abilità rara di Forma di lupo attiva annulla questo limite.\nNon cumulabile."
 KgR30:
   Name: Ferocia di ritorno
   Description: 'Se pescata fuori dalla fase di pesca, costa temporaneamente {FreeMana}.
@@ -1225,9 +1185,9 @@ KgT09:
 
     Ottieni {Value1} |Diminuzione Temporanea di Potenza| e {Value2} |Spirito Temporaneo|.'
 KgU51:
-  Name: Resistere
-  Description: Per il resto del combattimento, tutte le copie di |Prendere fiato| sono |migliorate|.
-  UpgradedDescription: Per il resto del combattimento, tutte le copie di |Prendere fiato| sono |migliorate|.
+  Name: "Resistere"
+  Description: "Per il resto del combattimento, tutte le copie di |Prendere fiato| sono |migliorate|.\nNon cumulabile."
+  UpgradedDescription: "Per il resto del combattimento, tutte le copie di |Prendere fiato| sono |migliorate|.\nNon cumulabile."
 KgT10:
   Name: Prendere fiato (Barriera)
   Description: 'Ottieni {Shield} |Barriera|.
@@ -1346,92 +1306,64 @@ KgT12:
   Description: ''
   FlavorText: Non lo mangeresti davvero... vero?
 KgU59:
-  Name: Non sono stanca!
-  Description: Per il resto di questo combattimento, metti automaticamente in |Esilia| tutte le copie di |Prendere fiato|.
-  UpgradedDescription: Per il resto di questo combattimento, metti automaticamente in |Esilia| tutte le copie di |Prendere fiato|.
+  Name: "Non sono stanca!"
+  Description: "Per il resto di questo combattimento, metti automaticamente in |Esilia| tutte le copie di |Prendere fiato|.\nNon cumulabile."
+  UpgradedDescription: "Per il resto di questo combattimento, metti automaticamente in |Esilia| tutte le copie di |Prendere fiato|.\nNon cumulabile."
 KgDispatchChoice:
   Name: Lupo d'ombra
   Description: Forza {Might}
 KgH01:
-  Name: Lupo solitario
-  Description: 'Tieni solo il lupo più forte. Limite 1. Aggiungi 10 alla sua Forza attuale e base. Raddoppia i futuri guadagni di Forza e il bonus di Forza da Potenza.
-
-    Entra attivamente in Luna piena.'
-  UpgradedDescription: 'Tieni solo il lupo più forte. Limite 1. Aggiungi 10 alla sua Forza attuale e base. Raddoppia i futuri guadagni di Forza e il bonus di Forza da Potenza.
-
-    Entra attivamente in Luna piena.'
+  Name: "Lupo solitario"
+  Description: "Tieni solo il lupo più forte. Limite 1. Aggiungi 10 alla sua Forza attuale e base. Raddoppia i futuri guadagni di Forza e il bonus di Forza da Potenza.\nEntra attivamente in Luna piena.\nNon cumulabile."
+  UpgradedDescription: "Tieni solo il lupo più forte. Limite 1. Aggiungi 10 alla sua Forza attuale e base. Raddoppia i futuri guadagni di Forza e il bonus di Forza da Potenza.\nEntra attivamente in Luna piena.\nNon cumulabile."
 KgH02:
   Name: "Capobranco"
-  Description: "Il lupo più forte ottiene 4 Forza. Invia per primo il più forte."
-  UpgradedDescription: "Il lupo più forte ottiene 4 Forza. Invia per primo il più forte."
+  Description: "Il lupo più forte ottiene 4 Forza. Invia per primo il più forte.\nNon cumulabile."
+  UpgradedDescription: "Il lupo più forte ottiene 4 Forza. Invia per primo il più forte.\nNon cumulabile."
 KgH03:
-  Name: Segugio fedele
-  Description: 'Il primo lupo che rientra ogni turno mantiene la Forza.
-
-    |Ribaltamento lunare|.'
-  UpgradedDescription: 'Il primo lupo che rientra ogni turno mantiene la Forza.
-
-    |Ribaltamento lunare|.'
+  Name: "Segugio fedele"
+  Description: "Il primo lupo che rientra ogni turno mantiene la Forza.\n|Ribaltamento lunare|.\nNon cumulabile."
+  UpgradedDescription: "Il primo lupo che rientra ogni turno mantiene la Forza.\n|Ribaltamento lunare|.\nNon cumulabile."
 KgH04:
-  Name: Rinforzi
-  Description: 'Richiama 1 lupo extra all''inizio del turno.
-
-    Richiama 1 lupo.'
-  UpgradedDescription: 'Richiama 1 lupo extra all''inizio del turno.
-
-    Richiama 1 lupo.'
+  Name: "Rinforzi"
+  Description: "Richiama 1 lupo extra all'inizio del turno.\nRichiama 1 lupo.\nNon cumulabile."
+  UpgradedDescription: "Richiama 1 lupo extra all'inizio del turno.\nRichiama 1 lupo.\nNon cumulabile."
 KgH05:
   Name: "Ululati a catena"
-  Description: "Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 2 Forza."
-  UpgradedDescription: "Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 2 Forza."
+  Description: "Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 2 Forza.\nNon cumulabile."
+  UpgradedDescription: "Ogni volta che invii un lupo, tutti i lupi rimasti ottengono 2 Forza.\nNon cumulabile."
 KgH06:
-  Name: Nessun preferito
-  Description: A fine turno, il lupo più debole ottiene 3 Forza.
-  UpgradedDescription: A fine turno, il lupo più debole ottiene 3 Forza.
+  Name: "Nessun preferito"
+  Description: "A fine turno, il lupo più debole ottiene 3 Forza.\nNon cumulabile."
+  UpgradedDescription: "A fine turno, il lupo più debole ottiene 3 Forza.\nNon cumulabile."
 KgH07:
-  Name: Passi al chiaro di luna
-  Description: 'Richiama un lupo alla prima Schivata riuscita ogni turno.
-
-    |Ribaltamento lunare|.'
-  UpgradedDescription: 'Richiama un lupo alla prima Schivata riuscita ogni turno.
-
-    |Ribaltamento lunare|.'
+  Name: "Passi al chiaro di luna"
+  Description: "Richiama un lupo alla prima Schivata riuscita ogni turno.\n|Ribaltamento lunare|.\nNon cumulabile."
+  UpgradedDescription: "Richiama un lupo alla prima Schivata riuscita ogni turno.\n|Ribaltamento lunare|.\nNon cumulabile."
 KgH08:
-  Name: Un'apertura
-  Description: Con una Schivata riuscita, il lupo più debole ottiene 2 Forza.
-  UpgradedDescription: Con una Schivata riuscita, il lupo più debole ottiene 2 Forza.
+  Name: "Un'apertura"
+  Description: "Con una Schivata riuscita, il lupo più debole ottiene 2 Forza.\nNon cumulabile."
+  UpgradedDescription: "Con una Schivata riuscita, il lupo più debole ottiene 2 Forza.\nNon cumulabile."
 KgH09:
-  Name: Branco svanente
-  Description: 'Ottieni 1 Schivata la prima volta ogni turno che invii l''ultimo lupo.
-
-    Invia 1 lupo al nemico con meno vita.'
-  UpgradedDescription: 'Ottieni 1 Schivata la prima volta ogni turno che invii l''ultimo lupo.
-
-    Invia 1 lupo al nemico con meno vita.'
+  Name: "Branco svanente"
+  Description: "Ottieni 1 Schivata la prima volta ogni turno che invii l'ultimo lupo.\nInvia 1 lupo al nemico con meno vita.\nNon cumulabile."
+  UpgradedDescription: "Ottieni 1 Schivata la prima volta ogni turno che invii l'ultimo lupo.\nInvia 1 lupo al nemico con meno vita.\nNon cumulabile."
 KgH10:
   Name: "Preferito"
   Description: "A fine turno, il lupo più forte ottiene 3 Forza."
   UpgradedDescription: "A fine turno, il lupo più forte ottiene 3 Forza."
 KgH11:
   Name: "Circondato"
-  Description: "I morsi infliggono 3 danni extra per ogni altro lupo presente.\nChiama 1 lupo."
-  UpgradedDescription: "I morsi infliggono 3 danni extra per ogni altro lupo presente.\nChiama 1 lupo."
+  Description: "I morsi infliggono 3 danni extra per ogni altro lupo presente.\nChiama 1 lupo.\nNon cumulabile."
+  UpgradedDescription: "I morsi infliggono 3 danni extra per ogni altro lupo presente.\nChiama 1 lupo.\nNon cumulabile."
 KgH12:
-  Name: Al passo
-  Description: 'Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.
-
-    |Ribaltamento lunare|.'
-  UpgradedDescription: 'Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.
-
-    |Ribaltamento lunare|.'
+  Name: "Al passo"
+  Description: "Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.\n|Ribaltamento lunare|.\nNon cumulabile."
+  UpgradedDescription: "Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.\n|Ribaltamento lunare|.\nNon cumulabile."
 KgH13:
-  Name: Tenere il passo
-  Description: 'I lupi che rientrano ottengono 2 Forza.
-
-    Richiama 1 lupo.'
-  UpgradedDescription: 'I lupi che rientrano ottengono 2 Forza.
-
-    Richiama 1 lupo.'
+  Name: "Tenere il passo"
+  Description: "I lupi che rientrano ottengono 2 Forza.\nRichiama 1 lupo.\nNon cumulabile."
+  UpgradedDescription: "I lupi che rientrano ottengono 2 Forza.\nRichiama 1 lupo.\nNon cumulabile."
 KgH14:
   Name: "Iscrizione zanna"
   Description: "Incidi permanentemente |Zanna| sulla fase attuale.\nAttiva subito il nuovo marchio."
@@ -1465,29 +1397,25 @@ KgH20:
   Description: "Infligge {Damage} danni.\nInvia tutti i lupi in posizione d'attacco contro il bersaglio.\nIl primo morso di ogni lupo colpisce tutti i nemici."
   UpgradedDescription: "Infligge {Damage} danni.\nInvia tutti i lupi in posizione d'attacco contro il bersaglio.\nIl primo morso di ogni lupo colpisce tutti i nemici."
 KgH21:
-  Name: Maestro del micro
-  Description: Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.
-  UpgradedDescription: Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.
+  Name: "Maestro del micro"
+  Description: "Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.\nNon cumulabile."
+  UpgradedDescription: "Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.\nNon cumulabile."
 KgH22:
   Name: "Branco crescente"
-  Description: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario."
-  UpgradedDescription: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario."
+  Description: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario.\nNon cumulabile."
+  UpgradedDescription: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario.\nNon cumulabile."
 KgH23:
-  Name: Colpo mortale
-  Description: 'Il primo lupo inviato con almeno 10 Forza ogni turno morde una volta in più.
-
-    Entra attivamente in Luna piena.'
-  UpgradedDescription: 'Il primo lupo inviato con almeno 10 Forza ogni turno morde una volta in più.
-
-    Entra attivamente in Luna piena.'
+  Name: "Colpo mortale"
+  Description: "Il primo lupo inviato con almeno 10 Forza ogni turno morde una volta in più.\nEntra attivamente in Luna piena.\nNon cumulabile."
+  UpgradedDescription: "Il primo lupo inviato con almeno 10 Forza ogni turno morde una volta in più.\nEntra attivamente in Luna piena.\nNon cumulabile."
 KgH24:
-  Name: Primo della fila
-  Description: Al limite lupi con tutti presenti, ogni chiamata in eccesso invia 1 lupo al nemico con meno vita.
-  UpgradedDescription: Al limite lupi con tutti presenti, ogni chiamata in eccesso invia 1 lupo al nemico con meno vita.
+  Name: "Primo della fila"
+  Description: "Al limite lupi con tutti presenti, ogni chiamata in eccesso invia 1 lupo al nemico con meno vita.\nNon cumulabile."
+  UpgradedDescription: "Al limite lupi con tutti presenti, ogni chiamata in eccesso invia 1 lupo al nemico con meno vita.\nNon cumulabile."
 KgH25:
-  Name: Nella tua ombra
-  Description: Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.
-  UpgradedDescription: Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.
+  Name: "Nella tua ombra"
+  Description: "Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.\nNon cumulabile."
+  UpgradedDescription: "Una volta per turno, quando un Attacco senza invio lupi colpisce, il prossimo lupo sferra un attacco bonus pari alla sua Forza e resta.\nNon cumulabile."
 KgH26:
   Name: "Stare di guardia"
   Description: "Il prossimo lupo ottiene 3 Forza ed entra in posizione |Contrattacco|.\nSe tutti i lupi presenti sono in |Contrattacco|, preparane invece 1 ad attaccare."
@@ -1498,28 +1426,28 @@ KgH27:
   UpgradedDescription: "Fino a 2 lupi in attacco ottengono 2 Forza e passano in posizione |Contrattacco|."
 KgH28:
   Name: "Zanna per zanna"
-  Description: "|Contrattacco| infligge 5 danni in più.\nDopo il primo |Contrattacco| del turno, ottieni 5 Blocco."
-  UpgradedDescription: "|Contrattacco| infligge 5 danni in più.\nDopo il primo |Contrattacco| del turno, ottieni 5 Blocco."
+  Description: "|Contrattacco| infligge 5 danni in più.\nDopo il primo |Contrattacco| del turno, ottieni 5 Blocco.\nNon cumulabile."
+  UpgradedDescription: "|Contrattacco| infligge 5 danni in più.\nDopo il primo |Contrattacco| del turno, ottieni 5 Blocco.\nNon cumulabile."
 KgH29:
   Name: "Cambio della guardia"
-  Description: "Richiama 1 lupo dopo ciascuno dei primi 2 |Contrattacco| del turno."
-  UpgradedDescription: "Richiama 1 lupo dopo ciascuno dei primi 2 |Contrattacco| del turno."
+  Description: "Richiama 1 lupo dopo ciascuno dei primi 2 |Contrattacco| del turno.\nNon cumulabile."
+  UpgradedDescription: "Richiama 1 lupo dopo ciascuno dei primi 2 |Contrattacco| del turno.\nNon cumulabile."
 KgH30:
-  Name: Guardia vigile
-  Description: Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.
-  UpgradedDescription: Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.
+  Name: "Guardia vigile"
+  Description: "Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.\nNon cumulabile."
+  UpgradedDescription: "Dopo la prima carta Difesa giocata ogni turno, il prossimo lupo entra in posizione |Contrattacco|.\nNon cumulabile."
 KgH31:
   Name: "Doppio chiaro di luna"
   Description: "La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni 1 |Schivata| e pesca 2 carte."
   UpgradedDescription: "La prima volta per turno che entri attivamente in una fase con 2 marchi, ottieni 1 |Schivata| e pesca 2 carte."
 KgH32:
-  Name: Rispondere al richiamo
-  Description: Dopo la prima carta con |Richiamo| giocata ogni turno, chiama 1 lupo.
-  UpgradedDescription: Dopo la prima carta con |Richiamo| giocata ogni turno, chiama 1 lupo.
+  Name: "Rispondere al richiamo"
+  Description: "Dopo la prima carta con |Richiamo| giocata ogni turno, chiama 1 lupo.\nNon cumulabile."
+  UpgradedDescription: "Dopo la prima carta con |Richiamo| giocata ogni turno, chiama 1 lupo.\nNon cumulabile."
 KgH33:
-  Name: Immagine residua
-  Description: Il primo lupo inviato ogni turno lascia un sosia in |Contrattacco| con la stessa Forza. Non occupa slot e svanisce all'inizio del prossimo turno.
-  UpgradedDescription: Il primo lupo inviato ogni turno lascia un sosia in |Contrattacco| con la stessa Forza. Non occupa slot e svanisce all'inizio del prossimo turno.
+  Name: "Immagine residua"
+  Description: "Il primo lupo inviato ogni turno lascia un sosia in |Contrattacco| con la stessa Forza. Non occupa slot e svanisce all'inizio del prossimo turno.\nNon cumulabile."
+  UpgradedDescription: "Il primo lupo inviato ogni turno lascia un sosia in |Contrattacco| con la stessa Forza. Non occupa slot e svanisce all'inizio del prossimo turno.\nNon cumulabile."
 KgH34:
   Name: "Raduno lunare"
   Description: "Aumenta il limite di lupi di 1 (max 5) fino all’inizio del tuo prossimo turno.\nChiama 1 lupo. I lupi presenti ottengono 2 Forza."
@@ -1535,18 +1463,38 @@ KgH36:
 
     Ottieni <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
 KgH37:
-  Name: Lato oscuro della luna
-  Description: Dopo il primo Cambio lunare attivo di ogni turno, attiva anche l'effetto base della fase opposta.
-  UpgradedDescription: Dopo il primo Cambio lunare attivo di ogni turno, attiva anche l'effetto base della fase opposta.
+  Name: "Lato oscuro della luna"
+  Description: "Dopo il primo Cambio lunare attivo di ogni turno, attiva anche l'effetto base della fase opposta.\nNon cumulabile."
+  UpgradedDescription: "Dopo il primo Cambio lunare attivo di ogni turno, attiva anche l'effetto base della fase opposta.\nNon cumulabile."
 KgH38:
   Name: "Ribaltare la situazione"
-  Description: "Chiama 1 lupo.\nIl prossimo lupo entra in posizione |Contrattacco|.\nDopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento."
-  UpgradedDescription: "Chiama 1 lupo.\nIl prossimo lupo entra in posizione |Contrattacco|.\nDopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento."
+  Description: "Chiama 1 lupo.\nIl prossimo lupo entra in posizione |Contrattacco|.\nDopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento.\nNon cumulabile."
+  UpgradedDescription: "Chiama 1 lupo.\nIl prossimo lupo entra in posizione |Contrattacco|.\nDopo ogni |Contrattacco|, tutti i lupi ottengono 2 Forza per questo combattimento.\nNon cumulabile."
 KgH39:
-  Name: Rappresaglia del branco
-  Description: Dopo un |Contrattacco|, ogni lupo in posizione d'attacco colpisce una volta in più l'attaccante.
-  UpgradedDescription: Dopo un |Contrattacco|, ogni lupo in posizione d'attacco colpisce una volta in più l'attaccante.
+  Name: "Rappresaglia del branco"
+  Description: "Dopo un |Contrattacco|, ogni lupo in posizione d'attacco colpisce una volta in più l'attaccante.\nNon cumulabile."
+  UpgradedDescription: "Dopo un |Contrattacco|, ogni lupo in posizione d'attacco colpisce una volta in più l'attaccante.\nNon cumulabile."
 KgH40:
-  Name: Attendere il momento
-  Description: A fine turno, il primo lupo inviato nel prossimo turno ottiene 1 morso extra per ogni lupo in posizione d'attacco.
-  UpgradedDescription: A fine turno, il primo lupo inviato nel prossimo turno ottiene 1 morso extra per ogni lupo in posizione d'attacco.
+  Name: "Attendere il momento"
+  Description: "A fine turno, il primo lupo inviato nel prossimo turno ottiene 1 morso extra per ogni lupo in posizione d'attacco.\nNon cumulabile."
+  UpgradedDescription: "A fine turno, il primo lupo inviato nel prossimo turno ottiene 1 morso extra per ogni lupo in posizione d'attacco.\nNon cumulabile."
+KgN01:
+  Name: "Lucciola nella manica"
+  Description: "Ottieni {ReturnMana}. In |Forma di lupo|, ottieni anche {ReturnMana}.\nPesca {FireflyDraw} carta/e."
+  UpgradedDescription: "Ottieni {ReturnMana}. In |Forma di lupo|, ottieni anche {ReturnMana}.\nPesca {FireflyDraw} carta/e."
+KgN02:
+  Name: "Balzo nel cielo"
+  Description: "Ottieni {Block} |Scudo| e 1 |Schivata|.\nSe hai giocato un attacco in questo turno, ottieni 1 |Schivata| in più."
+  UpgradedDescription: "Ottieni {Block} |Scudo| e 1 |Schivata|.\nSe hai giocato un attacco in questo turno, ottieni 1 |Schivata| in più."
+KgN03:
+  Name: "Dolce d’inverno"
+  Description: "Recupera {CandyHealing} punti vita.\nOttieni {CandyBuff} |Potenza| e {CandyBuff} |Spirito|."
+  UpgradedDescription: "Recupera {CandyHealing} punti vita.\nOttieni {CandyBuff} |Potenza| e {CandyBuff} |Spirito|."
+KgN04:
+  Name: "Guado al tramonto"
+  Description: "Riprendi in mano fino a {FerryLimit} carte senza costo X dagli scarti. Costano {FreeMana} finché non lasciano la mano."
+  UpgradedDescription: "Riprendi in mano fino a {FerryLimit} carte senza costo X dagli scarti. Costano {FreeMana} finché non lasciano la mano."
+KgN05:
+  Name: "Assalto all’alba"
+  Description: "Applica 1 |Vulnerabile|.\nInfliggi {Damage} danni {Hits} volte, oppure {WolfHits} volte se giochi questa carta in |Forma di lupo|."
+  UpgradedDescription: "Applica 1 |Vulnerabile|.\nInfliggi {Damage} danni {Hits} volte, oppure {WolfHits} volte se giochi questa carta in |Forma di lupo|."

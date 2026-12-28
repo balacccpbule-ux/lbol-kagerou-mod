@@ -202,7 +202,6 @@ namespace KagerouPrototype {
      if(available.Length>0){var select=new SelectCardInteraction(0,1,available){Source=this};yield return new InteractionAction(select);foreach(var c in select.SelectedCards)yield return new PlayCardAction(c);}else yield return new DrawManyCardAction(1);break;}
     case "R12":if(p!=null)foreach(var a in p.RecallWolfRewards())yield return a;break;
    }
-   if(Slot=="R25"){if(p!=null)foreach(var a in p.ArmRebirth(IsUpgraded))yield return a;yield break;}
    if(Slot=="R24"){
     yield return new ApplyStatusEffectAction<KgAbilityR24>(unit,N(2,3),count:1);
     if(p!=null)foreach(var a in p.MoveMoon())yield return a;

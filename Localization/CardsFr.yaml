@@ -506,8 +506,8 @@ KgR08:
   UpgradedDescription: Inscrivez de façon permanente |Croc|, |Foyer| ou |Lumière| sur la phase actuelle.
 KgR09:
   Name: "Maîtrise de l'ombre lunaire"
-  Description: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur.\n|Bascule lunaire|."
-  UpgradedDescription: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur.\n|Bascule lunaire|."
+  Description: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur.\n|Bascule lunaire|.\nNon cumulable."
+  UpgradedDescription: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur.\n|Bascule lunaire|.\nNon cumulable."
 KgR10:
   Name: Un souffle entre les bambous
   Description: '|Stocker l''Esprit| jusqu''à {TextValue1}.
@@ -717,57 +717,21 @@ KgC21:
 
     Quand {SelfName} bat un ennemi, augmente définitivement les dégâts de {SelfName} de {TextValue1}.'
 KgR24:
-  Name: Poursuivre la lune dans l'ombre
-  Description: 'Chaque fois que vous entrez dans une phase lunaire, gagnez {TextValue1} de |Puissance Temporaire|.
-
-    Après un |Glissement lunaire| manuel, |Glissement lunaire| {TextValue2} de plus.
-
-    |Glissement lunaire| 1.'
-  UpgradedDescription: 'Chaque fois que vous entrez dans une phase lunaire, gagnez {TextValue1} de |Puissance Temporaire|.
-
-    Après un |Glissement lunaire| manuel, |Glissement lunaire| {TextValue2} de plus.
-
-    |Glissement lunaire| 1.'
+  Name: "Poursuivre la lune dans l'ombre"
+  Description: "Chaque fois que vous entrez dans une phase lunaire, gagnez {TextValue1} de |Puissance Temporaire|.\nAprès un |Glissement lunaire| manuel, |Glissement lunaire| {TextValue2} de plus.\n|Glissement lunaire| 1.\nLe changement de phase supplémentaire ne se cumule pas."
+  UpgradedDescription: "Chaque fois que vous entrez dans une phase lunaire, gagnez {TextValue1} de |Puissance Temporaire|.\nAprès un |Glissement lunaire| manuel, |Glissement lunaire| {TextValue2} de plus.\n|Glissement lunaire| 1.\nLe changement de phase supplémentaire ne se cumule pas."
 KgR25:
-  Name: Croc triangulaire
-  Description: 'Entrez en |Forme de loup| maintenant et au début de chacun de vos tours.
-
-    Double le gain de |Sauvagerie| ; les transformations n''ont plus de limite.
-
-    Envoyez immédiatement en |Exil| toute nouvelle |Fourrure de loup| et gagnez 1 de |Puissance Temporaire| par carte.
-
-    Gagnez <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> et piochez 2 cartes.
-
-    Après résolution, réinitialise le seuil de |Sauvagerie| à {InitialWildThreshold}.
-
-    À la fin de votre deuxième tour (en comptant celui-ci), infligez-vous des dégâts |Précis| égaux à {ExpiryDamagePercent}% de vos PV max.'
-  UpgradedDescription: 'Entrez en |Forme de loup| maintenant et au début de chacun de vos tours.
-
-    Double le gain de |Sauvagerie| ; les transformations n''ont plus de limite.
-
-    Envoyez immédiatement en |Exil| toute nouvelle |Fourrure de loup| et gagnez 1 de |Puissance Temporaire| par carte.
-
-    Gagnez <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> et piochez 2 cartes.
-
-    Après résolution, réinitialise le seuil de |Sauvagerie| à {InitialWildThreshold}.
-
-    À la fin de votre troisième tour (en comptant celui-ci), infligez-vous des dégâts |Précis| égaux à {ExpiryDamagePercent}% de vos PV max.'
+  Name: "Croc triangulaire"
+  Description: "Après utilisation, cette carte a {FangLossChance}% de chances d’être retirée définitivement du deck.\nEntrez en |Forme de loup| maintenant et au début de chacun de vos tours.\nDouble le gain de |Sauvagerie| ; les transformations n'ont plus de limite.\nEnvoyez immédiatement en |Exil| toute nouvelle |Fourrure de loup| et gagnez 1 de |Puissance Temporaire| par carte.\nGagnez <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> et piochez 2 cartes.\nAprès résolution, réinitialise le seuil de |Sauvagerie| à {InitialWildThreshold}.\nÀ la fin de votre deuxième tour (en comptant celui-ci), infligez-vous des dégâts |Précis| égaux à {ExpiryDamagePercent}% de vos PV max.\nLes effets continus ne se cumulent pas."
+  UpgradedDescription: "Après utilisation, cette carte a {FangLossChance}% de chances d’être retirée définitivement du deck.\nEntrez en |Forme de loup| maintenant et au début de chacun de vos tours.\nDouble le gain de |Sauvagerie| ; les transformations n'ont plus de limite.\nEnvoyez immédiatement en |Exil| toute nouvelle |Fourrure de loup| et gagnez 1 de |Puissance Temporaire| par carte.\nGagnez <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> et piochez 2 cartes.\nAprès résolution, réinitialise le seuil de |Sauvagerie| à {InitialWildThreshold}.\nÀ la fin de votre troisième tour (en comptant celui-ci), infligez-vous des dégâts |Précis| égaux à {ExpiryDamagePercent}% de vos PV max.\nLes effets continus ne se cumulent pas."
 KgR26:
-  Name: Ombre lunaire sans limites
-  Description: 'Au début de chacun de vos tours, entrez en |Pleine lune|.
-
-    Toute |Fourrure de loup| coûte 0 ce combat.
-
-    Chaque fois que vous jouez une |Fourrure de loup|, gagnez 1 d''|Esprit|.'
-  UpgradedDescription: 'Au début de chacun de vos tours, entrez en |Pleine lune|.
-
-    Toute |Fourrure de loup| coûte 0 ce combat.
-
-    Chaque fois que vous jouez une |Fourrure de loup|, gagnez 1 d''|Esprit|.'
+  Name: "Ombre lunaire sans limites"
+  Description: "Au début de chacun de vos tours, entrez en |Pleine lune|.\nToute |Fourrure de loup| coûte 0 ce combat.\nChaque fois que vous jouez une |Fourrure de loup|, gagnez 1 d'|Esprit|.\nNon cumulable."
+  UpgradedDescription: "Au début de chacun de vos tours, entrez en |Pleine lune|.\nToute |Fourrure de loup| coûte 0 ce combat.\nChaque fois que vous jouez une |Fourrure de loup|, gagnez 1 d'|Esprit|.\nNon cumulable."
 KgR27:
-  Name: Sang-froid parfait
-  Description: Lorsque vous entrez en |Forme de loup|, ajoutez |Reprendre son souffle (Barrière)| en main à la place.
-  UpgradedDescription: Lorsque vous entrez en |Forme de loup|, ajoutez |Reprendre son souffle (Barrière)| en main à la place.
+  Name: "Sang-froid parfait"
+  Description: "Lorsque vous entrez en |Forme de loup|, ajoutez |Reprendre son souffle (Barrière)| en main à la place.\nNon cumulable."
+  UpgradedDescription: "Lorsque vous entrez en |Forme de loup|, ajoutez |Reprendre son souffle (Barrière)| en main à la place.\nNon cumulable."
 KgC22:
   Name: Griffe de lune claire
   Description: 'Inflige {Damage} points de dégâts à chaque ennemi.
@@ -1081,13 +1045,9 @@ KgU40:
 
     Une autre carte de votre main gagne |Appel| pour ce combat.'
 KgU41:
-  Name: Une louve-garou rationnelle
-  Description: '|Forme de loup| dure 2 de vos tours et ne génère pas de |Fourrure de loup|.
-
-    En transformation, |Sauvagerie| ne peut pas atteindre son seuil. Une capacité rare de Forme de loup active lève cette restriction.'
-  UpgradedDescription: '|Forme de loup| dure 2 de vos tours et ne génère pas de |Fourrure de loup|.
-
-    En transformation, |Sauvagerie| ne peut pas atteindre son seuil. Une capacité rare de Forme de loup active lève cette restriction.'
+  Name: "Une louve-garou rationnelle"
+  Description: "|Forme de loup| dure 2 de vos tours et ne génère pas de |Fourrure de loup|.\nEn transformation, |Sauvagerie| ne peut pas atteindre son seuil. Une capacité rare de Forme de loup active lève cette restriction.\nNon cumulable."
+  UpgradedDescription: "|Forme de loup| dure 2 de vos tours et ne génère pas de |Fourrure de loup|.\nEn transformation, |Sauvagerie| ne peut pas atteindre son seuil. Une capacité rare de Forme de loup active lève cette restriction.\nNon cumulable."
 KgR30:
   Name: Sauvagerie de retour
   Description: 'Piochée hors de la phase de pioche, cette carte coûte temporairement {FreeMana}.
@@ -1225,9 +1185,9 @@ KgT09:
 
     Gagnez {Value1} de |Diminution Temporaire de Puissance| et {Value2} d''|Esprit Temporaire|.'
 KgU51:
-  Name: Tenir bon
-  Description: Pour le reste du combat, toutes les copies de |Reprendre son souffle| sont |améliorées|.
-  UpgradedDescription: Pour le reste du combat, toutes les copies de |Reprendre son souffle| sont |améliorées|.
+  Name: "Tenir bon"
+  Description: "Pour le reste du combat, toutes les copies de |Reprendre son souffle| sont |améliorées|.\nNon cumulable."
+  UpgradedDescription: "Pour le reste du combat, toutes les copies de |Reprendre son souffle| sont |améliorées|.\nNon cumulable."
 KgT10:
   Name: Reprendre son souffle (Barrière)
   Description: 'Gagnez {Shield} de |Barrière|.
@@ -1346,92 +1306,64 @@ KgT12:
   Description: ''
   FlavorText: Tu ne vas quand même pas manger ça... si ?
 KgU59:
-  Name: Je ne suis pas fatiguée !
-  Description: Pour le reste du combat, envoyez automatiquement en |Exil| toutes les copies de |Reprendre son souffle|.
-  UpgradedDescription: Pour le reste du combat, envoyez automatiquement en |Exil| toutes les copies de |Reprendre son souffle|.
+  Name: "Je ne suis pas fatiguée !"
+  Description: "Pour le reste du combat, envoyez automatiquement en |Exil| toutes les copies de |Reprendre son souffle|.\nNon cumulable."
+  UpgradedDescription: "Pour le reste du combat, envoyez automatiquement en |Exil| toutes les copies de |Reprendre son souffle|.\nNon cumulable."
 KgDispatchChoice:
   Name: Loup d'ombre
   Description: Vigueur {Might}
 KgH01:
-  Name: Loup solitaire
-  Description: 'Ne gardez que le loup le plus fort. Limite 1. Ajoutez 10 à sa Vigueur actuelle et de base. Double les gains futurs de Vigueur et le bonus de Vigueur dû à la Puissance.
-
-    Entrez activement en Pleine lune.'
-  UpgradedDescription: 'Ne gardez que le loup le plus fort. Limite 1. Ajoutez 10 à sa Vigueur actuelle et de base. Double les gains futurs de Vigueur et le bonus de Vigueur dû à la Puissance.
-
-    Entrez activement en Pleine lune.'
+  Name: "Loup solitaire"
+  Description: "Ne gardez que le loup le plus fort. Limite 1. Ajoutez 10 à sa Vigueur actuelle et de base. Double les gains futurs de Vigueur et le bonus de Vigueur dû à la Puissance.\nEntrez activement en Pleine lune.\nNon cumulable."
+  UpgradedDescription: "Ne gardez que le loup le plus fort. Limite 1. Ajoutez 10 à sa Vigueur actuelle et de base. Double les gains futurs de Vigueur et le bonus de Vigueur dû à la Puissance.\nEntrez activement en Pleine lune.\nNon cumulable."
 KgH02:
   Name: "Chef de meute"
-  Description: "Le loup le plus fort gagne 4 de Vigueur. Envoyez le plus fort en premier."
-  UpgradedDescription: "Le loup le plus fort gagne 4 de Vigueur. Envoyez le plus fort en premier."
+  Description: "Le loup le plus fort gagne 4 de Vigueur. Envoyez le plus fort en premier.\nNon cumulable."
+  UpgradedDescription: "Le loup le plus fort gagne 4 de Vigueur. Envoyez le plus fort en premier.\nNon cumulable."
 KgH03:
-  Name: Chien fidèle
-  Description: 'Le premier loup à revenir chaque tour conserve sa Vigueur.
-
-    |Bascule lunaire|.'
-  UpgradedDescription: 'Le premier loup à revenir chaque tour conserve sa Vigueur.
-
-    |Bascule lunaire|.'
+  Name: "Chien fidèle"
+  Description: "Le premier loup à revenir chaque tour conserve sa Vigueur.\n|Bascule lunaire|.\nNon cumulable."
+  UpgradedDescription: "Le premier loup à revenir chaque tour conserve sa Vigueur.\n|Bascule lunaire|.\nNon cumulable."
 KgH04:
-  Name: Renforts
-  Description: 'Rappelez 1 loup supplémentaire au début du tour.
-
-    Rappelez 1 loup.'
-  UpgradedDescription: 'Rappelez 1 loup supplémentaire au début du tour.
-
-    Rappelez 1 loup.'
+  Name: "Renforts"
+  Description: "Rappelez 1 loup supplémentaire au début du tour.\nRappelez 1 loup.\nNon cumulable."
+  UpgradedDescription: "Rappelez 1 loup supplémentaire au début du tour.\nRappelez 1 loup.\nNon cumulable."
 KgH05:
   Name: "Hurlements en chaîne"
-  Description: "Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 2 de Vigueur."
-  UpgradedDescription: "Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 2 de Vigueur."
+  Description: "Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 2 de Vigueur.\nNon cumulable."
+  UpgradedDescription: "Chaque fois qu'un loup est envoyé, tous les loups encore présents gagnent 2 de Vigueur.\nNon cumulable."
 KgH06:
-  Name: Pas de favoris
-  Description: À la fin du tour, le loup le plus faible gagne 3 de Vigueur.
-  UpgradedDescription: À la fin du tour, le loup le plus faible gagne 3 de Vigueur.
+  Name: "Pas de favoris"
+  Description: "À la fin du tour, le loup le plus faible gagne 3 de Vigueur.\nNon cumulable."
+  UpgradedDescription: "À la fin du tour, le loup le plus faible gagne 3 de Vigueur.\nNon cumulable."
 KgH07:
-  Name: Pas au clair de lune
-  Description: 'Rappelez un loup lors de la première Esquive réussie de chaque tour.
-
-    |Bascule lunaire|.'
-  UpgradedDescription: 'Rappelez un loup lors de la première Esquive réussie de chaque tour.
-
-    |Bascule lunaire|.'
+  Name: "Pas au clair de lune"
+  Description: "Rappelez un loup lors de la première Esquive réussie de chaque tour.\n|Bascule lunaire|.\nNon cumulable."
+  UpgradedDescription: "Rappelez un loup lors de la première Esquive réussie de chaque tour.\n|Bascule lunaire|.\nNon cumulable."
 KgH08:
-  Name: Une ouverture
-  Description: Lors d'une Esquive réussie, le loup le plus faible gagne 2 de Vigueur.
-  UpgradedDescription: Lors d'une Esquive réussie, le loup le plus faible gagne 2 de Vigueur.
+  Name: "Une ouverture"
+  Description: "Lors d'une Esquive réussie, le loup le plus faible gagne 2 de Vigueur.\nNon cumulable."
+  UpgradedDescription: "Lors d'une Esquive réussie, le loup le plus faible gagne 2 de Vigueur.\nNon cumulable."
 KgH09:
-  Name: Meute évanescente
-  Description: 'Gagnez 1 d''Esquive la première fois chaque tour que vous envoyez votre dernier loup.
-
-    Envoyez 1 loup sur l''ennemi ayant le moins de PV.'
-  UpgradedDescription: 'Gagnez 1 d''Esquive la première fois chaque tour que vous envoyez votre dernier loup.
-
-    Envoyez 1 loup sur l''ennemi ayant le moins de PV.'
+  Name: "Meute évanescente"
+  Description: "Gagnez 1 d'Esquive la première fois chaque tour que vous envoyez votre dernier loup.\nEnvoyez 1 loup sur l'ennemi ayant le moins de PV.\nNon cumulable."
+  UpgradedDescription: "Gagnez 1 d'Esquive la première fois chaque tour que vous envoyez votre dernier loup.\nEnvoyez 1 loup sur l'ennemi ayant le moins de PV.\nNon cumulable."
 KgH10:
   Name: "Favori"
   Description: "À la fin du tour, le loup le plus fort gagne 3 de Vigueur."
   UpgradedDescription: "À la fin du tour, le loup le plus fort gagne 3 de Vigueur."
 KgH11:
   Name: "Encerclé"
-  Description: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent.\nAppelez 1 loup."
-  UpgradedDescription: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent.\nAppelez 1 loup."
+  Description: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent.\nAppelez 1 loup.\nNon cumulable."
+  UpgradedDescription: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent.\nAppelez 1 loup.\nNon cumulable."
 KgH12:
-  Name: Au pas
-  Description: 'Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
-
-    |Bascule lunaire|.'
-  UpgradedDescription: 'Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
-
-    |Bascule lunaire|.'
+  Name: "Au pas"
+  Description: "Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.\n|Bascule lunaire|.\nNon cumulable."
+  UpgradedDescription: "Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.\n|Bascule lunaire|.\nNon cumulable."
 KgH13:
-  Name: Suivre la cadence
-  Description: 'Les loups de retour gagnent 2 de Vigueur.
-
-    Rappelez 1 loup.'
-  UpgradedDescription: 'Les loups de retour gagnent 2 de Vigueur.
-
-    Rappelez 1 loup.'
+  Name: "Suivre la cadence"
+  Description: "Les loups de retour gagnent 2 de Vigueur.\nRappelez 1 loup.\nNon cumulable."
+  UpgradedDescription: "Les loups de retour gagnent 2 de Vigueur.\nRappelez 1 loup.\nNon cumulable."
 KgH14:
   Name: "Inscription de croc"
   Description: "Inscrivez définitivement |Croc| sur la phase actuelle.\nActivez aussitôt cette marque."
@@ -1465,29 +1397,25 @@ KgH20:
   Description: "Inflige {Damage} points de dégâts.\nEnvoyez tous les loups en posture d'attaque sur la cible.\nLa première morsure de chaque loup touche tous les ennemis."
   UpgradedDescription: "Inflige {Damage} points de dégâts.\nEnvoyez tous les loups en posture d'attaque sur la cible.\nLa première morsure de chaque loup touche tous les ennemis."
 KgH21:
-  Name: Maître du micro
-  Description: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
-  UpgradedDescription: Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.
+  Name: "Maître du micro"
+  Description: "Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.\nNon cumulable."
+  UpgradedDescription: "Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.\nNon cumulable."
 KgH22:
   Name: "Meute grandissante"
-  Description: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire."
-  UpgradedDescription: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire."
+  Description: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire.\nNon cumulable."
+  UpgradedDescription: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire.\nNon cumulable."
 KgH23:
-  Name: Coup fatal
-  Description: 'Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.
-
-    Entrez activement en Pleine lune.'
-  UpgradedDescription: 'Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.
-
-    Entrez activement en Pleine lune.'
+  Name: "Coup fatal"
+  Description: "Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.\nEntrez activement en Pleine lune.\nNon cumulable."
+  UpgradedDescription: "Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.\nEntrez activement en Pleine lune.\nNon cumulable."
 KgH24:
-  Name: Premier de la file
-  Description: Au plafond de loups avec tous les loups présents, chaque appel excédentaire envoie 1 loup sur l'ennemi ayant le moins de PV.
-  UpgradedDescription: Au plafond de loups avec tous les loups présents, chaque appel excédentaire envoie 1 loup sur l'ennemi ayant le moins de PV.
+  Name: "Premier de la file"
+  Description: "Au plafond de loups avec tous les loups présents, chaque appel excédentaire envoie 1 loup sur l'ennemi ayant le moins de PV.\nNon cumulable."
+  UpgradedDescription: "Au plafond de loups avec tous les loups présents, chaque appel excédentaire envoie 1 loup sur l'ennemi ayant le moins de PV.\nNon cumulable."
 KgH25:
-  Name: Dans ton ombre
-  Description: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
-  UpgradedDescription: Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.
+  Name: "Dans ton ombre"
+  Description: "Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.\nNon cumulable."
+  UpgradedDescription: "Une fois par tour, lorsqu'une Attaque qui n'envoie aucun loup touche, le loup suivant porte une attaque bonus égale à sa Vigueur et reste.\nNon cumulable."
 KgH26:
   Name: "Monter la garde"
   Description: "Le loup suivant gagne 3 de Vigueur et adopte la posture |Contre|.\nSi tous les loups présents sont en posture |Contre|, préparez-en 1 à attaquer à la place."
@@ -1498,28 +1426,28 @@ KgH27:
   UpgradedDescription: "Jusqu’à 2 loups en attaque gagnent 2 de Vigueur et passent en posture |Contre|."
 KgH28:
   Name: "Croc pour croc"
-  Description: "|Contre| inflige 5 points de dégâts supplémentaires.\nAprès le premier |Contre| du tour, gagnez 5 de Blocage."
-  UpgradedDescription: "|Contre| inflige 5 points de dégâts supplémentaires.\nAprès le premier |Contre| du tour, gagnez 5 de Blocage."
+  Description: "|Contre| inflige 5 points de dégâts supplémentaires.\nAprès le premier |Contre| du tour, gagnez 5 de Blocage.\nNon cumulable."
+  UpgradedDescription: "|Contre| inflige 5 points de dégâts supplémentaires.\nAprès le premier |Contre| du tour, gagnez 5 de Blocage.\nNon cumulable."
 KgH29:
   Name: "Relève de la garde"
-  Description: "Rappelez 1 loup après chacun des 2 premiers |Contre| du tour."
-  UpgradedDescription: "Rappelez 1 loup après chacun des 2 premiers |Contre| du tour."
+  Description: "Rappelez 1 loup après chacun des 2 premiers |Contre| du tour.\nNon cumulable."
+  UpgradedDescription: "Rappelez 1 loup après chacun des 2 premiers |Contre| du tour.\nNon cumulable."
 KgH30:
-  Name: Garde attentive
-  Description: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
-  UpgradedDescription: Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.
+  Name: "Garde attentive"
+  Description: "Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.\nNon cumulable."
+  UpgradedDescription: "Après la première carte de Défense jouée chaque tour, le loup suivant adopte la posture |Contre|.\nNon cumulable."
 KgH31:
   Name: "Double clair de lune"
   Description: "La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez 1 d'|Esquive| et piochez 2 cartes."
   UpgradedDescription: "La première fois par tour que vous entrez activement dans une phase portant 2 marques, gagnez 1 d'|Esquive| et piochez 2 cartes."
 KgH32:
-  Name: Répondre à l'appel
-  Description: Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.
-  UpgradedDescription: Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.
+  Name: "Répondre à l'appel"
+  Description: "Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.\nNon cumulable."
+  UpgradedDescription: "Après la première carte avec |Appel| jouée chaque tour, appelez 1 loup.\nNon cumulable."
 KgH33:
-  Name: Image rémanente
-  Description: Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.
-  UpgradedDescription: Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.
+  Name: "Image rémanente"
+  Description: "Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.\nNon cumulable."
+  UpgradedDescription: "Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.\nNon cumulable."
 KgH34:
   Name: "Rassemblement lunaire"
   Description: "Augmentez la limite de loups de 1 (max. 5) jusqu’au début de votre prochain tour.\nAppelez 1 loup. Les loups présents gagnent 2 de Vigueur."
@@ -1535,18 +1463,38 @@ KgH36:
 
     Gagnez <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
 KgH37:
-  Name: Face cachée de la lune
-  Description: Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.
-  UpgradedDescription: Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.
+  Name: "Face cachée de la lune"
+  Description: "Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.\nNon cumulable."
+  UpgradedDescription: "Après votre premier Glissement lunaire actif de chaque tour, déclenchez aussi l'effet de base de la phase opposée.\nNon cumulable."
 KgH38:
   Name: "Renverser la situation"
-  Description: "Appelez 1 loup.\nLe loup suivant adopte la posture |Contre|.\nAprès chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat."
-  UpgradedDescription: "Appelez 1 loup.\nLe loup suivant adopte la posture |Contre|.\nAprès chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat."
+  Description: "Appelez 1 loup.\nLe loup suivant adopte la posture |Contre|.\nAprès chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat.\nNon cumulable."
+  UpgradedDescription: "Appelez 1 loup.\nLe loup suivant adopte la posture |Contre|.\nAprès chaque |Contre|, tous les loups gagnent 2 de Vigueur pour ce combat.\nNon cumulable."
 KgH39:
-  Name: Représailles de la meute
-  Description: Après un |Contre|, chaque loup en posture d'attaque enchaîne une fois contre l'attaquant.
-  UpgradedDescription: Après un |Contre|, chaque loup en posture d'attaque enchaîne une fois contre l'attaquant.
+  Name: "Représailles de la meute"
+  Description: "Après un |Contre|, chaque loup en posture d'attaque enchaîne une fois contre l'attaquant.\nNon cumulable."
+  UpgradedDescription: "Après un |Contre|, chaque loup en posture d'attaque enchaîne une fois contre l'attaquant.\nNon cumulable."
 KgH40:
-  Name: Attendre son heure
-  Description: À la fin de votre tour, le premier loup envoyé au prochain tour gagne 1 morsure supplémentaire par loup en posture d'attaque.
-  UpgradedDescription: À la fin de votre tour, le premier loup envoyé au prochain tour gagne 1 morsure supplémentaire par loup en posture d'attaque.
+  Name: "Attendre son heure"
+  Description: "À la fin de votre tour, le premier loup envoyé au prochain tour gagne 1 morsure supplémentaire par loup en posture d'attaque.\nNon cumulable."
+  UpgradedDescription: "À la fin de votre tour, le premier loup envoyé au prochain tour gagne 1 morsure supplémentaire par loup en posture d'attaque.\nNon cumulable."
+KgN01:
+  Name: "Luciole dans la manche"
+  Description: "Gagnez {ReturnMana}. En |Forme de loup|, gagnez {ReturnMana} de plus.\nPiochez {FireflyDraw} carte(s)."
+  UpgradedDescription: "Gagnez {ReturnMana}. En |Forme de loup|, gagnez {ReturnMana} de plus.\nPiochez {FireflyDraw} carte(s)."
+KgN02:
+  Name: "Bond céleste"
+  Description: "Gagnez {Block} de |Bouclier| et 1 d’|Esquive|.\nSi vous avez joué une attaque ce tour, gagnez 1 d’|Esquive| de plus."
+  UpgradedDescription: "Gagnez {Block} de |Bouclier| et 1 d’|Esquive|.\nSi vous avez joué une attaque ce tour, gagnez 1 d’|Esquive| de plus."
+KgN03:
+  Name: "Douceur des neiges"
+  Description: "Récupérez {CandyHealing} PV.\nGagnez {CandyBuff} de |Puissance| et {CandyBuff} d’|Esprit|."
+  UpgradedDescription: "Récupérez {CandyHealing} PV.\nGagnez {CandyBuff} de |Puissance| et {CandyBuff} d’|Esprit|."
+KgN04:
+  Name: "Traversée au crépuscule"
+  Description: "Reprenez en main jusqu’à {FerryLimit} cartes sans coût X de la défausse. Elles coûtent {FreeMana} jusqu’à ce qu’elles quittent votre main."
+  UpgradedDescription: "Reprenez en main jusqu’à {FerryLimit} cartes sans coût X de la défausse. Elles coûtent {FreeMana} jusqu’à ce qu’elles quittent votre main."
+KgN05:
+  Name: "Percée à l’aube"
+  Description: "Appliquez 1 |Vulnérable|.\nInfligez {Damage} dégâts {Hits} fois, ou {WolfHits} fois si vous jouez cette carte en |Forme de loup|."
+  UpgradedDescription: "Appliquez 1 |Vulnérable|.\nInfligez {Damage} dégâts {Hits} fois, ou {WolfHits} fois si vous jouez cette carte en |Forme de loup|."

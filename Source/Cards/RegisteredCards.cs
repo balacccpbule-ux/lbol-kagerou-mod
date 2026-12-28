@@ -2,7 +2,7 @@
 //   本文件由 Tools/generate_registration.py 依据 设计/approved-cards.json 生成，请勿手工修改。
 //   重新生成：python Tools/generate_card_catalog.py
 //   数据来源日期：2026-12-20
-//   条目数：147（147 个 Def + 147 个 Logic）
+//   条目数：152（152 个 Def + 152 个 Logic）
 //   基类 KgReworkTemplate / KgReworkCard / KgFriendCard 由主代理实现，本文件不定义它们。
 // </auto-generated>
 using LBoLEntitySideloader.Attributes;
@@ -274,7 +274,7 @@ namespace KagerouPrototype
     [EntityLogic(typeof(KgR24Def))] public sealed class KgR24 : KgReworkCard { }
 
     public sealed class KgR25Def : KgReworkTemplate { protected override string Slot => "R25"; }
-    [EntityLogic(typeof(KgR25Def))] public sealed class KgR25 : KgReworkCard { }
+    [EntityLogic(typeof(KgR25Def))] public sealed class KgR25 : KgTriangleFangCard { }
 
     public sealed class KgR26Def : KgReworkTemplate { protected override string Slot => "R26"; }
     [EntityLogic(typeof(KgR26Def))] public sealed class KgR26 : KgReworkCard { }
@@ -449,4 +449,19 @@ namespace KagerouPrototype
 
     public sealed class KgH36Def : KgReworkTemplate { protected override string Slot => "H36"; }
     [EntityLogic(typeof(KgH36Def))] public sealed class KgH36 : KgDispatchImprintCard { }
+
+    public sealed class KgN01Def : KgReworkTemplate { protected override string Slot => "N01"; }
+    [EntityLogic(typeof(KgN01Def))] public sealed class KgN01 : KgColorlessCard { }
+
+    public sealed class KgN02Def : KgReworkTemplate { protected override string Slot => "N02"; }
+    [EntityLogic(typeof(KgN02Def))] public sealed class KgN02 : KgColorlessCard { }
+
+    public sealed class KgN03Def : KgReworkTemplate { protected override string Slot => "N03"; }
+    [EntityLogic(typeof(KgN03Def))] public sealed class KgN03 : KgColorlessCard { }
+
+    public sealed class KgN04Def : KgReworkTemplate { protected override string Slot => "N04"; }
+    [EntityLogic(typeof(KgN04Def))] public sealed class KgN04 : KgColorlessCard { }
+
+    public sealed class KgN05Def : KgReworkTemplate { protected override string Slot => "N05"; }
+    [EntityLogic(typeof(KgN05Def))] public sealed class KgN05 : KgColorlessCard { }
 }

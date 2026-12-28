@@ -506,8 +506,8 @@ KgR08:
   UpgradedDescription: Vésd fel tartósan a |Fog|, |Otthon| vagy |Fény| jelet az aktuális fázisra.
 KgR09:
   Name: "Holdárny-mesterség"
-  Description: "Aktív fázisváltáskor, a jelenlévő farkasok 1 Erőt kapnak.\n|Holdfordulat|."
-  UpgradedDescription: "Aktív fázisváltáskor, a jelenlévő farkasok 1 Erőt kapnak.\n|Holdfordulat|."
+  Description: "Aktív fázisváltáskor, a jelenlévő farkasok 1 Erőt kapnak.\n|Holdfordulat|.\nNem halmozódik."
+  UpgradedDescription: "Aktív fázisváltáskor, a jelenlévő farkasok 1 Erőt kapnak.\n|Holdfordulat|.\nNem halmozódik."
 KgR10:
   Name: Lélegzet a bambuszok közt
   Description: '|Lélek félretétele| legfeljebb {TextValue1}.
@@ -717,57 +717,21 @@ KgC21:
 
     Miután a {SelfName} legyőz egy ellenséget, növeld tartósan a {SelfName} sebzését {TextValue1}-gyel.'
 KgR24:
-  Name: A hold üldözése árnyak közt
-  Description: 'Minden holdfázisba lépéskor szerezz {TextValue1} |Ideiglenes Tűzerő|-t.
-
-    Kézi |Holdváltás| után még {TextValue2} |Holdváltás|.
-
-    |Holdváltás| 1.'
-  UpgradedDescription: 'Minden holdfázisba lépéskor szerezz {TextValue1} |Ideiglenes Tűzerő|-t.
-
-    Kézi |Holdváltás| után még {TextValue2} |Holdváltás|.
-
-    |Holdváltás| 1.'
+  Name: "A hold üldözése árnyak közt"
+  Description: "Minden holdfázisba lépéskor szerezz {TextValue1} |Ideiglenes Tűzerő|-t.\nKézi |Holdváltás| után még {TextValue2} |Holdváltás|.\n|Holdváltás| 1.\nA további holdfázisváltás nem halmozódik."
+  UpgradedDescription: "Minden holdfázisba lépéskor szerezz {TextValue1} |Ideiglenes Tűzerő|-t.\nKézi |Holdváltás| után még {TextValue2} |Holdváltás|.\n|Holdváltás| 1.\nA további holdfázisváltás nem halmozódik."
 KgR25:
-  Name: Háromszögfog
-  Description: 'Lépj |Farkasalak|-ba most és minden köröd elején.
-
-    Megduplázza a |Vadasság| szerzését; az átalakulásoknak nincs korlátja.
-
-    Azonnal |Száműz| minden újonnan kapott |Farkasszőr|-t, és szerezz laponként 1 |Ideiglenes Tűzerő|-t.
-
-    Szerezz <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">-t és húzz 2 lapot.
-
-    Feloldás után visszaállítja a |Vadasság| küszöbét {InitialWildThreshold}-re.
-
-    A második köröd végén (ezt is beleértve) okozz magadnak |Pontos| sebzést a maximális életed {ExpiryDamagePercent}%-ában.'
-  UpgradedDescription: 'Lépj |Farkasalak|-ba most és minden köröd elején.
-
-    Megduplázza a |Vadasság| szerzését; az átalakulásoknak nincs korlátja.
-
-    Azonnal |Száműz| minden újonnan kapott |Farkasszőr|-t, és szerezz laponként 1 |Ideiglenes Tűzerő|-t.
-
-    Szerezz <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">-t és húzz 2 lapot.
-
-    Feloldás után visszaállítja a |Vadasság| küszöbét {InitialWildThreshold}-re.
-
-    A harmadik köröd végén (ezt is beleértve) okozz magadnak |Pontos| sebzést a maximális életed {ExpiryDamagePercent}%-ában.'
+  Name: "Háromszögfog"
+  Description: "Kijátszás után ez a lap {FangLossChance}% eséllyel végleg kikerül a paklidból.\nLépj |Farkasalak|-ba most és minden köröd elején.\nMegduplázza a |Vadasság| szerzését; az átalakulásoknak nincs korlátja.\nAzonnal |Száműz| minden újonnan kapott |Farkasszőr|-t, és szerezz laponként 1 |Ideiglenes Tűzerő|-t.\nSzerezz <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">-t és húzz 2 lapot.\nFeloldás után visszaállítja a |Vadasság| küszöbét {InitialWildThreshold}-re.\nA második köröd végén (ezt is beleértve) okozz magadnak |Pontos| sebzést a maximális életed {ExpiryDamagePercent}%-ában.\nA tartós hatások nem halmozódnak."
+  UpgradedDescription: "Kijátszás után ez a lap {FangLossChance}% eséllyel végleg kikerül a paklidból.\nLépj |Farkasalak|-ba most és minden köröd elején.\nMegduplázza a |Vadasság| szerzését; az átalakulásoknak nincs korlátja.\nAzonnal |Száműz| minden újonnan kapott |Farkasszőr|-t, és szerezz laponként 1 |Ideiglenes Tűzerő|-t.\nSzerezz <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">-t és húzz 2 lapot.\nFeloldás után visszaállítja a |Vadasság| küszöbét {InitialWildThreshold}-re.\nA harmadik köröd végén (ezt is beleértve) okozz magadnak |Pontos| sebzést a maximális életed {ExpiryDamagePercent}%-ában.\nA tartós hatások nem halmozódnak."
 KgR26:
-  Name: Határtalan holdárny
-  Description: 'Minden köröd elején lépj |Telihold|-ba.
-
-    Minden |Farkasszőr| 0-ba kerül ebben a harcban.
-
-    Amikor |Farkasszőr|-t játszol ki, szerezz 1 |Lélek|-et.'
-  UpgradedDescription: 'Minden köröd elején lépj |Telihold|-ba.
-
-    Minden |Farkasszőr| 0-ba kerül ebben a harcban.
-
-    Amikor |Farkasszőr|-t játszol ki, szerezz 1 |Lélek|-et.'
+  Name: "Határtalan holdárny"
+  Description: "Minden köröd elején lépj |Telihold|-ba.\nMinden |Farkasszőr| 0-ba kerül ebben a harcban.\nAmikor |Farkasszőr|-t játszol ki, szerezz 1 |Lélek|-et.\nNem halmozódik."
+  UpgradedDescription: "Minden köröd elején lépj |Telihold|-ba.\nMinden |Farkasszőr| 0-ba kerül ebben a harcban.\nAmikor |Farkasszőr|-t játszol ki, szerezz 1 |Lélek|-et.\nNem halmozódik."
 KgR27:
-  Name: Tökéletes higgadtság
-  Description: Amikor |Farkasalak|-ba lépsz, ehelyett adj |Szusszanás (Védőfal)| lapot a kezedbe.
-  UpgradedDescription: Amikor |Farkasalak|-ba lépsz, ehelyett adj |Szusszanás (Védőfal)| lapot a kezedbe.
+  Name: "Tökéletes higgadtság"
+  Description: "Amikor |Farkasalak|-ba lépsz, ehelyett adj |Szusszanás (Védőfal)| lapot a kezedbe.\nNem halmozódik."
+  UpgradedDescription: "Amikor |Farkasalak|-ba lépsz, ehelyett adj |Szusszanás (Védőfal)| lapot a kezedbe.\nNem halmozódik."
 KgC22:
   Name: Tiszta hold karmok
   Description: 'Okoz {Damage} sebzést minden ellenségre.
@@ -1081,13 +1045,9 @@ KgU40:
 
     Egy másik lap a kezedben |Hívás|-t kap ebben a harcban.'
 KgU41:
-  Name: Ésszerű farkasnő
-  Description: 'A |Farkasalak| 2 körödig tart és nem hoz létre |Farkasszőr|-t.
-
-    Átalakulva a |Vadasság| nem érheti el a küszöbét. Egy aktív Ritka Farkasalak képesség felülírja ezt.'
-  UpgradedDescription: 'A |Farkasalak| 2 körödig tart és nem hoz létre |Farkasszőr|-t.
-
-    Átalakulva a |Vadasság| nem érheti el a küszöbét. Egy aktív Ritka Farkasalak képesség felülírja ezt.'
+  Name: "Ésszerű farkasnő"
+  Description: "A |Farkasalak| 2 körödig tart és nem hoz létre |Farkasszőr|-t.\nÁtalakulva a |Vadasság| nem érheti el a küszöbét. Egy aktív Ritka Farkasalak képesség felülírja ezt.\nNem halmozódik."
+  UpgradedDescription: "A |Farkasalak| 2 körödig tart és nem hoz létre |Farkasszőr|-t.\nÁtalakulva a |Vadasság| nem érheti el a küszöbét. Egy aktív Ritka Farkasalak képesség felülírja ezt.\nNem halmozódik."
 KgR30:
   Name: Visszatérő vadság
   Description: 'Ha a húzási lépésen kívül húzod fel, ideiglenesen {FreeMana}-ba kerül.
@@ -1225,9 +1185,9 @@ KgT09:
 
     Szerezz {Value1} |Ideiglenes Csökkentett Tűzerő|-t és {Value2} |Ideiglenes Lélek|-et.'
 KgU51:
-  Name: Kitartani
-  Description: A harc végéig minden |Szusszanás| példány |fejlesztett|.
-  UpgradedDescription: A harc végéig minden |Szusszanás| példány |fejlesztett|.
+  Name: "Kitartani"
+  Description: "A harc végéig minden |Szusszanás| példány |fejlesztett|.\nNem halmozódik."
+  UpgradedDescription: "A harc végéig minden |Szusszanás| példány |fejlesztett|.\nNem halmozódik."
 KgT10:
   Name: Szusszanás (Védőfal)
   Description: 'Szerezz {Shield} |Védőfal|-at.
@@ -1346,92 +1306,64 @@ KgT12:
   Description: ''
   FlavorText: Ugye ezt tényleg nem ennéd meg... ugye?
 KgU59:
-  Name: Nem vagyok fáradt!
-  Description: A harc végéig automatikusan |Száműz| minden |Szusszanás| példányt.
-  UpgradedDescription: A harc végéig automatikusan |Száműz| minden |Szusszanás| példányt.
+  Name: "Nem vagyok fáradt!"
+  Description: "A harc végéig automatikusan |Száműz| minden |Szusszanás| példányt.\nNem halmozódik."
+  UpgradedDescription: "A harc végéig automatikusan |Száműz| minden |Szusszanás| példányt.\nNem halmozódik."
 KgDispatchChoice:
   Name: Árnyékfarkas
   Description: Erő {Might}
 KgH01:
-  Name: Magányos farkas
-  Description: 'Csak a legerősebb farkast tartsd meg. Korlát 1. Adj 10-et a jelenlegi és alap Erejéhez. Duplázza a további Erő-nyereséget és a Tűzerőből származó Erő-bónuszt.
-
-    Lépj aktívan Teliholdba.'
-  UpgradedDescription: 'Csak a legerősebb farkast tartsd meg. Korlát 1. Adj 10-et a jelenlegi és alap Erejéhez. Duplázza a további Erő-nyereséget és a Tűzerőből származó Erő-bónuszt.
-
-    Lépj aktívan Teliholdba.'
+  Name: "Magányos farkas"
+  Description: "Csak a legerősebb farkast tartsd meg. Korlát 1. Adj 10-et a jelenlegi és alap Erejéhez. Duplázza a további Erő-nyereséget és a Tűzerőből származó Erő-bónuszt.\nLépj aktívan Teliholdba.\nNem halmozódik."
+  UpgradedDescription: "Csak a legerősebb farkast tartsd meg. Korlát 1. Adj 10-et a jelenlegi és alap Erejéhez. Duplázza a további Erő-nyereséget és a Tűzerőből származó Erő-bónuszt.\nLépj aktívan Teliholdba.\nNem halmozódik."
 KgH02:
   Name: "Falkavezér"
-  Description: "A legerősebb farkas 4 Erőt kap. Először a legerősebbet küldd."
-  UpgradedDescription: "A legerősebb farkas 4 Erőt kap. Először a legerősebbet küldd."
+  Description: "A legerősebb farkas 4 Erőt kap. Először a legerősebbet küldd.\nNem halmozódik."
+  UpgradedDescription: "A legerősebb farkas 4 Erőt kap. Először a legerősebbet küldd.\nNem halmozódik."
 KgH03:
-  Name: Hűséges kutya
-  Description: 'A körönként először visszatérő farkas megtartja az Erejét.
-
-    |Holdfordulat|.'
-  UpgradedDescription: 'A körönként először visszatérő farkas megtartja az Erejét.
-
-    |Holdfordulat|.'
+  Name: "Hűséges kutya"
+  Description: "A körönként először visszatérő farkas megtartja az Erejét.\n|Holdfordulat|.\nNem halmozódik."
+  UpgradedDescription: "A körönként először visszatérő farkas megtartja az Erejét.\n|Holdfordulat|.\nNem halmozódik."
 KgH04:
-  Name: Erősítés
-  Description: 'Hívj vissza 1 extra farkast kör elején.
-
-    Hívj vissza 1 farkast.'
-  UpgradedDescription: 'Hívj vissza 1 extra farkast kör elején.
-
-    Hívj vissza 1 farkast.'
+  Name: "Erősítés"
+  Description: "Hívj vissza 1 extra farkast kör elején.\nHívj vissza 1 farkast.\nNem halmozódik."
+  UpgradedDescription: "Hívj vissza 1 extra farkast kör elején.\nHívj vissza 1 farkast.\nNem halmozódik."
 KgH05:
   Name: "Gördülő üvöltések"
-  Description: "Amikor egy farkast elküldesz, az összes itt maradó farkas 2 Erőt kap."
-  UpgradedDescription: "Amikor egy farkast elküldesz, az összes itt maradó farkas 2 Erőt kap."
+  Description: "Amikor egy farkast elküldesz, az összes itt maradó farkas 2 Erőt kap.\nNem halmozódik."
+  UpgradedDescription: "Amikor egy farkast elküldesz, az összes itt maradó farkas 2 Erőt kap.\nNem halmozódik."
 KgH06:
-  Name: Nincs kedvenc
-  Description: Kör végén a leggyengébb farkas 3 Erőt kap.
-  UpgradedDescription: Kör végén a leggyengébb farkas 3 Erőt kap.
+  Name: "Nincs kedvenc"
+  Description: "Kör végén a leggyengébb farkas 3 Erőt kap.\nNem halmozódik."
+  UpgradedDescription: "Kör végén a leggyengébb farkas 3 Erőt kap.\nNem halmozódik."
 KgH07:
-  Name: Holdfényes lépések
-  Description: 'Körönként az első sikeres Kitéréskor hívj vissza 1 farkast.
-
-    |Holdfordulat|.'
-  UpgradedDescription: 'Körönként az első sikeres Kitéréskor hívj vissza 1 farkast.
-
-    |Holdfordulat|.'
+  Name: "Holdfényes lépések"
+  Description: "Körönként az első sikeres Kitéréskor hívj vissza 1 farkast.\n|Holdfordulat|.\nNem halmozódik."
+  UpgradedDescription: "Körönként az első sikeres Kitéréskor hívj vissza 1 farkast.\n|Holdfordulat|.\nNem halmozódik."
 KgH08:
-  Name: Egy rés
-  Description: Sikeres Kitéréskor a leggyengébb farkas 2 Erőt kap.
-  UpgradedDescription: Sikeres Kitéréskor a leggyengébb farkas 2 Erőt kap.
+  Name: "Egy rés"
+  Description: "Sikeres Kitéréskor a leggyengébb farkas 2 Erőt kap.\nNem halmozódik."
+  UpgradedDescription: "Sikeres Kitéréskor a leggyengébb farkas 2 Erőt kap.\nNem halmozódik."
 KgH09:
-  Name: Eltűnő falka
-  Description: 'Szerezz 1 Kitérést körönként először, amikor elküldöd az utolsó farkasodat.
-
-    Küldj 1 farkast a legkevesebb életerejű ellenségre.'
-  UpgradedDescription: 'Szerezz 1 Kitérést körönként először, amikor elküldöd az utolsó farkasodat.
-
-    Küldj 1 farkast a legkevesebb életerejű ellenségre.'
+  Name: "Eltűnő falka"
+  Description: "Szerezz 1 Kitérést körönként először, amikor elküldöd az utolsó farkasodat.\nKüldj 1 farkast a legkevesebb életerejű ellenségre.\nNem halmozódik."
+  UpgradedDescription: "Szerezz 1 Kitérést körönként először, amikor elküldöd az utolsó farkasodat.\nKüldj 1 farkast a legkevesebb életerejű ellenségre.\nNem halmozódik."
 KgH10:
   Name: "Kedvenc"
   Description: "Kör végén a legerősebb farkas 3 Erőt kap."
   UpgradedDescription: "Kör végén a legerősebb farkas 3 Erőt kap."
 KgH11:
   Name: "Bekerítve"
-  Description: "A harapások minden más jelenlévő farkas után 3 extra sebzést okoznak.\nHívj 1 farkast."
-  UpgradedDescription: "A harapások minden más jelenlévő farkas után 3 extra sebzést okoznak.\nHívj 1 farkast."
+  Description: "A harapások minden más jelenlévő farkas után 3 extra sebzést okoznak.\nHívj 1 farkast.\nNem halmozódik."
+  UpgradedDescription: "A harapások minden más jelenlévő farkas után 3 extra sebzést okoznak.\nHívj 1 farkast.\nNem halmozódik."
 KgH12:
-  Name: Lépést tartva
-  Description: 'Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.
-
-    |Holdfordulat|.'
-  UpgradedDescription: 'Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.
-
-    |Holdfordulat|.'
+  Name: "Lépést tartva"
+  Description: "Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.\n|Holdfordulat|.\nNem halmozódik."
+  UpgradedDescription: "Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.\n|Holdfordulat|.\nNem halmozódik."
 KgH13:
-  Name: Tartsd a tempót
-  Description: 'A visszatérő farkasok 2 Erőt kapnak.
-
-    Hívj vissza 1 farkast.'
-  UpgradedDescription: 'A visszatérő farkasok 2 Erőt kapnak.
-
-    Hívj vissza 1 farkast.'
+  Name: "Tartsd a tempót"
+  Description: "A visszatérő farkasok 2 Erőt kapnak.\nHívj vissza 1 farkast.\nNem halmozódik."
+  UpgradedDescription: "A visszatérő farkasok 2 Erőt kapnak.\nHívj vissza 1 farkast.\nNem halmozódik."
 KgH14:
   Name: "Fogfelirat"
   Description: "Vésd fel tartósan a |Fog| jelet az aktuális fázisra.\nAz új jel azonnal aktiválódik."
@@ -1465,29 +1397,25 @@ KgH20:
   Description: "Okoz {Damage} sebzést.\nKüldd az összes támadóállású farkast a célpontra.\nMinden farkas első harapása minden ellenfelet eltalál."
   UpgradedDescription: "Okoz {Damage} sebzést.\nKüldd az összes támadóállású farkast a célpontra.\nMinden farkas első harapása minden ellenfelet eltalál."
 KgH21:
-  Name: Mikromester
-  Description: Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.
-  UpgradedDescription: Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.
+  Name: "Mikromester"
+  Description: "Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.\nNem halmozódik."
+  UpgradedDescription: "Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.\nNem halmozódik."
 KgH22:
   Name: "Növekvő falka"
-  Description: "Az alapkorlát 4 farkas. Hívj 2 farkast.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra. Magányos farkassal nincs hatása."
-  UpgradedDescription: "Az alapkorlát 4 farkas. Hívj 2 farkast.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra. Magányos farkassal nincs hatása."
+  Description: "Az alapkorlát 4 farkas. Hívj 2 farkast.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra. Magányos farkassal nincs hatása.\nNem halmozódik."
+  UpgradedDescription: "Az alapkorlát 4 farkas. Hívj 2 farkast.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra. Magányos farkassal nincs hatása.\nNem halmozódik."
 KgH23:
-  Name: Halálos csapás
-  Description: 'A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.
-
-    Lépj aktívan Teliholdba.'
-  UpgradedDescription: 'A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.
-
-    Lépj aktívan Teliholdba.'
+  Name: "Halálos csapás"
+  Description: "A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.\nLépj aktívan Teliholdba.\nNem halmozódik."
+  UpgradedDescription: "A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.\nLépj aktívan Teliholdba.\nNem halmozódik."
 KgH24:
-  Name: Első a sorban
-  Description: Teljes farkaskorlátnál, ha mind jelen van, minden felesleges hívás 1 farkast küld a legkevesebb életerejű ellenségre.
-  UpgradedDescription: Teljes farkaskorlátnál, ha mind jelen van, minden felesleges hívás 1 farkast küld a legkevesebb életerejű ellenségre.
+  Name: "Első a sorban"
+  Description: "Teljes farkaskorlátnál, ha mind jelen van, minden felesleges hívás 1 farkast küld a legkevesebb életerejű ellenségre.\nNem halmozódik."
+  UpgradedDescription: "Teljes farkaskorlátnál, ha mind jelen van, minden felesleges hívás 1 farkast küld a legkevesebb életerejű ellenségre.\nNem halmozódik."
 KgH25:
-  Name: Árnyékodban
-  Description: Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.
-  UpgradedDescription: Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.
+  Name: "Árnyékodban"
+  Description: "Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.\nNem halmozódik."
+  UpgradedDescription: "Körönként egyszer, ha egy farkast nem küldő Támadás betalál, a következő farkas az Erejével egyenlő extra támadást mér és marad.\nNem halmozódik."
 KgH26:
   Name: "Őrségben"
   Description: "A következő farkas 3 Erőt kap és |Ellentámadás| állásba lép.\nHa minden jelenlévő farkas |Ellentámadás|-ban van, inkább készíts fel 1-et támadásra."
@@ -1498,28 +1426,28 @@ KgH27:
   UpgradedDescription: "Legfeljebb 2 támadó farkas 2 Erőt kap és |Ellentámadás| állásba lép."
 KgH28:
   Name: "Fogat fogért"
-  Description: "Az |Ellentámadás| 5-tel több sebzést okoz.\nA kör első |Ellentámadás| akciója után kapsz 5 Blokkot."
-  UpgradedDescription: "Az |Ellentámadás| 5-tel több sebzést okoz.\nA kör első |Ellentámadás| akciója után kapsz 5 Blokkot."
+  Description: "Az |Ellentámadás| 5-tel több sebzést okoz.\nA kör első |Ellentámadás| akciója után kapsz 5 Blokkot.\nNem halmozódik."
+  UpgradedDescription: "Az |Ellentámadás| 5-tel több sebzést okoz.\nA kör első |Ellentámadás| akciója után kapsz 5 Blokkot.\nNem halmozódik."
 KgH29:
   Name: "Őrségváltás"
-  Description: "A kör első 2 |Ellentámadás| akciója után egyenként 1 farkast hívj vissza."
-  UpgradedDescription: "A kör első 2 |Ellentámadás| akciója után egyenként 1 farkast hívj vissza."
+  Description: "A kör első 2 |Ellentámadás| akciója után egyenként 1 farkast hívj vissza.\nNem halmozódik."
+  UpgradedDescription: "A kör első 2 |Ellentámadás| akciója után egyenként 1 farkast hívj vissza.\nNem halmozódik."
 KgH30:
-  Name: Figyelő őr
-  Description: Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.
-  UpgradedDescription: Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.
+  Name: "Figyelő őr"
+  Description: "Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.\nNem halmozódik."
+  UpgradedDescription: "Körönként az első Védekező lap után a következő farkas |Ellentámadás| állásba lép.\nNem halmozódik."
 KgH31:
   Name: "Ikertelihold"
   Description: "Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz 1 |Kitérés|-t és húzz 2 lapot."
   UpgradedDescription: "Körönként először, amikor aktívan belépsz egy 2 jelű fázisba, szerezz 1 |Kitérés|-t és húzz 2 lapot."
 KgH32:
-  Name: Válasz a hívásra
-  Description: Körönként az első |Hívás|-os lap után hívj 1 farkast.
-  UpgradedDescription: Körönként az első |Hívás|-os lap után hívj 1 farkast.
+  Name: "Válasz a hívásra"
+  Description: "Körönként az első |Hívás|-os lap után hívj 1 farkast.\nNem halmozódik."
+  UpgradedDescription: "Körönként az első |Hívás|-os lap után hívj 1 farkast.\nNem halmozódik."
 KgH33:
-  Name: Utókép
-  Description: Körönként az első elküldött farkas egy azonos Erejű |Ellentámadás| mását hagyja hátra. Nem foglal helyet, és következő köröd elején elhalványul.
-  UpgradedDescription: Körönként az első elküldött farkas egy azonos Erejű |Ellentámadás| mását hagyja hátra. Nem foglal helyet, és következő köröd elején elhalványul.
+  Name: "Utókép"
+  Description: "Körönként az első elküldött farkas egy azonos Erejű |Ellentámadás| mását hagyja hátra. Nem foglal helyet, és következő köröd elején elhalványul.\nNem halmozódik."
+  UpgradedDescription: "Körönként az első elküldött farkas egy azonos Erejű |Ellentámadás| mását hagyja hátra. Nem foglal helyet, és következő köröd elején elhalványul.\nNem halmozódik."
 KgH34:
   Name: "Holdfényes gyülekező"
   Description: "A következő köröd kezdetéig növeld a farkaskorlátot 1-gyel (legfeljebb 5-ig).\nHívj 1 farkast. A jelenlévő farkasok 2 Erőt kapnak."
@@ -1535,18 +1463,38 @@ KgH36:
 
     Szerezz <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">-t.'
 KgH37:
-  Name: A hold sötét oldala
-  Description: Körönként az első aktív Holdváltásod után aktiváld az ellentétes fázis alaphatását is.
-  UpgradedDescription: Körönként az első aktív Holdváltásod után aktiváld az ellentétes fázis alaphatását is.
+  Name: "A hold sötét oldala"
+  Description: "Körönként az első aktív Holdváltásod után aktiváld az ellentétes fázis alaphatását is.\nNem halmozódik."
+  UpgradedDescription: "Körönként az első aktív Holdváltásod után aktiváld az ellentétes fázis alaphatását is.\nNem halmozódik."
 KgH38:
   Name: "Fordítsd meg a kockát"
-  Description: "Hívj 1 farkast.\nA következő farkas |Ellentámadás| állásba lép.\nMinden |Ellentámadás| után minden farkas 2 Erőt kap ebben a harcban."
-  UpgradedDescription: "Hívj 1 farkast.\nA következő farkas |Ellentámadás| állásba lép.\nMinden |Ellentámadás| után minden farkas 2 Erőt kap ebben a harcban."
+  Description: "Hívj 1 farkast.\nA következő farkas |Ellentámadás| állásba lép.\nMinden |Ellentámadás| után minden farkas 2 Erőt kap ebben a harcban.\nNem halmozódik."
+  UpgradedDescription: "Hívj 1 farkast.\nA következő farkas |Ellentámadás| állásba lép.\nMinden |Ellentámadás| után minden farkas 2 Erőt kap ebben a harcban.\nNem halmozódik."
 KgH39:
-  Name: Falkabosszú
-  Description: Egy |Ellentámadás| után minden támadóállású farkas egyszer utánaüt a támadónak.
-  UpgradedDescription: Egy |Ellentámadás| után minden támadóállású farkas egyszer utánaüt a támadónak.
+  Name: "Falkabosszú"
+  Description: "Egy |Ellentámadás| után minden támadóállású farkas egyszer utánaüt a támadónak.\nNem halmozódik."
+  UpgradedDescription: "Egy |Ellentámadás| után minden támadóállású farkas egyszer utánaüt a támadónak.\nNem halmozódik."
 KgH40:
-  Name: Várni az alkalomra
-  Description: Köröd végén a következő körben először elküldött farkas 1 extra harapást kap minden támadóállású farkas után.
-  UpgradedDescription: Köröd végén a következő körben először elküldött farkas 1 extra harapást kap minden támadóállású farkas után.
+  Name: "Várni az alkalomra"
+  Description: "Köröd végén a következő körben először elküldött farkas 1 extra harapást kap minden támadóállású farkas után.\nNem halmozódik."
+  UpgradedDescription: "Köröd végén a következő körben először elküldött farkas 1 extra harapást kap minden támadóállású farkas után.\nNem halmozódik."
+KgN01:
+  Name: "Szentjánosbogár az ingujjban"
+  Description: "Szerezz {ReturnMana} manát. |Farkasalak| esetén további {ReturnMana} manát kapsz.\nHúzz {FireflyDraw} lapot."
+  UpgradedDescription: "Szerezz {ReturnMana} manát. |Farkasalak| esetén további {ReturnMana} manát kapsz.\nHúzz {FireflyDraw} lapot."
+KgN02:
+  Name: "Égi ugrás"
+  Description: "Szerezz {Block} |Blokkolás| és 1 |Kitérés| értéket.\nHa ebben a körben már kijátszottál egy támadást, szerezz még 1 |Kitérés| értéket."
+  UpgradedDescription: "Szerezz {Block} |Blokkolás| és 1 |Kitérés| értéket.\nHa ebben a körben már kijátszottál egy támadást, szerezz még 1 |Kitérés| értéket."
+KgN03:
+  Name: "Téli édesség"
+  Description: "Gyógyulj {CandyHealing} életpontot.\nSzerezz {CandyBuff} |Tűzerő| és {CandyBuff} |Lélek| értéket."
+  UpgradedDescription: "Gyógyulj {CandyHealing} életpontot.\nSzerezz {CandyBuff} |Tűzerő| és {CandyBuff} |Lélek| értéket."
+KgN04:
+  Name: "Alkonyi átkelés"
+  Description: "Vegyél vissza a kezedbe legfeljebb {FerryLimit} nem X költségű lapot a dobópakliból. Amíg a kezedben vannak, a költségük {FreeMana}."
+  UpgradedDescription: "Vegyél vissza a kezedbe legfeljebb {FerryLimit} nem X költségű lapot a dobópakliból. Amíg a kezedben vannak, a költségük {FreeMana}."
+KgN05:
+  Name: "Hajnali áttörés"
+  Description: "Alkalmazz 1 |Sebezhetőség| hatást.\nOkozz {Damage} sebzést {Hits} alkalommal. Ha kijátszáskor |Farkasalak| állapotban vagy, ehelyett {WolfHits} alkalommal."
+  UpgradedDescription: "Alkalmazz 1 |Sebezhetőség| hatást.\nOkozz {Damage} sebzést {Hits} alkalommal. Ha kijátszáskor |Farkasalak| állapotban vagy, ehelyett {WolfHits} alkalommal."

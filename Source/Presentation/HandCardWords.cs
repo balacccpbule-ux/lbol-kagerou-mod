@@ -60,7 +60,7 @@ namespace KagerouPrototype
         {
             if(card is KgI07)return card.IsUpgraded?3:2;
             if(card is KgSteadyBreathingCard)return card.IsUpgraded?4:3;
-            if(card is KgC14||card is KgC15||card is KgC16||card is KgU14||card is KgU17)
+            if(card is KgC14||card is KgC15||card is KgC16||card is KgU14||card is KgU17||card is KgN01)
                 return card.IsUpgraded?2:1;
             return 0;
         }

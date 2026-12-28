@@ -506,8 +506,8 @@ KgR08:
   UpgradedDescription: Ritze dauerhaft |Zahn|, |Heim| oder |Licht| in die aktuelle Phase ein.
 KgR09:
   Name: "Meisterschaft des Mondschattens"
-  Description: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht.\n|Mondwechsel|."
-  UpgradedDescription: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht.\n|Mondwechsel|."
+  Description: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht.\n|Mondwechsel|.\nNicht stapelbar."
+  UpgradedDescription: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht.\n|Mondwechsel|.\nNicht stapelbar."
 KgR10:
   Name: Ein Atemzug im Bambus
   Description: '|Geist speichern| bis zu {TextValue1}.
@@ -717,57 +717,21 @@ KgC21:
 
     Wenn {SelfName} einen Gegner besiegt, erhöhe den Schaden von {SelfName} dauerhaft um {TextValue1}.'
 KgR24:
-  Name: Den Mond durch Schatten jagen
-  Description: 'Immer wenn du eine Mondphase betrittst, erhalte {TextValue1} |Temporäre Feuerkraft|.
-
-    Nach einer manuellen |Mondverschiebung|: |Mondverschiebung| {TextValue2} weiter.
-
-    |Mondverschiebung| 1.'
-  UpgradedDescription: 'Immer wenn du eine Mondphase betrittst, erhalte {TextValue1} |Temporäre Feuerkraft|.
-
-    Nach einer manuellen |Mondverschiebung|: |Mondverschiebung| {TextValue2} weiter.
-
-    |Mondverschiebung| 1.'
+  Name: "Den Mond durch Schatten jagen"
+  Description: "Immer wenn du eine Mondphase betrittst, erhalte {TextValue1} |Temporäre Feuerkraft|.\nNach einer manuellen |Mondverschiebung|: |Mondverschiebung| {TextValue2} weiter.\n|Mondverschiebung| 1.\nDer zusätzliche Mondwechsel ist nicht stapelbar."
+  UpgradedDescription: "Immer wenn du eine Mondphase betrittst, erhalte {TextValue1} |Temporäre Feuerkraft|.\nNach einer manuellen |Mondverschiebung|: |Mondverschiebung| {TextValue2} weiter.\n|Mondverschiebung| 1.\nDer zusätzliche Mondwechsel ist nicht stapelbar."
 KgR25:
-  Name: Dreieckszahn
-  Description: 'Betritt die |Wolfsform| jetzt und zu Beginn jedes deiner Züge.
-
-    Verdoppelt den Gewinn von |Wildheit|; Verwandlungen haben kein Limit.
-
-    Schicke neu erhaltenes |Wolfsfell| sofort ins |Exil| und erhalte 1 |Temporäre Feuerkraft| pro Karte.
-
-    Erhalte <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> und ziehe 2 Karten.
-
-    Setzt nach dem Auflösen die Schwelle für |Wildheit| auf {InitialWildThreshold} zurück.
-
-    Füge dir am Ende deines zweiten Zuges (diesen mitgezählt) |Präzise|-Schaden in Höhe von {ExpiryDamagePercent}% deiner maximalen LP zu.'
-  UpgradedDescription: 'Betritt die |Wolfsform| jetzt und zu Beginn jedes deiner Züge.
-
-    Verdoppelt den Gewinn von |Wildheit|; Verwandlungen haben kein Limit.
-
-    Schicke neu erhaltenes |Wolfsfell| sofort ins |Exil| und erhalte 1 |Temporäre Feuerkraft| pro Karte.
-
-    Erhalte <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> und ziehe 2 Karten.
-
-    Setzt nach dem Auflösen die Schwelle für |Wildheit| auf {InitialWildThreshold} zurück.
-
-    Füge dir am Ende deines dritten Zuges (diesen mitgezählt) |Präzise|-Schaden in Höhe von {ExpiryDamagePercent}% deiner maximalen LP zu.'
+  Name: "Dreieckszahn"
+  Description: "Nach dem Ausspielen wird diese Karte mit einer Chance von {FangLossChance}% dauerhaft aus dem Deck entfernt.\nBetritt die |Wolfsform| jetzt und zu Beginn jedes deiner Züge.\nVerdoppelt den Gewinn von |Wildheit|; Verwandlungen haben kein Limit.\nSchicke neu erhaltenes |Wolfsfell| sofort ins |Exil| und erhalte 1 |Temporäre Feuerkraft| pro Karte.\nErhalte <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> und ziehe 2 Karten.\nSetzt nach dem Auflösen die Schwelle für |Wildheit| auf {InitialWildThreshold} zurück.\nFüge dir am Ende deines zweiten Zuges (diesen mitgezählt) |Präzise|-Schaden in Höhe von {ExpiryDamagePercent}% deiner maximalen LP zu.\nDauereffekte sind nicht stapelbar."
+  UpgradedDescription: "Nach dem Ausspielen wird diese Karte mit einer Chance von {FangLossChance}% dauerhaft aus dem Deck entfernt.\nBetritt die |Wolfsform| jetzt und zu Beginn jedes deiner Züge.\nVerdoppelt den Gewinn von |Wildheit|; Verwandlungen haben kein Limit.\nSchicke neu erhaltenes |Wolfsfell| sofort ins |Exil| und erhalte 1 |Temporäre Feuerkraft| pro Karte.\nErhalte <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> und ziehe 2 Karten.\nSetzt nach dem Auflösen die Schwelle für |Wildheit| auf {InitialWildThreshold} zurück.\nFüge dir am Ende deines dritten Zuges (diesen mitgezählt) |Präzise|-Schaden in Höhe von {ExpiryDamagePercent}% deiner maximalen LP zu.\nDauereffekte sind nicht stapelbar."
 KgR26:
-  Name: Grenzenloser Mondschatten
-  Description: 'Betritt zu Beginn jedes deiner Züge den |Vollmond|.
-
-    Jedes |Wolfsfell| kostet in diesem Kampf 0.
-
-    Immer wenn du ein |Wolfsfell| spielst, erhalte 1 |Geist|.'
-  UpgradedDescription: 'Betritt zu Beginn jedes deiner Züge den |Vollmond|.
-
-    Jedes |Wolfsfell| kostet in diesem Kampf 0.
-
-    Immer wenn du ein |Wolfsfell| spielst, erhalte 1 |Geist|.'
+  Name: "Grenzenloser Mondschatten"
+  Description: "Betritt zu Beginn jedes deiner Züge den |Vollmond|.\nJedes |Wolfsfell| kostet in diesem Kampf 0.\nImmer wenn du ein |Wolfsfell| spielst, erhalte 1 |Geist|.\nNicht stapelbar."
+  UpgradedDescription: "Betritt zu Beginn jedes deiner Züge den |Vollmond|.\nJedes |Wolfsfell| kostet in diesem Kampf 0.\nImmer wenn du ein |Wolfsfell| spielst, erhalte 1 |Geist|.\nNicht stapelbar."
 KgR27:
-  Name: Perfekte Fassung
-  Description: Wenn du die |Wolfsform| annimmst, füge stattdessen |Durchatmen (Barriere)| deiner Hand hinzu.
-  UpgradedDescription: Wenn du die |Wolfsform| annimmst, füge stattdessen |Durchatmen (Barriere)| deiner Hand hinzu.
+  Name: "Perfekte Fassung"
+  Description: "Wenn du die |Wolfsform| annimmst, füge stattdessen |Durchatmen (Barriere)| deiner Hand hinzu.\nNicht stapelbar."
+  UpgradedDescription: "Wenn du die |Wolfsform| annimmst, füge stattdessen |Durchatmen (Barriere)| deiner Hand hinzu.\nNicht stapelbar."
 KgC22:
   Name: Klarmond-Klaue
   Description: 'Füge jedem Gegner {Damage} Schaden zu.
@@ -1081,13 +1045,9 @@ KgU40:
 
     Eine andere Karte deiner Hand erhält für diesen Kampf |Ruf|.'
 KgU41:
-  Name: Eine vernünftige Werwölfin
-  Description: '|Wolfsform| hält 2 deiner Züge an und erzeugt kein |Wolfsfell|.
-
-    Während der Verwandlung kann |Wildheit| ihre Schwelle nicht erreichen. Eine aktive seltene Wolfsform-Fähigkeit hebt diese Einschränkung auf.'
-  UpgradedDescription: '|Wolfsform| hält 2 deiner Züge an und erzeugt kein |Wolfsfell|.
-
-    Während der Verwandlung kann |Wildheit| ihre Schwelle nicht erreichen. Eine aktive seltene Wolfsform-Fähigkeit hebt diese Einschränkung auf.'
+  Name: "Eine vernünftige Werwölfin"
+  Description: "|Wolfsform| hält 2 deiner Züge an und erzeugt kein |Wolfsfell|.\nWährend der Verwandlung kann |Wildheit| ihre Schwelle nicht erreichen. Eine aktive seltene Wolfsform-Fähigkeit hebt diese Einschränkung auf.\nNicht stapelbar."
+  UpgradedDescription: "|Wolfsform| hält 2 deiner Züge an und erzeugt kein |Wolfsfell|.\nWährend der Verwandlung kann |Wildheit| ihre Schwelle nicht erreichen. Eine aktive seltene Wolfsform-Fähigkeit hebt diese Einschränkung auf.\nNicht stapelbar."
 KgR30:
   Name: Zurückkehrende Wildheit
   Description: 'Wird diese Karte außerhalb der Ziehphase gezogen, kostet sie vorübergehend {FreeMana}.
@@ -1225,9 +1185,9 @@ KgT09:
 
     Erhalte {Value1} |Temporär Feuerkraft Senken| und {Value2} |Temporärer Geist|.'
 KgU51:
-  Name: Durchhalten
-  Description: Für den Rest dieses Kampfes sind alle Kopien von |Durchatmen| |verbessert|.
-  UpgradedDescription: Für den Rest dieses Kampfes sind alle Kopien von |Durchatmen| |verbessert|.
+  Name: "Durchhalten"
+  Description: "Für den Rest dieses Kampfes sind alle Kopien von |Durchatmen| |verbessert|.\nNicht stapelbar."
+  UpgradedDescription: "Für den Rest dieses Kampfes sind alle Kopien von |Durchatmen| |verbessert|.\nNicht stapelbar."
 KgT10:
   Name: Durchatmen (Barriere)
   Description: 'Erhalte {Shield} |Barriere|.
@@ -1346,92 +1306,64 @@ KgT12:
   Description: ''
   FlavorText: Das würdest du doch nicht wirklich essen... oder?
 KgU59:
-  Name: Ich bin nicht müde!
-  Description: Für den Rest dieses Kampfes gehen alle Kopien von |Durchatmen| automatisch ins |Exil|.
-  UpgradedDescription: Für den Rest dieses Kampfes gehen alle Kopien von |Durchatmen| automatisch ins |Exil|.
+  Name: "Ich bin nicht müde!"
+  Description: "Für den Rest dieses Kampfes gehen alle Kopien von |Durchatmen| automatisch ins |Exil|.\nNicht stapelbar."
+  UpgradedDescription: "Für den Rest dieses Kampfes gehen alle Kopien von |Durchatmen| automatisch ins |Exil|.\nNicht stapelbar."
 KgDispatchChoice:
   Name: Schattenwolf
   Description: Macht {Might}
 KgH01:
-  Name: Einsamer Wolf
-  Description: 'Behalte nur den stärksten Wolf. Limit 1. Addiere 10 zu seiner aktuellen und Basis-Macht. Verdopple weitere Machtgewinne und den Machtbonus durch Feuerkraft.
-
-    Betritt aktiv den Vollmond.'
-  UpgradedDescription: 'Behalte nur den stärksten Wolf. Limit 1. Addiere 10 zu seiner aktuellen und Basis-Macht. Verdopple weitere Machtgewinne und den Machtbonus durch Feuerkraft.
-
-    Betritt aktiv den Vollmond.'
+  Name: "Einsamer Wolf"
+  Description: "Behalte nur den stärksten Wolf. Limit 1. Addiere 10 zu seiner aktuellen und Basis-Macht. Verdopple weitere Machtgewinne und den Machtbonus durch Feuerkraft.\nBetritt aktiv den Vollmond.\nNicht stapelbar."
+  UpgradedDescription: "Behalte nur den stärksten Wolf. Limit 1. Addiere 10 zu seiner aktuellen und Basis-Macht. Verdopple weitere Machtgewinne und den Machtbonus durch Feuerkraft.\nBetritt aktiv den Vollmond.\nNicht stapelbar."
 KgH02:
   Name: "Rudelführer"
-  Description: "Der stärkste Wolf erhält 4 Macht. Sende zuerst den stärksten."
-  UpgradedDescription: "Der stärkste Wolf erhält 4 Macht. Sende zuerst den stärksten."
+  Description: "Der stärkste Wolf erhält 4 Macht. Sende zuerst den stärksten.\nNicht stapelbar."
+  UpgradedDescription: "Der stärkste Wolf erhält 4 Macht. Sende zuerst den stärksten.\nNicht stapelbar."
 KgH03:
-  Name: Treuer Hund
-  Description: 'Der erste zurückkehrende Wolf pro Zug behält seine Macht.
-
-    |Mondwechsel|.'
-  UpgradedDescription: 'Der erste zurückkehrende Wolf pro Zug behält seine Macht.
-
-    |Mondwechsel|.'
+  Name: "Treuer Hund"
+  Description: "Der erste zurückkehrende Wolf pro Zug behält seine Macht.\n|Mondwechsel|.\nNicht stapelbar."
+  UpgradedDescription: "Der erste zurückkehrende Wolf pro Zug behält seine Macht.\n|Mondwechsel|.\nNicht stapelbar."
 KgH04:
-  Name: Verstärkung
-  Description: 'Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.
-
-    Rufe 1 Wolf zurück.'
-  UpgradedDescription: 'Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.
-
-    Rufe 1 Wolf zurück.'
+  Name: "Verstärkung"
+  Description: "Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.\nRufe 1 Wolf zurück.\nNicht stapelbar."
+  UpgradedDescription: "Rufe zu Zugbeginn 1 zusätzlichen Wolf zurück.\nRufe 1 Wolf zurück.\nNicht stapelbar."
 KgH05:
   Name: "Rollendes Heulen"
-  Description: "Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 2 Macht."
-  UpgradedDescription: "Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 2 Macht."
+  Description: "Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 2 Macht.\nNicht stapelbar."
+  UpgradedDescription: "Immer wenn ein Wolf entsandt wird, erhalten alle verbleibenden Wölfe 2 Macht.\nNicht stapelbar."
 KgH06:
-  Name: Keine Lieblinge
-  Description: Am Zugende erhält der schwächste Wolf 3 Macht.
-  UpgradedDescription: Am Zugende erhält der schwächste Wolf 3 Macht.
+  Name: "Keine Lieblinge"
+  Description: "Am Zugende erhält der schwächste Wolf 3 Macht.\nNicht stapelbar."
+  UpgradedDescription: "Am Zugende erhält der schwächste Wolf 3 Macht.\nNicht stapelbar."
 KgH07:
-  Name: Mondlichtschritte
-  Description: 'Rufe beim ersten erfolgreichen Ausweichen pro Zug 1 Wolf zurück.
-
-    |Mondwechsel|.'
-  UpgradedDescription: 'Rufe beim ersten erfolgreichen Ausweichen pro Zug 1 Wolf zurück.
-
-    |Mondwechsel|.'
+  Name: "Mondlichtschritte"
+  Description: "Rufe beim ersten erfolgreichen Ausweichen pro Zug 1 Wolf zurück.\n|Mondwechsel|.\nNicht stapelbar."
+  UpgradedDescription: "Rufe beim ersten erfolgreichen Ausweichen pro Zug 1 Wolf zurück.\n|Mondwechsel|.\nNicht stapelbar."
 KgH08:
-  Name: Eine Öffnung
-  Description: Bei erfolgreichem Ausweichen erhält der schwächste Wolf 2 Macht.
-  UpgradedDescription: Bei erfolgreichem Ausweichen erhält der schwächste Wolf 2 Macht.
+  Name: "Eine Öffnung"
+  Description: "Bei erfolgreichem Ausweichen erhält der schwächste Wolf 2 Macht.\nNicht stapelbar."
+  UpgradedDescription: "Bei erfolgreichem Ausweichen erhält der schwächste Wolf 2 Macht.\nNicht stapelbar."
 KgH09:
-  Name: Schwindendes Rudel
-  Description: 'Erhalte 1 Ausweichen, wenn du erstmals pro Zug deinen letzten Wolf entsendest.
-
-    Entsende 1 Wolf auf den Gegner mit den wenigsten LP.'
-  UpgradedDescription: 'Erhalte 1 Ausweichen, wenn du erstmals pro Zug deinen letzten Wolf entsendest.
-
-    Entsende 1 Wolf auf den Gegner mit den wenigsten LP.'
+  Name: "Schwindendes Rudel"
+  Description: "Erhalte 1 Ausweichen, wenn du erstmals pro Zug deinen letzten Wolf entsendest.\nEntsende 1 Wolf auf den Gegner mit den wenigsten LP.\nNicht stapelbar."
+  UpgradedDescription: "Erhalte 1 Ausweichen, wenn du erstmals pro Zug deinen letzten Wolf entsendest.\nEntsende 1 Wolf auf den Gegner mit den wenigsten LP.\nNicht stapelbar."
 KgH10:
   Name: "Liebling"
   Description: "Am Zugende erhält der stärkste Wolf 3 Macht."
   UpgradedDescription: "Am Zugende erhält der stärkste Wolf 3 Macht."
 KgH11:
   Name: "Umzingelt"
-  Description: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf.\nRufe 1 Wolf."
-  UpgradedDescription: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf.\nRufe 1 Wolf."
+  Description: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf.\nRufe 1 Wolf.\nNicht stapelbar."
+  UpgradedDescription: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf.\nRufe 1 Wolf.\nNicht stapelbar."
 KgH12:
-  Name: Im Gleichschritt
-  Description: 'Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
-
-    |Mondwechsel|.'
-  UpgradedDescription: 'Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
-
-    |Mondwechsel|.'
+  Name: "Im Gleichschritt"
+  Description: "Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.\n|Mondwechsel|.\nNicht stapelbar."
+  UpgradedDescription: "Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.\n|Mondwechsel|.\nNicht stapelbar."
 KgH13:
-  Name: Mithalten
-  Description: 'Zurückkehrende Wölfe erhalten 2 Macht.
-
-    Rufe 1 Wolf zurück.'
-  UpgradedDescription: 'Zurückkehrende Wölfe erhalten 2 Macht.
-
-    Rufe 1 Wolf zurück.'
+  Name: "Mithalten"
+  Description: "Zurückkehrende Wölfe erhalten 2 Macht.\nRufe 1 Wolf zurück.\nNicht stapelbar."
+  UpgradedDescription: "Zurückkehrende Wölfe erhalten 2 Macht.\nRufe 1 Wolf zurück.\nNicht stapelbar."
 KgH14:
   Name: "Zahninschrift"
   Description: "Ritze dauerhaft |Zahn| in die aktuelle Phase ein.\nAktiviere die neue Marke sofort."
@@ -1465,29 +1397,25 @@ KgH20:
   Description: "Füge {Damage} Schaden zu.\nEntsende alle Wölfe in Angriffsstellung auf das Ziel.\nDer erste Biss jedes Wolfs trifft alle Gegner."
   UpgradedDescription: "Füge {Damage} Schaden zu.\nEntsende alle Wölfe in Angriffsstellung auf das Ziel.\nDer erste Biss jedes Wolfs trifft alle Gegner."
 KgH21:
-  Name: Mikromeister
-  Description: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
-  UpgradedDescription: Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.
+  Name: "Mikromeister"
+  Description: "Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.\nNicht stapelbar."
+  UpgradedDescription: "Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.\nNicht stapelbar."
 KgH22:
   Name: "Wachsendes Rudel"
-  Description: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf."
-  UpgradedDescription: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf."
+  Description: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf.\nNicht stapelbar."
+  UpgradedDescription: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf.\nNicht stapelbar."
 KgH23:
-  Name: Todesstoß
-  Description: 'Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.
-
-    Betritt aktiv den Vollmond.'
-  UpgradedDescription: 'Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.
-
-    Betritt aktiv den Vollmond.'
+  Name: "Todesstoß"
+  Description: "Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.\nBetritt aktiv den Vollmond.\nNicht stapelbar."
+  UpgradedDescription: "Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.\nBetritt aktiv den Vollmond.\nNicht stapelbar."
 KgH24:
-  Name: Erster in der Reihe
-  Description: Bei vollem Wolfslimit mit allen Wölfen anwesend entsendet jeder überschüssige Ruf 1 Wolf auf den Gegner mit den wenigsten LP.
-  UpgradedDescription: Bei vollem Wolfslimit mit allen Wölfen anwesend entsendet jeder überschüssige Ruf 1 Wolf auf den Gegner mit den wenigsten LP.
+  Name: "Erster in der Reihe"
+  Description: "Bei vollem Wolfslimit mit allen Wölfen anwesend entsendet jeder überschüssige Ruf 1 Wolf auf den Gegner mit den wenigsten LP.\nNicht stapelbar."
+  UpgradedDescription: "Bei vollem Wolfslimit mit allen Wölfen anwesend entsendet jeder überschüssige Ruf 1 Wolf auf den Gegner mit den wenigsten LP.\nNicht stapelbar."
 KgH25:
-  Name: In deinem Schatten
-  Description: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
-  UpgradedDescription: Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.
+  Name: "In deinem Schatten"
+  Description: "Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.\nNicht stapelbar."
+  UpgradedDescription: "Einmal pro Zug, wenn ein Angriff ohne Wolfsentsendung trifft, führt der nächste Wolf einen Folgeangriff in Höhe seiner Macht aus und bleibt.\nNicht stapelbar."
 KgH26:
   Name: "Wache stehen"
   Description: "Der nächste Wolf erhält 3 Macht und geht in |Konter|-Haltung.\nWenn alle anwesenden Wölfe in |Konter|-Haltung sind, mache stattdessen 1 angriffsbereit."
@@ -1498,28 +1426,28 @@ KgH27:
   UpgradedDescription: "Bis zu 2 angreifende Wölfe erhalten 2 Macht und wechseln zu |Konter|."
 KgH28:
   Name: "Zahn um Zahn"
-  Description: "|Konter| verursacht 5 zusätzlichen Schaden.\nErhalte nach dem ersten |Konter| pro Zug 5 Block."
-  UpgradedDescription: "|Konter| verursacht 5 zusätzlichen Schaden.\nErhalte nach dem ersten |Konter| pro Zug 5 Block."
+  Description: "|Konter| verursacht 5 zusätzlichen Schaden.\nErhalte nach dem ersten |Konter| pro Zug 5 Block.\nNicht stapelbar."
+  UpgradedDescription: "|Konter| verursacht 5 zusätzlichen Schaden.\nErhalte nach dem ersten |Konter| pro Zug 5 Block.\nNicht stapelbar."
 KgH29:
   Name: "Wachablösung"
-  Description: "Rufe nach den ersten 2 |Konter| pro Zug je 1 Wolf zurück."
-  UpgradedDescription: "Rufe nach den ersten 2 |Konter| pro Zug je 1 Wolf zurück."
+  Description: "Rufe nach den ersten 2 |Konter| pro Zug je 1 Wolf zurück.\nNicht stapelbar."
+  UpgradedDescription: "Rufe nach den ersten 2 |Konter| pro Zug je 1 Wolf zurück.\nNicht stapelbar."
 KgH30:
-  Name: Wachsame Garde
-  Description: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
-  UpgradedDescription: Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.
+  Name: "Wachsame Garde"
+  Description: "Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.\nNicht stapelbar."
+  UpgradedDescription: "Nach der ersten Verteidigungskarte pro Zug geht der nächste Wolf in |Konter|-Haltung.\nNicht stapelbar."
 KgH31:
   Name: "Zwillingsmondlicht"
   Description: "Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte 1 |Ausweichen| und ziehe 2 Karten."
   UpgradedDescription: "Wenn du pro Zug erstmals aktiv eine Phase mit 2 Marken betrittst, erhalte 1 |Ausweichen| und ziehe 2 Karten."
 KgH32:
-  Name: Dem Ruf folgen
-  Description: Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.
-  UpgradedDescription: Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.
+  Name: "Dem Ruf folgen"
+  Description: "Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.\nNicht stapelbar."
+  UpgradedDescription: "Nach der ersten Karte mit |Ruf| pro Zug rufe 1 Wolf.\nNicht stapelbar."
 KgH33:
-  Name: Nachbild
-  Description: Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.
-  UpgradedDescription: Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.
+  Name: "Nachbild"
+  Description: "Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.\nNicht stapelbar."
+  UpgradedDescription: "Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.\nNicht stapelbar."
 KgH34:
   Name: "Mondschein-Sammlung"
   Description: "Erhöhe das Wolfslimit bis zum Beginn deines nächsten Zugs um 1 (max. 5).\nRufe 1 Wolf. Anwesende Wölfe erhalten 2 Macht."
@@ -1535,18 +1463,38 @@ KgH36:
 
     Erhalte <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
 KgH37:
-  Name: Dunkle Seite des Mondes
-  Description: Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.
-  UpgradedDescription: Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.
+  Name: "Dunkle Seite des Mondes"
+  Description: "Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.\nNicht stapelbar."
+  UpgradedDescription: "Löse nach deiner ersten aktiven Mondverschiebung pro Zug auch den Grundeffekt der gegenüberliegenden Phase aus.\nNicht stapelbar."
 KgH38:
   Name: "Das Blatt wenden"
-  Description: "Rufe 1 Wolf.\nDer nächste Wolf geht in |Konter|-Haltung.\nNach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht."
-  UpgradedDescription: "Rufe 1 Wolf.\nDer nächste Wolf geht in |Konter|-Haltung.\nNach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht."
+  Description: "Rufe 1 Wolf.\nDer nächste Wolf geht in |Konter|-Haltung.\nNach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht.\nNicht stapelbar."
+  UpgradedDescription: "Rufe 1 Wolf.\nDer nächste Wolf geht in |Konter|-Haltung.\nNach jedem |Konter| erhalten alle Wölfe für diesen Kampf 2 Macht.\nNicht stapelbar."
 KgH39:
-  Name: Rache des Rudels
-  Description: Nach einem |Konter| setzt jeder Wolf in Angriffsstellung einmal gegen den Angreifer nach.
-  UpgradedDescription: Nach einem |Konter| setzt jeder Wolf in Angriffsstellung einmal gegen den Angreifer nach.
+  Name: "Rache des Rudels"
+  Description: "Nach einem |Konter| setzt jeder Wolf in Angriffsstellung einmal gegen den Angreifer nach.\nNicht stapelbar."
+  UpgradedDescription: "Nach einem |Konter| setzt jeder Wolf in Angriffsstellung einmal gegen den Angreifer nach.\nNicht stapelbar."
 KgH40:
-  Name: Auf den Moment warten
-  Description: Am Ende deines Zuges erhält der erste Wolf, den du im nächsten Zug entsendest, 1 zusätzlichen Biss pro Wolf in Angriffsstellung.
-  UpgradedDescription: Am Ende deines Zuges erhält der erste Wolf, den du im nächsten Zug entsendest, 1 zusätzlichen Biss pro Wolf in Angriffsstellung.
+  Name: "Auf den Moment warten"
+  Description: "Am Ende deines Zuges erhält der erste Wolf, den du im nächsten Zug entsendest, 1 zusätzlichen Biss pro Wolf in Angriffsstellung.\nNicht stapelbar."
+  UpgradedDescription: "Am Ende deines Zuges erhält der erste Wolf, den du im nächsten Zug entsendest, 1 zusätzlichen Biss pro Wolf in Angriffsstellung.\nNicht stapelbar."
+KgN01:
+  Name: "Glühwürmchen im Ärmel"
+  Description: "Erhalte {ReturnMana}. In |Wolfsform| erhältst du zusätzlich {ReturnMana}.\nZiehe {FireflyDraw} Karte(n)."
+  UpgradedDescription: "Erhalte {ReturnMana}. In |Wolfsform| erhältst du zusätzlich {ReturnMana}.\nZiehe {FireflyDraw} Karte(n)."
+KgN02:
+  Name: "Sprung ins Blaue"
+  Description: "Erhalte {Block} |Block| und 1 |Ausweichen|.\nFalls du in diesem Zug einen Angriff gespielt hast, erhalte 1 weiteres |Ausweichen|."
+  UpgradedDescription: "Erhalte {Block} |Block| und 1 |Ausweichen|.\nFalls du in diesem Zug einen Angriff gespielt hast, erhalte 1 weiteres |Ausweichen|."
+KgN03:
+  Name: "Süße Winternacht"
+  Description: "Heile {CandyHealing} LP.\nErhalte {CandyBuff} |Feuerkraft| und {CandyBuff} |Geist|."
+  UpgradedDescription: "Heile {CandyHealing} LP.\nErhalte {CandyBuff} |Feuerkraft| und {CandyBuff} |Geist|."
+KgN04:
+  Name: "Überfahrt im Abendrot"
+  Description: "Nimm bis zu {FerryLimit} Karten ohne X-Kosten vom Ablagestapel zurück auf die Hand. Sie kosten {FreeMana}, bis sie die Hand verlassen."
+  UpgradedDescription: "Nimm bis zu {FerryLimit} Karten ohne X-Kosten vom Ablagestapel zurück auf die Hand. Sie kosten {FreeMana}, bis sie die Hand verlassen."
+KgN05:
+  Name: "Durchbruch im Morgenrot"
+  Description: "Wende 1 |Verwundbar| an.\nFüge {Hits}-mal {Damage} Schaden zu. Beim Ausspielen in |Wolfsform| stattdessen {WolfHits}-mal."
+  UpgradedDescription: "Wende 1 |Verwundbar| an.\nFüge {Hits}-mal {Damage} Schaden zu. Beim Ausspielen in |Wolfsform| stattdessen {WolfHits}-mal."

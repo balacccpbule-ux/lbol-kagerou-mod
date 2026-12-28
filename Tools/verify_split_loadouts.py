@@ -1,6 +1,7 @@
 """Independent gate for the local green/black moon-pack trial."""
 from pathlib import Path
 import json, re, sys, yaml
+import ability_stacking
 
 root = Path(__file__).resolve().parents[1]
 target = Path(sys.argv[1]) if len(sys.argv)>1 else root
@@ -14,7 +15,11 @@ exhibits = (root/'Source/ExhibitsAndUltimates.cs').read_text('utf-8-sig')
 for key, color in [('WolfBlood','Green'),('MoonMantle','Black')]:
     line = next(s for s in exhibits.splitlines() if 'class Kg'+key+'Def:' in s)
     check('"BaseManaColor",ManaColor.'+color in line,key+' must grant '+color)
-check(len(cards)==len(approved['cards'])==183 and all(cards['H'+str(i)]['pool']=='月相' for i in (25,37,38,39,40)),'new card count or pool')
+check(len(cards)==len(approved['cards'])==188 and all(cards['H'+str(i)]['pool']=='月相' for i in (25,37,38,39,40)),'new card count or pool')
+for i, cost in enumerate(('0','1','1','2','2'),1):
+    c=cards[f'N{i:02}']
+    check(c['pool']=='通用' and c['cost']==c['upgraded_cost']==cost and not c['basic'] and
+          not c['initial_only'] and not c.get('archived') and not c.get('color_override'),c['id']+' exclusive colorless reward')
 check(cards['H38']['rarity']=='罕见' and cards['H39']['rarity']=='稀有','counter powers')
 check(cards["H36"]["pool"]=="月相" and cards["R29"]["pool"]=="野性","kit-specific imprint")
 for cid,a,b in [('I04','B','0'),('I05','G','G'),('H25','1B','B'),('H37','1UB','UB'),('H38','1U','U'),('H39','RB','1B'),('H03','1B','B'),('H22','1B','B'),('H40','1B','B'),('U36','G','G'),('U37','G','G')]:
@@ -33,7 +38,16 @@ for key,mana,pool in [('月相机','RRUUB','月相'),('野性机','RRUUG','野�
             check(re.fullmatch('[0-9RUBG]+',cost) and all(cost.count(c)<=mana.count(c) for c in 'RUBG'),cid+' '+cost)
             if cid in dict(deck):
                 check(sum(int(c) if c.isdigit() else 1 for c in cost)<=5,cid+' starter too expensive')
+stacking = ability_stacking.classify(cards)
+for lang,notes in ability_stacking.NOTES.items():
+    table = yaml.safe_load((target/'Localization'/f'Cards{lang}.yaml').read_text('utf-8-sig'))
+    check(all('Kg'+s in table for s in stacking),lang+' ability texts')
+    ability_stacking.verify(table,lang,stacking)
+    for k in ('Description','UpgradedDescription'):
+        check(table['KgR25'][k].count('{FangLossChance}')==1,lang+' Fang risk')
+print(f'PASS: {len(stacking)} stacking notes, both faces, {len(ability_stacking.NOTES)} languages.')
 for lang,word in zip(('ZhHans','ZhHant','En','Ja','Ko'),('追击','追擊','follow-up','追撃','추격')):
+    suffix='\n'+ability_stacking.NOTES[lang][0]
     def entries(group):
         return yaml.safe_load((target/'Localization'/(group+lang+'.yaml')).read_text('utf-8-sig'))
     s,c,e=entries('StatusEffects'),entries('Cards'),entries('Exhibits')
@@ -41,7 +55,7 @@ for lang,word in zip(('ZhHans','ZhHant','En','Ja','Ko'),('追击','追擊','foll
         card=c['Kg'+slot]
         status=s['KgAbility'+slot]
         check(card['Name']==status['Name'] and card['Description']==card['UpgradedDescription'],lang+' tiers '+slot)
-        check(status['Description']==card['Description'].split('\n')[-1],lang+' recurring effect '+slot)
+        check(status['Description']==card['Description'].removesuffix(suffix).split('\n')[-1],lang+' recurring effect '+slot)
         if slot in ('H38','H39'):
             check('|'+s['KgWolfGuardRule']['Name']+'|' in status['Description'],lang+' counter keyword '+slot)
     check(all('{BaseMana}' in e[k]['GuestDescription'] for k in ('KgWolfBlood','KgMoonMantle')),lang+' guest exhibits')
@@ -52,7 +66,7 @@ for lang,word in zip(('ZhHans','ZhHant','En','Ja','Ko'),('追击','追擊','foll
     check(s['KgAbilityH25']['Name']==c['KgH25']['Name'],lang+' name')
     for field in ('Description','UpgradedDescription'):
         rule=c['KgH25'][field]
-        check(rule==desc,lang+' follow-up without a free full moon')
+        check(rule==desc+suffix,lang+' follow-up without a free full moon')
     check(c['KgH25']['Name']!=c['KgH24']['Name'],lang+' separate power')
     for key in ('KgWolfBlood','KgMoonMantle'):
         check(e[key]['Description'].count('{BaseMana}')==1,lang+' mana icon '+key)

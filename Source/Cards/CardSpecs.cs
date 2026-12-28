@@ -2,7 +2,7 @@
 //   本文件由 Tools/generate_specs.py 依据 设计/approved-cards.json 生成，请勿手工修改。
 //   重新生成：python Tools/generate_card_catalog.py
 //   数据来源日期：2026-12-20
-//   条目数：183
+//   条目数：188
 // </auto-generated>
 using System;
 using System.Collections.Generic;
@@ -103,7 +103,7 @@ namespace KagerouPrototype
             new CardSpec { Id = "R23", Name = "回归自然", Kind = "Attack", Rarity = "Rare", Cost = "1HUGx2", UpgradeCost = "1HUGx2", Pool = "通用", Text = "从抽牌堆和弃牌堆中随机放逐总计至多3张牌。随后造成5点伤害2次。放逐区每有1张牌，伤害增加2点。\n此牌无法被放逐。\n保留。", Upgrade = "从抽牌堆和弃牌堆中随机放逐总计至多5张牌。随后造成5点伤害3次。放逐区每有1张牌，伤害增加2点。\n此牌无法被放逐。\n保留。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "C21", Name = "狼筅", Kind = "Attack", Rarity = "Uncommon", Cost = "2R", UpgradeCost = "2R", Pool = "通用", Text = "造成10点伤害。此牌击杀敌人后，此牌伤害永久增加5点。精准。放逐。", Upgrade = "伤害提高至15点，击杀成长提高至8点；保留已有成长。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "R24", Name = "踏影追月", Kind = "Ability", Rarity = "Rare", Cost = "1RB", UpgradeCost = "1RB", Pool = "月相", Text = "每次入相获得2点暂得火力。主动转月后，再转月1。转月1。", Upgrade = "每次入相的暂得火力2→3；追加转月固定为1。", InitialOnly = false, Archived = false, Basic = false },
-            new CardSpec { Id = "R25", Name = "『Triangle Fang』", Kind = "Ability", Rarity = "Rare", Cost = "3RRU", UpgradeCost = "2RRU", Pool = "通用", Text = "立即狼化；每个自己的回合开始时狼化。\n野性获取翻倍，狼化触发次数不限。\n新获得的狼毛立即放逐，每张获得1点暂得火力。\n获得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">，抽2张牌。\n结算后，野性阈值重置为5。\n第2个自己的回合结束时，对自己造成最大生命值400%的精准伤害（含当前回合）。", Upgrade = "立即狼化；每个自己的回合开始时狼化。\n野性获取翻倍，狼化触发次数不限。\n新获得的狼毛立即放逐，每张获得1点暂得火力。\n获得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">，抽2张牌。\n结算后，野性阈值重置为5。\n第3个自己的回合结束时，对自己造成最大生命值300%的精准伤害（含当前回合）。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "R25", Name = "『Triangle Fang』", Kind = "Ability", Rarity = "Rare", Cost = "3RRU", UpgradeCost = "2RRU", Pool = "通用", Text = "立即狼化；每个自己的回合开始时狼化。\n野性获取翻倍，狼化触发次数不限。\n新获得的狼毛立即放逐，每张获得1点暂得火力。\n获得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">，抽2张牌。\n结算后，野性阈值重置为5。\n第2个自己的回合结束时，对自己造成最大生命值400%的精准伤害（含当前回合）。\n打出后，有70%概率从牌库中永久移除此牌。", Upgrade = "立即狼化；每个自己的回合开始时狼化。\n野性获取翻倍，狼化触发次数不限。\n新获得的狼毛立即放逐，每张获得1点暂得火力。\n获得<sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\">，抽2张牌。\n结算后，野性阈值重置为5。\n第3个自己的回合结束时，对自己造成最大生命值300%的精准伤害（含当前回合）。\n打出后，有50%概率从牌库中永久移除此牌。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "R26", Name = "无边月影", Kind = "Ability", Rarity = "Rare", Cost = "2RUUB", UpgradeCost = "RUUB", Pool = "月相", Text = "每回合开始时，进入满月。本场战斗所有狼毛费用为0。每打出一张狼毛，获得1点灵力。", Upgrade = "每回合开始时，进入满月。本场战斗所有狼毛费用为0。每打出一张狼毛，获得1点灵力。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "R27", Name = "至臻心境", Kind = "Ability", Rarity = "Uncommon", Cost = "2UU", UpgradeCost = "UU", Pool = "通用", Text = "狼化时，改为获得护盾版休息一下。", Upgrade = "费用降为2蓝。", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "C22", Name = "澄月爪", Kind = "Attack", Rarity = "Common", Cost = "1U", UpgradeCost = "1U", Pool = "通用", Text = "对所有敌人造成6点伤害。\n伤害额外受到2倍灵力加成。", Upgrade = "对所有敌人造成8点伤害。\n伤害额外受到2倍灵力加成。", InitialOnly = false, Archived = false, Basic = false },
@@ -198,6 +198,11 @@ namespace KagerouPrototype
             new CardSpec { Id = "H39", Name = "群起反扑", Kind = "Ability", Rarity = "Rare", Cost = "RB", UpgradeCost = "1B", Pool = "月相", Text = "防反后，所有攻击姿态的狼影各追击攻击者1次。", Upgrade = "费用改为1B", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H40", Name = "伺机而动", Kind = "Ability", Rarity = "Uncommon", Cost = "1B", UpgradeCost = "B", Pool = "月相", Text = "回合结束时，每有1只攻击姿态的狼影，下回合首次派遣的狼影就额外扑咬1次。", Upgrade = "费用改为B", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H36", Name = "以爪为令", Kind = "Skill", Rarity = "Rare", Cost = "1RU", UpgradeCost = "0", Pool = "月相", Text = "永久赋予牌组中的1张攻击牌派遣。一次性。", Upgrade = "费用改为0，获得2点彩色法力。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N01", Name = "流萤入袖", Kind = "Skill", Rarity = "Uncommon", Cost = "0", UpgradeCost = "0", Pool = "通用", Text = "获得1点彩色法力。狼化时额外获得1点彩色法力。\n抽1张牌。放逐。", Upgrade = "获得1点彩色法力。狼化时额外获得1点彩色法力。\n抽2张牌。放逐。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N02", Name = "晴空一跃", Kind = "Defense", Rarity = "Uncommon", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "获得8点格挡和1层闪避。\n本回合打出过攻击牌时，额外获得1层闪避。", Upgrade = "获得13点格挡和1层闪避。\n本回合打出过攻击牌时，额外获得1层闪避。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N03", Name = "雪夜糖衣", Kind = "Skill", Rarity = "Uncommon", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "恢复5点生命。\n获得1点火力和1点灵力。放逐。", Upgrade = "恢复8点生命。\n获得2点火力和2点灵力。放逐。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N04", Name = "薄暮渡川", Kind = "Skill", Rarity = "Rare", Cost = "2", UpgradeCost = "2", Pool = "通用", Text = "保留。将弃牌堆中至多2张非X费用牌移回手中，暂塑为0。放逐。", Upgrade = "保留。将弃牌堆中至多3张非X费用牌移回手中，暂塑为0。放逐。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N05", Name = "拂晓破阵", Kind = "Attack", Rarity = "Rare", Cost = "2", UpgradeCost = "2", Pool = "通用", Text = "精准。施加1回合易伤。\n造成6点伤害3次。\n打出时处于狼化则改为5次。", Upgrade = "精准。施加1回合易伤。\n造成8点伤害3次。\n打出时处于狼化则改为5次。", InitialOnly = false, Archived = false, Basic = false },
         };
 
         public static CardSpec Find(string id) => Array.Find(All, x => x.Id == id);

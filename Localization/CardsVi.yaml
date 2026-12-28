@@ -506,8 +506,8 @@ KgR08:
   UpgradedDescription: Khắc vĩnh viễn |Nanh|, |Nhà| hoặc |Ánh Sáng| lên pha hiện tại.
 KgR09:
   Name: "Tinh Thông Bóng Trăng"
-  Description: "Khi chủ động vào một pha, sói đang có mặt nhận 1 Uy Lực.\n|Đảo Trăng|."
-  UpgradedDescription: "Khi chủ động vào một pha, sói đang có mặt nhận 1 Uy Lực.\n|Đảo Trăng|."
+  Description: "Khi chủ động vào một pha, sói đang có mặt nhận 1 Uy Lực.\n|Đảo Trăng|.\nKhông cộng dồn."
+  UpgradedDescription: "Khi chủ động vào một pha, sói đang có mặt nhận 1 Uy Lực.\n|Đảo Trăng|.\nKhông cộng dồn."
 KgR10:
   Name: Một Hơi Thở Giữa Trúc
   Description: '|Trữ Linh Lực| tối đa {TextValue1}.
@@ -717,57 +717,21 @@ KgC21:
 
     Sau khi {SelfName} hạ gục kẻ địch, tăng vĩnh viễn sát thương của {SelfName} thêm {TextValue1}.'
 KgR24:
-  Name: Đuổi Trăng Qua Bóng
-  Description: 'Mỗi khi vào một pha trăng, nhận {TextValue1} |Hỏa Lực Tạm Thời|.
-
-    Sau khi |Chuyển Pha| thủ công, |Chuyển Pha| thêm {TextValue2}.
-
-    |Chuyển Pha| 1.'
-  UpgradedDescription: 'Mỗi khi vào một pha trăng, nhận {TextValue1} |Hỏa Lực Tạm Thời|.
-
-    Sau khi |Chuyển Pha| thủ công, |Chuyển Pha| thêm {TextValue2}.
-
-    |Chuyển Pha| 1.'
+  Name: "Đuổi Trăng Qua Bóng"
+  Description: "Mỗi khi vào một pha trăng, nhận {TextValue1} |Hỏa Lực Tạm Thời|.\nSau khi |Chuyển Pha| thủ công, |Chuyển Pha| thêm {TextValue2}.\n|Chuyển Pha| 1.\nLần chuyển pha trăng bổ sung không cộng dồn."
+  UpgradedDescription: "Mỗi khi vào một pha trăng, nhận {TextValue1} |Hỏa Lực Tạm Thời|.\nSau khi |Chuyển Pha| thủ công, |Chuyển Pha| thêm {TextValue2}.\n|Chuyển Pha| 1.\nLần chuyển pha trăng bổ sung không cộng dồn."
 KgR25:
-  Name: Nanh Tam Giác
-  Description: 'Vào |Dạng Sói| ngay và vào đầu mỗi lượt của bạn.
-
-    Nhân đôi lượng |Dã Tính| nhận được; biến hình không còn giới hạn kích hoạt.
-
-    Ngay lập tức |Trục Xuất| |Lông Sói| mới nhận và nhận 1 |Hỏa Lực Tạm Thời| mỗi lá.
-
-    Nhận <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> và rút 2 lá.
-
-    Sau khi xử lý, đặt lại ngưỡng |Dã Tính| về {InitialWildThreshold}.
-
-    Cuối lượt thứ hai (tính cả lượt này), tự gây sát thương |Chính Xác| bằng {ExpiryDamagePercent}% sinh lực tối đa.'
-  UpgradedDescription: 'Vào |Dạng Sói| ngay và vào đầu mỗi lượt của bạn.
-
-    Nhân đôi lượng |Dã Tính| nhận được; biến hình không còn giới hạn kích hoạt.
-
-    Ngay lập tức |Trục Xuất| |Lông Sói| mới nhận và nhận 1 |Hỏa Lực Tạm Thời| mỗi lá.
-
-    Nhận <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P"> và rút 2 lá.
-
-    Sau khi xử lý, đặt lại ngưỡng |Dã Tính| về {InitialWildThreshold}.
-
-    Cuối lượt thứ ba (tính cả lượt này), tự gây sát thương |Chính Xác| bằng {ExpiryDamagePercent}% sinh lực tối đa.'
+  Name: "Nanh Tam Giác"
+  Description: "Sau khi chơi, có {FangLossChance}% khả năng lá này bị loại vĩnh viễn khỏi bộ bài.\nVào |Dạng Sói| ngay và vào đầu mỗi lượt của bạn.\nNhân đôi lượng |Dã Tính| nhận được; biến hình không còn giới hạn kích hoạt.\nNgay lập tức |Trục Xuất| |Lông Sói| mới nhận và nhận 1 |Hỏa Lực Tạm Thời| mỗi lá.\nNhận <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> và rút 2 lá.\nSau khi xử lý, đặt lại ngưỡng |Dã Tính| về {InitialWildThreshold}.\nCuối lượt thứ hai (tính cả lượt này), tự gây sát thương |Chính Xác| bằng {ExpiryDamagePercent}% sinh lực tối đa.\nHiệu ứng kéo dài không cộng dồn."
+  UpgradedDescription: "Sau khi chơi, có {FangLossChance}% khả năng lá này bị loại vĩnh viễn khỏi bộ bài.\nVào |Dạng Sói| ngay và vào đầu mỗi lượt của bạn.\nNhân đôi lượng |Dã Tính| nhận được; biến hình không còn giới hạn kích hoạt.\nNgay lập tức |Trục Xuất| |Lông Sói| mới nhận và nhận 1 |Hỏa Lực Tạm Thời| mỗi lá.\nNhận <sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"><sprite=\"ManaSprite\" name=\"P\"> và rút 2 lá.\nSau khi xử lý, đặt lại ngưỡng |Dã Tính| về {InitialWildThreshold}.\nCuối lượt thứ ba (tính cả lượt này), tự gây sát thương |Chính Xác| bằng {ExpiryDamagePercent}% sinh lực tối đa.\nHiệu ứng kéo dài không cộng dồn."
 KgR26:
-  Name: Bóng Trăng Vô Tận
-  Description: 'Đầu mỗi lượt của bạn, vào |Trăng Tròn|.
-
-    Mọi |Lông Sói| tốn 0 trong trận này.
-
-    Mỗi khi đánh |Lông Sói|, nhận 1 |Linh Lực|.'
-  UpgradedDescription: 'Đầu mỗi lượt của bạn, vào |Trăng Tròn|.
-
-    Mọi |Lông Sói| tốn 0 trong trận này.
-
-    Mỗi khi đánh |Lông Sói|, nhận 1 |Linh Lực|.'
+  Name: "Bóng Trăng Vô Tận"
+  Description: "Đầu mỗi lượt của bạn, vào |Trăng Tròn|.\nMọi |Lông Sói| tốn 0 trong trận này.\nMỗi khi đánh |Lông Sói|, nhận 1 |Linh Lực|.\nKhông cộng dồn."
+  UpgradedDescription: "Đầu mỗi lượt của bạn, vào |Trăng Tròn|.\nMọi |Lông Sói| tốn 0 trong trận này.\nMỗi khi đánh |Lông Sói|, nhận 1 |Linh Lực|.\nKhông cộng dồn."
 KgR27:
-  Name: Điềm Tĩnh Tuyệt Đối
-  Description: Khi vào |Dạng Sói|, thêm |Thở Phào (Rào Chắn)| vào tay thay thế.
-  UpgradedDescription: Khi vào |Dạng Sói|, thêm |Thở Phào (Rào Chắn)| vào tay thay thế.
+  Name: "Điềm Tĩnh Tuyệt Đối"
+  Description: "Khi vào |Dạng Sói|, thêm |Thở Phào (Rào Chắn)| vào tay thay thế.\nKhông cộng dồn."
+  UpgradedDescription: "Khi vào |Dạng Sói|, thêm |Thở Phào (Rào Chắn)| vào tay thay thế.\nKhông cộng dồn."
 KgC22:
   Name: Vuốt Trăng Trong
   Description: 'Gây {Damage} sát thương lên từng kẻ địch.
@@ -1081,13 +1045,9 @@ KgU40:
 
     Một lá khác trên tay nhận |Hô Ứng| trong trận này.'
 KgU41:
-  Name: Người Sói Lý Trí
-  Description: '|Dạng Sói| kéo dài 2 lượt của bạn và không tạo |Lông Sói|.
-
-    Khi đang biến hình, |Dã Tính| không thể chạm ngưỡng. Một năng lực Dạng Sói Hiếm đang hoạt động sẽ bỏ qua giới hạn này.'
-  UpgradedDescription: '|Dạng Sói| kéo dài 2 lượt của bạn và không tạo |Lông Sói|.
-
-    Khi đang biến hình, |Dã Tính| không thể chạm ngưỡng. Một năng lực Dạng Sói Hiếm đang hoạt động sẽ bỏ qua giới hạn này.'
+  Name: "Người Sói Lý Trí"
+  Description: "|Dạng Sói| kéo dài 2 lượt của bạn và không tạo |Lông Sói|.\nKhi đang biến hình, |Dã Tính| không thể chạm ngưỡng. Một năng lực Dạng Sói Hiếm đang hoạt động sẽ bỏ qua giới hạn này.\nKhông cộng dồn."
+  UpgradedDescription: "|Dạng Sói| kéo dài 2 lượt của bạn và không tạo |Lông Sói|.\nKhi đang biến hình, |Dã Tính| không thể chạm ngưỡng. Một năng lực Dạng Sói Hiếm đang hoạt động sẽ bỏ qua giới hạn này.\nKhông cộng dồn."
 KgR30:
   Name: Dã Tính Trở Lại
   Description: 'Khi rút ngoài bước rút bài, lá này tạm tốn {FreeMana}.
@@ -1225,9 +1185,9 @@ KgT09:
 
     Nhận {Value1} |Tạm Giảm Hỏa Lực| và {Value2} |Linh Lực Tạm Thời|.'
 KgU51:
-  Name: Cố Gắng
-  Description: Trong phần còn lại của trận, mọi bản sao của |Thở Phào| đều được |nâng cấp|.
-  UpgradedDescription: Trong phần còn lại của trận, mọi bản sao của |Thở Phào| đều được |nâng cấp|.
+  Name: "Cố Gắng"
+  Description: "Trong phần còn lại của trận, mọi bản sao của |Thở Phào| đều được |nâng cấp|.\nKhông cộng dồn."
+  UpgradedDescription: "Trong phần còn lại của trận, mọi bản sao của |Thở Phào| đều được |nâng cấp|.\nKhông cộng dồn."
 KgT10:
   Name: Thở Phào (Rào Chắn)
   Description: 'Nhận {Shield} |Rào Chắn|.
@@ -1346,92 +1306,64 @@ KgT12:
   Description: ''
   FlavorText: Chắc bạn không thật sự ăn thứ này đâu... phải không?
 KgU59:
-  Name: Tôi Không Mệt!
-  Description: Trong phần còn lại của trận, tự động |Trục Xuất| mọi bản sao của |Thở Phào|.
-  UpgradedDescription: Trong phần còn lại của trận, tự động |Trục Xuất| mọi bản sao của |Thở Phào|.
+  Name: "Tôi Không Mệt!"
+  Description: "Trong phần còn lại của trận, tự động |Trục Xuất| mọi bản sao của |Thở Phào|.\nKhông cộng dồn."
+  UpgradedDescription: "Trong phần còn lại của trận, tự động |Trục Xuất| mọi bản sao của |Thở Phào|.\nKhông cộng dồn."
 KgDispatchChoice:
   Name: Sói Bóng Đêm
   Description: Uy Lực {Might}
 KgH01:
-  Name: Sói Cô Độc
-  Description: 'Chỉ giữ lại sói mạnh nhất. Giới hạn 1. Cộng 10 vào Uy Lực hiện tại và cơ bản. Nhân đôi lượng Uy Lực tăng thêm và phần thưởng từ Hỏa Lực.
-
-    Chủ động vào Trăng Tròn.'
-  UpgradedDescription: 'Chỉ giữ lại sói mạnh nhất. Giới hạn 1. Cộng 10 vào Uy Lực hiện tại và cơ bản. Nhân đôi lượng Uy Lực tăng thêm và phần thưởng từ Hỏa Lực.
-
-    Chủ động vào Trăng Tròn.'
+  Name: "Sói Cô Độc"
+  Description: "Chỉ giữ lại sói mạnh nhất. Giới hạn 1. Cộng 10 vào Uy Lực hiện tại và cơ bản. Nhân đôi lượng Uy Lực tăng thêm và phần thưởng từ Hỏa Lực.\nChủ động vào Trăng Tròn.\nKhông cộng dồn."
+  UpgradedDescription: "Chỉ giữ lại sói mạnh nhất. Giới hạn 1. Cộng 10 vào Uy Lực hiện tại và cơ bản. Nhân đôi lượng Uy Lực tăng thêm và phần thưởng từ Hỏa Lực.\nChủ động vào Trăng Tròn.\nKhông cộng dồn."
 KgH02:
   Name: "Thủ Lĩnh Bầy"
-  Description: "Sói mạnh nhất nhận 4 Uy Lực. Phái con mạnh nhất trước."
-  UpgradedDescription: "Sói mạnh nhất nhận 4 Uy Lực. Phái con mạnh nhất trước."
+  Description: "Sói mạnh nhất nhận 4 Uy Lực. Phái con mạnh nhất trước.\nKhông cộng dồn."
+  UpgradedDescription: "Sói mạnh nhất nhận 4 Uy Lực. Phái con mạnh nhất trước.\nKhông cộng dồn."
 KgH03:
-  Name: Chó Trung Thành
-  Description: 'Con sói đầu tiên quay lại mỗi lượt giữ nguyên Uy Lực.
-
-    |Đảo Trăng|.'
-  UpgradedDescription: 'Con sói đầu tiên quay lại mỗi lượt giữ nguyên Uy Lực.
-
-    |Đảo Trăng|.'
+  Name: "Chó Trung Thành"
+  Description: "Con sói đầu tiên quay lại mỗi lượt giữ nguyên Uy Lực.\n|Đảo Trăng|.\nKhông cộng dồn."
+  UpgradedDescription: "Con sói đầu tiên quay lại mỗi lượt giữ nguyên Uy Lực.\n|Đảo Trăng|.\nKhông cộng dồn."
 KgH04:
-  Name: Tiếp Viện
-  Description: 'Triệu hồi lại thêm 1 sói đầu lượt.
-
-    Triệu hồi lại 1 sói.'
-  UpgradedDescription: 'Triệu hồi lại thêm 1 sói đầu lượt.
-
-    Triệu hồi lại 1 sói.'
+  Name: "Tiếp Viện"
+  Description: "Triệu hồi lại thêm 1 sói đầu lượt.\nTriệu hồi lại 1 sói.\nKhông cộng dồn."
+  UpgradedDescription: "Triệu hồi lại thêm 1 sói đầu lượt.\nTriệu hồi lại 1 sói.\nKhông cộng dồn."
 KgH05:
   Name: "Hú Liên Hoàn"
-  Description: "Mỗi khi phái sói, mọi sói còn lại nhận 2 Uy Lực."
-  UpgradedDescription: "Mỗi khi phái sói, mọi sói còn lại nhận 2 Uy Lực."
+  Description: "Mỗi khi phái sói, mọi sói còn lại nhận 2 Uy Lực.\nKhông cộng dồn."
+  UpgradedDescription: "Mỗi khi phái sói, mọi sói còn lại nhận 2 Uy Lực.\nKhông cộng dồn."
 KgH06:
-  Name: Không Thiên Vị
-  Description: Cuối lượt, sói yếu nhất nhận 3 Uy Lực.
-  UpgradedDescription: Cuối lượt, sói yếu nhất nhận 3 Uy Lực.
+  Name: "Không Thiên Vị"
+  Description: "Cuối lượt, sói yếu nhất nhận 3 Uy Lực.\nKhông cộng dồn."
+  UpgradedDescription: "Cuối lượt, sói yếu nhất nhận 3 Uy Lực.\nKhông cộng dồn."
 KgH07:
-  Name: Bước Chân Ánh Trăng
-  Description: 'Triệu hồi lại 1 sói ở lần Né Tránh thành công đầu tiên mỗi lượt.
-
-    |Đảo Trăng|.'
-  UpgradedDescription: 'Triệu hồi lại 1 sói ở lần Né Tránh thành công đầu tiên mỗi lượt.
-
-    |Đảo Trăng|.'
+  Name: "Bước Chân Ánh Trăng"
+  Description: "Triệu hồi lại 1 sói ở lần Né Tránh thành công đầu tiên mỗi lượt.\n|Đảo Trăng|.\nKhông cộng dồn."
+  UpgradedDescription: "Triệu hồi lại 1 sói ở lần Né Tránh thành công đầu tiên mỗi lượt.\n|Đảo Trăng|.\nKhông cộng dồn."
 KgH08:
-  Name: Sơ Hở
-  Description: Khi Né Tránh thành công, sói yếu nhất nhận 2 Uy Lực.
-  UpgradedDescription: Khi Né Tránh thành công, sói yếu nhất nhận 2 Uy Lực.
+  Name: "Sơ Hở"
+  Description: "Khi Né Tránh thành công, sói yếu nhất nhận 2 Uy Lực.\nKhông cộng dồn."
+  UpgradedDescription: "Khi Né Tránh thành công, sói yếu nhất nhận 2 Uy Lực.\nKhông cộng dồn."
 KgH09:
-  Name: Bầy Sói Thoắt Ẩn
-  Description: 'Nhận 1 Né Tránh lần đầu mỗi lượt bạn phái con sói cuối cùng.
-
-    Phái 1 sói vào kẻ địch ít sinh lực nhất.'
-  UpgradedDescription: 'Nhận 1 Né Tránh lần đầu mỗi lượt bạn phái con sói cuối cùng.
-
-    Phái 1 sói vào kẻ địch ít sinh lực nhất.'
+  Name: "Bầy Sói Thoắt Ẩn"
+  Description: "Nhận 1 Né Tránh lần đầu mỗi lượt bạn phái con sói cuối cùng.\nPhái 1 sói vào kẻ địch ít sinh lực nhất.\nKhông cộng dồn."
+  UpgradedDescription: "Nhận 1 Né Tránh lần đầu mỗi lượt bạn phái con sói cuối cùng.\nPhái 1 sói vào kẻ địch ít sinh lực nhất.\nKhông cộng dồn."
 KgH10:
   Name: "Sói Cưng"
   Description: "Cuối lượt, sói mạnh nhất nhận 3 Uy Lực."
   UpgradedDescription: "Cuối lượt, sói mạnh nhất nhận 3 Uy Lực."
 KgH11:
   Name: "Bao Vây"
-  Description: "Cú cắn gây thêm 3 sát thương cho mỗi sói khác có mặt.\nGọi 1 sói."
-  UpgradedDescription: "Cú cắn gây thêm 3 sát thương cho mỗi sói khác có mặt.\nGọi 1 sói."
+  Description: "Cú cắn gây thêm 3 sát thương cho mỗi sói khác có mặt.\nGọi 1 sói.\nKhông cộng dồn."
+  UpgradedDescription: "Cú cắn gây thêm 3 sát thương cho mỗi sói khác có mặt.\nGọi 1 sói.\nKhông cộng dồn."
 KgH12:
-  Name: Đồng Điệu
-  Description: 'Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.
-
-    |Đảo Trăng|.'
-  UpgradedDescription: 'Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.
-
-    |Đảo Trăng|.'
+  Name: "Đồng Điệu"
+  Description: "Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.\n|Đảo Trăng|.\nKhông cộng dồn."
+  UpgradedDescription: "Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.\n|Đảo Trăng|.\nKhông cộng dồn."
 KgH13:
-  Name: Bám Sát
-  Description: 'Sói quay lại nhận 2 Uy Lực.
-
-    Triệu hồi lại 1 sói.'
-  UpgradedDescription: 'Sói quay lại nhận 2 Uy Lực.
-
-    Triệu hồi lại 1 sói.'
+  Name: "Bám Sát"
+  Description: "Sói quay lại nhận 2 Uy Lực.\nTriệu hồi lại 1 sói.\nKhông cộng dồn."
+  UpgradedDescription: "Sói quay lại nhận 2 Uy Lực.\nTriệu hồi lại 1 sói.\nKhông cộng dồn."
 KgH14:
   Name: "Khắc Ấn Nanh"
   Description: "Khắc vĩnh viễn |Nanh| lên pha hiện tại.\nKích hoạt ngay dấu ấn này."
@@ -1465,29 +1397,25 @@ KgH20:
   Description: "Gây {Damage} sát thương.\nPhái mọi sói ở thế tấn công vào mục tiêu.\nCú cắn đầu tiên của mỗi sói trúng tất cả kẻ địch."
   UpgradedDescription: "Gây {Damage} sát thương.\nPhái mọi sói ở thế tấn công vào mục tiêu.\nCú cắn đầu tiên của mỗi sói trúng tất cả kẻ địch."
 KgH21:
-  Name: Bậc Thầy Điều Khiển
-  Description: Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.
-  UpgradedDescription: Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.
+  Name: "Bậc Thầy Điều Khiển"
+  Description: "Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.\nKhông cộng dồn."
+  UpgradedDescription: "Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.\nKhông cộng dồn."
 KgH22:
   Name: "Bầy Sói Lớn Dần"
-  Description: "Giới hạn cơ bản là 4 sói. Gọi 2 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này. Không có tác dụng với Sói Cô Độc."
-  UpgradedDescription: "Giới hạn cơ bản là 4 sói. Gọi 2 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này. Không có tác dụng với Sói Cô Độc."
+  Description: "Giới hạn cơ bản là 4 sói. Gọi 2 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này. Không có tác dụng với Sói Cô Độc.\nKhông cộng dồn."
+  UpgradedDescription: "Giới hạn cơ bản là 4 sói. Gọi 2 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này. Không có tác dụng với Sói Cô Độc.\nKhông cộng dồn."
 KgH23:
-  Name: Đòn Kết Liễu
-  Description: 'Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.
-
-    Chủ động vào Trăng Tròn.'
-  UpgradedDescription: 'Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.
-
-    Chủ động vào Trăng Tròn.'
+  Name: "Đòn Kết Liễu"
+  Description: "Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.\nChủ động vào Trăng Tròn.\nKhông cộng dồn."
+  UpgradedDescription: "Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.\nChủ động vào Trăng Tròn.\nKhông cộng dồn."
 KgH24:
-  Name: Đứng Đầu Hàng
-  Description: Khi đầy giới hạn và đủ sói có mặt, mỗi lần gọi dư sẽ phái 1 sói vào kẻ địch ít sinh lực nhất.
-  UpgradedDescription: Khi đầy giới hạn và đủ sói có mặt, mỗi lần gọi dư sẽ phái 1 sói vào kẻ địch ít sinh lực nhất.
+  Name: "Đứng Đầu Hàng"
+  Description: "Khi đầy giới hạn và đủ sói có mặt, mỗi lần gọi dư sẽ phái 1 sói vào kẻ địch ít sinh lực nhất.\nKhông cộng dồn."
+  UpgradedDescription: "Khi đầy giới hạn và đủ sói có mặt, mỗi lần gọi dư sẽ phái 1 sói vào kẻ địch ít sinh lực nhất.\nKhông cộng dồn."
 KgH25:
-  Name: Trong Bóng Ngươi
-  Description: Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.
-  UpgradedDescription: Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.
+  Name: "Trong Bóng Ngươi"
+  Description: "Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.\nKhông cộng dồn."
+  UpgradedDescription: "Mỗi lượt một lần, khi lá Tấn Công không phái sói đánh trúng, sói kế tiếp đánh bồi sát thương bằng Uy Lực và ở lại.\nKhông cộng dồn."
 KgH26:
   Name: "Đứng Gác"
   Description: "Sói kế tiếp nhận 3 Uy Lực và vào thế |Phản Đòn|.\nNếu mọi sói có mặt đều ở thế |Phản Đòn|, chuyển 1 con sang thế tấn công thay thế."
@@ -1498,28 +1426,28 @@ KgH27:
   UpgradedDescription: "Tối đa 2 sói đang tấn công nhận 2 Uy Lực và chuyển sang |Phản Đòn|."
 KgH28:
   Name: "Nanh Đổi Nanh"
-  Description: "|Phản Đòn| gây thêm 5 sát thương.\nSau lần |Phản Đòn| đầu tiên mỗi lượt, nhận 5 Khiên Chắn."
-  UpgradedDescription: "|Phản Đòn| gây thêm 5 sát thương.\nSau lần |Phản Đòn| đầu tiên mỗi lượt, nhận 5 Khiên Chắn."
+  Description: "|Phản Đòn| gây thêm 5 sát thương.\nSau lần |Phản Đòn| đầu tiên mỗi lượt, nhận 5 Khiên Chắn.\nKhông cộng dồn."
+  UpgradedDescription: "|Phản Đòn| gây thêm 5 sát thương.\nSau lần |Phản Đòn| đầu tiên mỗi lượt, nhận 5 Khiên Chắn.\nKhông cộng dồn."
 KgH29:
   Name: "Đổi Gác"
-  Description: "Sau mỗi lần |Phản Đòn| trong 2 lần đầu của lượt, gọi 1 sói trở về."
-  UpgradedDescription: "Sau mỗi lần |Phản Đòn| trong 2 lần đầu của lượt, gọi 1 sói trở về."
+  Description: "Sau mỗi lần |Phản Đòn| trong 2 lần đầu của lượt, gọi 1 sói trở về.\nKhông cộng dồn."
+  UpgradedDescription: "Sau mỗi lần |Phản Đòn| trong 2 lần đầu của lượt, gọi 1 sói trở về.\nKhông cộng dồn."
 KgH30:
-  Name: Vệ Binh Cảnh Giác
-  Description: Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.
-  UpgradedDescription: Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.
+  Name: "Vệ Binh Cảnh Giác"
+  Description: "Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.\nKhông cộng dồn."
+  UpgradedDescription: "Sau lá Phòng Thủ đầu tiên đánh mỗi lượt, sói kế tiếp vào thế |Phản Đòn|.\nKhông cộng dồn."
 KgH31:
   Name: "Song Nguyệt"
   Description: "Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận 1 |Né Tránh| và rút 2 lá."
   UpgradedDescription: "Lần đầu mỗi lượt chủ động vào pha có 2 dấu ấn, nhận 1 |Né Tránh| và rút 2 lá."
 KgH32:
-  Name: Đáp Lại Tiếng Gọi
-  Description: Sau lá đầu tiên có |Hô Ứng| đánh mỗi lượt, gọi 1 sói.
-  UpgradedDescription: Sau lá đầu tiên có |Hô Ứng| đánh mỗi lượt, gọi 1 sói.
+  Name: "Đáp Lại Tiếng Gọi"
+  Description: "Sau lá đầu tiên có |Hô Ứng| đánh mỗi lượt, gọi 1 sói.\nKhông cộng dồn."
+  UpgradedDescription: "Sau lá đầu tiên có |Hô Ứng| đánh mỗi lượt, gọi 1 sói.\nKhông cộng dồn."
 KgH33:
-  Name: Tàn Ảnh
-  Description: Con sói đầu tiên được phái mỗi lượt để lại 1 phân thân |Phản Đòn| cùng Uy Lực. Không chiếm chỗ và tan biến đầu lượt sau.
-  UpgradedDescription: Con sói đầu tiên được phái mỗi lượt để lại 1 phân thân |Phản Đòn| cùng Uy Lực. Không chiếm chỗ và tan biến đầu lượt sau.
+  Name: "Tàn Ảnh"
+  Description: "Con sói đầu tiên được phái mỗi lượt để lại 1 phân thân |Phản Đòn| cùng Uy Lực. Không chiếm chỗ và tan biến đầu lượt sau.\nKhông cộng dồn."
+  UpgradedDescription: "Con sói đầu tiên được phái mỗi lượt để lại 1 phân thân |Phản Đòn| cùng Uy Lực. Không chiếm chỗ và tan biến đầu lượt sau.\nKhông cộng dồn."
 KgH34:
   Name: "Tụ Họp Dưới Trăng"
   Description: "Tăng giới hạn sói thêm 1 (tối đa 5) cho đến đầu lượt tiếp theo của bạn.\nGọi 1 sói. Sói đang có mặt nhận 2 Uy Lực."
@@ -1535,18 +1463,38 @@ KgH36:
 
     Nhận <sprite="ManaSprite" name="P"><sprite="ManaSprite" name="P">.'
 KgH37:
-  Name: Mặt Tối Của Trăng
-  Description: Sau lần Chuyển Pha chủ động đầu tiên mỗi lượt, kích hoạt thêm hiệu ứng cơ bản của pha đối lập.
-  UpgradedDescription: Sau lần Chuyển Pha chủ động đầu tiên mỗi lượt, kích hoạt thêm hiệu ứng cơ bản của pha đối lập.
+  Name: "Mặt Tối Của Trăng"
+  Description: "Sau lần Chuyển Pha chủ động đầu tiên mỗi lượt, kích hoạt thêm hiệu ứng cơ bản của pha đối lập.\nKhông cộng dồn."
+  UpgradedDescription: "Sau lần Chuyển Pha chủ động đầu tiên mỗi lượt, kích hoạt thêm hiệu ứng cơ bản của pha đối lập.\nKhông cộng dồn."
 KgH38:
   Name: "Lật Ngược Thế Cờ"
-  Description: "Gọi 1 sói.\nSói kế tiếp vào thế |Phản Đòn|.\nSau mỗi lần |Phản Đòn|, mọi sói nhận 2 Uy Lực trong trận này."
-  UpgradedDescription: "Gọi 1 sói.\nSói kế tiếp vào thế |Phản Đòn|.\nSau mỗi lần |Phản Đòn|, mọi sói nhận 2 Uy Lực trong trận này."
+  Description: "Gọi 1 sói.\nSói kế tiếp vào thế |Phản Đòn|.\nSau mỗi lần |Phản Đòn|, mọi sói nhận 2 Uy Lực trong trận này.\nKhông cộng dồn."
+  UpgradedDescription: "Gọi 1 sói.\nSói kế tiếp vào thế |Phản Đòn|.\nSau mỗi lần |Phản Đòn|, mọi sói nhận 2 Uy Lực trong trận này.\nKhông cộng dồn."
 KgH39:
-  Name: Trả Đũa Cả Bầy
-  Description: Sau một lần |Phản Đòn|, mỗi sói ở thế tấn công đánh bồi 1 lần vào kẻ tấn công.
-  UpgradedDescription: Sau một lần |Phản Đòn|, mỗi sói ở thế tấn công đánh bồi 1 lần vào kẻ tấn công.
+  Name: "Trả Đũa Cả Bầy"
+  Description: "Sau một lần |Phản Đòn|, mỗi sói ở thế tấn công đánh bồi 1 lần vào kẻ tấn công.\nKhông cộng dồn."
+  UpgradedDescription: "Sau một lần |Phản Đòn|, mỗi sói ở thế tấn công đánh bồi 1 lần vào kẻ tấn công.\nKhông cộng dồn."
 KgH40:
-  Name: Chờ Thời Cơ
-  Description: Cuối lượt bạn, con sói đầu tiên được phái lượt sau nhận thêm 1 cú cắn cho mỗi sói đang ở thế tấn công.
-  UpgradedDescription: Cuối lượt bạn, con sói đầu tiên được phái lượt sau nhận thêm 1 cú cắn cho mỗi sói đang ở thế tấn công.
+  Name: "Chờ Thời Cơ"
+  Description: "Cuối lượt bạn, con sói đầu tiên được phái lượt sau nhận thêm 1 cú cắn cho mỗi sói đang ở thế tấn công.\nKhông cộng dồn."
+  UpgradedDescription: "Cuối lượt bạn, con sói đầu tiên được phái lượt sau nhận thêm 1 cú cắn cho mỗi sói đang ở thế tấn công.\nKhông cộng dồn."
+KgN01:
+  Name: "Đom đóm trong tay áo"
+  Description: "Nhận {ReturnMana}. Nếu đang ở |Dạng Sói|, nhận thêm {ReturnMana}.\nRút {FireflyDraw} lá."
+  UpgradedDescription: "Nhận {ReturnMana}. Nếu đang ở |Dạng Sói|, nhận thêm {ReturnMana}.\nRút {FireflyDraw} lá."
+KgN02:
+  Name: "Nhảy vút trời xanh"
+  Description: "Nhận {Block} |Khiên| và 1 |Né Tránh|.\nNếu đã chơi một lá Tấn Công trong lượt này, nhận thêm 1 |Né Tránh|."
+  UpgradedDescription: "Nhận {Block} |Khiên| và 1 |Né Tránh|.\nNếu đã chơi một lá Tấn Công trong lượt này, nhận thêm 1 |Né Tránh|."
+KgN03:
+  Name: "Kẹo đêm tuyết"
+  Description: "Hồi {CandyHealing} sinh lực.\nNhận {CandyBuff} |Hỏa Lực| và {CandyBuff} |Linh Lực|."
+  UpgradedDescription: "Hồi {CandyHealing} sinh lực.\nNhận {CandyBuff} |Hỏa Lực| và {CandyBuff} |Linh Lực|."
+KgN04:
+  Name: "Qua sông lúc chạng vạng"
+  Description: "Đưa tối đa {FerryLimit} lá không có chi phí X từ chồng bài bỏ về tay. Chúng tốn {FreeMana} cho đến khi rời tay."
+  UpgradedDescription: "Đưa tối đa {FerryLimit} lá không có chi phí X từ chồng bài bỏ về tay. Chúng tốn {FreeMana} cho đến khi rời tay."
+KgN05:
+  Name: "Phá trận lúc bình minh"
+  Description: "Gây 1 |Dễ Tổn Hại|.\nGây {Damage} sát thương {Hits} lần. Nếu đang ở |Dạng Sói| khi chơi lá này, thay vào đó đánh {WolfHits} lần."
+  UpgradedDescription: "Gây 1 |Dễ Tổn Hại|.\nGây {Damage} sát thương {Hits} lần. Nếu đang ở |Dạng Sói| khi chơi lá này, thay vào đó đánh {WolfHits} lần."

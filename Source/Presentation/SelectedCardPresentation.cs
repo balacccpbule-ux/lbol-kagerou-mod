@@ -56,7 +56,7 @@ namespace KagerouPrototype {
   static void Warn(string message){if(warnings.Add(message))Debug.LogWarning("[Kagerou presentation] "+message);Observe("error:"+message);}
   // These pack cards use the same opening slash as Joint Hunt. Keep the
   // actual card id on the cue and the editor's confirmed catalogue intact.
-  static string PlanId(string id)=>id is "KgH17" or "KgH20"?"KgI03":id;
+  static string PlanId(string id)=>id is "KgH17" or "KgH20" or "KgN05"?"KgI03":id;
   public static string GunFor(string card,string fallback)=>plans.TryGetValue(PlanId(card),out var p)&&p.Attack&&!p.Empty?(card=="KgT06"?"MasterSpark":"Instant.2"):fallback;
   static BattleAction CueAction(Cue cue){var action=PerformAction.Wait(0);cues.Add(action,cue);return action;}
   public static BattleAction Cast(string card,Unit player){

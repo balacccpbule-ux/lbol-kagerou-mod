@@ -161,7 +161,10 @@ namespace KagerouPrototype
                 "KgI04" or "KgC30" or "KgH04" or "KgH34" => ("rally", true),
                 "KgR08" or "KgU34" => ("inscribe", false),
                 "KgR07" => ("roar", false),
-                "KgC15" or "KgC26" or "KgH19" or "KgH07" => ("sidestep", true),
+                "KgC15" or "KgC26" or "KgH19" or "KgH07" or "KgN02" => ("sidestep", true),
+                "KgN01" => ("moonreach", true),
+                "KgN03" => ("pulse", true),
+                "KgN04" => ("invoke", false),
                 "KgI07" or "KgU25" or "KgR13" => ("pulse", true),
                 "KgC19" or "KgU29" or "KgR22" => ("groom", true),
                 "KgH30" or "KgH32" or "KgH40" => ("listen", true),
@@ -293,7 +296,7 @@ namespace KagerouPrototype
                 case "KgC02": case "KgC22": case "KgU04": case "KgR04": return "sweep";
                 case "KgC04": return "rush";
                 case "KgU05": return "orbit";
-                case "KgU01": return "rend";
+                case "KgU01": case "KgN05": return "rend";
                 case "KgU06": return "slip";
                 case "KgU33": return "cleave";
                 case "KgC01": case "KgU02": case "KgR01":
