@@ -3,7 +3,7 @@
 [Touhou: Lost Branch of Legend (东方光耀夜)](https://store.steampowered.com/app/1140150/) 可玩角色模组——添加来自《东方辉针城》的竹林狼女 **今泉影狼（Imaizumi Kagerou）**。
 
 - **Steam 创意工坊 / Steam Workshop**: [https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255](https://steamcommunity.com/sharedfiles/filedetails/?id=3825457255)
-- **当前版本 / Current Version**: `1.0.9`
+- **当前版本 / Current Version**: `1.0.10`
 - **适配环境 / Target Game**: LBoL `1.8.1` + Entity Sideloader `1.3.0`（可选兼容 `LBOLMP` 联机）
 - **支持语言 / Languages**: 16 种语言（简体中文 · 繁體中文 · English · 日本語 · 한국어 · Русский · Español · Français · Deutsch · Português · Polski · Tiếng Việt · Italiano · Türkçe · Українська · Magyar）
 
@@ -22,6 +22,7 @@ Under **Settings → Gameplay → Kagerou auto-play & exile speed**, choose Norm
   - **B 机 · 月下群猎**　两红两蓝一黑。派遣红色狼影进攻，蓝色狼影留场防反。自然转月只移动月相，主动进入满月可狼化并获得彩色法力。每相可刻入一种月刻，《重月镜》可再增加一槽。
   - **Type A** builds Wildness for burst turns. **Type B** commands shadow wolves and inscribes the eight lunar phases. Send red wolves to attack and keep blue wolves ready to counter.
   - **升级到 1.0.0**　旧 B 机月相等级移除，不转换为月刻。建议先备份存档。联机双方使用相同版本。工坊版与独立试玩版使用相同 GUID，只启用其一。
+  - **1.0.10 牌池调整**　防御牌《伺机而动》改为黑色。暂时撤下 1.0.9 的五张无色牌，保留旧存档兼容。[更新说明](docs/1.0.10.zh-CN.md)
   - **1.0.9 月下新招**　双机新增 5 张影狼专属无色牌，调整『Triangle Fang』的永久移除概率，标明能力叠加限制，修正《狼群壮大》卡绘。[更新说明](docs/1.0.9.zh-CN.md)
   - **1.0.8 月下连招**　人形和狼化新增 22 种出牌动作，重绘《请求支援》。Thunderstore 版将联机适配合入主插件。[更新说明](docs/1.0.8.zh-CN.md)
   - **1.0.7 月下合击**　放慢人形与狼化动作，修复同伴误触发，调整爪击和狼影扑咬的衔接。[更新说明](docs/1.0.7.zh-CN.md)
@@ -82,7 +83,7 @@ dotnet build Integration/MP/KagerouMpCompat.csproj -c Release `
 
 工坊版保留主插件与独立联机组件。构建 Thunderstore 单文件版时，在上方主模组构建命令末尾追加 `-p:KagerouSingleDll=true`，编译时需提供 LBOLMP。此模式直接编译 `Integration/MP` 下的桥接源码，只分发 `KagerouPrototype.dll` 和模组资源。单机玩家无需安装 LBOLMP。每个配置仅启用一个影狼版本。
 
-仓库内的 Assets 已使用与 1.0.9 实测包相同的精简资源，可以直接构建。卡绘源文件和审图用的图片不随仓库分发。
+仓库内的 Assets 已使用与 1.0.10 实测包相同的精简资源，可以直接构建。卡绘源文件和审图用的图片不随仓库分发。
 
 ### 卡表与多语预检 / Preflight Checks
 

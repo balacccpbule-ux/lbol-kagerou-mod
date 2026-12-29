@@ -563,8 +563,8 @@
       "name": "伺机而动",
       "type": "防御",
       "rarity": "罕见",
-      "cost": "1G",
-      "upgraded_cost": "1G",
+      "cost": "1B",
+      "upgraded_cost": "1B",
       "pool": "通用",
       "role": "反射与一次防守",
       "text": "造成10点伤害。获得10点反射。放逐。",
@@ -2989,6 +2989,7 @@
       "upgrade_changes": "获得1点彩色法力。狼化时额外获得1点彩色法力。\n抽2张牌。放逐。",
       "initial_only": false,
       "basic": false,
+      "archived": true,
       "logic_base": "KgColorlessCard"
     },
     {
@@ -3005,6 +3006,7 @@
       "upgrade_changes": "获得13点格挡和1层闪避。\n本回合打出过攻击牌时，额外获得1层闪避。",
       "initial_only": false,
       "basic": false,
+      "archived": true,
       "logic_base": "KgColorlessCard"
     },
     {
@@ -3021,6 +3023,7 @@
       "upgrade_changes": "恢复8点生命。\n获得2点火力和2点灵力。放逐。",
       "initial_only": false,
       "basic": false,
+      "archived": true,
       "logic_base": "KgColorlessCard"
     },
     {
@@ -3037,6 +3040,7 @@
       "upgrade_changes": "保留。将弃牌堆中至多3张非X费用牌移回手中，暂塑为0。放逐。",
       "initial_only": false,
       "basic": false,
+      "archived": true,
       "logic_base": "KgColorlessCard"
     },
     {
@@ -3053,6 +3057,7 @@
       "upgrade_changes": "精准。施加1回合易伤。\n造成8点伤害3次。\n打出时处于狼化则改为5次。",
       "initial_only": false,
       "basic": false,
+      "archived": true,
       "logic_base": "KgColorlessCard"
     }
   ],

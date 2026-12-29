@@ -19,7 +19,9 @@ check(len(cards)==len(approved['cards'])==188 and all(cards['H'+str(i)]['pool']=
 for i, cost in enumerate(('0','1','1','2','2'),1):
     c=cards[f'N{i:02}']
     check(c['pool']=='通用' and c['cost']==c['upgraded_cost']==cost and not c['basic'] and
-          not c['initial_only'] and not c.get('archived') and not c.get('color_override'),c['id']+' exclusive colorless reward')
+          not c['initial_only'] and c.get('archived') is True and not c.get('color_override'),c['id']+' must be save-only')
+check(cards['U08']['type']=='防御' and cards['U08']['cost']==cards['U08']['upgraded_cost']=='1B',
+      'U08 Bide Your Time (Defense) must cost 1B in both tiers')
 check(cards['H38']['rarity']=='罕见' and cards['H39']['rarity']=='稀有','counter powers')
 check(cards["H36"]["pool"]=="月相" and cards["R29"]["pool"]=="野性","kit-specific imprint")
 for cid,a,b in [('I04','B','0'),('I05','G','G'),('H25','1B','B'),('H37','1UB','UB'),('H38','1U','U'),('H39','RB','1B'),('H03','1B','B'),('H22','1B','B'),('H40','1B','B'),('U36','G','G'),('U37','G','G')]:

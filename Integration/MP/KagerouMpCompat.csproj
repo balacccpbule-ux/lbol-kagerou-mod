@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
- <PropertyGroup><Version>1.0.9</Version></PropertyGroup>
+ <PropertyGroup><Version>1.0.10</Version></PropertyGroup>
  <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion><AssemblyName>KagerouMpCompat</AssemblyName><GameDir Condition="'$(GameDir)' == ''">Q:/SteamLibrary/steamapps/common/LBoL</GameDir><WorkshopDir Condition="'$(WorkshopDir)' == ''">Q:/SteamLibrary/steamapps/workshop/content/1140150</WorkshopDir></PropertyGroup>
  <ItemGroup>
   <ProjectReference Include="../../KagerouPrototype.csproj" Private="false" />
