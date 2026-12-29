@@ -45,8 +45,7 @@ public abstract partial class KgVisibleState : StatusEffect {
   var p=Owner as KgImaizumiKagerou??CurrentBattlePlayer;
   if(p?.Battle==null||p.Rules==null)return Text("当前不在战斗中","Not in combat");
   var r=p.Rules;
-  if(r.MoonMode)return PhaseNames[r.Phase];
-  return r.HasMoon?LBoL.Core.StringDecorator.Decorate(Format($"当前月相：|{PhaseNames[r.Phase]}|（{r.MoonLevel}级）",$"Current phase: |{PhaseNames[r.Phase]}| (level {r.MoonLevel})")):Text("当前尚无月相","No active moon phase");
+  return r.HasMoon?PhaseNames[r.Phase]:Text("当前尚无月相","No active moon phase");
  }}
  public int FuryBonus=>Owner is KgImaizumiKagerou p&&p.Ability("R13")>0?p.Ability("R13"):0;
  public string FuryMana=>Owner is KgImaizumiKagerou p&&p.Ability("R13")>0?KgManaIcons.Group(p.FuryManaGain):"";
@@ -86,50 +85,18 @@ public abstract partial class KgVisibleState : StatusEffect {
     var route=p.Ability("R24")>0?p.Rules.ForecastChainedShift(distance,p.ManualMoonBonus,p.MoonChaseDistance):new[]{p.Rules.ForecastShift(distance,p.ManualMoonBonus)};
     text+=(distance>1?"\n":"")+Format($"转月{distance}",$"Moonshift {distance}")+"\n"+ChoiceMoonForecast(p.Rules,route,p.MaxHp,distance,p.WolfBarrierOverride,p.Ability("R24"),p);
    }
-  }else if(p.MoonMode){
-   if(p.HasStatusEffect<KgAbilityR26>())return LBoL.Core.StringDecorator.Decorate(string.Join("\n",System.Linq.Enumerable.Select(entries,x=>PhaseNames[x.Phase]+" · "+PackMoonText.Info(x.Phase,p.Rules).Replace("\n"," · "))));
-   return PackMoonText.PathOnly+" · "+string.Join(" → ",System.Linq.Enumerable.Select(entries,x=>PhaseNames[x.Phase]));
-  }else text=MoonPreview058.Header+"\n"+ForecastText(p.Rules,entries,false,p.MaxHp,barrierPercent:p.WolfBarrierOverride,compact:true,sequential:true,chasePower:p.Ability("R24")).TrimStart('\n');
+  }else{
+   if(p.MoonMode&&p.HasStatusEffect<KgAbilityR26>())return LBoL.Core.StringDecorator.Decorate(string.Join("\n",System.Linq.Enumerable.Select(entries,x=>PhaseNames[x.Phase]+" · "+PackMoonText.Info(x.Phase,p.Rules).Replace("\n"," · "))));
+   return PackMoonText.PathOnly+(p.MoonMode?" · ":"\n")+string.Join(" → ",System.Linq.Enumerable.Select(entries,x=>PhaseNames[x.Phase]));
+  }
   return LBoL.Core.StringDecorator.Decorate(text);
  }
- private static string ForecastNote(BattleRules rules)=>"";
  public static string ChoiceMoonForecast(BattleRules rules,MoonForecastEntry[] entries,int maxHp,int distance,int barrierPercent=0,int chasePower=0)=>ChoiceMoonForecast(rules,entries,maxHp,distance,barrierPercent,chasePower,null);
  internal static string ChoiceMoonForecast(BattleRules rules,MoonForecastEntry[] entries,int maxHp,int distance,int barrierPercent,int chasePower,KgImaizumiKagerou owner)=>RenderChoiceMoonForecast(rules,entries,maxHp,distance,barrierPercent,chasePower,owner?.MoonPairs,owner!=null&&owner.Rules==rules&&!rules.EnemyPhase?owner.Ability("R14"):0);
- private static string RenderChoiceMoonForecast(BattleRules rules,MoonForecastEntry[] entries,int maxHp,int distance,int barrierPercent,int chasePower,MoonPairRules pairs,int copies)=>LBoL.Core.StringDecorator.Decorate(ForecastText(rules,entries,true,maxHp,distance,barrierPercent,compact:true,sequential:true,chasePower:chasePower,pairHistory:pairs,copies:copies).TrimStart('\n'));
- public static string ChaseForecastSuffix(MoonForecastEntry entry,int power,int steps=1)=>Format($"\n踏影追月：追加转月{steps}。",$"\nChasing the Moon: additional Moonshift {steps}.")+(entry.Known&&entry.Valid?Wolf055Text.PickFormat($"终点|{PhaseNames[entry.Phase]}| {entry.Levels.Level}级。",$"終點|{PhaseNames[entry.Phase]}| {entry.Levels.Level}級。",$" Ends at |{PhaseNames[entry.Phase]}| level {entry.Levels.Level}. ",$"終点は|{PhaseNames[entry.Phase]}| レベル{entry.Levels.Level}。",$" 종점 |{PhaseNames[entry.Phase]}| {entry.Levels.Level}레벨. ")+PhaseReward(entry.Phase,entry.Levels.Level-1)+HighRewardText(entry.Levels.Level):Text("终点随首相确定。","Destination depends on the initial phase."))+Format($"每次实际入相另获{power}点暂得火力。",$" Each actual entry additionally grants {power} Temporary Firepower.");
- private static string ForecastText(BattleRules r,MoonForecastEntry[] entries,bool manual,int maxHp,int choiceDistance=0,int barrierPercent=0,bool compact=false,bool sequential=false,int chasePower=0,MoonPairRules pairHistory=null,int copies=0){
-  if(r.MoonMode)return PackMoonText.Preview(r,entries,manual);
-  var pairs=copies>0?pairHistory?.Snapshot():null;
-  string text=manual?(choiceDistance>0?Format($"本选项立即转月{choiceDistance}（只结算终点）",$"This choice: Moonshift {choiceDistance} (destination only)"):Text("从当前状态分别预览转月1／2（只领终点奖励）","Independent previews of Moonshift 1 / 2 (destination rewards only)")):Text("未来两次回合开始（期间不再出牌）","Next two turn starts (assuming no further cards played)");
-  if(choiceDistance==4)text=Text("光影变换预告（直接进入对立相位）","Moonflip preview (enter the opposite phase directly)");
-  if(compact)text="";
-  bool projectedExtraUsed=r.MoonExtraTurnUsed,naturalExtra=r.MoonPenaltyPending;
-  for(int i=0;i<entries.Length;i++){
-   var f=entries[i];
-   if(!manual&&!naturalExtra){projectedExtraUsed=false;}
-   string label=manual?Format($"转月{(choiceDistance>0?choiceDistance:i+1)}",$"Moonshift {(choiceDistance>0?choiceDistance:i+1)}"):(i+1).ToString();
-   if(choiceDistance==4)label=Text("光影变换","Moonflip");
-   string separator=compact&&i>0?"\n\n":"\n";
-   if(compact)label=MoonPreview058.Step(i);
-   if(compact&&!f.Known){text+=separator+label+"："+Wolf055Text.Pick("随机月相，奖励待定","隨機月相，獎勵待定","Random phase; rewards unknown","月相はランダム。報酬は未定","무작위 월상; 보상 미정");continue;}
-   if(choiceDistance==4&&!f.Known){text+=Text("\n当前无月相，终点随机；只领取一次入相奖励。","\nNo active phase: random destination; gain entry rewards once.");continue;}
-   if(!f.Known){text+=Wolf055Text.PickFormat($"\n{label} 待定：首相随机，按距离确定终点",$"\n{label} 待定：首相隨機，按距離確定終點",$"\n{label} Unknown: random initial phase; distance determines destination.",$"\n{label} 未定：初期月相はランダム、距離で終点が決まる",$"\n{label} 미정: 첫 월상은 무작위이며 거리에 따라 종점이 결정됩니다");continue;}
-   if(!f.Valid){text+=separator+label+"："+Wolf055Text.Pick("无月相，无奖励","無月相，無獎勵","No phase, no reward","月相なし、報酬なし","월상 없음, 보상 없음");continue;}
-   int grade=f.Levels.Level-1;
-   string reward=PhaseReward(f.Phase,grade,barrierPercent>0,r.MoonMode);
-   if(pairs!=null&&pairs.Enter(f.Phase,copies)>0)reward+=Wolf055Text.PickFormat($"（深印再领基础奖励 ×{copies}）",$"（深印再領基礎獎勵 ×{copies}）",$" (Imprint: base reward ×{copies} extra)",$"（深印：基本報酬を追加で{copies}回）",$" (각인: 기본 보상 추가 {copies}회)");
-   if(chasePower>0)reward+=Format($"，另得{chasePower}点暂得火力",$", +{chasePower} Temporary Firepower");
-   text+=separator+MoonPreview058.Row(label,PhaseNames[f.Phase],f.Levels.Level,reward)+
-    (r.MoonMode||compact&&f.Levels.Level==8&&(sequential?projectedExtraUsed:r.MoonExtraTurnUsed)?"":HighRewardText(f.Levels.Level,r.AllowsLunarExtraTurn));
-   if(!manual)naturalExtra=r.AllowsLunarExtraTurn&&f.Levels.Level==8&&!projectedExtraUsed;
-   if(sequential&&r.AllowsLunarExtraTurn&&f.Levels.Level==8)projectedExtraUsed=true;
-   if(compact)continue;
-   if(r.AllowsLunarExtraTurn&&f.Levels.Level==8&&r.MoonExtraTurnUsed)text+=Text("（本轮额外回合已领取，不重复获得）"," (extra turn already claimed this round; not granted again)");
-   if(f.EffectiveGain>0)text+=Format($"；强化有效+{f.EffectiveGain}",$"; effective bonus +{f.EffectiveGain}");
-   if(f.WastedGain>0)text+=Format($"；封顶无效{f.WastedGain}",$"; lost to cap: {f.WastedGain}");
-  }
-  return text;
- }
+ private static string RenderChoiceMoonForecast(BattleRules rules,MoonForecastEntry[] entries,int maxHp,int distance,int barrierPercent,int chasePower,MoonPairRules pairs,int copies)=>
+  LBoL.Core.StringDecorator.Decorate(rules.MoonMode?PackMoonText.Preview(rules,entries,true):WildMoon.Preview(entries,true));
+ public static string ChaseForecastSuffix(MoonForecastEntry entry,int power,int steps=1)=>
+  entry.Known&&entry.Valid?" → "+PhaseNames[entry.Phase]:"";
  private static readonly string[] ChinesePhases={"新月","蛾眉月","上弦月","盈凸月","满月","亏凸月","下弦月","残月"};
  private static readonly string[] EnglishPhases={"New Moon","Waxing Crescent","First Quarter","Waxing Gibbous","Full Moon","Waning Gibbous","Last Quarter","Waning Crescent"};
  private static readonly string[] JapanesePhases={"新月","三日月","上弦の月","満ちゆく月","満月","欠けゆく月","下弦の月","有明月"};
@@ -147,59 +114,30 @@ public abstract partial class KgVisibleState : StatusEffect {
   var arr=new string[8];for(int i=0;i<8;i++)arr[i]=Text(ChinesePhases[i],EnglishPhases[i]);
   return ExtraPhases[loc]=arr;
  }}
- private static string FullMoonMana(int level){
-  var wolf=new WolfReward{Level=level};
-  return Text("获得","gain ")+KgManaIcons.Group(new LBoL.Base.ManaGroup{Red=wolf.RedMana,Blue=wolf.BlueMana,Philosophy=wolf.PhilosophyMana});
- }
- public static string HighRewardText(int level)=>HighRewardText(level,!KgBalanceContext.IsMultiplayer);
- public static string HighRewardText(int level,bool allowsLunarExtraTurn){
-  if(level==8&&!allowsLunarExtraTurn)return "";
-  switch(level){
-   case 6:return Wolf055Text.Pick("，额外获得","，額外獲得",", gain ","、追加で得る：",", 추가 획득: ")+KgManaIcons.One(LBoL.Base.ManaColor.Philosophy);
-   case 7:return Wolf055Text.Pick("，获得1回合|天衣无缝|","，獲得1回合|天衣無縫|",", gain 1 turn of |Flawless|","、|天衣無縫|1ターンを得る",", |천의무봉| 1턴 획득");
-   case 8:return Wolf055Text.Pick("，获得1个额外回合，每轮最多一次；额外回合开始时获得|时间有限|","，獲得1個額外回合，每輪最多一次；額外回合開始時獲得|時間有限|",", gain 1 extra turn (once per round); gain |Time Limit| when the extra turn starts","、追加ターン1回（1巡に1回まで）。追加ターン開始時に|時間制限|",", 추가 턴 1회(라운드당 1회). 추가 턴 시작 시 |시간 제한|")+KgManaIcons.One(LBoL.Base.ManaColor.Any);
-   default:return "";
-  }
- }
- public static string PhaseReward(int phase,int grade,bool barrierRest=false)=>PhaseReward(phase,grade,barrierRest,false);
- internal static string PhaseReward(int phase,int grade,bool barrierRest,bool moonMode){
-  if(moonMode)return PackMoonText.Action(phase);
-  int level=grade+1,stat=MoonBenefits.SpiritFireOrGraze(level),mana=MoonBenefits.ColoredMana(level);
-  switch(phase){
-   case 0:return MoonGuide060.StatReward(false,level);
-   case 1:return KgManaIcons.Format(Format($"获得{mana}点红色法力",$"gain {mana} red mana"));
-   case 2:return MoonGuide060.StatReward(true,level);
-   case 3:return KgManaIcons.Format(Format($"获得{mana}点绿色法力",$"gain {mana} green mana"));
-   case 4:return Wolf055Text.FullMoonReward(WolfReward.BaseDefense,barrierRest,moonMode?MoonBenefits.FullMoonBonusMana(level):0);
-   case 5:return KgManaIcons.Format(Format($"获得{mana}点蓝色法力",$"gain {mana} blue mana"));
-   case 6:return Format($"抽{MoonBenefits.LastQuarterDraw(level)}张牌",$"draw {MoonBenefits.LastQuarterDraw(level)} cards");
-   default:return Format($"获得{stat}层闪避",$"gain {stat} Graze");
-  }
- }
- public string PhaseRewardText {get {if(Borrowed&&OwnMoonPhase>=0)return new GuestPhase(OwnMoonPhase).Text();int phase=Id.StartsWith("KgPhase")?int.Parse(Id.Substring(7)):0;var p=Owner as KgImaizumiKagerou??CurrentBattlePlayer;if(p?.MoonMode==true)return PackMoonText.Info(phase,p.Rules);int level=PreviewMoonLevel??(p?.Rules?.Grade(phase)+1)??1;return PhaseReward(phase,level-1,p?.WolfBarrierOverride>0,p?.MoonMode==true)+(p?.MoonMode==true?"":HighRewardText(level,p?.Rules?.AllowsLunarExtraTurn??!KgBalanceContext.IsMultiplayer));}}
- public string TargetPhaseBrief {get {if(Borrowed&&OwnMoonPhase>=0)return PhaseRewardText;int phase=Id.StartsWith("KgPhase")?int.Parse(Id.Substring(7)):0;var p=Owner as KgImaizumiKagerou??CurrentBattlePlayer;if(p?.MoonMode==true)return PackMoonText.Info(phase,p.Rules);int level=PreviewMoonLevel??(p?.Rules?.Grade(phase)+1)??1;return LBoL.Core.StringDecorator.Decorate(Format($"|{PhaseNames[phase]}|（{level}级）\n{PhaseRewardText}",$"|{PhaseNames[phase]}| (level {level})\n{PhaseRewardText}"))+(PreviewForecast==null?"":"\n"+PreviewMoonDetail+"\n"+PreviewForecast);}}
+ // Old tooltip callers can still request these fields, but phases no longer level up.
+ public static string HighRewardText(int level)=>"";
+ public static string HighRewardText(int level,bool allowsLunarExtraTurn)=>"";
+ public static string PhaseReward(int phase,int grade,bool barrierRest=false)=>new WildMoon(phase).Text();
+ internal static string PhaseReward(int phase,int grade,bool barrierRest,bool moonMode)=>
+  moonMode?PackMoonText.Action(phase):new WildMoon(phase).Text();
+ public string PhaseRewardText {get {
+  int phase=OwnMoonPhase;
+  if(phase<0)return "";
+  if(Borrowed)return new GuestPhase(phase).Text();
+  var p=WolfTooltipOwner;
+  return p?.MoonMode==true?PackMoonText.Info(phase,p.Rules):new WildMoon(phase).Text();
+ }}
+ public string TargetPhaseBrief {get {
+  if(OwnMoonPhase<0||Borrowed||UsesHunt)return PhaseRewardText;
+  return PhaseNames[OwnMoonPhase]+"\n"+PhaseRewardText;
+ }}
  private BattleRules ActiveRules=>Owner is LBoL.Core.Units.PlayerUnit p&&!(p is KgImaizumiKagerou)
     ?p.GetExhibit<KgWolfBlood>()?.Forms:WolfTooltipOwner?.Rules;
  private bool Borrowed=>KgGuestExhibit.IsGuest(Owner as LBoL.Core.Units.PlayerUnit??GameRun?.Player??LBoL.Presentation.GameMaster.Instance?.CurrentGameRun?.Player);
  public string Detail=>ActiveRules is BattleRules r?Wolf055Text.WildCounter(r.Wild,r.WildThreshold):"";
 
- public string MoonDetail {get {
-  if((Owner as KgImaizumiKagerou??CurrentBattlePlayer)?.MoonMode==true)return "";
-  if(PreviewMoonDetail!=null)return PreviewMoonDetail;
-  var p=Owner as KgImaizumiKagerou??CurrentBattlePlayer;if(p?.Rules==null||!p.Rules.HasMoon)return "";
-  var r=p.Rules;return MoonLevelText(r.LevelDetails(r.Phase),r.RotationCharges);
- }}
- public static string MoonLevelText(MoonLevelDetails d,int rotationCharges,bool projected=false){
-  string text=Format($"{(projected?Text("抵达后","After entry"):Text("当前","Current"))}实际{d.Level}/{d.LevelCap}级；永久{d.PermanentLevel}/3级",$"{(projected?Text("抵达后","After entry"):Text("当前","Current"))} level {d.Level}/{d.LevelCap}; permanent {d.PermanentLevel}/3");
-  if(d.BattleBonus>0){text+=Format($"\n披肩本场成长+{d.BattleBonus}：有效+{d.EffectiveBattleBonus}",$"\nMantle combat growth +{d.BattleBonus}: effective +{d.EffectiveBattleBonus}");if(d.WastedBattleBonus>0)text+=Format($"，封顶无效{d.WastedBattleBonus}",$"; lost to cap: {d.WastedBattleBonus}");}
-  if(d.MemoryBonus>0){text+=Format($"\n铭记战斗基础+{d.MemoryBonus}：有效+{d.EffectiveMemory}",$"\nMemories base +{d.MemoryBonus}: effective +{d.EffectiveMemory}");if(d.WastedMemory>0)text+=Format($"，封顶无效{d.WastedMemory}",$"; lost to cap: {d.WastedMemory}");}
-  if(d.TemporaryBonus>0){
-   text+=Format($"\n本轮临时+{d.TemporaryBonus}：有效+{d.EffectiveTemporary}",$"\nTemporary +{d.TemporaryBonus}: effective +{d.EffectiveTemporary}");
-   if(d.WastedTemporary>0)text+=Format($"，封顶无效{d.WastedTemporary}",$"; lost to cap: {d.WastedTemporary}");
-   text+=Text("；下次己方开始清除","; clears at your next turn start");
-  }
-  return text;
- }
+ public string MoonDetail=>"";
+ public static string MoonLevelText(MoonLevelDetails d,int rotationCharges,bool projected=false)=>"";
 
  public string WildLimit=>Wolf055Text.WildCap(WolfTooltipOwner?.Rules?.WildTransformationBlocked==true,PreviewTriangle||WolfTooltipOwner?.Rules?.TriangleFang==true);
  public int WildThresholdStep=>Borrowed?2:1;

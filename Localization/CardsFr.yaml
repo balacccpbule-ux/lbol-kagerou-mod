@@ -1498,3 +1498,35 @@ KgN05:
   Name: "Percée à l’aube"
   Description: "Appliquez 1 |Vulnérable|.\nInfligez {Damage} dégâts {Hits} fois, ou {WolfHits} fois si vous jouez cette carte en |Forme de loup|."
   UpgradedDescription: "Appliquez 1 |Vulnérable|.\nInfligez {Damage} dégâts {Hits} fois, ou {WolfHits} fois si vous jouez cette carte en |Forme de loup|."
+KgN06:
+  Name: "Le vent dans les bambous"
+  Description: "Piochez {ForestDraw} cartes.\nSi vous n’avez joué aucune attaque ce tour-ci, gagnez 1 d’|Esquive|."
+  UpgradedDescription: "Piochez {ForestDraw} cartes.\nSi vous n’avez joué aucune attaque ce tour-ci, gagnez 1 d’|Esquive|."
+KgN07:
+  Name: "Ma queue pour oreiller"
+  Description: "Gagnez {Block} de |Bouclier|.\nAjoutez une carte |Reprendre son souffle| à votre main."
+  UpgradedDescription: "Gagnez {Block} de |Bouclier|.\nAjoutez une carte |Reprendre son souffle| à votre main."
+KgN08:
+  Name: "À la trace"
+  Description: "Infligez {Damage} dégâts.\nSi vous êtes en |Forme de loup| en jouant cette carte, frappez à nouveau. Sinon, piochez une carte."
+  UpgradedDescription: "Infligez {Damage} dégâts.\nSi vous êtes en |Forme de loup| en jouant cette carte, frappez à nouveau. Sinon, piochez une carte."
+KgN09:
+  Name: "À pas de loup"
+  Description: "Gagnez 1 d’|Esquive|.\nEn |Forme de loup|, gagnez {StalkPower} de |Puissance Temporaire|."
+  UpgradedDescription: "Gagnez 1 d’|Esquive|.\nEn |Forme de loup|, gagnez {StalkPower} de |Puissance Temporaire|."
+KgN10:
+  Name: "Ce soir, je me montre !"
+  Description: "Passez à la |Pleine lune|. En |Forme de loup|, gagnez plutôt {MoonPair}.\nPiochez 2 cartes."
+  UpgradedDescription: "Passez à la |Pleine lune|. En |Forme de loup|, gagnez plutôt {MoonPair}.\nPiochez 2 cartes."
+KgN11:
+  Name: "Signe du loup « Pluie d’aiguilles »"
+  Description: "Infligez {Hits} fois {Damage} dégâts à tous les ennemis.\nFrappez une fois de plus par |Fourrure de loup| dans votre main, pioche et défausse, jusqu’à {FurLimit} fois de plus."
+  UpgradedDescription: "Infligez {Hits} fois {Damage} dégâts à tous les ennemis.\nFrappez une fois de plus par |Fourrure de loup| dans votre main, pioche et défausse, jusqu’à {FurLimit} fois de plus."
+KgN12:
+  Name: "Silence au clair de lune"
+  Description: "Gagnez {Shield} de |Barrière|.\nGagnez {QuietBonus} de |Barrière| de plus par point d’|Esquive|."
+  UpgradedDescription: "Gagnez {Shield} de |Barrière|.\nGagnez {QuietBonus} de |Barrière| de plus par point d’|Esquive|."
+KgN13:
+  Name: "Secouer la lumière lunaire"
+  Description: "Envoyez en |Exil| jusqu’à {FurLimit} |Fourrure de loup| de votre main, pioche et défausse. Gagnez {ReturnMana} par carte exilée.\nPiochez {ForestDraw} cartes."
+  UpgradedDescription: "Envoyez en |Exil| jusqu’à {FurLimit} |Fourrure de loup| de votre main, pioche et défausse. Gagnez {ReturnMana} par carte exilée.\nPiochez {ForestDraw} cartes."

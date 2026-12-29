@@ -269,12 +269,11 @@ Light · Draw 1: Lumière · Piochez 1
 'Lv ': 'Niv '
 'Lv 8 extra turn: once per round; Time Limit when it begins': 'Niv 8 tour supplémentaire : une fois par manche ; Limite de Temps au début'
 Lv {0}: Niv {0}
-? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
-
-  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
-: 'Les phases lunaires défilent dans l''ordre. Chaque entrée donne les récompenses selon le niveau de destination. Niveau de base 1 ; limite 8.
-
-  Nouvelle lune → Premier croissant → Premier quartier → Gibbeuse croissante → Pleine lune → Gibbeuse décroissante → Dernier quartier → Dernier croissant.'
+? Only active Moonshifts trigger the destination. New Moon grants Temporary Spirit, First Quarter grants Temporary Firepower, Full Moon transforms you and Last Quarter grants Graze.
+: Seul un changement de phase actif déclenche l’effet de la phase d’arrivée. La nouvelle lune confère de l’Esprit temporaire, le premier quartier de la Puissance temporaire et le dernier quartier de l’Esquive. La pleine lune vous transforme.
+Temp. Spirit +{0}: Esprit temp. +{0}
+Gain {0} Temporary Spirit.: Gagnez {0} d'Esprit Temporaire.
+Graze +{0}: Esquive +{0}
 Moon rewards: Récompenses lunaires
 Moonflip: Bascule lunaire
 Moonflip preview (enter the opposite phase directly): Aperçu de Bascule lunaire (entre directement dans la phase opposée)

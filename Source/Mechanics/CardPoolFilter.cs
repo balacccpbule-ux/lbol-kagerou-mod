@@ -91,7 +91,7 @@ namespace KagerouPrototype
 
             var adjusted = new Dictionary<Type, float>();
             var eligible = __result.Where(e => e.Weight > 0 && e.Elem?.Assembly == typeof(Plugin).Assembly &&
-                e.Elem.Name.StartsWith("Kg", StringComparison.Ordinal) && CardConfig.FromId(e.Elem.Name)?.Owner == Plugin.CharacterId);
+                !ColorlessIds.Contains(e.Elem.Name) && e.Elem.Name.StartsWith("Kg", StringComparison.Ordinal) && CardConfig.FromId(e.Elem.Name)?.Owner == Plugin.CharacterId);
             foreach (var group in eligible.GroupBy(e => CardConfig.FromId(e.Elem.Name).Rarity))
             {
                 double total = group.Sum(e => (double)e.Weight);
@@ -107,14 +107,31 @@ namespace KagerouPrototype
             __result = result;
         }
 
+        // Restrict only our registered N series, never a similarly named card in another mod.
+        // Base C gates acquisition even in unrestricted rolls. Costs and existing deck copies
+        // are untouched. Boss, normal, shop and in-battle rolls share the native weight tables.
+        private static readonly HashSet<string> ColorlessIds = new HashSet<string>(
+            CardSpecs.All.Where(s => s.Id.Length == 3 && s.Id[0] == 'N' && char.IsDigit(s.Id[1]) && char.IsDigit(s.Id[2]))
+                .SelectMany(s => new[] {s.Id, "Kg" + s.Id}), StringComparer.Ordinal);
+
+        internal static bool MeetsBaseMana(string id, LBoL.Base.ManaGroup mana) =>
+            mana.Colorless > 0 || !ColorlessIds.Contains(id);
+
+        internal static bool AllowsSpecialRoll(CardSpec spec, GameRunController run) =>
+            !ColorlessIds.Contains(spec.Id) ||
+            (run?.Player is KgImaizumiKagerou && MeetsBaseMana(spec.Id, run.BaseMana));
+
         /// <summary>包装原 filter，不覆盖它的判定结果。</summary>
         private static void Prefix(GameRunController __instance, ref Predicate<CardConfig> filter)
         {
             Predicate<CardConfig> existing = filter;
             PlayerType type = __instance.PlayerType;
             string player = __instance.Player?.Id;
+            var baseMana = __instance.BaseMana;
             bool mirror = __instance.Player is KgImaizumiKagerou kg && type==PlayerType.TypeB && kg.HasExhibit<KgMoonMirror>();
-            filter = config => (existing == null || existing(config)) && Allows(config, type, player)
+            filter = config => (existing == null || existing(config))
+                && (config?.Owner != Plugin.CharacterId || MeetsBaseMana(config.Id, baseMana))
+                && Allows(config, type, player)
                 && (config?.Id!="KgH31" || mirror);
         }
 

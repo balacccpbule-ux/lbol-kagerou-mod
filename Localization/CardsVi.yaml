@@ -1498,3 +1498,35 @@ KgN05:
   Name: "Phá trận lúc bình minh"
   Description: "Gây 1 |Dễ Tổn Hại|.\nGây {Damage} sát thương {Hits} lần. Nếu đang ở |Dạng Sói| khi chơi lá này, thay vào đó đánh {WolfHits} lần."
   UpgradedDescription: "Gây 1 |Dễ Tổn Hại|.\nGây {Damage} sát thương {Hits} lần. Nếu đang ở |Dạng Sói| khi chơi lá này, thay vào đó đánh {WolfHits} lần."
+KgN06:
+  Name: "Gió Trong Rừng Trúc"
+  Description: "Rút {ForestDraw} lá.\nNếu chưa dùng lá Tấn Công nào trong lượt này, nhận 1 |Né Tránh|."
+  UpgradedDescription: "Rút {ForestDraw} lá.\nNếu chưa dùng lá Tấn Công nào trong lượt này, nhận 1 |Né Tránh|."
+KgN07:
+  Name: "Cho Mượn Đuôi Này"
+  Description: "Nhận {Block} |Khiên|.\nThêm một lá |Thở Phào| vào tay."
+  UpgradedDescription: "Nhận {Block} |Khiên|.\nThêm một lá |Thở Phào| vào tay."
+KgN08:
+  Name: "Lần Theo Dấu Vết"
+  Description: "Gây {Damage} sát thương.\nNếu đang ở |Dạng Sói| khi dùng, tấn công thêm một lần. Nếu không, rút 1 lá."
+  UpgradedDescription: "Gây {Damage} sát thương.\nNếu đang ở |Dạng Sói| khi dùng, tấn công thêm một lần. Nếu không, rút 1 lá."
+KgN09:
+  Name: "Bước Chân Êm"
+  Description: "Nhận 1 |Né Tránh|.\nNếu đang ở |Dạng Sói|, nhận {StalkPower} |Hỏa Lực Tạm Thời|."
+  UpgradedDescription: "Nhận 1 |Né Tránh|.\nNếu đang ở |Dạng Sói|, nhận {StalkPower} |Hỏa Lực Tạm Thời|."
+KgN10:
+  Name: "Đêm Nay Không Trốn Nữa!"
+  Description: "Vào |Trăng Tròn|. Nếu đã ở |Dạng Sói|, thay vào đó nhận {MoonPair}.\nRút 2 lá."
+  UpgradedDescription: "Vào |Trăng Tròn|. Nếu đã ở |Dạng Sói|, thay vào đó nhận {MoonPair}.\nRút 2 lá."
+KgN11:
+  Name: "Lang Phù “Mưa Kim”"
+  Description: "Gây {Damage} sát thương lên mọi kẻ địch {Hits} lần.\nMỗi lá |Lông Sói| trên tay, trong chồng rút và chồng bỏ cho thêm 1 lần tấn công, tối đa {FurLimit} lần thêm."
+  UpgradedDescription: "Gây {Damage} sát thương lên mọi kẻ địch {Hits} lần.\nMỗi lá |Lông Sói| trên tay, trong chồng rút và chồng bỏ cho thêm 1 lần tấn công, tối đa {FurLimit} lần thêm."
+KgN12:
+  Name: "Tĩnh Lặng Dưới Trăng"
+  Description: "Nhận {Shield} |Rào Chắn|.\nMỗi tầng |Né Tránh| cho thêm {QuietBonus} |Rào Chắn|."
+  UpgradedDescription: "Nhận {Shield} |Rào Chắn|.\nMỗi tầng |Né Tránh| cho thêm {QuietBonus} |Rào Chắn|."
+KgN13:
+  Name: "Rũ Ánh Trăng"
+  Description: "|Trục Xuất| tối đa {FurLimit} lá |Lông Sói| từ tay, chồng rút và chồng bỏ. Mỗi lá bị trục xuất cho {ReturnMana}.\nRút {ForestDraw} lá."
+  UpgradedDescription: "|Trục Xuất| tối đa {FurLimit} lá |Lông Sói| từ tay, chồng rút và chồng bỏ. Mỗi lá bị trục xuất cho {ReturnMana}.\nRút {ForestDraw} lá."

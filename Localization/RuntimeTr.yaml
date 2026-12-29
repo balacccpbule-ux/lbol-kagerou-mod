@@ -269,12 +269,11 @@ Light · Draw 1: Işık · 1 Çek
 'Lv ': 'Sv '
 'Lv 8 extra turn: once per round; Time Limit when it begins': 'Sv 8 ekstra tur: raunt başına bir kez; başladığında Zaman Sınırı'
 Lv {0}: Sv {0}
-? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
-
-  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
-: 'Ay evreleri sırayla döner. Her giriş hedefin seviyesine göre ödül verir. Taban seviye 1; sınır 8.
-
-  Yeni Ay → Büyüyen Hilal → İlk Dördün → Şişkin Büyüyen → Dolunay → Şişkin Küçülen → Son Dördün → Küçülen Hilal.'
+? Only active Moonshifts trigger the destination. New Moon grants Temporary Spirit, First Quarter grants Temporary Firepower, Full Moon transforms you and Last Quarter grants Graze.
+: Yalnızca etkin bir evre değişimi, varılan evrenin etkisini tetikler. Yeni Ay Geçici Ruh, İlk Dördün Geçici Ateşgücü, Son Dördün ise Sıyrılma verir. Dolunayda dönüşürsün.
+Temp. Spirit +{0}: Geç. Ruh +{0}
+Gain {0} Temporary Spirit.: '{0} Geçici Ruh kazan.'
+Graze +{0}: Sıyrılma +{0}
 Moon rewards: Ay ödülleri
 Moonflip: Ay Dönüşü
 Moonflip preview (enter the opposite phase directly): Ay Dönüşü önizlemesi (doğrudan karşıt evreye girer)

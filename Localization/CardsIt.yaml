@@ -1498,3 +1498,35 @@ KgN05:
   Name: "Assalto all’alba"
   Description: "Applica 1 |Vulnerabile|.\nInfliggi {Damage} danni {Hits} volte, oppure {WolfHits} volte se giochi questa carta in |Forma di lupo|."
   UpgradedDescription: "Applica 1 |Vulnerabile|.\nInfliggi {Damage} danni {Hits} volte, oppure {WolfHits} volte se giochi questa carta in |Forma di lupo|."
+KgN06:
+  Name: "Vento tra i bambù"
+  Description: "Pesca {ForestDraw} carte.\nSe in questo turno non hai ancora giocato attacchi, ottieni 1 |Schivata|."
+  UpgradedDescription: "Pesca {ForestDraw} carte.\nSe in questo turno non hai ancora giocato attacchi, ottieni 1 |Schivata|."
+KgN07:
+  Name: "Ti presto la coda"
+  Description: "Ottieni {Block} |Scudo|.\nAggiungi una carta |Prendere fiato| alla mano."
+  UpgradedDescription: "Ottieni {Block} |Scudo|.\nAggiungi una carta |Prendere fiato| alla mano."
+KgN08:
+  Name: "Sulle tracce"
+  Description: "Infliggi {Damage} danni.\nSe sei in |Forma di lupo| quando giochi questa carta, colpisci di nuovo. Altrimenti pesca una carta."
+  UpgradedDescription: "Infliggi {Damage} danni.\nSe sei in |Forma di lupo| quando giochi questa carta, colpisci di nuovo. Altrimenti pesca una carta."
+KgN09:
+  Name: "Passo felpato"
+  Description: "Ottieni 1 |Schivata|.\nIn |Forma di lupo|, ottieni {StalkPower} |Potenza Temporanea|."
+  UpgradedDescription: "Ottieni 1 |Schivata|.\nIn |Forma di lupo|, ottieni {StalkPower} |Potenza Temporanea|."
+KgN10:
+  Name: "Stasera non mi nascondo!"
+  Description: "Entra in |Luna piena|. Se sei già in |Forma di lupo|, ottieni invece {MoonPair}.\nPesca 2 carte."
+  UpgradedDescription: "Entra in |Luna piena|. Se sei già in |Forma di lupo|, ottieni invece {MoonPair}.\nPesca 2 carte."
+KgN11:
+  Name: "Segno del lupo «Pioggia di aghi»"
+  Description: "Infliggi {Damage} danni a tutti i nemici {Hits} volte.\nUn colpo in più per ogni |Pelo di lupo| in mano, nel mazzo di pesca e negli scarti, fino a {FurLimit} colpi extra."
+  UpgradedDescription: "Infliggi {Damage} danni a tutti i nemici {Hits} volte.\nUn colpo in più per ogni |Pelo di lupo| in mano, nel mazzo di pesca e negli scarti, fino a {FurLimit} colpi extra."
+KgN12:
+  Name: "Silenzio al chiaro di luna"
+  Description: "Ottieni {Shield} |Barriera|.\nOttieni altri {QuietBonus} |Barriera| per punto di |Schivata|."
+  UpgradedDescription: "Ottieni {Shield} |Barriera|.\nOttieni altri {QuietBonus} |Barriera| per punto di |Schivata|."
+KgN13:
+  Name: "Scuotere il chiaro di luna"
+  Description: "|Esilia| fino a {FurLimit} |Pelo di lupo| dalla mano, dal mazzo di pesca e dagli scarti. Ottieni {ReturnMana} per ogni carta esiliata.\nPesca {ForestDraw} carte."
+  UpgradedDescription: "|Esilia| fino a {FurLimit} |Pelo di lupo| dalla mano, dal mazzo di pesca e dagli scarti. Ottieni {ReturnMana} per ogni carta esiliata.\nPesca {ForestDraw} carte."

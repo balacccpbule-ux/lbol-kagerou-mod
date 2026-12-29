@@ -1498,3 +1498,35 @@ KgN05:
   Name: "Ruptura al alba"
   Description: "Aplica 1 de |Vulnerable|.\nInflige {Damage} de daño {Hits} veces. Si juegas esta carta en |Forma de lobo|, golpea {WolfHits} veces en su lugar."
   UpgradedDescription: "Aplica 1 de |Vulnerable|.\nInflige {Damage} de daño {Hits} veces. Si juegas esta carta en |Forma de lobo|, golpea {WolfHits} veces en su lugar."
+KgN06:
+  Name: "El viento entre el bambú"
+  Description: "Roba {ForestDraw} cartas.\nSi aún no has jugado ataques este turno, obtén 1 de |Evasión|."
+  UpgradedDescription: "Roba {ForestDraw} cartas.\nSi aún no has jugado ataques este turno, obtén 1 de |Evasión|."
+KgN07:
+  Name: "Te presto mi cola"
+  Description: "Obtén {Block} de |Bloqueo|.\nAñade una carta |Tomar un respiro| a tu mano."
+  UpgradedDescription: "Obtén {Block} de |Bloqueo|.\nAñade una carta |Tomar un respiro| a tu mano."
+KgN08:
+  Name: "Tras el rastro"
+  Description: "Inflige {Damage} de daño.\nEn |Forma de lobo| al jugar esta carta, golpea otra vez. De lo contrario, roba una carta."
+  UpgradedDescription: "Inflige {Damage} de daño.\nEn |Forma de lobo| al jugar esta carta, golpea otra vez. De lo contrario, roba una carta."
+KgN09:
+  Name: "Pasos sigilosos"
+  Description: "Obtén 1 de |Evasión|.\nEn |Forma de lobo|, obtén {StalkPower} de |Poder temporal|."
+  UpgradedDescription: "Obtén 1 de |Evasión|.\nEn |Forma de lobo|, obtén {StalkPower} de |Poder temporal|."
+KgN10:
+  Name: "¡Esta noche no me escondo!"
+  Description: "Entra en |Luna llena|. Si ya estás en |Forma de lobo|, obtén {MoonPair} en su lugar.\nRoba 2 cartas."
+  UpgradedDescription: "Entra en |Luna llena|. Si ya estás en |Forma de lobo|, obtén {MoonPair} en su lugar.\nRoba 2 cartas."
+KgN11:
+  Name: "Signo del lobo «Lluvia de púas»"
+  Description: "Inflige {Damage} de daño a todos los enemigos {Hits} veces.\nUn golpe más por cada |Pelaje de lobo| en la mano, la pila de robo y el descarte, hasta {FurLimit} golpes extra."
+  UpgradedDescription: "Inflige {Damage} de daño a todos los enemigos {Hits} veces.\nUn golpe más por cada |Pelaje de lobo| en la mano, la pila de robo y el descarte, hasta {FurLimit} golpes extra."
+KgN12:
+  Name: "Silencio lunar"
+  Description: "Obtén {Shield} de |Barrera|.\nObtén {QuietBonus} de |Barrera| más por cada punto de |Evasión|."
+  UpgradedDescription: "Obtén {Shield} de |Barrera|.\nObtén {QuietBonus} de |Barrera| más por cada punto de |Evasión|."
+KgN13:
+  Name: "Sacudirse la luz de la luna"
+  Description: "Envía al |Exilio| hasta {FurLimit} cartas de |Pelaje de lobo| de la mano y las pilas de robo y descarte. Obtén {ReturnMana} por cada una.\nRoba {ForestDraw} cartas."
+  UpgradedDescription: "Envía al |Exilio| hasta {FurLimit} cartas de |Pelaje de lobo| de la mano y las pilas de robo y descarte. Obtén {ReturnMana} por cada una.\nRoba {ForestDraw} cartas."

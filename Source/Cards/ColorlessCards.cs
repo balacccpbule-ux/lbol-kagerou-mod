@@ -20,6 +20,15 @@ namespace KagerouPrototype
         public int CandyBuff => IsUpgraded ? 2 : 1;
         public int FerryLimit => IsUpgraded ? 3 : 2;
         public int WolfHits => Hits + 2;
+        public int ForestDraw => IsUpgraded ? 3 : 2;
+        public int StalkPower => IsUpgraded ? 4 : 2;
+        public ManaGroup MoonPair => new ManaGroup { Philosophy = 2 };
+        public int FurLimit => 3;
+        public int QuietBonus => 6;
+
+        private bool AttackedThisTurn() =>
+            Battle.TurnCardUsageHistory.Any(c => c.CardType == CardType.Attack)
+            || Battle.TurnCardPlayHistory.Any(c => c.CardType == CardType.Attack);
 
         private static bool FerryTarget(Card c) => !c.IsXCost;
 
@@ -46,8 +55,7 @@ namespace KagerouPrototype
                     if (!Battle.BattleShouldEnd) yield return new DrawManyCardAction(FireflyDraw);
                     break;
                 case "N02":
-                    bool attacked = Battle.TurnCardUsageHistory.Any(c => c.CardType == CardType.Attack)
-                        || Battle.TurnCardPlayHistory.Any(c => c.CardType == CardType.Attack);
+                    bool attacked = AttackedThisTurn();
                     yield return new CastBlockShieldAction(owner, Block);
                     if (!Battle.BattleShouldEnd) yield return new ApplyStatusEffectAction<Graze>(owner, attacked ? 2 : 1);
                     break;
@@ -79,6 +87,52 @@ namespace KagerouPrototype
                     yield return DebuffAction<Vulnerable>(target, duration: 1);
                     if (target.IsAlive && !Battle.BattleShouldEnd)
                         foreach (var shot in Shoot(selector, wolf ? WolfHits : Hits)) yield return shot;
+                    break;
+                case "N06":
+                    bool quiet = !AttackedThisTurn();
+                    yield return new DrawManyCardAction(ForestDraw);
+                    if (quiet && !Battle.BattleShouldEnd) yield return new ApplyStatusEffectAction<Graze>(owner, 1);
+                    break;
+                case "N07":
+                    yield return new CastBlockShieldAction(owner, Block);
+                    if (!Battle.BattleShouldEnd) yield return new AddCardsToHandAction(Library.CreateCard("KgT09"));
+                    break;
+                case "N08":
+                    foreach (var shot in Shoot(selector, wolf ? 2 : 1)) yield return shot;
+                    if (!wolf && !Battle.BattleShouldEnd) yield return new DrawManyCardAction(1);
+                    break;
+                case "N09":
+                    yield return new ApplyStatusEffectAction<Graze>(owner, 1);
+                    if (wolf && !Battle.BattleShouldEnd) yield return new ApplyStatusEffectAction<TempFirepower>(owner, StalkPower);
+                    break;
+                case "N10":
+                    if (wolf) yield return new GainManaAction(MoonPair);
+                    else if (owner is KgImaizumiKagerou player)
+                        foreach (var action in player.MoveMoon(target: 4)) yield return action;
+                    if (!Battle.BattleShouldEnd) yield return new DrawManyCardAction(2);
+                    break;
+                case "N11":
+                    // Count only the fur already present before this attack, even if a hit transforms us.
+                    int strikes = Hits + Math.Min(FurAvailable, FurLimit);
+                    foreach (var shot in Shoot(selector, strikes)) yield return shot;
+                    break;
+                case "N12":
+                    // A single shield action lets native modifiers apply once. Graze is not spent.
+                    int graze = owner.GetStatusEffect<Graze>()?.Level ?? 0;
+                    yield return new CastBlockShieldAction(owner, 0, Shield.Shield + QuietBonus * graze, Shield.Type);
+                    break;
+                case "N13":
+                    var batch = new KgExileBatchPresentation(Battle.HandZone.Concat(Battle.DrawZone)
+                        .Concat(Battle.DiscardZone).Where(IsFur).Take(FurLimit));
+                    foreach (var card in batch.Cards)
+                    {
+                        if (Battle.BattleShouldEnd) yield break;
+                        if (card.Zone != CardZone.Hand && card.Zone != CardZone.Draw && card.Zone != CardZone.Discard) continue;
+                        var exile = batch.For(card);
+                        yield return exile;
+                        if (!exile.IsCanceled && !Battle.BattleShouldEnd) yield return new GainManaAction(ReturnMana);
+                    }
+                    if (!Battle.BattleShouldEnd) yield return new DrawManyCardAction(ForestDraw);
                     break;
             }
         }

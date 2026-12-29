@@ -57,19 +57,22 @@ namespace KagerouPrototype
         public override Sprite LoadSprite()
         {
             string id = (string)GetId();
-            if (id.Length == 8 && id.StartsWith("KgPhase", System.StringComparison.Ordinal) && id[7] >= '0' && id[7] <= '7')
+            if (IsPhase(id))
                 return ArtAssets.Icon("moon-star-" + id[7]);
             return ArtAssets.Icon(ReleaseArt.IconFor(id, StatusArt));
         }
+        // A moon phase is a position, never a stack. No count on the HUD.
+        static bool IsPhase(string id) => id.Length == 8 && id.StartsWith("KgPhase", System.StringComparison.Ordinal) && id[7] >= '0' && id[7] <= '7';
         protected virtual string StatusArt => "status-wolf";
         public override StatusEffectConfig MakeConfig()
         {
             var c = DefaultConfig();
-            ConfigAccess.Set(c, "HasLevel", true); ConfigAccess.Set(c, "IsStackable", true);
+            bool phase = IsPhase((string)GetId());
+            ConfigAccess.Set(c, "HasLevel", !phase); ConfigAccess.Set(c, "IsStackable", !phase);
             ConfigAccess.Set(c, "IsVerbose", !KgRuleLinks.Core(GetId().ToString()));
             var parents=KgRuleLinks.Parents(GetId().ToString());
             if(parents.Length>0)ConfigAccess.Set(c,"RelativeEffects",new System.Collections.Generic.List<string>(parents)); ConfigAccess.Set(c, "Type", LBoL.Base.StatusEffectType.Special);
-            ConfigAccess.Set(c, "LevelStackType", LBoL.Base.StackType.Add);
+            if (!phase) ConfigAccess.Set(c, "LevelStackType", LBoL.Base.StackType.Add);
             ConfigAccess.Set(c, "Id", (string)GetId()); return c;
         }
     }

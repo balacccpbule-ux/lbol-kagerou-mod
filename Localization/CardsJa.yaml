@@ -1450,3 +1450,35 @@ KgN05:
   Name: "暁の突破"
   Description: "|弱体|を1ターン与える。\n{Damage}ダメージを{Hits}回与える。使用時に|狼化|中なら代わりに{WolfHits}回。"
   UpgradedDescription: "|弱体|を1ターン与える。\n{Damage}ダメージを{Hits}回与える。使用時に|狼化|中なら代わりに{WolfHits}回。"
+KgN06:
+  Name: "竹林の風音"
+  Description: "カードを{ForestDraw}枚引く。\nこのターンに攻撃カードを使っていなければ、|グレイズ|1を得る。"
+  UpgradedDescription: "カードを{ForestDraw}枚引く。\nこのターンに攻撃カードを使っていなければ、|グレイズ|1を得る。"
+KgN07:
+  Name: "尻尾、貸してあげる"
+  Description: "|ブロック|{Block}を得る。\n|ひと休み|を1枚手札に加える。"
+  UpgradedDescription: "|ブロック|{Block}を得る。\n|ひと休み|を1枚手札に加える。"
+KgN08:
+  Name: "匂いを追って"
+  Description: "{Damage}ダメージを与える。\n使用時に|狼化|中ならもう一度攻撃する。そうでなければカードを1枚引く。"
+  UpgradedDescription: "{Damage}ダメージを与える。\n使用時に|狼化|中ならもう一度攻撃する。そうでなければカードを1枚引く。"
+KgN09:
+  Name: "忍び足"
+  Description: "|グレイズ|1を得る。\n|狼化|中なら|臨時火力|{StalkPower}を得る。"
+  UpgradedDescription: "|グレイズ|1を得る。\n|狼化|中なら|臨時火力|{StalkPower}を得る。"
+KgN10:
+  Name: "今夜は隠れない！"
+  Description: "|満月|に入る。既に|狼化|中なら、代わりに{MoonPair}を得る。\nカードを2枚引く。"
+  UpgradedDescription: "|満月|に入る。既に|狼化|中なら、代わりに{MoonPair}を得る。\nカードを2枚引く。"
+KgN11:
+  Name: "狼符「飛毛の驟雨」"
+  Description: "敵全体に{Damage}ダメージを{Hits}回与える。\n手札、山札、捨て札にある|狼の毛|1枚につき、攻撃回数が1回増える。追加は最大{FurLimit}回。"
+  UpgradedDescription: "敵全体に{Damage}ダメージを{Hits}回与える。\n手札、山札、捨て札にある|狼の毛|1枚につき、攻撃回数が1回増える。追加は最大{FurLimit}回。"
+KgN12:
+  Name: "月下の静寂"
+  Description: "|バリア|{Shield}を得る。\n|グレイズ|1につき、さらに|バリア|{QuietBonus}を得る。"
+  UpgradedDescription: "|バリア|{Shield}を得る。\n|グレイズ|1につき、さらに|バリア|{QuietBonus}を得る。"
+KgN13:
+  Name: "月光を振り払って"
+  Description: "手札、山札、捨て札から|狼の毛|を合計{FurLimit}枚まで|廃棄|し、1枚につき{ReturnMana}を得る。\nカードを{ForestDraw}枚引く。"
+  UpgradedDescription: "手札、山札、捨て札から|狼の毛|を合計{FurLimit}枚まで|廃棄|し、1枚につき{ReturnMana}を得る。\nカードを{ForestDraw}枚引く。"

@@ -2,7 +2,7 @@
 //   本文件由 Tools/generate_registration.py 依据 设计/approved-cards.json 生成，请勿手工修改。
 //   重新生成：python Tools/generate_card_catalog.py
 //   数据来源日期：2026-12-20
-//   条目数：152（152 个 Def + 152 个 Logic）
+//   条目数：160（160 个 Def + 160 个 Logic）
 //   基类 KgReworkTemplate / KgReworkCard / KgFriendCard 由主代理实现，本文件不定义它们。
 // </auto-generated>
 using LBoLEntitySideloader.Attributes;
@@ -464,4 +464,28 @@ namespace KagerouPrototype
 
     public sealed class KgN05Def : KgReworkTemplate { protected override string Slot => "N05"; }
     [EntityLogic(typeof(KgN05Def))] public sealed class KgN05 : KgColorlessCard { }
+
+    public sealed class KgN06Def : KgReworkTemplate { protected override string Slot => "N06"; }
+    [EntityLogic(typeof(KgN06Def))] public sealed class KgN06 : KgColorlessCard { }
+
+    public sealed class KgN07Def : KgReworkTemplate { protected override string Slot => "N07"; }
+    [EntityLogic(typeof(KgN07Def))] public sealed class KgN07 : KgColorlessCard { }
+
+    public sealed class KgN08Def : KgReworkTemplate { protected override string Slot => "N08"; }
+    [EntityLogic(typeof(KgN08Def))] public sealed class KgN08 : KgColorlessCard { }
+
+    public sealed class KgN09Def : KgReworkTemplate { protected override string Slot => "N09"; }
+    [EntityLogic(typeof(KgN09Def))] public sealed class KgN09 : KgColorlessCard { }
+
+    public sealed class KgN10Def : KgReworkTemplate { protected override string Slot => "N10"; }
+    [EntityLogic(typeof(KgN10Def))] public sealed class KgN10 : KgColorlessCard { }
+
+    public sealed class KgN11Def : KgReworkTemplate { protected override string Slot => "N11"; }
+    [EntityLogic(typeof(KgN11Def))] public sealed class KgN11 : KgColorlessCard { }
+
+    public sealed class KgN12Def : KgReworkTemplate { protected override string Slot => "N12"; }
+    [EntityLogic(typeof(KgN12Def))] public sealed class KgN12 : KgColorlessCard { }
+
+    public sealed class KgN13Def : KgReworkTemplate { protected override string Slot => "N13"; }
+    [EntityLogic(typeof(KgN13Def))] public sealed class KgN13 : KgColorlessCard { }
 }

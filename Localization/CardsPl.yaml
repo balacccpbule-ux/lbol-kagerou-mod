@@ -1498,3 +1498,35 @@ KgN05:
   Name: "Przełamanie o świcie"
   Description: "Nałóż 1 |Wrażliwy|.\nZadaj {Damage} obrażeń {Hits} razy lub {WolfHits} razy, jeśli zagrywasz tę kartę w stanie |Wilcza forma|."
   UpgradedDescription: "Nałóż 1 |Wrażliwy|.\nZadaj {Damage} obrażeń {Hits} razy lub {WolfHits} razy, jeśli zagrywasz tę kartę w stanie |Wilcza forma|."
+KgN06:
+  Name: "Wiatr w bambusach"
+  Description: "Dobierz {ForestDraw} karty.\nJeśli w tej turze nie zagrano jeszcze ataku, zyskaj 1 |Unik|."
+  UpgradedDescription: "Dobierz {ForestDraw} karty.\nJeśli w tej turze nie zagrano jeszcze ataku, zyskaj 1 |Unik|."
+KgN07:
+  Name: "Pożyczę ci ogon"
+  Description: "Zyskaj {Block} |Blok|.\nDodaj kartę |Złap oddech| do ręki."
+  UpgradedDescription: "Zyskaj {Block} |Blok|.\nDodaj kartę |Złap oddech| do ręki."
+KgN08:
+  Name: "Po tropie"
+  Description: "Zadaj {Damage} obrażeń.\nJeśli przy zagraniu działa |Wilcza forma|, uderz ponownie. W przeciwnym razie dobierz kartę."
+  UpgradedDescription: "Zadaj {Damage} obrażeń.\nJeśli przy zagraniu działa |Wilcza forma|, uderz ponownie. W przeciwnym razie dobierz kartę."
+KgN09:
+  Name: "Ciche łapy"
+  Description: "Zyskaj 1 |Unik|.\nW stanie |Wilcza forma| zyskaj {StalkPower} pkt. |Tymczasowa Moc|."
+  UpgradedDescription: "Zyskaj 1 |Unik|.\nW stanie |Wilcza forma| zyskaj {StalkPower} pkt. |Tymczasowa Moc|."
+KgN10:
+  Name: "Dziś się nie chowam!"
+  Description: "Wejdź w fazę |Pełnia|. Jeśli działa |Wilcza forma|, zamiast tego zyskaj {MoonPair}.\nDobierz 2 karty."
+  UpgradedDescription: "Wejdź w fazę |Pełnia|. Jeśli działa |Wilcza forma|, zamiast tego zyskaj {MoonPair}.\nDobierz 2 karty."
+KgN11:
+  Name: "Znak Wilka „Deszcz igieł”"
+  Description: "Zadaj wszystkim wrogom {Damage} obrażeń {Hits} razy.\nUderz jeszcze raz za każdą kartę |Wilcze futro| w ręce, stosie dobierania i stosie odrzuconych, maks. {FurLimit} dodatkowe razy."
+  UpgradedDescription: "Zadaj wszystkim wrogom {Damage} obrażeń {Hits} razy.\nUderz jeszcze raz za każdą kartę |Wilcze futro| w ręce, stosie dobierania i stosie odrzuconych, maks. {FurLimit} dodatkowe razy."
+KgN12:
+  Name: "Księżycowa cisza"
+  Description: "Zyskaj {Shield} pkt. |Bariera|.\nZa każdy |Unik| zyskaj dodatkowe {QuietBonus} pkt. |Bariera|."
+  UpgradedDescription: "Zyskaj {Shield} pkt. |Bariera|.\nZa każdy |Unik| zyskaj dodatkowe {QuietBonus} pkt. |Bariera|."
+KgN13:
+  Name: "Strząśnij blask księżyca"
+  Description: "|Wygnaj| do {FurLimit} kart |Wilcze futro| z ręki, stosu dobierania i stosu odrzuconych. Za każdą zyskaj {ReturnMana}.\nDobierz {ForestDraw} karty."
+  UpgradedDescription: "|Wygnaj| do {FurLimit} kart |Wilcze futro| z ręki, stosu dobierania i stosu odrzuconych. Za każdą zyskaj {ReturnMana}.\nDobierz {ForestDraw} karty."

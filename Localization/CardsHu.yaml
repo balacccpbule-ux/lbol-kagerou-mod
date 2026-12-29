@@ -1498,3 +1498,35 @@ KgN05:
   Name: "Hajnali áttörés"
   Description: "Alkalmazz 1 |Sebezhetőség| hatást.\nOkozz {Damage} sebzést {Hits} alkalommal. Ha kijátszáskor |Farkasalak| állapotban vagy, ehelyett {WolfHits} alkalommal."
   UpgradedDescription: "Alkalmazz 1 |Sebezhetőség| hatást.\nOkozz {Damage} sebzést {Hits} alkalommal. Ha kijátszáskor |Farkasalak| állapotban vagy, ehelyett {WolfHits} alkalommal."
+KgN06:
+  Name: "Szél a bambuszban"
+  Description: "Húzz {ForestDraw} lapot.\nHa még nem játszottál ki támadást ebben a körben, kapsz 1 |Kitérés| pontot."
+  UpgradedDescription: "Húzz {ForestDraw} lapot.\nHa még nem játszottál ki támadást ebben a körben, kapsz 1 |Kitérés| pontot."
+KgN07:
+  Name: "Kölcsönadom a farkam"
+  Description: "Kapsz {Block} |Blokkolás| pontot.\nVegyél a kezedbe egy |Szusszanás| lapot."
+  UpgradedDescription: "Kapsz {Block} |Blokkolás| pontot.\nVegyél a kezedbe egy |Szusszanás| lapot."
+KgN08:
+  Name: "Szimat után"
+  Description: "Okozz {Damage} sebzést.\nHa kijátszáskor aktív a |Farkasalak|, üss még egyszer. Különben húzz egy lapot."
+  UpgradedDescription: "Okozz {Damage} sebzést.\nHa kijátszáskor aktív a |Farkasalak|, üss még egyszer. Különben húzz egy lapot."
+KgN09:
+  Name: "Puha léptek"
+  Description: "Kapsz 1 |Kitérés| pontot.\nHa aktív a |Farkasalak|, kapsz {StalkPower} |Ideiglenes Tűzerő| pontot."
+  UpgradedDescription: "Kapsz 1 |Kitérés| pontot.\nHa aktív a |Farkasalak|, kapsz {StalkPower} |Ideiglenes Tűzerő| pontot."
+KgN10:
+  Name: "Ma este nem bújok el!"
+  Description: "Lépj a |Telihold| fázisba. Ha aktív a |Farkasalak|, ehelyett kapsz {MoonPair} manát.\nHúzz 2 lapot."
+  UpgradedDescription: "Lépj a |Telihold| fázisba. Ha aktív a |Farkasalak|, ehelyett kapsz {MoonPair} manát.\nHúzz 2 lapot."
+KgN11:
+  Name: "Farkasjel „Tűzápor”"
+  Description: "Okozz {Hits} alkalommal {Damage} sebzést minden ellenfélnek.\nA kézben, a húzó- és a dobópakliban lévő minden |Farkasszőr| után még egy ütés jár, legfeljebb {FurLimit}."
+  UpgradedDescription: "Okozz {Hits} alkalommal {Damage} sebzést minden ellenfélnek.\nA kézben, a húzó- és a dobópakliban lévő minden |Farkasszőr| után még egy ütés jár, legfeljebb {FurLimit}."
+KgN12:
+  Name: "Holdfényes csend"
+  Description: "Kapsz {Shield} |Védőfal| pontot.\nMinden |Kitérés| után további {QuietBonus} |Védőfal| pontot kapsz."
+  UpgradedDescription: "Kapsz {Shield} |Védőfal| pontot.\nMinden |Kitérés| után további {QuietBonus} |Védőfal| pontot kapsz."
+KgN13:
+  Name: "Rázd le a holdfényt"
+  Description: "|Száműz| legfeljebb {FurLimit} |Farkasszőr| lapot a kézből, a húzó- és a dobópakliból. Mindegyikért kapsz {ReturnMana} manát.\nHúzz {ForestDraw} lapot."
+  UpgradedDescription: "|Száműz| legfeljebb {FurLimit} |Farkasszőr| lapot a kézből, a húzó- és a dobópakliból. Mindegyikért kapsz {ReturnMana} manát.\nHúzz {ForestDraw} lapot."

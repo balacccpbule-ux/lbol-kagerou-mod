@@ -1498,3 +1498,35 @@ KgN05:
   Name: "Şafak Hücumu"
   Description: "1 |Savunmasız| uygula.\n{Hits} kez {Damage} hasar ver. Kartı oynarken |Kurt Formu| etkinse bunun yerine {WolfHits} kez vur."
   UpgradedDescription: "1 |Savunmasız| uygula.\n{Hits} kez {Damage} hasar ver. Kartı oynarken |Kurt Formu| etkinse bunun yerine {WolfHits} kez vur."
+KgN06:
+  Name: "Bambuların Sesi"
+  Description: "{ForestDraw} kart çek.\nBu tur henüz saldırı oynamadıysan 1 |Sıyrılma| kazan."
+  UpgradedDescription: "{ForestDraw} kart çek.\nBu tur henüz saldırı oynamadıysan 1 |Sıyrılma| kazan."
+KgN07:
+  Name: "Kuyruğumu Ödünç Al"
+  Description: "{Block} |Blok| kazan.\nEline bir |Nefes Al| ekle."
+  UpgradedDescription: "{Block} |Blok| kazan.\nEline bir |Nefes Al| ekle."
+KgN08:
+  Name: "Kokunun Peşinde"
+  Description: "{Damage} hasar ver.\nOynarken |Kurt Formu| etkinse tekrar vur. Değilse bir kart çek."
+  UpgradedDescription: "{Damage} hasar ver.\nOynarken |Kurt Formu| etkinse tekrar vur. Değilse bir kart çek."
+KgN09:
+  Name: "Sessiz Patiler"
+  Description: "1 |Sıyrılma| kazan.\n|Kurt Formu| etkinse {StalkPower} |Geçici Ateşgücü| kazan."
+  UpgradedDescription: "1 |Sıyrılma| kazan.\n|Kurt Formu| etkinse {StalkPower} |Geçici Ateşgücü| kazan."
+KgN10:
+  Name: "Bu Gece Saklanmayacağım!"
+  Description: "|Dolunay| evresine gir. |Kurt Formu| etkinse bunun yerine {MoonPair} kazan.\n2 kart çek."
+  UpgradedDescription: "|Dolunay| evresine gir. |Kurt Formu| etkinse bunun yerine {MoonPair} kazan.\n2 kart çek."
+KgN11:
+  Name: "Kurt İşareti “İğne Yağmuru”"
+  Description: "Tüm düşmanlara {Hits} kez {Damage} hasar ver.\nElindeki, çekme ve ıskarta destelerindeki her |Kurt Kürkü| için bir kez daha vur. En fazla {FurLimit} ek vuruş."
+  UpgradedDescription: "Tüm düşmanlara {Hits} kez {Damage} hasar ver.\nElindeki, çekme ve ıskarta destelerindeki her |Kurt Kürkü| için bir kez daha vur. En fazla {FurLimit} ek vuruş."
+KgN12:
+  Name: "Ay Işığında Sessizlik"
+  Description: "{Shield} |Bariyer| kazan.\nHer |Sıyrılma| için {QuietBonus} ek |Bariyer| kazan."
+  UpgradedDescription: "{Shield} |Bariyer| kazan.\nHer |Sıyrılma| için {QuietBonus} ek |Bariyer| kazan."
+KgN13:
+  Name: "Ay Işığını Silkele"
+  Description: "Elinden, çekme ve ıskarta destelerinden en fazla {FurLimit} |Kurt Kürkü| kartını |Sürgün| et. Her biri için {ReturnMana} kazan.\n{ForestDraw} kart çek."
+  UpgradedDescription: "Elinden, çekme ve ıskarta destelerinden en fazla {FurLimit} |Kurt Kürkü| kartını |Sürgün| et. Her biri için {ReturnMana} kazan.\n{ForestDraw} kart çek."

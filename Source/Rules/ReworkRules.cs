@@ -78,8 +78,6 @@ namespace KagerouPrototype
  }
  public sealed class BattleRules {
   public readonly bool MoonMode;public readonly RunProgress Progress;
-  private readonly int[] mantleGrowth=new int[8];
-  private readonly Func<bool> mantleGrowthRoll;
   public bool HasMoonMantle{get;set;}
   public int RotationSpend(int charges)=>0;
   public int Wild{get;private set;} public int ActiveFatigue{get;private set;} public int PendingFatigue{get;private set;}
@@ -100,12 +98,12 @@ namespace KagerouPrototype
    if(WildTransformationBlocked)Wild=Math.Min(Wild,WildThreshold-1);
   }
   public bool Cooperative {get;}
-  public bool AllowsLunarExtraTurn=>!MoonMode&&!Cooperative;
+  public bool AllowsLunarExtraTurn=>false;
   public static int InitialWild(bool cooperative)=>cooperative?7:5;
   private int wildRequirement;
   public int WildStep{get;private set;}=1;
   internal static BattleRules BorrowedBlood(){
-   return new BattleRules(false,new RunProgress(),0,false,null,false){wildRequirement=10,WildStep=2};
+   return new BattleRules(false,new RunProgress(),0,false,null,false){wildRequirement=10,WildStep=2,Phase=-1};
   }
   public int WildThreshold=>wildRequirement;
   public void ResetWildThreshold(){wildRequirement=WildStep==2?10:InitialWild(Cooperative);Wild=Math.Min(Wild,wildRequirement-1);}
@@ -133,7 +131,7 @@ namespace KagerouPrototype
   public bool SustainsMoon=>MemoryBonus>0;
   public bool HasRotation=>false;
   public static int RotationCost(int charges)=>0;
-  public int MoonLevel=>HasMoon&&!MoonMode?1+Grade(Phase):0;
+  public int MoonLevel=>0; // Kept for save and inspection compatibility.
   private readonly HashSet<int> enteredMoons=new HashSet<int>();
   private readonly HashSet<int> crossedMoons=new HashSet<int>();
   private readonly HashSet<int> lastTurnMoons=new HashSet<int>();
@@ -142,7 +140,7 @@ namespace KagerouPrototype
   public bool EnteredMoonThisTurn(int phase)=>enteredMoons.Contains(phase);
   public bool PassedMoonThisTurn(int phase)=>enteredMoons.Contains(phase)||crossedMoons.Contains(phase);
   public void GrantInfiniteRotation(int initial=0){}
-  public void GrantMoonMemory(int initial=0,int amount=1){MemoryBonus=(int)Math.Min(int.MaxValue,(long)MemoryBonus+Math.Max(1,amount));if(!HasMoon){Phase=((initial%8)+8)%8;enteredMoons.Add(Phase);MoonExpires=Round+1;}}
+  public void GrantMoonMemory(int initial=0,int amount=1){}
   // Legacy property names remain readable by old inspectors; they now mean
   // this turn's actual transformation count, never a persistent Wolf Form rank.
   public int LastWolfLevel{get;private set;} public int MaxWolfLevel{get;private set;} public int WildGainSerial{get;private set;}
@@ -165,23 +163,23 @@ namespace KagerouPrototype
    var copy=new BattleRules(moon,progress,0,mantle,null,cooperative);copy.Phase=phase;copy.NextWolfLevel=nextWolf;copy.Round=1;copy.MoonExpires=2;
    copy.MemoryBonus=levels[0].MemoryBonus;copy.WolfResourceUsed=Math.Max(0,supplyUsed);copy.TriangleFang=triangle;copy.MoonExtraTurnUsed=extraTurnUsed;copy.WolfCount=Math.Max(0,wolfCount);
    copy.LastWolfLevel=Math.Max(0,nextWolf-1);copy.MaxWolfLevel=Math.Max(peakCount,copy.LastWolfLevel);copy.wildRequirement=Math.Max(InitialWild(cooperative),wildThreshold);copy.BeastWithin=rational;copy.WolfExpires=wolfTurns>0?copy.Round+wolfTurns:0;
-   for(int i=0;i<8;i++){copy.mantleGrowth[i]=Math.Min(3,levels[i].BattleBonus);if(levels[i].ManualTemporary>0)copy.layers.Add(new Layer{Phase=i,Amount=levels[i].ManualTemporary,Expires=2});}
    return copy;
   }
   public bool TriangleFang{get;private set;}
   public void SetTriangleFang(bool active){TriangleFang=active;if(active){PendingFatigue=0;ActiveFatigue=0;}}
   public float HowlPitch=>(float)Math.Pow(2,Math.Min(8,Math.Max(0,WolfCount-1))/12.0);
   public bool IsWolf=>WolfExpires>Round; public bool HasMoon=>Phase>=0;
-  private sealed class Layer {public int Phase,Expires;public long Amount;}
   public int ExtensionUsed(object card)=>0;
   public int ExtendFrom(object card,int n)=>0;
-  private readonly List<Layer> layers=new List<Layer>();
   public BattleRules(bool moon,RunProgress progress,int initial,bool? hasMoonMantle=null):this(moon,progress,initial,hasMoonMantle,null){}
   public BattleRules(bool moon,RunProgress progress,int initial,bool? hasMoonMantle,Func<bool> mantleGrowthRoll):this(moon,progress,initial,hasMoonMantle,mantleGrowthRoll,false){}
-  public BattleRules(bool moon,RunProgress progress,int initial,bool? hasMoonMantle,Func<bool> mantleGrowthRoll,bool cooperative){Cooperative=cooperative;wildRequirement=InitialWild(cooperative);MoonMode=moon;HasMoonMantle=hasMoonMantle??moon;Progress=progress;Phase=moon?((initial%8)+8)%8:-1;this.mantleGrowthRoll=mantleGrowthRoll;}
+  public BattleRules(bool moon,RunProgress progress,int initial,bool? hasMoonMantle,Func<bool> mantleGrowthRoll,bool cooperative){
+   Cooperative=cooperative;wildRequirement=InitialWild(cooperative);
+   MoonMode=moon;HasMoonMantle=hasMoonMantle??moon;Progress=progress;
+   Phase=((initial%8)+8)%8;
+  }
   public MoonReward BeginTurn(int naturalTarget=-1){
-   Round++;EnemyPhase=false;WildTriggersThisTurn=0;NextWolfLevel=1;LastWolfLevel=0;ManualCount=0;lastTurnMoons.Clear();foreach(var m in enteredMoons)lastTurnMoons.Add(m);enteredMoons.Clear();crossedMoons.Clear();layers.RemoveAll(x=>x.Expires<=Round);
-   if(!MoonMode&&MoonExpires<=Round&&!SustainsMoon)Phase=-1;
+   Round++;EnemyPhase=false;WildTriggersThisTurn=0;NextWolfLevel=1;LastWolfLevel=0;ManualCount=0;lastTurnMoons.Clear();foreach(var m in enteredMoons)lastTurnMoons.Add(m);enteredMoons.Clear();crossedMoons.Clear();
    if(WolfExpires>0&&WolfExpires<=Round)WolfExpires=0;
    ActiveFatigue=PendingFatigue=0;
    if(naturalTarget>=0)return EnterPhase(naturalTarget,false,0,forceMoonReward:true);
@@ -194,30 +192,15 @@ namespace KagerouPrototype
   public WolfReward Transform(int? moonLevel=null,bool rolledBarrier=false){if(WolfCount<int.MaxValue)WolfCount++;int count=NextWolfLevel;if(NextWolfLevel<int.MaxValue)NextWolfLevel++;LastWolfLevel=count;MaxWolfLevel=Math.Max(MaxWolfLevel,count);wildRequirement=(int)Math.Min(int.MaxValue,(long)wildRequirement+WildStep);int duration=BeastWithin?2:1;WolfExpires=Math.Max(WolfExpires,Round+duration+(EnemyPhase?1:0));var reward=new WolfReward{Level=count,TransformationIndex=WolfCount,RolledBarrier=rolledBarrier};wolfHistory.Add(reward);return reward;}
   public MoonReward EnterPhase(int phase,bool manual,int upgrade,int passedPhases=-1,bool forceMoonReward=false){
    int destination=((phase%8)+8)%8;
-   int departures=passedPhases>=0?passedPhases:HasMoon&&destination!=Phase?1:0;
    // Only a distance-based shift traverses intermediate phases. Direct entry
    // visits its destination alone. This history grants no entry rewards.
    for(int i=1;i<Math.Min(passedPhases,9);i++)crossedMoons.Add((destination-i+8)%8);
-   // Crossing a phase can grow it without entering it, claiming its reward or
-   // spending rotation there. Store this separately from run-persistent upgrades.
-   if(MoonMode){
-    Phase=destination;
-    if(!manual&&!forceMoonReward)return default; // position only, including opening and natural full moons
-    enteredMoons.Add(Phase);if(manual)ManualCount++;
-    return new MoonReward{Valid=true,Phase=Phase};
-   }
-   if(HasMoon&&HasMoonMantle&&mantleGrowthRoll!=null)
-    for(int i=0;i<departures;i++){
-     int previous=(Phase+i%8)%8;
-     bool success=mantleGrowthRoll();
-     long fixedLevel=(long)Progress.PermanentLevel(previous)+mantleGrowth[previous]+MemoryBonus;
-     if(success&&mantleGrowth[previous]<3&&fixedLevel<LevelCap)mantleGrowth[previous]++;
-    }
+   // A and B share a persistent, level-free cycle. Only an active shift or
+   // an explicit forced entry pays. Natural movement never counts as an entry.
    Phase=destination;
-   enteredMoons.Add(Phase);
-   if(!MoonMode)MoonExpires=Math.Max(MoonExpires,Round+1);
-   if(manual)ManualCount++;
-   return new MoonReward{Valid=true,Phase=Phase,Grade=Grade(Phase)};
+   if(!manual&&!forceMoonReward)return default;
+   enteredMoons.Add(Phase);if(manual)ManualCount++;
+   return new MoonReward{Valid=true,Phase=Phase};
   }
   public int Grade(int phase)=>GradeAt(phase,Round);
   // Distance selects one destination; skipped phases never become entries or consume rotation.
@@ -228,9 +211,7 @@ namespace KagerouPrototype
   }
   public MoonLevelDetails LevelDetails(int phase)=>LevelDetailsAt(phase,Round);
   private MoonLevelDetails LevelDetailsAt(int phase,int round){
-   if(MoonMode)return new MoonLevelDetails{PermanentLevel=1,Cap=1}; // neutral sentinel for shared status data
-   long temporary=0;foreach(var l in layers)if(l.Phase==phase&&l.Expires>round)temporary+=l.Amount;
-   return new MoonLevelDetails{PermanentLevel=Progress.PermanentLevel(phase),BattleBonus=mantleGrowth[phase],InfiniteRotation=InfiniteRotation,MemoryBonus=MemoryBonus,Cap=LevelCap,OrdinaryCap=0,TemporaryBonus=temporary};
+   return new MoonLevelDetails{PermanentLevel=1,Cap=1}; // Neutral wire value for both kits.
   }
   public int GradeAt(int phase,int round)=>LevelDetailsAt(phase,round).Level-1;
   // Pure projection: no game actions, state mutation, RNG callback, or assumption about future cards.
@@ -245,7 +226,7 @@ namespace KagerouPrototype
   public MoonForecastEntry[] ForecastChainedShift(int distance,int manualUpgrade,int chaseDistance=1)=>distance>0?ForecastSequence(2,true,manualUpgrade,distance,-1,chaseDistance):Array.Empty<MoonForecastEntry>();
   private MoonForecastEntry[] ForecastSequence(int steps,bool manual,int manualUpgrade,int firstManualDistance,int naturalTarget=-1,int subsequentManualDistance=1,int firstManualTarget=-1){
    var result=new MoonForecastEntry[Math.Max(0,steps)];
-   int phase=Phase,round=Round,expires=MoonExpires;
+   int phase=Phase,round=Round;
    bool known=true;
    for(int i=0;i<result.Length;i++){
     if(manual){
@@ -253,14 +234,12 @@ namespace KagerouPrototype
      else {if(phase<0)known=false;if(known)phase=(phase+(i==0?firstManualDistance%8:subsequentManualDistance%8))%8;}
     }else{
      round++;
-     if(!MoonMode&&expires<=round&&!SustainsMoon)phase=-1;
      if(naturalTarget>=0)phase=((naturalTarget%8)+8)%8;
      else if(phase>=0&&round>1)phase=(phase+1)%8;
     }
     var entry=new MoonForecastEntry{Known=known,Valid=known&&phase>=0,Phase=known?phase:-1,Round=round};
     if(entry.Valid){
      entry.Levels=LevelDetailsAt(phase,round);
-     if(!MoonMode)expires=Math.Max(expires,round+1);
     }
     result[i]=entry;
    }

@@ -61,7 +61,7 @@ namespace KagerouPrototype {
     if(i!=Phases.Phase&&status!=null)yield return new RemoveStatusEffectAction(status);
    }
    var type=phases[Phases.Phase];
-   if(Owner.GetStatusEffect(type)==null)yield return new ApplyStatusEffectAction(type,Owner,1);
+   if(Owner.GetStatusEffect(type)==null)yield return new ApplyStatusEffectAction(type,Owner);
   }
  }
 

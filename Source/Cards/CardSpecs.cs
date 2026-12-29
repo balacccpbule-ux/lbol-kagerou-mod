@@ -2,7 +2,7 @@
 //   本文件由 Tools/generate_specs.py 依据 设计/approved-cards.json 生成，请勿手工修改。
 //   重新生成：python Tools/generate_card_catalog.py
 //   数据来源日期：2026-12-20
-//   条目数：188
+//   条目数：196
 // </auto-generated>
 using System;
 using System.Collections.Generic;
@@ -198,11 +198,19 @@ namespace KagerouPrototype
             new CardSpec { Id = "H39", Name = "群起反扑", Kind = "Ability", Rarity = "Rare", Cost = "RB", UpgradeCost = "1B", Pool = "月相", Text = "防反后，所有攻击姿态的狼影各追击攻击者1次。", Upgrade = "费用改为1B", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H40", Name = "伺机而动", Kind = "Ability", Rarity = "Uncommon", Cost = "1B", UpgradeCost = "B", Pool = "月相", Text = "回合结束时，每有1只攻击姿态的狼影，下回合首次派遣的狼影就额外扑咬1次。", Upgrade = "费用改为B", InitialOnly = false, Archived = false, Basic = false },
             new CardSpec { Id = "H36", Name = "以爪为令", Kind = "Skill", Rarity = "Rare", Cost = "1RU", UpgradeCost = "0", Pool = "月相", Text = "永久赋予牌组中的1张攻击牌派遣。一次性。", Upgrade = "费用改为0，获得2点彩色法力。", InitialOnly = false, Archived = false, Basic = false },
-            new CardSpec { Id = "N01", Name = "流萤入袖", Kind = "Skill", Rarity = "Uncommon", Cost = "0", UpgradeCost = "0", Pool = "通用", Text = "获得1点彩色法力。狼化时额外获得1点彩色法力。\n抽1张牌。放逐。", Upgrade = "获得1点彩色法力。狼化时额外获得1点彩色法力。\n抽2张牌。放逐。", InitialOnly = false, Archived = true, Basic = false },
-            new CardSpec { Id = "N02", Name = "晴空一跃", Kind = "Defense", Rarity = "Uncommon", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "获得8点格挡和1层闪避。\n本回合打出过攻击牌时，额外获得1层闪避。", Upgrade = "获得13点格挡和1层闪避。\n本回合打出过攻击牌时，额外获得1层闪避。", InitialOnly = false, Archived = true, Basic = false },
-            new CardSpec { Id = "N03", Name = "雪夜糖衣", Kind = "Skill", Rarity = "Uncommon", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "恢复5点生命。\n获得1点火力和1点灵力。放逐。", Upgrade = "恢复8点生命。\n获得2点火力和2点灵力。放逐。", InitialOnly = false, Archived = true, Basic = false },
-            new CardSpec { Id = "N04", Name = "薄暮渡川", Kind = "Skill", Rarity = "Rare", Cost = "2", UpgradeCost = "2", Pool = "通用", Text = "保留。将弃牌堆中至多2张非X费用牌移回手中，暂塑为0。放逐。", Upgrade = "保留。将弃牌堆中至多3张非X费用牌移回手中，暂塑为0。放逐。", InitialOnly = false, Archived = true, Basic = false },
-            new CardSpec { Id = "N05", Name = "拂晓破阵", Kind = "Attack", Rarity = "Rare", Cost = "2", UpgradeCost = "2", Pool = "通用", Text = "精准。施加1回合易伤。\n造成6点伤害3次。\n打出时处于狼化则改为5次。", Upgrade = "精准。施加1回合易伤。\n造成8点伤害3次。\n打出时处于狼化则改为5次。", InitialOnly = false, Archived = true, Basic = false },
+            new CardSpec { Id = "N01", Name = "流萤入袖", Kind = "Skill", Rarity = "Common", Cost = "0", UpgradeCost = "0", Pool = "通用", Text = "获得1点彩色法力。狼化时额外获得1点彩色法力。\n抽1张牌。放逐。", Upgrade = "获得1点彩色法力。狼化时额外获得1点彩色法力。\n抽2张牌。放逐。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N02", Name = "晴空一跃", Kind = "Defense", Rarity = "Uncommon", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "获得8点格挡和1层闪避。\n本回合打出过攻击牌时，额外获得1层闪避。", Upgrade = "获得13点格挡和1层闪避。\n本回合打出过攻击牌时，额外获得1层闪避。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N03", Name = "雪夜糖衣", Kind = "Skill", Rarity = "Uncommon", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "恢复5点生命。\n获得1点火力和1点灵力。放逐。", Upgrade = "恢复8点生命。\n获得2点火力和2点灵力。放逐。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N04", Name = "薄暮渡川", Kind = "Skill", Rarity = "Rare", Cost = "2", UpgradeCost = "2", Pool = "通用", Text = "保留。将弃牌堆中至多2张非X费用牌移回手中，暂塑为0。放逐。", Upgrade = "保留。将弃牌堆中至多3张非X费用牌移回手中，暂塑为0。放逐。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N05", Name = "拂晓破阵", Kind = "Attack", Rarity = "Rare", Cost = "2", UpgradeCost = "2", Pool = "通用", Text = "精准。施加1回合易伤。\n造成6点伤害3次。\n打出时处于狼化则改为5次。", Upgrade = "精准。施加1回合易伤。\n造成8点伤害3次。\n打出时处于狼化则改为5次。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N06", Name = "竹海听风", Kind = "Skill", Rarity = "Common", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "抽2张牌。\n若本回合未打出过攻击牌，获得1层闪避。", Upgrade = "抽3张牌。\n若本回合未打出过攻击牌，获得1层闪避。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N07", Name = "尾巴借你", Kind = "Defense", Rarity = "Common", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "获得8点格挡。\n将一张休息一下加入手中。", Upgrade = "获得12点格挡。\n将一张休息一下加入手中。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N08", Name = "循迹扑袭", Kind = "Attack", Rarity = "Common", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "造成7点伤害。\n若打出时处于狼化，再造成一次伤害，否则抽1张牌。", Upgrade = "造成10点伤害。\n若打出时处于狼化，再造成一次伤害，否则抽1张牌。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N09", Name = "蹑足潜行", Kind = "Skill", Rarity = "Common", Cost = "0", UpgradeCost = "0", Pool = "通用", Text = "获得1层闪避。\n处于狼化时，获得2点暂得火力。放逐。", Upgrade = "获得1层闪避。\n处于狼化时，获得4点暂得火力。放逐。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N10", Name = "今夜不躲了！", Kind = "Skill", Rarity = "Rare", Cost = "2", UpgradeCost = "1", Pool = "通用", Text = "主动进入满月。若已狼化，改为获得2点彩色法力。\n抽2张牌。放逐。", Upgrade = "费用由2降至1。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N11", Name = "狼符「飞毫骤雨」", Kind = "Attack", Rarity = "Rare", Cost = "2", UpgradeCost = "2", Pool = "通用", Text = "对所有敌人造成5点伤害2次。\n手牌、抽牌堆和弃牌堆中每有1张狼毛，额外攻击1次，最多追加3次。", Upgrade = "对所有敌人造成7点伤害2次。\n手牌、抽牌堆和弃牌堆中每有1张狼毛，额外攻击1次，最多追加3次。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N12", Name = "月下无声", Kind = "Defense", Rarity = "Rare", Cost = "2", UpgradeCost = "2", Pool = "通用", Text = "获得12点护盾。\n每有1层闪避，额外获得6点护盾。", Upgrade = "获得18点护盾。\n每有1层闪避，额外获得6点护盾。", InitialOnly = false, Archived = false, Basic = false },
+            new CardSpec { Id = "N13", Name = "抖落一身月光", Kind = "Skill", Rarity = "Rare", Cost = "1", UpgradeCost = "1", Pool = "通用", Text = "放逐手牌、抽牌堆和弃牌堆中至多3张狼毛，每放逐1张，获得1点彩色法力。\n抽2张牌。放逐。", Upgrade = "放逐手牌、抽牌堆和弃牌堆中至多3张狼毛，每放逐1张，获得1点彩色法力。\n抽3张牌。放逐。", InitialOnly = false, Archived = false, Basic = false },
         };
 
         public static CardSpec Find(string id) => Array.Find(All, x => x.Id == id);

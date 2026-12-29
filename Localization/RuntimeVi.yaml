@@ -269,12 +269,11 @@ Light · Draw 1: Ánh Sáng · Rút 1
 'Lv ': 'Cấp '
 'Lv 8 extra turn: once per round; Time Limit when it begins': 'Cấp 8 lượt phụ: mỗi vòng 1 lần; Giới Hạn Thời Gian khi bắt đầu'
 Lv {0}: Cấp {0}
-? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
-
-  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
-: 'Các pha trăng xoay theo thứ tự. Mỗi lần vào nhận thưởng theo cấp điểm đến. Cấp gốc 1; tối đa 8.
-
-  Trăng Non → Trăng Lưỡi Liềm Đầu Tháng → Trăng Thượng Huyền → Trăng Khuyết Đầu Tháng → Trăng Tròn → Trăng Khuyết Cuối Tháng → Trăng Hạ Huyền → Trăng Lưỡi Liềm Cuối Tháng.'
+? Only active Moonshifts trigger the destination. New Moon grants Temporary Spirit, First Quarter grants Temporary Firepower, Full Moon transforms you and Last Quarter grants Graze.
+: Chỉ chuyển pha chủ động mới kích hoạt hiệu ứng của pha đích. Trăng Non cho Linh Lực Tạm Thời, Trăng Thượng Huyền cho Hỏa Lực Tạm Thời, Trăng Hạ Huyền cho Né Tránh. Trăng Tròn giúp bạn biến hình.
+Temp. Spirit +{0}: LL Tạm +{0}
+Gain {0} Temporary Spirit.: Nhận {0} Linh Lực Tạm Thời.
+Graze +{0}: Né Tránh +{0}
 Moon rewards: Thưởng trăng
 Moonflip: Đảo Trăng
 Moonflip preview (enter the opposite phase directly): Xem trước Đảo Trăng (vào thẳng pha đối lập)

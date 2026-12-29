@@ -64,8 +64,8 @@ namespace KagerouPrototype {
    ReactBattleEvent(Battle.EnemyDied, KillReward);
   }
 
-  internal static string[] RareAbilityPool() => CardSpecs.All
-   .Where(s => !s.Archived && !s.InitialOnly && s.Kind == "Ability" && s.Rarity == "Rare")
+  internal static string[] RareAbilityPool(GameRunController run=null) => CardSpecs.All
+   .Where(s => !s.Archived && !s.InitialOnly && s.Kind == "Ability" && s.Rarity == "Rare" && CardPoolFilter.AllowsSpecialRoll(s,run))
    .Select(s => "Kg" + s.Id)
    .ToArray();
 
@@ -76,7 +76,7 @@ namespace KagerouPrototype {
    if (!Owner.IsAlive || Battle.BattleShouldEnd) yield break;
    yield return new ApplyStatusEffectAction<SpiritNegative>(Owner, level: 10);
    if (!Owner.IsAlive || Battle.BattleShouldEnd) yield break;
-   var pool = RareAbilityPool();
+   var pool = RareAbilityPool(GameRun);
    if (pool.Length == 0) yield break;
    for (int i = 0; i < 3 && Owner.IsAlive && !Battle.BattleShouldEnd; i++) {
     string id = pool[GameRun.BattleRng.NextInt(0, pool.Length - 1)];

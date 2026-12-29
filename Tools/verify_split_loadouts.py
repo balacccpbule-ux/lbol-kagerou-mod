@@ -15,11 +15,17 @@ exhibits = (root/'Source/ExhibitsAndUltimates.cs').read_text('utf-8-sig')
 for key, color in [('WolfBlood','Green'),('MoonMantle','Black')]:
     line = next(s for s in exhibits.splitlines() if 'class Kg'+key+'Def:' in s)
     check('"BaseManaColor",ManaColor.'+color in line,key+' must grant '+color)
-check(len(cards)==len(approved['cards'])==188 and all(cards['H'+str(i)]['pool']=='月相' for i in (25,37,38,39,40)),'new card count or pool')
+check(len(cards)==len(approved['cards'])==196 and all(cards['H'+str(i)]['pool']=='月相' for i in (25,37,38,39,40)),'new card count or pool')
 for i, cost in enumerate(('0','1','1','2','2'),1):
     c=cards[f'N{i:02}']
     check(c['pool']=='通用' and c['cost']==c['upgraded_cost']==cost and not c['basic'] and
-          not c['initial_only'] and c.get('archived') is True and not c.get('color_override'),c['id']+' must be save-only')
+          not c['initial_only'] and not c.get('archived') and not c.get('color_override') and
+          c['rarity']==('普通','罕见','罕见','稀有','稀有')[i-1],c['id']+' restored under base C')
+for i,cost in enumerate(('1','1','1','0','21','2','2','1'),6):
+    c=cards[f'N{i:02}']
+    check(c['pool']=='通用' and c['cost']==cost[0] and c['upgraded_cost']==cost[-1] and
+          c['rarity']==('普通' if i<=9 else '稀有') and c['logic_base']=='KgColorlessCard' and
+          not any(c.get(k) for k in ('basic','initial_only','archived','color_override')),c['id']+' colorless offer')
 check(cards['U08']['type']=='防御' and cards['U08']['cost']==cards['U08']['upgraded_cost']=='1B',
       'U08 Bide Your Time (Defense) must cost 1B in both tiers')
 check(cards['H38']['rarity']=='罕见' and cards['H39']['rarity']=='稀有','counter powers')
@@ -43,6 +49,9 @@ for key,mana,pool in [('月相机','RRUUB','月相'),('野性机','RRUUG','野�
 stacking = ability_stacking.classify(cards)
 for lang,notes in ability_stacking.NOTES.items():
     table = yaml.safe_load((target/'Localization'/f'Cards{lang}.yaml').read_text('utf-8-sig'))
+    for i in range(1,14):
+        label=f'KgN{i:02}'
+        check(all(table.get(label,{}).get(field) for field in ('Name','Description','UpgradedDescription')),lang+' '+label)
     check(all('Kg'+s in table for s in stacking),lang+' ability texts')
     ability_stacking.verify(table,lang,stacking)
     for k in ('Description','UpgradedDescription'):

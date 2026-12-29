@@ -8,6 +8,7 @@ namespace KagerouPrototype {
   static readonly Dictionary<string,CardNumbers> values=new Dictionary<string,CardNumbers>();
   static CardNumbers(){
    Block("N02",8,13);Damage("N05",6,8,3);
+   Block("N07",8,12);Damage("N08",7,10);Damage("N11",5,7,2);Shield("N12",12,18);
    Damage("U50",7,10);Damage("I01",10,14);Damage("I03",8,11);Damage("H17",4,4);Damage("H20",6,6);Block("H18",12,12);Damage("C01",5,7,2);Damage("C02",8,8);Damage("C03",1,1,3,4);Damage("C04",5,7,2);Damage("C06",1,1,5);
    Damage("C21",10,15);Damage("U01",7,7,2);Damage("U02",5,7,2);Damage("U04",12,16);Damage("U05",8,10,2);Damage("U06",1,1);Damage("U07",8,12);Damage("U31",8,10);
    Damage("R01",6,8,2);Damage("R02",1,1);Damage("R03",0,0);Damage("R04",10,14);Damage("R23",5,5,2,3);
@@ -30,7 +31,7 @@ namespace KagerouPrototype {
    {"C15","card-C15-sketch-20261023"},{"C18","card-C18-sketch-20261023"},{"U23","card-U23-sketch-20261023"},
    {"R04","card-R04-sketch-20261023"},{"R17","card-R17-sketch-20261023"}
   };
-  protected override string Art=>Slot.StartsWith("N")?FullCardArt.For(Slot,"moon"):Slot.StartsWith("H")?FullCardArt.For(HuntArt.Source(Slot),"moon"):FullCardArt.TryGet(Slot,out var fullArt)?fullArt:SketchArt.TryGetValue(Slot,out var sketch)?sketch:Slot=="U14"?"card-U14-user-howl-20261023":Slot=="R25"?"handdrawn-nirvana":Slot=="U22"?"handdrawn-spirit":Slot=="I01"?"card-I01-20261013":Slot=="R07"?"card-R07-20261013":CardSpecs.Find(Slot).Kind=="Attack"?"strike":CardSpecs.Find(Slot).Kind=="Defense"?"guard":"moon";
+  protected override string Art=>Slot.StartsWith("H")?FullCardArt.For(HuntArt.Source(Slot),"moon"):FullCardArt.TryGet(Slot,out var fullArt)?fullArt:SketchArt.TryGetValue(Slot,out var sketch)?sketch:Slot=="U14"?"card-U14-user-howl-20261023":Slot=="R25"?"handdrawn-nirvana":Slot=="U22"?"handdrawn-spirit":Slot=="I01"?"card-I01-20261013":Slot=="R07"?"card-R07-20261013":CardSpecs.Find(Slot).Kind=="Attack"?"strike":CardSpecs.Find(Slot).Kind=="Defense"?"guard":"moon";
   public static ManaGroup Mana(string text){
    // HUG/HUR are one hybrid symbol; xN repeats that symbol, e.g. 1HUGx2.
    int copies=1;int separator=text.LastIndexOf('x');
@@ -51,7 +52,7 @@ namespace KagerouPrototype {
    var d=CardSpecs.Find(Slot);var n=CardNumbers.For(Slot);var c=Config(13803000+Array.IndexOf(CardSpecs.All,d));
    ConfigAccess.Set(c,"Type",(CardType)Enum.Parse(typeof(CardType),d.Kind));ConfigAccess.Set(c,"Rarity",(Rarity)Enum.Parse(typeof(Rarity),d.Rarity));
    var target=d.Kind=="Attack"||Slot=="U27"||Slot=="H35"?TargetType.SingleEnemy:TargetType.Nobody;
-   if(Slot=="C02"||Slot=="U04"||Slot=="C22"||Slot=="R04")target=TargetType.AllEnemies;
+   if(Slot=="C02"||Slot=="U04"||Slot=="C22"||Slot=="R04"||Slot=="N11")target=TargetType.AllEnemies;
    if(Slot=="U08"){target=TargetType.SingleEnemy;ConfigAccess.Set(c,"Damage",10);ConfigAccess.Set(c,"UpgradedDamage",20);ConfigAccess.Set(c,"GunName","Instant.2");ConfigAccess.Set(c,"GunNameBurst","Instant.2");}
    if(Slot=="R02")target=TargetType.RandomEnemy;
    if(Slot=="T06"){
@@ -106,7 +107,9 @@ namespace KagerouPrototype {
    if(d.Text.Contains("疲惫"))effects.Add("KgFatigue");
    if(Slot=="U09")effects.Add("KgInvigorated");
    if(Slot=="C01"||Slot=="N05")effects.Add("Vulnerable");
-   if(Slot=="N02")effects.Add("Graze");
+   if(Slot is "N02" or "N06" or "N09" or "N12")effects.Add("Graze");
+   if(Slot=="N09")effects.Add("TempFirepower");
+   if(Slot=="N07"){ConfigAccess.Set(c,"RelativeCards",new List<string>{"KgT09"});ConfigAccess.Set(c,"UpgradedRelativeCards",c.RelativeCards);}
    if(Slot=="N03"){effects.Add("Firepower");effects.Add("Spirit");}
    if(Slot=="N04"){
     ConfigAccess.Set(c,"RelativeKeyword",Keyword.TempMorph);

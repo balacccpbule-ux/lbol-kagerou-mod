@@ -1498,3 +1498,35 @@ KgN05:
   Name: "Durchbruch im Morgenrot"
   Description: "Wende 1 |Verwundbar| an.\nFüge {Hits}-mal {Damage} Schaden zu. Beim Ausspielen in |Wolfsform| stattdessen {WolfHits}-mal."
   UpgradedDescription: "Wende 1 |Verwundbar| an.\nFüge {Hits}-mal {Damage} Schaden zu. Beim Ausspielen in |Wolfsform| stattdessen {WolfHits}-mal."
+KgN06:
+  Name: "Wind im Bambushain"
+  Description: "Ziehe {ForestDraw} Karten.\nFalls du in diesem Zug noch keinen Angriff gespielt hast, erhalte 1 |Ausweichen|."
+  UpgradedDescription: "Ziehe {ForestDraw} Karten.\nFalls du in diesem Zug noch keinen Angriff gespielt hast, erhalte 1 |Ausweichen|."
+KgN07:
+  Name: "Leih dir meinen Schweif"
+  Description: "Erhalte {Block} |Block|.\nNimm eine Karte |Durchatmen| auf die Hand."
+  UpgradedDescription: "Erhalte {Block} |Block|.\nNimm eine Karte |Durchatmen| auf die Hand."
+KgN08:
+  Name: "Auf der Fährte"
+  Description: "Verursache {Damage} Schaden.\nIn |Wolfsform| beim Ausspielen triffst du erneut. Andernfalls ziehe eine Karte."
+  UpgradedDescription: "Verursache {Damage} Schaden.\nIn |Wolfsform| beim Ausspielen triffst du erneut. Andernfalls ziehe eine Karte."
+KgN09:
+  Name: "Auf leisen Pfoten"
+  Description: "Erhalte 1 |Ausweichen|.\nIn |Wolfsform| erhältst du {StalkPower} |Temporäre Feuerkraft|."
+  UpgradedDescription: "Erhalte 1 |Ausweichen|.\nIn |Wolfsform| erhältst du {StalkPower} |Temporäre Feuerkraft|."
+KgN10:
+  Name: "Heute verstecke ich mich nicht!"
+  Description: "Tritt in den |Vollmond| ein. In |Wolfsform| erhältst du stattdessen {MoonPair}.\nZiehe 2 Karten."
+  UpgradedDescription: "Tritt in den |Vollmond| ein. In |Wolfsform| erhältst du stattdessen {MoonPair}.\nZiehe 2 Karten."
+KgN11:
+  Name: "Wolfszeichen „Nadelregen“"
+  Description: "Füge allen Gegnern {Hits} Mal {Damage} Schaden zu.\nPro |Wolfsfell| auf der Hand, im Nachzieh- und Ablagestapel ein weiterer Treffer, maximal {FurLimit} zusätzliche."
+  UpgradedDescription: "Füge allen Gegnern {Hits} Mal {Damage} Schaden zu.\nPro |Wolfsfell| auf der Hand, im Nachzieh- und Ablagestapel ein weiterer Treffer, maximal {FurLimit} zusätzliche."
+KgN12:
+  Name: "Mondstille"
+  Description: "Erhalte {Shield} |Barriere|.\nPro |Ausweichen| erhältst du zusätzlich {QuietBonus} |Barriere|."
+  UpgradedDescription: "Erhalte {Shield} |Barriere|.\nPro |Ausweichen| erhältst du zusätzlich {QuietBonus} |Barriere|."
+KgN13:
+  Name: "Mondlicht abschütteln"
+  Description: "Schicke bis zu {FurLimit} |Wolfsfell| aus Hand, Nachzieh- und Ablagestapel ins |Exil|. Erhalte je {ReturnMana}.\nZiehe {ForestDraw} Karten."
+  UpgradedDescription: "Schicke bis zu {FurLimit} |Wolfsfell| aus Hand, Nachzieh- und Ablagestapel ins |Exil|. Erhalte je {ReturnMana}.\nZiehe {ForestDraw} Karten."

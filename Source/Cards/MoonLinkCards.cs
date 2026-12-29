@@ -78,8 +78,8 @@ namespace KagerouPrototype
 
     internal static class MoonLinkPool
     {
-        internal static string[] Choices() => CardSpecs.All.Where(s =>
-            s.Kind=="Skill" && s.Rarity=="Rare" && s.Id!="R31" && !s.Archived &&
+        internal static string[] Choices(GameRunController run=null) => CardSpecs.All.Where(s =>
+            s.Kind=="Skill" && s.Rarity=="Rare" && s.Id!="R31" && !s.Archived && CardPoolFilter.AllowsSpecialRoll(s,run) &&
             (!s.InitialOnly || s.Pool=="联动衍生")).Select(s=>"Kg"+s.Id).ToArray();
 
         internal static IEnumerable<Card> Draw(GameRunController run, IEnumerable<string> ids,int count)
@@ -109,7 +109,7 @@ namespace KagerouPrototype
                     yield return new DrawManyCardAction(1);
                     break;
                 case "KgR31":
-                    var candidates=MoonLinkPool.Draw(GameRun,MoonLinkPool.Choices(),IsUpgraded?5:3).ToList();
+                    var candidates=MoonLinkPool.Draw(GameRun,MoonLinkPool.Choices(GameRun),IsUpgraded?5:3).ToList();
                     if(candidates.Count==0) yield break;
                     var interaction=new MiniSelectCardInteraction(candidates){
                         Source=this,

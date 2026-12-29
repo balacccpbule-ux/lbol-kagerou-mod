@@ -1435,3 +1435,35 @@ KgN05:
   Name: "새벽의 돌파"
   Description: "|취약|을 1턴 부여합니다.\n피해를 {Damage}씩 {Hits}번 줍니다. 사용 시 |늑대화| 상태라면 대신 {WolfHits}번 줍니다."
   UpgradedDescription: "|취약|을 1턴 부여합니다.\n피해를 {Damage}씩 {Hits}번 줍니다. 사용 시 |늑대화| 상태라면 대신 {WolfHits}번 줍니다."
+KgN06:
+  Name: "대숲의 바람 소리"
+  Description: "카드를 {ForestDraw}장 뽑습니다.\n이번 턴에 공격 카드를 사용하지 않았다면 |그레이즈|를 1 얻습니다."
+  UpgradedDescription: "카드를 {ForestDraw}장 뽑습니다.\n이번 턴에 공격 카드를 사용하지 않았다면 |그레이즈|를 1 얻습니다."
+KgN07:
+  Name: "꼬리 빌려줄게"
+  Description: "방어를 {Block} 얻습니다.\n|잠깐의 휴식| 1장을 손에 넣습니다."
+  UpgradedDescription: "방어를 {Block} 얻습니다.\n|잠깐의 휴식| 1장을 손에 넣습니다."
+KgN08:
+  Name: "흔적을 쫓아"
+  Description: "피해를 {Damage} 줍니다.\n사용 시 |늑대화| 상태라면 한 번 더 공격합니다. 아니면 카드를 1장 뽑습니다."
+  UpgradedDescription: "피해를 {Damage} 줍니다.\n사용 시 |늑대화| 상태라면 한 번 더 공격합니다. 아니면 카드를 1장 뽑습니다."
+KgN09:
+  Name: "살금살금"
+  Description: "|그레이즈|를 1 얻습니다.\n|늑대화| 상태라면 |일시 화력|을 {StalkPower} 얻습니다."
+  UpgradedDescription: "|그레이즈|를 1 얻습니다.\n|늑대화| 상태라면 |일시 화력|을 {StalkPower} 얻습니다."
+KgN10:
+  Name: "오늘 밤은 숨지 않아!"
+  Description: "|보름달|에 진입합니다. 이미 |늑대화| 상태라면 대신 {MoonPair}를 얻습니다.\n카드를 2장 뽑습니다."
+  UpgradedDescription: "|보름달|에 진입합니다. 이미 |늑대화| 상태라면 대신 {MoonPair}를 얻습니다.\n카드를 2장 뽑습니다."
+KgN11:
+  Name: "낭부 「바늘털 소나기」"
+  Description: "모든 적에게 피해를 {Damage}씩 {Hits}번 줍니다.\n손, 뽑을 카드 더미, 버린 카드 더미의 |늑대털| 1장마다 1번 더 공격합니다. 최대 {FurLimit}번 추가됩니다."
+  UpgradedDescription: "모든 적에게 피해를 {Damage}씩 {Hits}번 줍니다.\n손, 뽑을 카드 더미, 버린 카드 더미의 |늑대털| 1장마다 1번 더 공격합니다. 최대 {FurLimit}번 추가됩니다."
+KgN12:
+  Name: "달빛 아래 고요"
+  Description: "|보호막|을 {Shield} 얻습니다.\n|그레이즈| 1마다 |보호막|을 {QuietBonus} 더 얻습니다."
+  UpgradedDescription: "|보호막|을 {Shield} 얻습니다.\n|그레이즈| 1마다 |보호막|을 {QuietBonus} 더 얻습니다."
+KgN13:
+  Name: "달빛 털어내기"
+  Description: "손, 뽑을 카드 더미, 버린 카드 더미에서 |늑대털|을 최대 {FurLimit}장 |소멸|시킵니다. 1장마다 {ReturnMana}를 얻습니다.\n카드를 {ForestDraw}장 뽑습니다."
+  UpgradedDescription: "손, 뽑을 카드 더미, 버린 카드 더미에서 |늑대털|을 최대 {FurLimit}장 |소멸|시킵니다. 1장마다 {ReturnMana}를 얻습니다.\n카드를 {ForestDraw}장 뽑습니다."

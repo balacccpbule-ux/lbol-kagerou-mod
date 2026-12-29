@@ -1436,3 +1436,35 @@ KgN05:
   Name: "拂曉破陣"
   Description: "施加1回合|易傷|。\n造成{Damage}點傷害{Hits}次。\n打出時處於|狼化|則改為{WolfHits}次。"
   UpgradedDescription: "施加1回合|易傷|。\n造成{Damage}點傷害{Hits}次。\n打出時處於|狼化|則改為{WolfHits}次。"
+KgN06:
+  Name: "竹海聽風"
+  Description: "抽{ForestDraw}張牌。\n若本回合還沒打出過攻擊牌，獲得1層|閃避|。"
+  UpgradedDescription: "抽{ForestDraw}張牌。\n若本回合還沒打出過攻擊牌，獲得1層|閃避|。"
+KgN07:
+  Name: "尾巴借你"
+  Description: "獲得{Block}點|格擋|。\n將一張|休息一下|加入手中。"
+  UpgradedDescription: "獲得{Block}點|格擋|。\n將一張|休息一下|加入手中。"
+KgN08:
+  Name: "循跡撲襲"
+  Description: "造成{Damage}點傷害。\n若打出時處於|狼化|，再造成一次傷害，否則抽1張牌。"
+  UpgradedDescription: "造成{Damage}點傷害。\n若打出時處於|狼化|，再造成一次傷害，否則抽1張牌。"
+KgN09:
+  Name: "躡足潛行"
+  Description: "獲得1層|閃避|。\n處於|狼化|時，獲得{StalkPower}點|暫得火力|。"
+  UpgradedDescription: "獲得1層|閃避|。\n處於|狼化|時，獲得{StalkPower}點|暫得火力|。"
+KgN10:
+  Name: "今夜不躲了！"
+  Description: "主動進入|滿月|。若已|狼化|，改為獲得{MoonPair}。\n抽2張牌。"
+  UpgradedDescription: "主動進入|滿月|。若已|狼化|，改為獲得{MoonPair}。\n抽2張牌。"
+KgN11:
+  Name: "狼符「飛毫驟雨」"
+  Description: "對所有敵人造成{Damage}點傷害{Hits}次。\n手牌、抽牌堆和棄牌堆中每有1張|狼毛|，額外攻擊1次，最多追加{FurLimit}次。"
+  UpgradedDescription: "對所有敵人造成{Damage}點傷害{Hits}次。\n手牌、抽牌堆和棄牌堆中每有1張|狼毛|，額外攻擊1次，最多追加{FurLimit}次。"
+KgN12:
+  Name: "月下無聲"
+  Description: "獲得{Shield}點|護盾|。\n每有1層|閃避|，額外獲得{QuietBonus}點|護盾|。"
+  UpgradedDescription: "獲得{Shield}點|護盾|。\n每有1層|閃避|，額外獲得{QuietBonus}點|護盾|。"
+KgN13:
+  Name: "抖落一身月光"
+  Description: "從手牌、抽牌堆和棄牌堆中|放逐|至多{FurLimit}張|狼毛|，每張獲得{ReturnMana}。\n抽{ForestDraw}張牌。"
+  UpgradedDescription: "從手牌、抽牌堆和棄牌堆中|放逐|至多{FurLimit}張|狼毛|，每張獲得{ReturnMana}。\n抽{ForestDraw}張牌。"

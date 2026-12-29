@@ -113,16 +113,6 @@ namespace KagerouPrototype {
    if(!entry.Reward.Valid||!IsAlive||Battle.BattleShouldEnd)yield break;
    // Only real entry earns these; mirror rewards above never re-enter the phase.
    int chaseFire=Ability("R24");if(chaseFire>0)yield return new ApplyStatusEffectAction<LBoL.Core.StatusEffects.TempFirepower>(this,chaseFire);
-   var high=Pack==null?MoonBenefits.High(entry.Reward.Grade+1):default;
-   if(high.Philosophy>0)yield return new GainManaAction(new ManaGroup{Philosophy=high.Philosophy});
-   if(high.Invincible>0)yield return new ApplyStatusEffectAction<LBoL.Core.StatusEffects.Invincible>(this,duration:1,startAutoDecreasing:!(natural||PendingTurnStartDecay));
-   if(high.ExtraTurns>0&&Rules.ClaimMoonExtraTurn(entry.Reward.Grade+1)){
-    int before=GetStatusEffect<LBoL.Core.StatusEffects.ExtraTurn>()?.Level??0;
-    var extra=new ApplyStatusEffectAction<LBoL.Core.StatusEffects.ExtraTurn>(this,level:1);
-    yield return extra;
-    if(!extra.IsCanceled&&(GetStatusEffect<LBoL.Core.StatusEffects.ExtraTurn>()?.Level??0)>before){Rules.ArmMoonPenalty();Record("moon_extra_turn_granted",$"phase={entry.Reward.Phase};level={entry.Reward.Grade+1};round={Rules.Round}",1);}
-   }
-
   }
  }
  [HarmonyPatch(typeof(StartPlayerTurnAction),"GetPhases")]

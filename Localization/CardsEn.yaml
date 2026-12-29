@@ -1451,3 +1451,35 @@ KgN05:
   Name: "Dawnbreaker"
   Description: "Apply 1 |Vulnerable|.\nDeal {Damage} damage {Hits} times, or {WolfHits} times if played in |Wolf Form|."
   UpgradedDescription: "Apply 1 |Vulnerable|.\nDeal {Damage} damage {Hits} times, or {WolfHits} times if played in |Wolf Form|."
+KgN06:
+  Name: "Wind in the Bamboo"
+  Description: "Draw {ForestDraw} cards.\nIf you haven't played an Attack this turn, gain 1 |Graze|."
+  UpgradedDescription: "Draw {ForestDraw} cards.\nIf you haven't played an Attack this turn, gain 1 |Graze|."
+KgN07:
+  Name: "Borrow My Tail"
+  Description: "Gain {Block} |Block|.\nAdd a |Take a Breather| to your hand."
+  UpgradedDescription: "Gain {Block} |Block|.\nAdd a |Take a Breather| to your hand."
+KgN08:
+  Name: "Follow the Scent"
+  Description: "Deal {Damage} damage.\nIf in |Wolf Form| when played, hit again. Otherwise, draw a card."
+  UpgradedDescription: "Deal {Damage} damage.\nIf in |Wolf Form| when played, hit again. Otherwise, draw a card."
+KgN09:
+  Name: "Soft Paws"
+  Description: "Gain 1 |Graze|.\nIn |Wolf Form|, gain {StalkPower} |Temporary Firepower|."
+  UpgradedDescription: "Gain 1 |Graze|.\nIn |Wolf Form|, gain {StalkPower} |Temporary Firepower|."
+KgN10:
+  Name: "No Hiding Tonight!"
+  Description: "Enter |Full Moon|. If already in |Wolf Form|, gain {MoonPair} instead.\nDraw 2 cards."
+  UpgradedDescription: "Enter |Full Moon|. If already in |Wolf Form|, gain {MoonPair} instead.\nDraw 2 cards."
+KgN11:
+  Name: "Wolf Sign \"Quill Downpour\""
+  Description: "Deal {Damage} damage to all enemies {Hits} times.\nHit once more per |Wolf Fur| in your hand, draw pile and discard pile, up to {FurLimit} extra hits."
+  UpgradedDescription: "Deal {Damage} damage to all enemies {Hits} times.\nHit once more per |Wolf Fur| in your hand, draw pile and discard pile, up to {FurLimit} extra hits."
+KgN12:
+  Name: "Moonlit Silence"
+  Description: "Gain {Shield} |Barrier|.\nGain {QuietBonus} more |Barrier| for each |Graze| you have."
+  UpgradedDescription: "Gain {Shield} |Barrier|.\nGain {QuietBonus} more |Barrier| for each |Graze| you have."
+KgN13:
+  Name: "Shake Off the Moonlight"
+  Description: "|Exile| up to {FurLimit} |Wolf Fur| from your hand, draw pile and discard pile. Gain {ReturnMana} for each one exiled.\nDraw {ForestDraw} cards."
+  UpgradedDescription: "|Exile| up to {FurLimit} |Wolf Fur| from your hand, draw pile and discard pile. Gain {ReturnMana} for each one exiled.\nDraw {ForestDraw} cards."

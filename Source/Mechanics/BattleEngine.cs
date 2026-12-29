@@ -36,7 +36,7 @@ namespace KagerouPrototype {
    MoonSpirit=new MoonSpiritRules();
    CompanionFire=false;U26Shield=0;ManaDrainFrom=0;resolvingManaDrain=false;
    LunarProgress.Slots=KgMoonMirror.SlotsFor(this);
-   Rules=new BattleRules(MoonMode,LunarProgress,RandomPhase(),HasExhibit<KgMoonMantle>(),()=>GameRun.BattleRng.NextInt(0,1)==0,KgBalanceContext.IsMultiplayer);PendingTurnStartDecay=false;StartingExtraTurn=false;HitSerial=0;InitializeBalanceLog(battle);InitializeNewMechanics(battle);InitializeSolitude(battle);InitializeRebirth(battle);InitializeMidnightPrank(battle);
+   Rules=new BattleRules(MoonMode,LunarProgress,RandomPhase(),HasExhibit<KgMoonMantle>(),null,KgBalanceContext.IsMultiplayer);PendingTurnStartDecay=false;StartingExtraTurn=false;HitSerial=0;InitializeBalanceLog(battle);InitializeNewMechanics(battle);InitializeSolitude(battle);InitializeRebirth(battle);InitializeMidnightPrank(battle);
    ReactBattleEvent(TurnStarting,BeginTurn,GameEventPriority.Highest);
    if(BloodMoonRules.Active(GameRun))
     ReactBattleEvent(battle.BattleStarted,BloodMoonFirepower,GameEventPriority.Highest);
@@ -89,7 +89,7 @@ namespace KagerouPrototype {
    Rules.HasMoonMantle=HasExhibit<KgMoonMantle>();
    PendingTurnStartDecay=true;
    bool wolf=Rules.IsWolf;grazes=0;exilesThisTurn=0;moonDraw=bloodUsed=false;
-   var moon=Rules.BeginTurn(HasStatusEffect<KgAbilityR26>()?4:-1);BeginSolitude();var entry=!MoonMode||moon.Valid?CaptureMoon(moon):default;
+   var moon=Rules.BeginTurn(HasStatusEffect<KgAbilityR26>()?4:-1);BeginSolitude();var entry=moon.Valid?CaptureMoon(moon):default;
    foreach(var a in SyncRebirth())yield return a;
    if(wolf&&!Rules.IsWolf){
     yield return PerformAction.TransformModel(this,MidnightPrank.HumanModelId(this));
@@ -100,7 +100,7 @@ namespace KagerouPrototype {
    foreach(var action in TickYuuka())yield return action;
    if(!IsAlive)yield break;
    foreach(var a in TickGrooming())yield return a;
-   if(!MoonMode||entry.Reward.Valid)foreach(var a in EntryRewards(entry,true))yield return a;
+   if(entry.Reward.Valid)foreach(var a in EntryRewards(entry,true))yield return a;
    if(!IsAlive||Battle.BattleShouldEnd)yield break;
    if(delayedSpirit>0)yield return new ApplyStatusEffectAction<TempSpirit>(this,delayedSpirit);
    foreach(var a in SyncMoonSpirit())yield return a;
@@ -197,25 +197,22 @@ namespace KagerouPrototype {
   public IEnumerable<BattleAction> ExtendMoon(int turns,Card source){yield break;}
   private int achievementMoonMask;
   private IEnumerable<BattleAction> Reward(MoonReward r,int wolfLevel,System.Action earned=null,bool activeEntry=true){
-   if(!r.Valid)yield break;int level=r.Grade+1;
+   if(!r.Valid)yield break;
    achievementMoonMask|=1<<r.Phase;
    if(achievementMoonMask==255)KagerouAchievement.Award(GameRun,KagerouAchievement.Cycle);
    if(Pack!=null){foreach(var a in PackMoon(r.Phase,wolfLevel,earned,activeEntry))yield return a;yield break;}
-   switch(r.Phase){
-    case 0:
-     yield return new ApplyStatusEffectAction<TempSpirit>(this,MoonBenefits.LunarStat(level));
-     if(MoonBenefits.PermanentStatAmount(level)>0)yield return new ApplyStatusEffectAction<Spirit>(this,MoonBenefits.PermanentStatAmount(level));
-     break;
-    case 1:yield return new GainManaAction(new ManaGroup{Red=MoonBenefits.ColoredMana(level)});break;
-    case 2:
-     yield return new ApplyStatusEffectAction<TempFirepower>(this,MoonBenefits.LunarStat(level));
-     if(MoonBenefits.PermanentStatAmount(level)>0)yield return new ApplyStatusEffectAction<Firepower>(this,MoonBenefits.PermanentStatAmount(level));
-     break;
-    case 3:yield return new GainManaAction(new ManaGroup{Green=MoonBenefits.ColoredMana(level)});break;
-    case 4:foreach(var a in WolfActions("full_moon",MoonMode?(int?)wolfLevel:null))yield return a;break;
-    case 5:yield return new GainManaAction(new ManaGroup{Blue=MoonBenefits.ColoredMana(level)});break;
-    case 6:yield return new DrawManyCardAction(MoonBenefits.LastQuarterDraw(level));break;
-    case 7:{var award=new ApplyStatusEffectAction<Graze>(this,MoonBenefits.SpiritFireOrGraze(level));int before=GetStatusEffect<Graze>()?.Level??0;yield return award;if(!award.IsCanceled&&(GetStatusEffect<Graze>()?.Level??0)>before)earned?.Invoke();break;}
+   var phase=new WildMoon(r.Phase);
+   if(phase.Full){
+    foreach(var a in WolfActions("full_moon"))yield return a;
+    yield break;
+   }
+   if(phase.Spirit>0)yield return new ApplyStatusEffectAction<TempSpirit>(this,phase.Spirit);
+   if(phase.Fire>0&&IsAlive&&!Battle.BattleShouldEnd)yield return new ApplyStatusEffectAction<TempFirepower>(this,phase.Fire);
+   if(phase.Graze>0&&IsAlive&&!Battle.BattleShouldEnd){
+    int before=GetStatusEffect<Graze>()?.Level??0;
+    var award=new ApplyStatusEffectAction<Graze>(this,phase.Graze);
+    yield return award;
+    if(!award.IsCanceled&&(GetStatusEffect<Graze>()?.Level??0)>before)earned?.Invoke();
    }
   }
   public IEnumerable<BattleAction> WolfActions(string origin="card",int? level=null){
@@ -303,14 +300,7 @@ namespace KagerouPrototype {
    Rules.ReduceFatigue(n);
    foreach(var a in SyncStates())yield return a;
   }
-  public IEnumerable<BattleAction> Grow(int phase,int n){
-   if(MoonMode||!LunarProgress.CanUpgrade(phase)||n<=0)yield break;
-   int before=LunarProgress.PermanentLevel(phase);LunarProgress.Upgrade(phase,n);
-   if(LunarProgress.PermanentLevel(phase)<=before)yield break;
-   Record("moon_upgrade",phase.ToString(),LunarProgress.PermanentLevel(phase));
-   yield return PerformAction.Effect(this,"MoonU",sfxId:"MoonB");
-   foreach(var a in SyncStates())yield return a;
-  }
+  public IEnumerable<BattleAction> Grow(int phase,int n){yield break;}
   public IEnumerable<BattleAction> SyncStates(){
    if(Pack!=null){
     if(!HasStatusEffect<KgHuntingPack>())yield return new ApplyStatusEffectAction<KgHuntingPack>(this);
@@ -325,7 +315,14 @@ namespace KagerouPrototype {
    foreach(var a in SetState(typeof(KgFatigue),Rules.ActiveFatigue))yield return a;
    foreach(var a in SetState(typeof(KgPendingFatigue),Rules.PendingFatigue))yield return a;
    foreach(var a in SetState(typeof(KgInvigorated),Rules.Invigoration))yield return a;
-   for(int i=0;i<PhaseStatusTypes.Length;i++)foreach(var a in SetState(PhaseStatusTypes[i],Rules.Phase==i?Rules.Grade(i)+1:0))yield return a;
+   for(int i=0;i<PhaseStatusTypes.Length;i++){
+    var current=GetStatusEffect(PhaseStatusTypes[i]);
+    if(i!=Rules.Phase&&current!=null)yield return new RemoveStatusEffectAction(current);
+   }
+   if(Rules.HasMoon){
+    var phase=PhaseStatusTypes[Rules.Phase];
+    if(GetStatusEffect(phase)==null)yield return new ApplyStatusEffectAction(phase,this);
+   }
    foreach(var card in Battle.HandZone.Where(c=>c is KgI03||c is KgU44||c is KgU50||c is KgEtchCard).ToArray())card.NotifyChanged();
   }
   private IEnumerable<BattleAction> SetState(Type type,int n){var s=GetStatusEffect(type);if(n<=0){if(s!=null)yield return new RemoveStatusEffectAction(s);}else if(s==null)yield return new ApplyStatusEffectAction(type,this,n);else if(s.HasLevel)s.Level=n;}

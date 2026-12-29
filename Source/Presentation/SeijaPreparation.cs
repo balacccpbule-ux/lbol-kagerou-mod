@@ -16,8 +16,8 @@ namespace KagerouPrototype {
    // Before native StartPlayerTurnAction draws; also precedes ordinary opening exhibits.
    ReactBattleEvent(battle.BattleStarted,PrepareForSeija,GameEventPriority.Highest);
   }
-  internal static Card[] SeijaPreparationPool()=>CardSpecs.All
-   .Where(s=>!s.Archived&&!s.InitialOnly&&!s.Basic&&s.Rarity=="Rare")
+  internal static Card[] SeijaPreparationPool(GameRunController run=null)=>CardSpecs.All
+   .Where(s=>!s.Archived&&!s.InitialOnly&&!s.Basic&&s.Rarity=="Rare"&&CardPoolFilter.AllowsSpecialRoll(s,run))
    .OrderBy(s=>s.Id,System.StringComparer.Ordinal).Select(s=>Library.CreateCard("Kg"+s.Id))
    .Where(c=>c.Config.IsPooled&&c.Config.Owner==Plugin.CharacterId&&c.Config.Rarity==Rarity.Rare&&c.CanUpgrade).ToArray();
   IEnumerable<BattleAction> PrepareForSeija(GameEventArgs args){
@@ -25,7 +25,7 @@ namespace KagerouPrototype {
    var seija=Battle.AllAliveEnemies.FirstOrDefault(e=>e is LBoL.EntityLib.EnemyUnits.Character.Seija);
    if(seija==null)yield break;
    seijaPreparationPlayed=true;
-   var pool=SeijaPreparationPool();
+   var pool=SeijaPreparationPool(GameRun);
    var candidates=pool.SampleMany(System.Math.Min(5,pool.Length),GameRun.BattleRng).ToArray();
    foreach(var card in candidates){
     card.Upgrade();

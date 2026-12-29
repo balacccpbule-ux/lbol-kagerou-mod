@@ -21,7 +21,7 @@ namespace KagerouPrototype {
    HuntSchema=1;
    OlderHuntMarks=b?(int[])p.LunarProgress.OlderMarks.Clone():null;
    HuntMarks=b?(int[])p.LunarProgress.Marks.Clone():null;
-   Levels=p!=null&&!b?(int[])p.LunarProgress.Levels.Clone():new int[8];
+   Levels=new int[8]; // Preserve the legacy field shape, never persist obsolete levels.
    Progress=null;
    RecordingRunId=p?.RecordingRunId;
    SummonImprints=KgSummonImprints.Save(run);
@@ -45,7 +45,6 @@ namespace KagerouPrototype {
     if(HuntSchema==0&&HuntMarks==null&&OlderHuntMarks==null&&Levels?.Length==8)
      MigrateStarter(run,p.MoonMode);
     var restored=p.MoonMode?RunProgress.FromMarks(OlderHuntMarks,HuntMarks,KgMoonMirror.SlotsFor(p)):new RunProgress();
-    if(!p.MoonMode&&Levels?.Length==8)for(int i=0;i<8;i++)restored.Levels[i]=Math.Clamp(Levels[i],0,2);
     p.LunarProgress=restored;
     if(p.Rules!=null){
      p.Rules.Progress.Slots=restored.Slots;

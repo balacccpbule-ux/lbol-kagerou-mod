@@ -16,8 +16,6 @@ using UnityEngine.UI;
 namespace KagerouPrototype {
  public static class MoonWheelLive062 {
   public sealed class Row {public int Phase,Level;public string Text;}
-  static string N(int value)=>UiUtils.WrapByColor(value.ToString(),GlobalConfig.NormalColor);
-  static string Pick(string a,string b,string c,string d,string e)=>Wolf055Text.Pick(a,b,c,d,e);
   public static Row[] Rows(PlayerUnit unit){
    var result=new Row[8];var rules=KgMoonMantle.For(unit);
    if(!(unit is KgImaizumiKagerou owner)){
@@ -25,27 +23,9 @@ namespace KagerouPrototype {
     return result;
    }
    for(int phase=0;phase<8;phase++){
-    var forecast=rules.ForecastTarget(phase,owner.ManualMoonBonus);int level=forecast.Levels.Level;
-    int temporary=MoonBenefits.LunarStat(level),permanent=MoonBenefits.PermanentStatAmount(level);var rewards=new List<string>();
-    if(rules.MoonMode){
-     result[phase]=new Row{Phase=phase,Level=0,Text=PackMoonText.Tile(phase,rules.Progress.Marks[phase],rules.Progress.OlderMarks[phase],owner.Pack)};
-     continue;
-    }
-    switch(phase){
-     case 0:case 2:
-      rewards.Add((phase==0?Pick("暂得灵力","暫得靈力","Temp Spirit","臨時霊力","일시 영력"):Pick("暂得火力","暫得火力","Temp FP","臨時火力","일시 화력"))+" +"+N(temporary));
-      if(permanent>0)rewards.Add((phase==0?Pick("灵力","靈力","Spirit","霊力","영력"):Pick("火力","火力","Firepower","火力","화력"))+" +"+N(permanent));break;
-     case 1:case 3:case 5:
-      var mana=new ManaGroup();mana[phase==1?ManaColor.Red:phase==3?ManaColor.Green:ManaColor.Blue]=MoonBenefits.ColoredMana(level);rewards.Add(KgManaIcons.Group(mana));break;
-     case 4:rewards.Add(MoonGuide060.FullMoonLabel(level,rules.MoonMode));break;
-     case 6:rewards.Add(Pick("抽牌 ","抽牌 ","Draw ","ドロー ","드로우 ")+N(MoonBenefits.LastQuarterDraw(level)));break;
-     case 7:rewards.Add(Pick("闪避 ","閃避 ","Graze ","グレイズ ","그레이즈 ")+N(MoonBenefits.SpiritFireOrGraze(level)));break;
-    }
-    if(level==6)rewards.Add("+ "+KgManaIcons.One(ManaColor.Philosophy));
-    if(level==7)rewards.Add(Pick("天衣无缝 ","天衣無縫 ","Flawless ","天衣無縫 ","천의무봉 ")+N(1));
-    if(level==8&&rules.AllowsLunarExtraTurn)rewards.Add(rules.MoonExtraTurnUsed?"<color=#A6AAB4>"+Pick("额外回合：已领","額外回合：已領","Extra turn: used","追加ターン：取得済","추가 턴: 사용됨")+"</color>":Pick("额外回合 +","額外回合 +","Extra turn +","追加ターン +","추가 턴 +")+N(1));
-    string heading="<size=48>"+KgVisibleState.PhaseNames[phase]+"</size>\n<size=42>"+Pick("预计 ","預計 ","Lv ","Lv ","예상 ")+N(level)+Pick("级","級","","","레벨")+"</size>";
-    result[phase]=new Row{Phase=phase,Level=level,Text="<line-height=56>"+heading+"\n"+string.Join("\n",rewards)+"</line-height>"};
+    result[phase]=new Row{Phase=phase,Level=0,Text=rules.MoonMode
+     ?PackMoonText.Tile(phase,rules.Progress.Marks[phase],rules.Progress.OlderMarks[phase],owner.Pack)
+     :WildMoon.Tile(phase)};
    }
    return result;
   }
@@ -126,12 +106,7 @@ namespace KagerouPrototype {
    string next=first<0?"?":KgVisibleState.PhaseNames[first];
    string path="<color=#80FFED>"+next+"</color>"+(chase<0?"":"\n<color=#EDB5FF>→ "+KgVisibleState.PhaseNames[chase]+"</color>");
    string title=Wolf055Text.Pick("转月1","轉月1","Moonshift 1","転月1","월상 전환 1");
-   string key=Wolf055Text.Pick("基础奖励 · 连线为对相","基礎獎勵 · 連線為對相","Base rewards · FP = Firepower\nLines = opposites","基本報酬・線の両端は対","기본 보상 · 선은 반대 월상");
-   if(rules.MoonMode){
-    caption.text="<line-height=48><size=43>"+title+"\n"+path+"</size>\n<size=38><color=#FFD194>"+PackMoonText.PathOnly+"</color></size></line-height>";
-    return;
-   }
-   caption.text="<line-height=40><size=36>"+title+"\n"+path+"</size>\n<size=29>"+key+"</size></line-height>";
+   caption.text="<line-height=48><size=43>"+title+"\n"+path+"</size>\n<size=38><color=#FFD194>"+PackMoonText.PathOnly+"</color></size></line-height>";
   }
  }
 

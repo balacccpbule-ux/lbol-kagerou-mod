@@ -356,15 +356,24 @@ namespace KagerouMpCompat {
    }
    int? number=null;string value=null;
    if(view!=null){switch(key){case "InitialWildThreshold":number=BattleRules.InitialWild(view.CooperativeBalance);break;case "WildNeeded":number=view.WildNeeded;break;case "SpiritLoss":number=view.SpiritLoss;break;case "FuryMana":value=view.FuryMana??"";break;case "FuryBonus":number=view.FuryBonus;break;case "FuryDraw":number=view.FuryDraw;break;case "RetainedCount":number=view.Retained;break;case "FlowerTurns":number=view.FlowerTurns;break;
-    case "CurrentMoon":value=view.InCombat&&view.Phase>=0?KgLocale.Text("当前月相：","Current phase: ")+KgVisibleState.PhaseNames[view.Phase]+" ("+view.Levels[view.Phase].Level+")":KgLocale.Text("当前无月相","No active moon phase");break;
-    case "MoonDetail":value=view.InCombat&&view.Phase>=0?KgVisibleState.MoonLevelText(view.Levels[view.Phase],view.Rotation):"";break;
+    case "CurrentMoon":value=view.InCombat&&view.Phase>=0?KgVisibleState.PhaseNames[view.Phase]:"";break;
+    case "CurrentPhaseLevels":case "MoonDetail":value="";break;
+    case "NaturalMoonForecast":case "MoonForecast":
+     value=view.InCombat&&view.Phase>=0?PackMoonText.PathOnly+"\n"+KgVisibleState.PhaseNames[(view.Phase+1)%8]+" → "+KgVisibleState.PhaseNames[(view.Phase+2)%8]:"";break;
+    case "ManualMoonForecast":
+     value=view.InCombat&&view.Phase>=0?string.Join("\n",Enumerable.Range(1,2).Select(step=>{
+      int index=(view.Phase+step)%8;
+      return KgVisibleState.PhaseNames[index]+" · "+new WildMoon(index).Text(true).Replace("\n"," · ");
+     })):"";break;
     case "RotationDetail":value="";break;
     case "WolfResourceDetail":value=view.InCombat?KgVisibleState.WolfSupplyText(view.WolfResourceUsed,0):"";break;
     case "MoonflipForecast":value=view.InCombat&&view.Levels?.Length==8?KgVisibleState.MoonflipText(BattleRules.PreviewSnapshot(view.MoonMode,view.HasMantle,view.Phase,view.NextWolfLevel,view.Rotation,view.Levels,view.WolfResourceUsed,view.Triangle,view.MoonExtraTurnUsed,view.WolfCount,view.PeakWolfCount,view.WildNeeded,view.RationalWolf,view.WolfTurns,view.CooperativeBalance),view.WolfMaxHp,view.ForcedWolfBarrier?100:0,view.ChasePower,view.ChaseDistance,MoonPairRules.FromSnapshot(view.ImprintSeen,view.ImprintCompleted),view.ImprintCopies):"";break;
     case "WolfDetail":value=Wolf055Text.FormCounter(view.TurnWolfCount,view.PeakWolfCount,view.WolfTurns);break;
     case "Detail":value=Wolf055Text.WildCounter(view.Wild,view.WildNeeded);break;
     case "PhaseRewardText":case "TargetPhaseBrief":
-     if(entity.Id.StartsWith("KgPhase")&&int.TryParse(entity.Id.Substring(7),out int phase)&&phase>=0&&phase<8&&view.Levels!=null){int level=view.Levels[phase].Level;int rewardGrade=level-1;value=KgVisibleState.PhaseReward(phase,rewardGrade,view.ForcedWolfBarrier)+KgVisibleState.HighRewardText(level,!view.CooperativeBalance);if(key=="TargetPhaseBrief")value=KgVisibleState.PhaseNames[phase]+" ("+level+")\n"+value;}break;
+     if(entity.Id.StartsWith("KgPhase")&&int.TryParse(entity.Id.Substring(7),out int phase)&&phase>=0&&phase<8)
+      value=(key=="TargetPhaseBrief"?KgVisibleState.PhaseNames[phase]+"\n":"")+new WildMoon(phase).Text();
+     break;
     case "WildLimit":value=Wolf055Text.WildCap(view.RationalWolf&&view.WolfTurns>0,view.Triangle||((KgVisibleState)entity).PreviewTriangle);break;
    }}
    if(number.HasValue){__result=(string)formatNumber.Invoke(null,new object[]{number.Value,number.Value,format});return false;}

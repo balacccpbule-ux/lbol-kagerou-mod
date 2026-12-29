@@ -269,12 +269,11 @@ Light · Draw 1: Luz · Roba 1
 'Lv ': 'Nv '
 'Lv 8 extra turn: once per round; Time Limit when it begins': 'Nv 8 turno extra: una vez por ronda; Límite de tiempo al comenzar'
 Lv {0}: Nv {0}
-? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
-
-  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
-: 'Las fases lunares ciclan en orden. Cada entrada otorga recompensas según el nivel del destino. Nivel base 1; límite 8.
-
-  Luna nueva → Luna creciente → Cuarto creciente → Gibosa creciente → Luna llena → Gibosa menguante → Cuarto menguante → Luna menguante.'
+? Only active Moonshifts trigger the destination. New Moon grants Temporary Spirit, First Quarter grants Temporary Firepower, Full Moon transforms you and Last Quarter grants Graze.
+: Solo los cambios de fase activos activan el efecto de la fase de destino. La luna nueva otorga Espíritu temporal, el cuarto creciente Poder temporal y el cuarto menguante Evasión. La luna llena te transforma.
+Temp. Spirit +{0}: Espíritu temp. +{0}
+Gain {0} Temporary Spirit.: Obtén {0} de Espíritu temporal.
+Graze +{0}: Evasión +{0}
 Moon rewards: Recompensas lunares
 Moonflip: Volteo lunar
 Moonflip preview (enter the opposite phase directly): Vista previa de Volteo lunar (entra directamente en la fase opuesta)

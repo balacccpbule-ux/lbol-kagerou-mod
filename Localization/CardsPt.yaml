@@ -1498,3 +1498,35 @@ KgN05:
   Name: "Investida ao amanhecer"
   Description: "Aplique 1 de |Vulnerável|.\nCause {Damage} de dano {Hits} vezes, ou {WolfHits} vezes se jogar esta carta em |Forma de lobo|."
   UpgradedDescription: "Aplique 1 de |Vulnerável|.\nCause {Damage} de dano {Hits} vezes, ou {WolfHits} vezes se jogar esta carta em |Forma de lobo|."
+KgN06:
+  Name: "Vento no bambuzal"
+  Description: "Compre {ForestDraw} cartas.\nSe ainda não jogou um ataque neste turno, ganhe 1 de |Desvio|."
+  UpgradedDescription: "Compre {ForestDraw} cartas.\nSe ainda não jogou um ataque neste turno, ganhe 1 de |Desvio|."
+KgN07:
+  Name: "Empresto minha cauda"
+  Description: "Ganhe {Block} de |Bloqueio|.\nAdicione uma carta |Tomar fôlego| à mão."
+  UpgradedDescription: "Ganhe {Block} de |Bloqueio|.\nAdicione uma carta |Tomar fôlego| à mão."
+KgN08:
+  Name: "Seguindo o rastro"
+  Description: "Cause {Damage} de dano.\nSe estiver em |Forma de lobo| ao jogar, ataque de novo. Caso contrário, compre uma carta."
+  UpgradedDescription: "Cause {Damage} de dano.\nSe estiver em |Forma de lobo| ao jogar, ataque de novo. Caso contrário, compre uma carta."
+KgN09:
+  Name: "Passos leves"
+  Description: "Ganhe 1 de |Desvio|.\nEm |Forma de lobo|, ganhe {StalkPower} de |Poder de Fogo Temporário|."
+  UpgradedDescription: "Ganhe 1 de |Desvio|.\nEm |Forma de lobo|, ganhe {StalkPower} de |Poder de Fogo Temporário|."
+KgN10:
+  Name: "Hoje não vou me esconder!"
+  Description: "Entre em |Lua cheia|. Se já estiver em |Forma de lobo|, ganhe {MoonPair} em vez disso.\nCompre 2 cartas."
+  UpgradedDescription: "Entre em |Lua cheia|. Se já estiver em |Forma de lobo|, ganhe {MoonPair} em vez disso.\nCompre 2 cartas."
+KgN11:
+  Name: "Signo do Lobo “Chuva de Espinhos”"
+  Description: "Cause {Damage} de dano a todos os inimigos {Hits} vezes.\nUm ataque a mais por |Pelo de lobo| na mão, na pilha de compra e no descarte, até {FurLimit} ataques extras."
+  UpgradedDescription: "Cause {Damage} de dano a todos os inimigos {Hits} vezes.\nUm ataque a mais por |Pelo de lobo| na mão, na pilha de compra e no descarte, até {FurLimit} ataques extras."
+KgN12:
+  Name: "Silêncio ao luar"
+  Description: "Ganhe {Shield} de |Barreira|.\nGanhe mais {QuietBonus} de |Barreira| por ponto de |Desvio|."
+  UpgradedDescription: "Ganhe {Shield} de |Barreira|.\nGanhe mais {QuietBonus} de |Barreira| por ponto de |Desvio|."
+KgN13:
+  Name: "Sacudir o luar"
+  Description: "|Exilar| até {FurLimit} |Pelo de lobo| da mão e das pilhas de compra e descarte. Ganhe {ReturnMana} por carta exilada.\nCompre {ForestDraw} cartas."
+  UpgradedDescription: "|Exilar| até {FurLimit} |Pelo de lobo| da mão e das pilhas de compra e descarte. Ganhe {ReturnMana} por carta exilada.\nCompre {ForestDraw} cartas."

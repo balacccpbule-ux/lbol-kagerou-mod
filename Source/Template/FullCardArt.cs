@@ -3,6 +3,19 @@ using System.Collections.Generic;
 namespace KagerouPrototype {
  internal static class FullCardArt {
   static readonly Dictionary<string,string> Images=new Dictionary<string,string>{
+   {"N01","art-N01-firefly"},
+   {"N02","art-N02-colorless"},
+   {"N03","art-N03-colorless"},
+   {"N04","art-N04-colorless"},
+   {"N05","art-N05-colorless"},
+   {"N06","art-N06-colorless"},
+   {"N07","art-N07-colorless"},
+   {"N08","art-N08-colorless"},
+   {"N09","art-N09-colorless"},
+   {"N10","art-N10-colorless"},
+   {"N11","art-N11-colorless"},
+   {"N12","art-N12-colorless"},
+   {"N13","art-N13-colorless"},
    {"U46","art-20261210-U46"},{"T07","card-grassroots-release"},{"U47","card-U47-twin-wind"},{"T08","card-grassroots-support"},
    {"C30","art060-C30"},{"U45","art060-U45"},
    {"R29","art055-R29"},

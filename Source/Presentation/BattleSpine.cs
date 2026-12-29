@@ -162,7 +162,11 @@ namespace KagerouPrototype
                 "KgR08" or "KgU34" => ("inscribe", false),
                 "KgR07" => ("roar", false),
                 "KgC15" or "KgC26" or "KgH19" or "KgH07" or "KgN02" => ("sidestep", true),
-                "KgN01" => ("moonreach", true),
+                "KgN01" or "KgN10" => ("moonreach", true),
+                "KgN06" => ("listen", true),
+                "KgN07" or "KgN12" => ("watch", true),
+                "KgN09" => ("sidestep", true),
+                "KgN13" => ("groom", true),
                 "KgN03" => ("pulse", true),
                 "KgN04" => ("invoke", false),
                 "KgI07" or "KgU25" or "KgR13" => ("pulse", true),
@@ -287,9 +291,9 @@ namespace KagerouPrototype
             switch (id)
             {
                 case "Shoot": return "shoot";
-                case "KgU47": return "needle";
+                case "KgU47": case "KgN11": return "needle";
                 case "KgR02": return "salvo";
-                case "KgI01": return "dive";
+                case "KgI01": case "KgN08": return "dive";
                 case "KgI03": case "KgH17": case "KgH20": return "lead";
                 case "KgC03": return "fang";
                 case "KgC06": return "constellation";

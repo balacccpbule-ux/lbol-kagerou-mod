@@ -269,12 +269,11 @@ Light · Draw 1: Свет · Взять 1
 'Lv ': 'Ур. '
 'Lv 8 extra turn: once per round; Time Limit when it begins': 'Ур. 8 доп. ход: раз за раунд; Ограничение времени в начале'
 Lv {0}: Ур. {0}
-? 'Moon phases cycle in order. Each entry grants the destination''s level-based rewards. Base level 1; cap 8.
-
-  New Moon → Waxing Crescent → First Quarter → Waxing Gibbous → Full Moon → Waning Gibbous → Last Quarter → Waning Crescent.'
-: 'Фазы луны идут по кругу. Каждый вход даёт награду уровня цели. База 1 ур.; макс. 8.
-
-  Новолуние → Растущий серп → Первая четверть → Растущая луна → Полнолуние → Убывающая луна → Последняя четверть → Убывающий серп.'
+? Only active Moonshifts trigger the destination. New Moon grants Temporary Spirit, First Quarter grants Temporary Firepower, Full Moon transforms you and Last Quarter grants Graze.
+: Эффект новой фазы срабатывает только при активной смене фаз. Новолуние даёт временную духовность, первая четверть — временную огневую мощь, последняя четверть — уворот. В полнолуние вы превращаетесь в волка.
+Temp. Spirit +{0}: Вр. Дух +{0}
+Gain {0} Temporary Spirit.: Получите {0} Временной Духовности.
+Graze +{0}: Уворот +{0}
 Moon rewards: Награды луны
 Moonflip: Смена фазы
 Moonflip preview (enter the opposite phase directly): Предпросмотр Смены фазы (прямой вход в противоположную)
