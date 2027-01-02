@@ -8,8 +8,8 @@ namespace KagerouPrototype {
   static readonly Dictionary<string,CardNumbers> values=new Dictionary<string,CardNumbers>();
   static CardNumbers(){
    Block("N02",8,13);Damage("N05",6,8,3);
-   Block("N07",8,12);Damage("N08",7,10);Damage("N11",5,7,2);Shield("N12",12,18);
-   Damage("U50",7,10);Damage("I01",10,14);Damage("I03",8,11);Damage("H17",4,4);Damage("H20",6,6);Block("H18",12,12);Damage("C01",5,7,2);Damage("C02",8,8);Damage("C03",1,1,3,4);Damage("C04",5,7,2);Damage("C06",1,1,5);
+   Block("N07",11,15);Damage("N08",9,12);Damage("N11",5,7,2);Shield("N12",12,18);
+   Damage("U50",7,10);Damage("I01",10,14);Damage("I03",8,11);Damage("H17",6,6);Damage("H20",6,6);Block("H18",15,15);Damage("C01",5,7,2);Damage("C02",8,8);Damage("C03",1,1,3,4);Damage("C04",5,7,2);Damage("C06",1,1,5);
    Damage("C21",10,15);Damage("U01",7,7,2);Damage("U02",5,7,2);Damage("U04",12,16);Damage("U05",8,10,2);Damage("U06",1,1);Damage("U07",8,12);Damage("U31",8,10);
    Damage("R01",6,8,2);Damage("R02",1,1);Damage("R03",0,0);Damage("R04",10,14);Damage("R23",5,5,2,3);
    Damage("C22",6,8);Damage("C23",7,10);Damage("C25",6,9);Damage("U33",8,11);Block("R10",5,8);

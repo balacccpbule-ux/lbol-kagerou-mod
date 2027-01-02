@@ -177,11 +177,22 @@ namespace KagerouPrototype
         readonly Vector3[] leftPoints = new Vector3[PointCount];
         readonly Vector3[] rightPoints = new Vector3[PointCount];
 
+        // PlayerUnit.Exhibits is a live read-only wrapper over a stable list.
+        // Retain only the current unit's view, never a cached equipped flag.
+        System.Collections.Generic.IReadOnlyList<LBoL.Core.Exhibit> exhibits;
+        bool HasEcho()
+        {
+            if (exhibits == null) return false;
+            for (int i = 0; i < exhibits.Count; i++)
+                if (exhibits[i] is KgMalletEcho) return true;
+            return false;
+        }
+
         public void Bind(UnitView view)
         {
+            exhibits = (view.Unit as KgImaizumiKagerou)?.Exhibits;
             unitView = view;
             unitRenderer = MalletEyeRibbons.GetSpriteRenderer(view);
-            EnsureVisuals();
         }
 
         void EnsureVisuals()
@@ -260,17 +271,16 @@ namespace KagerouPrototype
                 if (root != null) root.SetActive(false);
                 return;
             }
-            EnsureVisuals();
-            if (root == null) return;
-
             bool isBossChampion = unitView.Unit is Enemies.KgMalletChampion boss && boss.IsAlive;
             bool show = (isBossChampion || (unitView.Unit is KgImaizumiKagerou wolf
                 && wolf.IsAlive
-                && wolf.HasExhibit<KgMalletEcho>()))
+                && HasEcho()))
                 && unitRenderer.enabled
                 && unitRenderer.sprite != null
                 && unitRenderer.sprite != ArtAssets.DarkBattleStand();
 
+            if (show) EnsureVisuals();
+            if (root == null) return;
             if (!show)
             {
                 if (root.activeSelf) root.SetActive(false);

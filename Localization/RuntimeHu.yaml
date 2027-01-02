@@ -518,3 +518,5 @@ transformations this turn: átalakulás ebben a körben
 "Not enough money": "Nincs elég pénz"
 "Requires Type B Moonlit Hunt": "Holdfényes vadászat (B típus) szükséges"
 "All moon phases already bear this mark": "Minden holdfázis viseli már ezt a jelet"
+"Give up to 1 card in hand Call for this combat (returns to hand on transformation)": "Legfeljebb 1 kézben lévő lap Hívást kap erre a harcra (átváltozáskor visszakerül a kézbe)"
+"Unplayable while Lone Wolf is active.": "Aktív Magányos farkas mellett nem játszható ki."

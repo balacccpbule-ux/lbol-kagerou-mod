@@ -1358,8 +1358,8 @@ KgH11:
   UpgradedDescription: "Ugryzienia zadają 3 dodatkowe obrażenia za każdego innego obecnego wilka.\nWezwij 1 wilka.\nNie kumuluje się."
 KgH12:
   Name: "Równym krokiem"
-  Description: "Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.\n|Zwrot księżyca|.\nNie kumuluje się."
-  UpgradedDescription: "Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.\n|Zwrot księżyca|.\nNie kumuluje się."
+  Description: "Gdy na polu są co najmniej 2 wilki, a różnica między najwyższą i najniższą Siłą nie przekracza 1, wysłane wilki gryzą raz więcej.\n|Zwrot księżyca|.\nNie kumuluje się."
+  UpgradedDescription: "Gdy na polu są co najmniej 2 wilki, a różnica między najwyższą i najniższą Siłą nie przekracza 1, wysłane wilki gryzą raz więcej.\n|Zwrot księżyca|.\nNie kumuluje się."
 KgH13:
   Name: "Dotrzymać kroku"
   Description: "Wracające wilki zyskują 2 Siły.\nOdwołaj 1 wilka.\nNie kumuluje się."
@@ -1402,8 +1402,8 @@ KgH21:
   UpgradedDescription: "Gdy karta zagrana z ręki wysyła lub wycofuje 1 wilka, wybierz którego.\nNie kumuluje się."
 KgH22:
   Name: "Rosnąca wataha"
-  Description: "Podstawowy limit to 4 wilki. Wezwij 2 wilki.\nPo drugiej wysyłce w turze przywołaj z powrotem 1 wilka i daj wszystkim wilkom 2 Siły na tę walkę. Brak efektu z Samotnym wilkiem.\nNie kumuluje się."
-  UpgradedDescription: "Podstawowy limit to 4 wilki. Wezwij 2 wilki.\nPo drugiej wysyłce w turze przywołaj z powrotem 1 wilka i daj wszystkim wilkom 2 Siły na tę walkę. Brak efektu z Samotnym wilkiem.\nNie kumuluje się."
+  Description: "Podstawowy limit to 4 wilki. Wezwij 2 wilki.\nPo drugiej wysyłce w turze przywołaj z powrotem 1 wilka i daj wszystkim wilkom 2 Siły na tę walkę.\nNie można zagrać, gdy działa Samotny wilk.\nNie kumuluje się."
+  UpgradedDescription: "Podstawowy limit to 4 wilki. Wezwij 2 wilki.\nPo drugiej wysyłce w turze przywołaj z powrotem 1 wilka i daj wszystkim wilkom 2 Siły na tę walkę.\nNie można zagrać, gdy działa Samotny wilk.\nNie kumuluje się."
 KgH23:
   Name: "Zabójczy cios"
   Description: "Pierwszy wilk wysłany z co najmniej 10 Siły w turze gryzie raz dodatkowo.\nWejdź aktywnie w Pełnię.\nNie kumuluje się."
@@ -1450,8 +1450,8 @@ KgH33:
   UpgradedDescription: "Pierwszy wysłany wilk w turze zostawia sobowtóra |Kontra| o tej samej Sile. Nie zajmuje miejsca i znika na początku następnej tury.\nNie kumuluje się."
 KgH34:
   Name: "Księżycowa zbiórka"
-  Description: "Do początku twojej następnej tury zwiększ limit wilków o 1 (maks. 5).\nWezwij 1 wilka. Obecne wilki zyskują 2 Siły."
-  UpgradedDescription: "Do początku twojej następnej tury zwiększ limit wilków o 1 (maks. 5).\nWezwij 1 wilka. Obecne wilki zyskują 2 Siły."
+  Description: "Do początku twojej następnej tury zwiększ limit wilków o 1 (maks. 5).\nWezwij 1 wilka. Obecne wilki zyskują 2 Siły.\nNie można zagrać, gdy działa Samotny wilk."
+  UpgradedDescription: "Do początku twojej następnej tury zwiększ limit wilków o 1 (maks. 5).\nWezwij 1 wilka. Obecne wilki zyskują 2 Siły.\nNie można zagrać, gdy działa Samotny wilk."
 KgH35:
   Name: "Rozdzierające ugryzienia"
   Description: "Wyślij 1 wilka, aby ugryzł cel 2 razy.\nSiła tych ugryzień wynosi co najmniej 6."

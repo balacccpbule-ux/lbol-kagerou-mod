@@ -20,7 +20,19 @@ namespace KagerouPrototype {
     }
     // Carry the intercepted hit through the native damage events without keeping cancelled hits alive.
     sealed class GuardHit {
-        internal int Wolf, Might;
+        internal int Wolf, Might, Prevented;
+    }
+    internal void RecordCounter(int slot,DamageAction action){
+        if(balancePath==null||action.DamageArgs==null||action.DamageArgs.Length!=1)return;
+        var e=action.DamageArgs[0];
+        if(e==null)return;
+        var result=new PackRecord{slot=slot,counterResolved=!e.IsCanceled&&!action.IsCanceled};
+        if(result.counterResolved){
+            var resolved=e.DamageInfo;
+            result.counterDamage=(int)resolved.Damage;
+            result.blocked=(int)resolved.DamageBlocked;result.shielded=(int)resolved.DamageShielded;
+        }
+        RecordCore("wolf_counter",slot.ToString(),result.counterDamage,evidence:e,packInfo:result);
     }
     void InitializePackCombat(BattleController battle){
         var intercepted=new ConditionalWeakTable<DamageEventArgs,GuardHit>();
@@ -46,8 +58,8 @@ namespace KagerouPrototype {
             int i=Pack.Interceptor;
             if(i<0)return;
             int might=Pack.Effective(i);
-            intercepted.Add(e,new GuardHit{Wolf=i,Might=might});
             e.DamageInfo=hit.ReduceActualDamageBy(might);
+            intercepted.Add(e,new GuardHit{Wolf=i,Might=might,Prevented=(int)(hit.Damage-e.DamageInfo.Damage)});
             e.AddModifier(this);
         },GameEventPriority.Lowest);
         IEnumerable<BattleAction> Counter(DamageEventArgs e){
@@ -57,7 +69,8 @@ namespace KagerouPrototype {
             if(!pack.Guarding(hit.Wolf))yield break;
             // Prevent recursive protection. The wolf remains present until the counter finishes.
             pack.Disarm(hit.Wolf);
-            Record("wolf_guard",hit.Wolf.ToString(),hit.Might);
+            if(balancePath!=null)RecordCore("wolf_guard",hit.Wolf.ToString(),hit.Might,
+                packInfo:new PackRecord{slot=hit.Wolf,prevented=hit.Prevented});
             try{
                 foreach(var action in pack.CounterVolley(this,e.Source,hit.Wolf,hit.Might))yield return action;
             }finally{

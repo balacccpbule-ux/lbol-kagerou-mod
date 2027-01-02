@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "Przy aktywnym wejściu w fazę, obecne wilki zyskują 1 Siły."
 KgMoonShiftRule:
   Name: Zmiana fazy
-  Description: '{ManualMoonForecast}
-
-    Przesuń się o wybrany dystans i odbierz tylko nagrodę celu. Bez fazy wybiera losową fazę początkową.'
-  Brief: '{ManualMoonForecast}
-
-    Przesuń się o wybrany dystans i odbierz tylko nagrodę celu. Bez fazy wybiera losową fazę początkową.'
+  Description: "{ManualMoonForecast}\nPrzesuń się o wybrany dystans i odbierz tylko nagrodę celu. Bez fazy wybiera losową fazę początkową.\nKażda aktywna Zmiana fazy liczy się raz, niezależnie od odległości."
+  Brief: "{ManualMoonForecast}\nPrzesuń się o wybrany dystans i odbierz tylko nagrodę celu. Bez fazy wybiera losową fazę początkową.\nKażda aktywna Zmiana fazy liczy się raz, niezależnie od odległości."
 KgAbilityR26:
   Name: Bezgraniczny cień księżyca
   Description: 'Na początku każdej swojej tury wejdź w |Pełnia|.
@@ -479,19 +475,11 @@ KgHuntingPack:
     Moc zwiększa Siłę każdego wilka.
 
     Odwołaj 1 co turę z bazową Siłą. Złoto oznacza następnego wilka.'
-  Description: 'Tutaj {Waiting}/{PackSize} · Limit {PackCap} · Dostępne {AvailableWolves}
-
-    Wysyłać można tylko wilki w postawie ataku. Gryzą za swoją Siłę i odchodzą.
-
-    Moc zwiększa Siłę każdego wilka.
-
-    Odwołaj 1 co turę z bazową Siłą. Złoto oznacza następnego wilka.
-
-    |Kontra| Nie można wysłać. Gdy atak wroga ma odebrać życie, blokuje do wysokości Siły wilka, zadaje jego Siłę napastnikowi i odchodzi.'
+  Description: "Tutaj {Waiting}/{PackSize} · Limit {PackCap} · Dostępne {AvailableWolves}\nWysyłać można tylko wilki w postawie ataku. Gryzą za swoją Siłę i odchodzą.\nMoc zwiększa Siłę każdego wilka.\nOdwołaj 1 co turę z bazową Siłą. Złoto oznacza następnego wilka.\n|Kontra| Nie można wysłać. Po uniku, bloku i barierze, gdy atak wroga ma odebrać życie, blokuje do wysokości Siły wilka, zadaje jego Siłę napastnikowi i odchodzi."
 KgWolfGuardRule:
   Name: Kontra
-  Brief: Nie można wysłać. Gdy atak wroga ma odebrać życie, blokuje do wysokości Siły wilka, zadaje jego Siłę napastnikowi i odchodzi.
-  Description: Nie można wysłać. Gdy atak wroga ma odebrać życie, blokuje do wysokości Siły wilka, zadaje jego Siłę napastnikowi i odchodzi.
+  Brief: "Nie można wysłać. Po uniku, bloku i barierze, gdy atak wroga ma odebrać życie, blokuje do wysokości Siły wilka, zadaje jego Siłę napastnikowi i odchodzi."
+  Description: "Nie można wysłać. Po uniku, bloku i barierze, gdy atak wroga ma odebrać życie, blokuje do wysokości Siły wilka, zadaje jego Siłę napastnikowi i odchodzi."
 KgInscription:
   Name: Inskrypcja
   Brief: Każda faza mieści 1 znak (lub 2 z Lustrem bliźniaczego księżyca). Najstarszy znak jest zastępowany po zapełnieniu.
@@ -546,8 +534,8 @@ KgAbilityH11:
   Description: "Ugryzienia zadają 3 dodatkowe obrażenia za każdego innego obecnego wilka."
 KgAbilityH12:
   Name: Równym krokiem
-  Brief: Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.
-  Description: Gdy 2 lub więcej wilków ma równą Siłę, wysłane wilki gryzą raz dodatkowo.
+  Brief: Gdy na polu są co najmniej 2 wilki, a różnica między najwyższą i najniższą Siłą nie przekracza 1, wysłane wilki gryzą raz więcej.
+  Description: Gdy na polu są co najmniej 2 wilki, a różnica między najwyższą i najniższą Siłą nie przekracza 1, wysłane wilki gryzą raz więcej.
 KgAbilityH13:
   Name: Dotrzymać kroku
   Brief: Wracające wilki zyskują 2 Siły.

@@ -32,6 +32,7 @@ namespace KagerouPrototype {
     readonly Wolf[] actors=new Wolf[MoonPack.ActorLimit];
     readonly HuntFormation formation=new HuntFormation();
     MoonPack bound,remote;
+    SpriteRenderer playerRenderer;
     bool mirrored;
     int remotePhase=-1;
     internal static void Mirror(UnitView unit,MoonPack pack,int phase){
@@ -39,12 +40,15 @@ namespace KagerouPrototype {
         var rig=unit.GetComponent<PackStage>();
         if(rig==null&&pack==null)return;
         if(rig==null)rig=unit.gameObject.AddComponent<PackStage>();
+        if(rig.mirrored&&rig.view==unit&&rig.remotePhase==phase&&rig.remote?.SameRemoteView(pack)==true)return;
         rig.view=unit;rig.mirrored=true;rig.remote=pack;rig.remotePhase=phase;
         if(pack==null)rig.Unbind();
         else if(rig.bound!=null){rig.ClearHover();rig.bound=pack;}
     }
     UnitView view;
     StatusEffectWidget badge,phaseBadge;
+    KgImaizumiKagerou hudOwner;
+    System.Collections.Generic.IReadOnlyList<LBoL.Core.StatusEffects.StatusEffect> statuses;
     TextMeshProUGUI fontSource,phaseValue;
     RectTransform host;
     Camera uiCamera;
@@ -77,7 +81,7 @@ namespace KagerouPrototype {
     void Unbind(){
         ClearHover();
         if(bound!=null){bound.Lunge-=Jump;bound.GuardOnly-=Brace;}
-        bound=null;badge=null;fontSource=null;phaseBadge=null;phaseValue=null;lastPhase=-1;
+        bound=null;hudOwner=null;statuses=null;badge=null;fontSource=null;phaseBadge=null;phaseValue=null;lastPhase=-1;
         foreach(var actor in actors)if(actor?.label!=null){Destroy(actor.label.gameObject);actor.label=null;}
         foreach(var w in actors)if(w?.root!=null){w.root.SetActive(false);w.trigger=w.brace=-5;w.place=Vector3.zero;w.velocity=Vector3.zero;}
     }
@@ -113,7 +117,11 @@ namespace KagerouPrototype {
     // the mouse position or an assumed reference resolution.
     void BindHud(KgImaizumiKagerou owner){
         if(view.StatusWidget==null||Down==null)return;
-        var effect=owner.GetStatusEffect<KgHuntingPack>();
+        // Unit.StatusEffects wraps its stable, live ordered list. Use the same
+        // exact type test as Unit.GetStatusEffect without allocating each frame.
+        if(hudOwner!=owner){hudOwner=owner;statuses=owner.StatusEffects;}
+        KgHuntingPack effect=null;
+        for(int i=0;i<statuses.Count;i++)if(statuses[i] is KgHuntingPack pack){effect=pack;break;}
         if(effect==null&&!mirrored)return;
         if(badge==null||fontSource==null||(effect!=null&&badge.StatusEffect!=effect)){
             badge=effect==null?null:view.StatusWidget.FindStatusEffect(effect);
@@ -130,13 +138,13 @@ namespace KagerouPrototype {
            lastPhase<0||phaseBadge.StatusEffect.Id!=phaseIds[lastPhase]){
             lastPhase=mirrored?remotePhase:owner.Rules.Phase;
             LBoL.Core.StatusEffects.StatusEffect phase=null;
-            if(lastPhase>=0)foreach(var status in owner.StatusEffects)if(status.Id==phaseIds[lastPhase]){phase=status;break;}
+            if(lastPhase>=0)for(int i=0;i<statuses.Count;i++)if(statuses[i].Id==phaseIds[lastPhase]){phase=statuses[i];break;}
             phaseBadge=phase==null?null:view.StatusWidget.FindStatusEffect(phase);
             phaseValue=phaseBadge==null?null:Down.GetValue(phaseBadge) as TextMeshProUGUI;
         }
         if(phaseValue!=null&&phaseValue.text!="")phaseValue.text="";
     }
-    void Number(Wolf w,int i,Vector3 pos,float size,bool visible){
+    void Number(Wolf w,int i,Vector3 pos,float size,bool visible,ref int fire,int next){
         if(!visible||fontSource==null||host==null||CameraController.MainCamera==null){
             if(w.label!=null)w.label.enabled=false;return;
         }
@@ -153,15 +161,16 @@ namespace KagerouPrototype {
         var screen=CameraController.MainCamera.WorldToScreenPoint(pos+new Vector3(size*.25f,size*.46f,0));
         if(!RectTransformUtility.ScreenPointToWorldPointInRectangle(host,screen,uiCamera,out var at))return;
         w.label.enabled=true;w.label.rectTransform.position=at;
-        int fire=bound.FireBonus;
+        // Read the native firepower formula once for all visible labels in this frame.
+        if(fire<0)fire=bound.FireBonus;
         if(w.shown!=bound[i]||w.shownFire!=fire){
             if(pending==i&&tipId!=0)ClearHover();
             w.shown=bound[i];w.shownFire=fire;
-            string text=bound.Display(i);
+            string text=bound.DisplayWithBonus(i,fire);
             w.label.fontSize=fire==0?46:text.Length>7?32:40;
             w.label.text=text;
         }
-        w.label.color=i==bound.Next?new Color(1,.76f,.31f):new Color(.98f,.94f,.86f);
+        w.label.color=i==next?new Color(1,.76f,.31f):new Color(.98f,.94f,.86f);
     }
     void Arrange(Vector3 feet,float height){
         float left=1.234f,right=1.32f;
@@ -188,13 +197,17 @@ namespace KagerouPrototype {
             if(bound!=null)Unbind();
             return;
         }
-        var sr=MalletEyeRibbons.GetSpriteRenderer(view);
-        if(sr==null||!sr.enabled||sr.sprite==null||sr.bounds.size.y<.05f){if(bound!=null)Unbind();return;}
+        var sr=playerRenderer;
+        if(!sr||!sr.enabled||sr.sprite==null||bound!=pack)sr=playerRenderer=MalletEyeRibbons.GetSpriteRenderer(view);
+        if(!sr||!sr.enabled||sr.sprite==null){if(bound!=null)Unbind();return;}
+        var bounds=sr.bounds;
+        if(bounds.size.y<.05f){if(bound!=null)Unbind();return;}
         if(bound!=pack){Unbind();bound=pack;if(!mirrored){bound.Lunge+=Jump;bound.GuardOnly+=Brace;}}
         BindHud(owner);
-        float h=sr.bounds.size.y;
-        var origin=new Vector3(sr.bounds.center.x,sr.bounds.min.y,sr.transform.position.z);
+        float h=bounds.size.y;
+        var origin=new Vector3(bounds.center.x,bounds.min.y,sr.transform.position.z);
         Arrange(origin,h);
+        int frameFire=-1,next=bound.Next;
         for(int i=0;i<actors.Length;i++){
             bool present=bound.Present(i);
             var actor=actors[i];
@@ -210,7 +223,7 @@ namespace KagerouPrototype {
             }
             var w=actors[i]??=Create(i);
             var goal=formation[i];
-            bool lead=i==bound.Next;
+            bool lead=i==next;
             if(w.place.z<=0){
                 w.root.SetActive(true);w.born=Time.time;w.place=goal;
                 if(i==MoonPack.Echo&&bound.EchoSource>=0&&bound.EchoSource<MoonPack.Limit&&actors[bound.EchoSource] is Wolf from&&from.place.z>0)
@@ -243,7 +256,7 @@ namespace KagerouPrototype {
                 pos.x=Mathf.Lerp(pos.x,w.target.x-.16f*h,leap);
                 pos.y=Mathf.Lerp(pos.y,w.target.y-.10f*h,leap)+.17f*h*Mathf.Sin(Mathf.PI*t);
             }
-            Number(w,i,pos,size,present&&leap<.1f&&arrive>.65f);
+            Number(w,i,pos,size,present&&leap<.1f&&arrive>.65f,ref frameFire,next);
             var tr=w.root.transform;
             tr.position=pos;
             tr.rotation=Quaternion.Euler(0,0,leap*16*Mathf.Cos(t*3.14f)-crouch*4);

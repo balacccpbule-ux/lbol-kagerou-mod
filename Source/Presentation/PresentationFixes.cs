@@ -13,15 +13,17 @@ namespace KagerouPrototype {
    var viewers=(System.Collections.Generic.Dictionary<Type,Type>)AccessTools.Field(typeof(LBoL.Core.Battle.ActionViewer),"ViewerTypeTable").GetValue(null);
    viewers[typeof(ReturnFlowerPowerAction)]=typeof(LBoL.Core.Battle.BattleActions.ApplyStatusEffectAction);
    new Harmony("KagerouPrototype.Presentation040").PatchAll(typeof(PresentationFixes).Assembly);
-   var t=AccessTools.TypeByName("DG.Tweening.DOTween");
-   var property=t==null?null:AccessTools.Property(t,"logBehaviour");
-   if(property!=null)property.SetValue(null,Enum.Parse(property.PropertyType,"Default"));
   }
   [HarmonyPatch(typeof(UnitView),nameof(UnitView.LoadUnitModelAsync))]
   private static class PlayerModel {
    private static bool Prefix(UnitView __instance,string modelName,ref bool player,ref UniTask __result){
-    if(!(__instance.Unit is KgImaizumiKagerou)||(modelName!=Plugin.CharacterId&&modelName!="KgWolfModel"))return true;
+    if(!(__instance.Unit is KgImaizumiKagerou)){
+     TianziPortraitCompat.PrepareEnemy(__instance.Unit);
+     return true;
+    }
+    if(modelName!=Plugin.CharacterId&&modelName!="KgWolfModel")return true;
     player=true;
+    BattleSpine.Prepare(__instance);
     // Native TransformModel calls LoadUnitModelAsync with player=false and rebuilds shooting/guard effects.
     // Kagerou's forms share geometry: exchange only the sprite, preserving live animation and status objects.
     if(!(bool)AccessTools.Field(typeof(UnitView),"_unitModelLoaded").GetValue(__instance))return true;

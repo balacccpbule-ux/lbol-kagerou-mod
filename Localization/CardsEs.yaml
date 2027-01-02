@@ -1358,8 +1358,8 @@ KgH11:
   UpgradedDescription: "Los mordiscos infligen 3 de daño extra por cada otro lobo presente.\nInvoca 1 lobo.\nNo se acumula."
 KgH12:
   Name: "Al paso"
-  Description: "Con 2 o más lobos con el mismo Poderío, los lobos enviados muerden una vez más.\n|Volteo lunar|.\nNo se acumula."
-  UpgradedDescription: "Con 2 o más lobos con el mismo Poderío, los lobos enviados muerden una vez más.\n|Volteo lunar|.\nNo se acumula."
+  Description: "Si hay al menos 2 lobos en juego y la diferencia entre el mayor y el menor Poderío es de 1 o menos, los lobos enviados muerden una vez más.\n|Volteo lunar|.\nNo se acumula."
+  UpgradedDescription: "Si hay al menos 2 lobos en juego y la diferencia entre el mayor y el menor Poderío es de 1 o menos, los lobos enviados muerden una vez más.\n|Volteo lunar|.\nNo se acumula."
 KgH13:
   Name: "Seguir el ritmo"
   Description: "Los lobos que regresan ganan 2 de Poderío.\nReclama 1 lobo.\nNo se acumula."
@@ -1402,8 +1402,8 @@ KgH21:
   UpgradedDescription: "Cuando una carta jugada desde la mano envía o retira 1 lobo, elige cuál.\nNo se acumula."
 KgH22:
   Name: "Manada creciente"
-  Description: "Límite base de 4 lobos. Invoca 2 lobos.\nTras el segundo envío de cada turno, regresa 1 lobo y todos los lobos ganan 2 de Poderío en este combate. Sin efecto con Lobo solitario.\nNo se acumula."
-  UpgradedDescription: "Límite base de 4 lobos. Invoca 2 lobos.\nTras el segundo envío de cada turno, regresa 1 lobo y todos los lobos ganan 2 de Poderío en este combate. Sin efecto con Lobo solitario.\nNo se acumula."
+  Description: "Límite base de 4 lobos. Invoca 2 lobos.\nTras el segundo envío de cada turno, regresa 1 lobo y todos los lobos ganan 2 de Poderío en este combate.\nNo se puede jugar con Lobo solitario activo.\nNo se acumula."
+  UpgradedDescription: "Límite base de 4 lobos. Invoca 2 lobos.\nTras el segundo envío de cada turno, regresa 1 lobo y todos los lobos ganan 2 de Poderío en este combate.\nNo se puede jugar con Lobo solitario activo.\nNo se acumula."
 KgH23:
   Name: "Golpe letal"
   Description: "El primer lobo enviado con al menos 10 de Poderío cada turno muerde una vez más.\nEntra activamente en Luna llena.\nNo se acumula."
@@ -1450,8 +1450,8 @@ KgH33:
   UpgradedDescription: "El primer lobo enviado cada turno deja un doble en |Contraataque| con el mismo Poderío. No ocupa espacio y se desvanece al inicio de tu próximo turno.\nNo se acumula."
 KgH34:
   Name: "Reunión bajo la luna"
-  Description: "Aumenta el límite de lobos en 1 (máx. 5) hasta el inicio de tu próximo turno.\nInvoca 1 lobo. Los lobos presentes ganan 2 de Poderío."
-  UpgradedDescription: "Aumenta el límite de lobos en 1 (máx. 5) hasta el inicio de tu próximo turno.\nInvoca 1 lobo. Los lobos presentes ganan 2 de Poderío."
+  Description: "Aumenta el límite de lobos en 1 (máx. 5) hasta el inicio de tu próximo turno.\nInvoca 1 lobo. Los lobos presentes ganan 2 de Poderío.\nNo se puede jugar con Lobo solitario activo."
+  UpgradedDescription: "Aumenta el límite de lobos en 1 (máx. 5) hasta el inicio de tu próximo turno.\nInvoca 1 lobo. Los lobos presentes ganan 2 de Poderío.\nNo se puede jugar con Lobo solitario activo."
 KgH35:
   Name: "Mordiscos desgarradores"
   Description: "Envía 1 lobo a morder al objetivo 2 veces.\nPoderío mínimo de 6 para estos mordiscos."

@@ -1047,16 +1047,12 @@ KgU43:
     |Moonshift| 1 twice.'
 KgC29:
   Name: Green Bough Ward
-  Description: 'Gain {Block} Block.
-
-    If you have |Moonshifted| at least twice this turn, gain 1 |Amulet|.'
-  UpgradedDescription: 'Gain {Block} Block.
-
-    If you have |Moonshifted| at least twice this turn, gain 1 |Amulet|.'
+  Description: "Gain {Block} Block.\nIf you have actively |Moonshifted| at least twice this turn, gain 1 |Amulet|."
+  UpgradedDescription: "Gain {Block} Block.\nIf you have actively |Moonshifted| at least twice this turn, gain 1 |Amulet|."
 KgU44:
   Name: "Moonlit Return"
-  Description: "Deal {Damage} damage.\nIf you have used |Moonshift| at least twice this turn, |Spirit| increases this damage.\nGain |Barrier| equal to {BarrierPerShift} times your |Moonshift| count this turn, increased by |Spirit|."
-  UpgradedDescription: "Deal {Damage} damage.\nIf you have used |Moonshift| at least twice this turn, |Spirit| increases this damage.\nGain |Barrier| equal to {BarrierPerShift} times your |Moonshift| count this turn, increased by |Spirit|."
+  Description: "Deal {Damage} damage.\nIf you have actively used |Moonshift| at least twice this turn, |Spirit| increases this damage.\nGain |Barrier| equal to {BarrierPerShift} times your active |Moonshift| count this turn, increased by |Spirit|."
+  UpgradedDescription: "Deal {Damage} damage.\nIf you have actively used |Moonshift| at least twice this turn, |Spirit| increases this damage.\nGain |Barrier| equal to {BarrierPerShift} times your active |Moonshift| count this turn, increased by |Spirit|."
 KgC30:
   Name: "Moonlit Sprint"
   Description: "|Moonshift| 1 twice.\nRecall all absent wolves."
@@ -1317,8 +1313,8 @@ KgH11:
   UpgradedDescription: "Bites deal 3 extra damage per other wolf present.\nCall 1 wolf.\nDoesn't stack."
 KgH12:
   Name: "In Step"
-  Description: "With 2 or more wolves all at equal Might, sent wolves bite once more.\n|Moonflip|.\nDoesn't stack."
-  UpgradedDescription: "With 2 or more wolves all at equal Might, sent wolves bite once more.\n|Moonflip|.\nDoesn't stack."
+  Description: "Sent wolves bite once more if at least 2 wolves are in play and the highest and lowest Might differ by at most 1.\n|Moonflip|.\nDoesn't stack."
+  UpgradedDescription: "Sent wolves bite once more if at least 2 wolves are in play and the highest and lowest Might differ by at most 1.\n|Moonflip|.\nDoesn't stack."
 KgH13:
   Name: "Keep Up"
   Description: "Returning wolves gain 2 Might.\nRecall 1 wolf.\nDoesn't stack."
@@ -1357,8 +1353,8 @@ KgH21:
   UpgradedDescription: "When a card played from hand sends or withdraws 1 wolf, choose which one.\nDoesn't stack."
 KgH22:
   Name: "Growing Pack"
-  Description: "Set the base wolf limit to 4. Call 2 wolves.\nAfter the second dispatch each turn, recall 1 wolf and give all wolves 2 Might for this combat. Inactive with Lone Wolf.\nDoesn't stack."
-  UpgradedDescription: "Set the base wolf limit to 4. Call 2 wolves.\nAfter the second dispatch each turn, recall 1 wolf and give all wolves 2 Might for this combat. Inactive with Lone Wolf.\nDoesn't stack."
+  Description: "Set the base wolf limit to 4. Call 2 wolves.\nAfter the second dispatch each turn, recall 1 wolf and give all wolves 2 Might for this combat.\nUnplayable while Lone Wolf is active.\nDoesn't stack."
+  UpgradedDescription: "Set the base wolf limit to 4. Call 2 wolves.\nAfter the second dispatch each turn, recall 1 wolf and give all wolves 2 Might for this combat.\nUnplayable while Lone Wolf is active.\nDoesn't stack."
 KgH23:
   Name: "Killing Blow"
   Description: "The first wolf sent with at least 10 Might each turn bites once more.\nEnter Full Moon actively.\nDoesn't stack."
@@ -1405,8 +1401,8 @@ KgH33:
   UpgradedDescription: "The first wolf sent each turn leaves a |Counter| double with the same Might. It takes no slot and fades at the start of your next turn.\nDoesn't stack."
 KgH34:
   Name: "Moonlit Muster"
-  Description: "Raise the wolf limit by 1 (max 5) until the start of your next turn.\nCall 1 wolf. Present wolves gain 2 Might."
-  UpgradedDescription: "Raise the wolf limit by 1 (max 5) until the start of your next turn.\nCall 1 wolf. Present wolves gain 2 Might."
+  Description: "Raise the wolf limit by 1 (max 5) until the start of your next turn.\nCall 1 wolf. Present wolves gain 2 Might.\nUnplayable while Lone Wolf is active."
+  UpgradedDescription: "Raise the wolf limit by 1 (max 5) until the start of your next turn.\nCall 1 wolf. Present wolves gain 2 Might.\nUnplayable while Lone Wolf is active."
 KgH35:
   Name: "Rending Bites"
   Description: "Send 1 wolf to bite the target 2 times.\nTreat its Might as at least 6 for these bites."

@@ -1358,8 +1358,8 @@ KgH11:
   UpgradedDescription: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf.\nRufe 1 Wolf.\nNicht stapelbar."
 KgH12:
   Name: "Im Gleichschritt"
-  Description: "Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.\n|Mondwechsel|.\nNicht stapelbar."
-  UpgradedDescription: "Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.\n|Mondwechsel|.\nNicht stapelbar."
+  Description: "Sind mindestens 2 Wölfe im Spiel und beträgt der größte Machtunterschied höchstens 1, beißen entsandte Wölfe einmal zusätzlich.\n|Mondwechsel|.\nNicht stapelbar."
+  UpgradedDescription: "Sind mindestens 2 Wölfe im Spiel und beträgt der größte Machtunterschied höchstens 1, beißen entsandte Wölfe einmal zusätzlich.\n|Mondwechsel|.\nNicht stapelbar."
 KgH13:
   Name: "Mithalten"
   Description: "Zurückkehrende Wölfe erhalten 2 Macht.\nRufe 1 Wolf zurück.\nNicht stapelbar."
@@ -1402,8 +1402,8 @@ KgH21:
   UpgradedDescription: "Wenn eine von der Hand gespielte Karte 1 Wolf entsendet oder zurückzieht, wähle welchen.\nNicht stapelbar."
 KgH22:
   Name: "Wachsendes Rudel"
-  Description: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf.\nNicht stapelbar."
-  UpgradedDescription: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht. Ohne Wirkung mit Einsamer Wolf.\nNicht stapelbar."
+  Description: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht.\nMit aktivem Einsamen Wolf nicht spielbar.\nNicht stapelbar."
+  UpgradedDescription: "Grundlimit 4. Rufe 2 Wölfe.\nNach dem zweiten Einsatz pro Zug kehrt 1 Wolf zurück und alle Wölfe erhalten für diesen Kampf 2 Macht.\nMit aktivem Einsamen Wolf nicht spielbar.\nNicht stapelbar."
 KgH23:
   Name: "Todesstoß"
   Description: "Der erste Wolf, der pro Zug mit mindestens 10 Macht entsandt wird, beißt einmal zusätzlich.\nBetritt aktiv den Vollmond.\nNicht stapelbar."
@@ -1450,8 +1450,8 @@ KgH33:
   UpgradedDescription: "Der erste entsandte Wolf pro Zug hinterlässt ein |Konter|-Abbild gleicher Macht. Es belegt keinen Platz und schwindet zu Beginn deines nächsten Zuges.\nNicht stapelbar."
 KgH34:
   Name: "Mondschein-Sammlung"
-  Description: "Erhöhe das Wolfslimit bis zum Beginn deines nächsten Zugs um 1 (max. 5).\nRufe 1 Wolf. Anwesende Wölfe erhalten 2 Macht."
-  UpgradedDescription: "Erhöhe das Wolfslimit bis zum Beginn deines nächsten Zugs um 1 (max. 5).\nRufe 1 Wolf. Anwesende Wölfe erhalten 2 Macht."
+  Description: "Erhöhe das Wolfslimit bis zum Beginn deines nächsten Zugs um 1 (max. 5).\nRufe 1 Wolf. Anwesende Wölfe erhalten 2 Macht.\nMit aktivem Einsamen Wolf nicht spielbar."
+  UpgradedDescription: "Erhöhe das Wolfslimit bis zum Beginn deines nächsten Zugs um 1 (max. 5).\nRufe 1 Wolf. Anwesende Wölfe erhalten 2 Macht.\nMit aktivem Einsamen Wolf nicht spielbar."
 KgH35:
   Name: "Reißende Bisse"
   Description: "Entsende 1 Wolf, um das Ziel 2-mal zu beißen.\nFür diese Bisse gilt mindestens 6 Macht."

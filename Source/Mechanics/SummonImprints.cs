@@ -44,7 +44,7 @@ namespace KagerouPrototype {
    var options=Battle.HandZone.Where(c=>KgSummonImprints.Eligible(c)&&!KgSummonImprints.Has(c)).ToArray();
    if(options.Length==0)yield break;
    var choice=new LBoL.Core.Battle.Interactions.SelectCardInteraction(0,1,options){
-     Source=this,Description=Wolf055Text.Pick("可选择1张手牌赋予召唤","可選擇1張手牌賦予召喚","Give up to 1 card in hand Call","手札を1枚まで選んで呼応を与える","손패 1장까지 선택해 호응 부여")
+     Source=this,Description=Wolf055Text.Pick("可选1张手牌赋予召唤（本场战斗，狼化时回手）","可選1張手牌賦予召喚（本場戰鬥，狼化時回手）","Give up to 1 card in hand Call for this combat (returns to hand on transformation)","この戦闘中、手札1枚までに呼応を付与（狼化時に手札に戻る）","이번 전투 동안 손패 1장까지 호응 부여 (늑대화 시 손으로 돌아옴)")
    };
    yield return new InteractionAction(choice);
    var card=choice.SelectedCards?.FirstOrDefault();

@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "Bei jedem aktiven Phasenwechsel, anwesende Wölfe erhalten 1 Macht."
 KgMoonShiftRule:
   Name: Mondverschiebung
-  Description: '{ManualMoonForecast}
-
-    Rücke um die gewählte Distanz vor und erhalte nur die Zielbelohnung. Ohne Phase wird eine zufällige Startphase gesetzt.'
-  Brief: '{ManualMoonForecast}
-
-    Rücke um die gewählte Distanz vor und erhalte nur die Zielbelohnung. Ohne Phase wird eine zufällige Startphase gesetzt.'
+  Description: "{ManualMoonForecast}\nRücke um die gewählte Distanz vor und erhalte nur die Zielbelohnung. Ohne Phase wird eine zufällige Startphase gesetzt.\nJede aktive Mondverschiebung zählt unabhängig von der Strecke einmal."
+  Brief: "{ManualMoonForecast}\nRücke um die gewählte Distanz vor und erhalte nur die Zielbelohnung. Ohne Phase wird eine zufällige Startphase gesetzt.\nJede aktive Mondverschiebung zählt unabhängig von der Strecke einmal."
 KgAbilityR26:
   Name: Grenzenloser Mondschatten
   Description: 'Betritt zu Beginn jedes deiner Züge den |Vollmond|.
@@ -479,19 +475,11 @@ KgHuntingPack:
     Feuerkraft erhöht die Macht jedes Wolfs.
 
     Rufe jeden Zug 1 mit Basismacht zurück. Gold markiert den nächsten Wolf.'
-  Description: 'Hier {Waiting}/{PackSize} · Limit {PackCap} · Verfügbar {AvailableWolves}
-
-    Nur Wölfe in Angriffsstellung können entsandt werden. Sie beißen für ihre Macht und ziehen sich zurück.
-
-    Feuerkraft erhöht die Macht jedes Wolfs.
-
-    Rufe jeden Zug 1 mit Basismacht zurück. Gold markiert den nächsten Wolf.
-
-    |Konter| Kann nicht entsandt werden. Wenn ein gegnerischer Angriff LP kosten würde, blockt er bis zur Macht des Wolfs, fügt dem Angreifer seine Macht zu und geht.'
+  Description: "Hier {Waiting}/{PackSize} · Limit {PackCap} · Verfügbar {AvailableWolves}\nNur Wölfe in Angriffsstellung können entsandt werden. Sie beißen für ihre Macht und ziehen sich zurück.\nFeuerkraft erhöht die Macht jedes Wolfs.\nRufe jeden Zug 1 mit Basismacht zurück. Gold markiert den nächsten Wolf.\n|Konter| Kann nicht entsandt werden. Nach Ausweichen, Block und Barriere, wenn ein gegnerischer Angriff LP kosten würde, blockt er bis zur Macht des Wolfs, fügt dem Angreifer seine Macht zu und geht."
 KgWolfGuardRule:
   Name: Konter
-  Brief: Kann nicht entsandt werden. Wenn ein gegnerischer Angriff LP kosten würde, blockt er bis zur Macht des Wolfs, fügt dem Angreifer seine Macht zu und geht.
-  Description: Kann nicht entsandt werden. Wenn ein gegnerischer Angriff LP kosten würde, blockt er bis zur Macht des Wolfs, fügt dem Angreifer seine Macht zu und geht.
+  Brief: "Kann nicht entsandt werden. Nach Ausweichen, Block und Barriere, wenn ein gegnerischer Angriff LP kosten würde, blockt er bis zur Macht des Wolfs, fügt dem Angreifer seine Macht zu und geht."
+  Description: "Kann nicht entsandt werden. Nach Ausweichen, Block und Barriere, wenn ein gegnerischer Angriff LP kosten würde, blockt er bis zur Macht des Wolfs, fügt dem Angreifer seine Macht zu und geht."
 KgInscription:
   Name: Inschrift
   Brief: Jede Phase hält 1 Marke (oder 2 mit Zwillingsmondspiegel). Die älteste Marke wird ersetzt, wenn sie voll ist.
@@ -546,8 +534,8 @@ KgAbilityH11:
   Description: "Bisse verursachen 3 zusätzlichen Schaden pro weiterem anwesenden Wolf."
 KgAbilityH12:
   Name: Im Gleichschritt
-  Brief: Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
-  Description: Bei 2 oder mehr Wölfen mit gleicher Macht beißen entsandte Wölfe einmal zusätzlich.
+  Brief: Sind mindestens 2 Wölfe im Spiel und beträgt der größte Machtunterschied höchstens 1, beißen entsandte Wölfe einmal zusätzlich.
+  Description: Sind mindestens 2 Wölfe im Spiel und beträgt der größte Machtunterschied höchstens 1, beißen entsandte Wölfe einmal zusätzlich.
 KgAbilityH13:
   Name: Mithalten
   Brief: Zurückkehrende Wölfe erhalten 2 Macht.

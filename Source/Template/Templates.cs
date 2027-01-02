@@ -59,7 +59,8 @@ namespace KagerouPrototype
             string id = (string)GetId();
             if (IsPhase(id))
                 return ArtAssets.Icon("moon-star-" + id[7]);
-            return ArtAssets.Icon(ReleaseArt.IconFor(id, StatusArt));
+            var art = ReleaseArt.IconFor(id, StatusArt);
+            return id.StartsWith("KgAbility", System.StringComparison.Ordinal) ? AbilityIcons.For(art) : ArtAssets.Icon(art);
         }
         // A moon phase is a position, never a stack. No count on the HUD.
         static bool IsPhase(string id) => id.Length == 8 && id.StartsWith("KgPhase", System.StringComparison.Ordinal) && id[7] >= '0' && id[7] <= '7';

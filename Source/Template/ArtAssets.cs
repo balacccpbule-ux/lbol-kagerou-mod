@@ -10,6 +10,24 @@ namespace KagerouPrototype
         private static readonly Dictionary<string, Texture2D> textures = new Dictionary<string, Texture2D>();
         private static readonly Dictionary<string, Sprite> sprites = new Dictionary<string, Sprite>();
         private static readonly Dictionary<string, Texture2D> cardTextures = new Dictionary<string, Texture2D>();
+        static BepInEx.Configuration.ConfigEntry<bool> keepReadable;
+        internal static void Configure(BepInEx.Configuration.ConfigFile config){
+            if(string.IsNullOrEmpty(System.Environment.GetEnvironmentVariable("KAGEROU_TEST_OUTPUT")))
+                keepReadable=config.Bind("Compatibility","KeepCardPixels",false,
+                    "Keep CPU pixels for extensions that read card art. Restart after changing.");
+        }
+        static bool ReleasePixels=>keepReadable?.Value!=true&&SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null;
+        static string FileAt(string name,string ext)=>Path.Combine(Path.GetDirectoryName(typeof(Plugin).Assembly.Location),"Assets",name+ext);
+        internal static bool HasDisc(string art)=>File.Exists(FileAt("disc-"+art,".png"));
+        internal static Texture2D ReadFallback(string name){
+            var file=FileAt(name,".png");
+            if(!File.Exists(file))file=FileAt(name,".jpg");
+            var t=new Texture2D(2,2,TextureFormat.RGBA32,false);
+            try{
+                if(!t.LoadImage(File.ReadAllBytes(file)))throw new IOException("Invalid image: "+file);
+                return t;
+            }catch{Object.Destroy(t);throw;}
+        }
         public static Texture2D CardTexture(string name)
         {
             if (cardTextures.TryGetValue(name, out var cached)) return cached;
@@ -17,6 +35,16 @@ namespace KagerouPrototype
             // Match the game's 452:312 illustration window without stretching faces.
             int height = Mathf.Min(t.height, Mathf.RoundToInt(t.width * 312f / 452f));
             int width = Mathf.Min(t.width, Mathf.RoundToInt(height * 452f / 312f));
+            // A full card window is already the exact texture the renderer needs.
+            // The source cache owns it. Never change sampling or destroy the shared image.
+            if (width == t.width && height == t.height && t.mipmapCount == 1 &&
+                t.filterMode == FilterMode.Bilinear && t.wrapMode == TextureWrapMode.Repeat)
+            {
+                // Only opaque card windows. Preserve all alpha-hit-test sources,
+                // ability silhouettes, menu views, and third-party opt-in readback.
+                if(ReleasePixels&&t.isReadable&&File.Exists(FileAt(name,".jpg")))t.Apply(false,true);
+                return cardTextures[name] = t;
+            }
             // Unity texture coordinates start at the bottom. Frame the supplied hand drawings
             // around the wolf/phoenix and the portrait's ears, face and bow, with no side padding.
             float centerY = name == "card-U14-user-howl-20261023" ? 0.655f : name == "handdrawn-spirit" ? 0.64f : name == "handdrawn-nirvana" ? 0.48f : 0.5f;
@@ -31,7 +59,8 @@ namespace KagerouPrototype
             int bottom = Mathf.Clamp(Mathf.RoundToInt(t.height * centerY - height / 2f), 0, t.height - height);
             var result = new Texture2D(width, height, TextureFormat.RGBA32, false);
             result.SetPixels(t.GetPixels((t.width - width) / 2, bottom, width, height));
-            result.Apply(); cardTextures[name] = result; return result;
+            result.Apply(false,ReleasePixels && File.Exists(FileAt(name,".jpg")));
+            cardTextures[name] = result; return result;
         }
         public static Texture2D Texture(string name)
         {
@@ -39,7 +68,7 @@ namespace KagerouPrototype
             {
                 var file = Path.Combine(Path.GetDirectoryName(typeof(Plugin).Assembly.Location), "Assets", name + ".png");
                 if(!File.Exists(file))file=Path.ChangeExtension(file,".jpg");
-                bool moonHud = name.StartsWith("moon-star-",System.StringComparison.Ordinal) || name.StartsWith("approved-0434-",System.StringComparison.Ordinal) || name.StartsWith("pack-",System.StringComparison.Ordinal);
+                bool moonHud = name.StartsWith("disc-",System.StringComparison.Ordinal) || name.StartsWith("moon-star-",System.StringComparison.Ordinal) || name.StartsWith("approved-0434-",System.StringComparison.Ordinal) || name.StartsWith("pack-",System.StringComparison.Ordinal);
                 texture = new Texture2D(2, 2, TextureFormat.RGBA32, moonHud);
                 if (!ImageConversion.LoadImage(texture, File.ReadAllBytes(file))) throw new IOException("Invalid image: " + file);
                 if(moonHud){texture.wrapMode=TextureWrapMode.Clamp;texture.filterMode=FilterMode.Trilinear;texture.Apply(true,false);}

@@ -46,6 +46,7 @@ namespace KagerouPrototype {
  }
 
  public sealed class MoonWheelPanel062:MonoBehaviour {
+  (int locale,int phase,int chase,int bonus,int gain,int marks,int kind)? displayed;
   public const float Width=1500,Height=1340;
   const float Gap=32;
   EntityTooltipWidget widget;RectTransform nativeRoot,panel;PlayerUnit owner;
@@ -78,7 +79,7 @@ namespace KagerouPrototype {
   public void Show(EntityTooltipWidget target,PlayerUnit player){
    widget=target;owner=player;nativeRoot=(RectTransform)AccessTools.Field(typeof(EntityTooltipWidget),"root").GetValue(widget);
    if(panel==null)Create((TextMeshProUGUI)AccessTools.Field(typeof(EntityTooltipWidget),"mainDescription").GetValue(widget));
-   panel.gameObject.SetActive(true);displaying=true;
+   panel.gameObject.SetActive(true);displaying=true;displayed=null;
    var baseSize=nativeRoot.sizeDelta;widget.RectTransform.sizeDelta=new Vector2(baseSize.x+Gap+Width,Mathf.Max(baseSize.y,Height));var bounds=widget.RectTransform.rect;
    nativeRoot.localPosition=new Vector3(bounds.xMin+baseSize.x*nativeRoot.pivot.x,bounds.yMax-baseSize.y*(1-nativeRoot.pivot.y),0);
    panel.localPosition=new Vector3(bounds.xMin+baseSize.x+Gap+Width/2,bounds.yMax-Height/2,0);
@@ -93,9 +94,16 @@ namespace KagerouPrototype {
   void LateUpdate(){if(displaying&&Time.unscaledTime>=nextRefresh)Refresh();}
   void Refresh(){
    nextRefresh=Time.unscaledTime+.1f;var rules=KgMoonMantle.For(owner);if(rules==null)return;
-   var rows=MoonWheelLive062.Rows(owner);
    var wolf=owner as KgImaizumiKagerou;
-   var route=wolf?.Ability("R24")>0?rules.ForecastChainedShift(1,wolf.ManualMoonBonus,wolf.MoonChaseDistance)
+   int marks=0;
+   if(wolf!=null&&rules.MoonMode)for(int i=0;i<8;i++)
+    marks=(marks<<4)|(rules.Progress.OlderMarks[i]<<2)|rules.Progress.Marks[i];
+   int step=wolf?.Ability("R24")>0?wolf.MoonChaseDistance:0;
+   var key=((int)Localization.CurrentLocale,rules.Phase,step,wolf?.ManualMoonBonus??0,
+    wolf?.Pack?.MightGain(1)??1,marks,wolf==null?0:rules.MoonMode?2:1);
+   if(displayed.HasValue&&displayed.Value.Equals(key))return;
+   var rows=MoonWheelLive062.Rows(owner);
+   var route=step>0?rules.ForecastChainedShift(1,wolf.ManualMoonBonus,step)
     :new[]{rules.ForecastShift(1,wolf?.ManualMoonBonus??0)};
    int first=route[0].Known&&route[0].Valid?route[0].Phase:-1;
    int chase=route.Length>1&&route[1].Known&&route[1].Valid?route[1].Phase:-1;
@@ -107,6 +115,7 @@ namespace KagerouPrototype {
    string path="<color=#80FFED>"+next+"</color>"+(chase<0?"":"\n<color=#EDB5FF>→ "+KgVisibleState.PhaseNames[chase]+"</color>");
    string title=Wolf055Text.Pick("转月1","轉月1","Moonshift 1","転月1","월상 전환 1");
    caption.text="<line-height=48><size=43>"+title+"\n"+path+"</size>\n<size=38><color=#FFD194>"+PackMoonText.PathOnly+"</color></size></line-height>";
+   displayed=key;
   }
  }
 

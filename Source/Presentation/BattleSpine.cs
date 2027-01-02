@@ -25,6 +25,33 @@ namespace KagerouPrototype
         const string Prefix = "Kagerou.V4.";
         static readonly SkeletonDataAsset[] models = new SkeletonDataAsset[2];
 
+        // Only the selected player warms these assets. Keep the normal Data()
+        // path for direct entry, a cancelled load, and nonstandard encounters.
+        static bool warming;
+        internal static void Prepare(UnitView view)
+        {
+            if (!view.isActiveAndEnabled ||
+                SystemInfo.graphicsDeviceType == UnityEngine.Rendering.GraphicsDeviceType.Null ||
+                !(view.Unit is KgImaizumiKagerou hero) || hero.GameRun?.Player != hero) return;
+            var master = LBoL.Presentation.GameMaster.Instance;
+            if (!master || master.CurrentGameRun != hero.GameRun) return;
+            if (!warming && (!models[0] || !models[1])) master.StartCoroutine(Warm(master,hero));
+            OpeningGlyphs.Prepare(master,hero);
+        }
+        static IEnumerator Warm(LBoL.Presentation.GameMaster master, KgImaizumiKagerou hero)
+        {
+            warming = true;
+            try {
+                for (int i = 0; i < models.Length; ++i) {
+                    yield return null;
+                    if (master.CurrentGameRun?.Player != hero) yield break;
+                    if (models[i]) continue;
+                    try { Data(i); }
+                    catch (Exception e) { Debug.LogWarning("[Kagerou] Optional skeleton warmup skipped: " + e.Message); break; }
+                }
+            } finally { warming = false; }
+        }
+
         static Stream Open(string file) => typeof(BattleSpine).Assembly.GetManifestResourceStream(Prefix + file)
             ?? throw new FileNotFoundException(file);
 
@@ -42,10 +69,10 @@ namespace KagerouPrototype
             if (!shader) throw new InvalidOperationException("Spine/Skeleton unavailable");
             var texture = new Texture2D(2, 2, TextureFormat.RGBA32, false) { name = form + "-atlas" };
             using (var stream = Open(form + "-atlas.png"))
-            using (var buffer = new MemoryStream())
             {
-                stream.CopyTo(buffer);
-                if (!texture.LoadImage(buffer.ToArray(), true) || texture.width != 2048 || texture.height != 2048)
+                using var reader = new BinaryReader(stream);
+                var bytes = reader.ReadBytes(checked((int)stream.Length));
+                if (!texture.LoadImage(bytes, true) || texture.width != 2048 || texture.height != 2048)
                     throw new InvalidDataException(form + " atlas");
             }
             texture.wrapMode = TextureWrapMode.Clamp;

@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "À chaque entrée active dans une phase, les loups présents gagnent 1 de Vigueur."
 KgMoonShiftRule:
   Name: Glissement lunaire
-  Description: '{ManualMoonForecast}
-
-    Avancez de la distance choisie et ne recevez que la récompense d''arrivée. Sans phase, choisit une phase initiale aléatoire.'
-  Brief: '{ManualMoonForecast}
-
-    Avancez de la distance choisie et ne recevez que la récompense d''arrivée. Sans phase, choisit une phase initiale aléatoire.'
+  Description: "{ManualMoonForecast}\nAvancez de la distance choisie et ne recevez que la récompense d'arrivée. Sans phase, choisit une phase initiale aléatoire.\nChaque Glissement lunaire actif compte une fois, quelle que soit la distance."
+  Brief: "{ManualMoonForecast}\nAvancez de la distance choisie et ne recevez que la récompense d'arrivée. Sans phase, choisit une phase initiale aléatoire.\nChaque Glissement lunaire actif compte une fois, quelle que soit la distance."
 KgAbilityR26:
   Name: Ombre lunaire sans limites
   Description: 'Au début de chacun de vos tours, entrez en |Pleine lune|.
@@ -479,19 +475,11 @@ KgHuntingPack:
     La Puissance augmente la Vigueur de chaque loup.
 
     Rappelez-en 1 chaque tour à Vigueur de base. L''or désigne le loup suivant.'
-  Description: 'Ici {Waiting}/{PackSize} · Limite {PackCap} · Disponibles {AvailableWolves}
-
-    Seuls les loups en posture d''attaque peuvent être envoyés. Ils mordent selon leur Vigueur puis repartent.
-
-    La Puissance augmente la Vigueur de chaque loup.
-
-    Rappelez-en 1 chaque tour à Vigueur de base. L''or désigne le loup suivant.
-
-    |Contre| Ne peut pas être envoyé. Lorsqu''une attaque ennemie devrait coûter des PV, bloque jusqu''à la Vigueur du loup, inflige sa Vigueur à l''attaquant puis repart.'
+  Description: "Ici {Waiting}/{PackSize} · Limite {PackCap} · Disponibles {AvailableWolves}\nSeuls les loups en posture d'attaque peuvent être envoyés. Ils mordent selon leur Vigueur puis repartent.\nLa Puissance augmente la Vigueur de chaque loup.\nRappelez-en 1 chaque tour à Vigueur de base. L'or désigne le loup suivant.\n|Contre| Ne peut pas être envoyé. Après esquive, blocage et barrière, lorsqu'une attaque ennemie devrait coûter des PV, bloque jusqu'à la Vigueur du loup, inflige sa Vigueur à l'attaquant puis repart."
 KgWolfGuardRule:
   Name: Contre
-  Brief: Ne peut pas être envoyé. Lorsqu'une attaque ennemie devrait coûter des PV, bloque jusqu'à la Vigueur du loup, inflige sa Vigueur à l'attaquant puis repart.
-  Description: Ne peut pas être envoyé. Lorsqu'une attaque ennemie devrait coûter des PV, bloque jusqu'à la Vigueur du loup, inflige sa Vigueur à l'attaquant puis repart.
+  Brief: "Ne peut pas être envoyé. Après esquive, blocage et barrière, lorsqu'une attaque ennemie devrait coûter des PV, bloque jusqu'à la Vigueur du loup, inflige sa Vigueur à l'attaquant puis repart."
+  Description: "Ne peut pas être envoyé. Après esquive, blocage et barrière, lorsqu'une attaque ennemie devrait coûter des PV, bloque jusqu'à la Vigueur du loup, inflige sa Vigueur à l'attaquant puis repart."
 KgInscription:
   Name: Inscription
   Brief: Chaque phase contient 1 marque, ou 2 avec le Miroir des lunes jumelles. La plus ancienne est remplacée lorsque c'est plein.
@@ -546,8 +534,8 @@ KgAbilityH11:
   Description: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent."
 KgAbilityH12:
   Name: Au pas
-  Brief: Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
-  Description: Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.
+  Brief: S’il y a au moins 2 loups en jeu et que l’écart entre la Vigueur la plus haute et la plus basse ne dépasse pas 1, les loups envoyés mordent une fois de plus.
+  Description: S’il y a au moins 2 loups en jeu et que l’écart entre la Vigueur la plus haute et la plus basse ne dépasse pas 1, les loups envoyés mordent une fois de plus.
 KgAbilityH13:
   Name: Suivre la cadence
   Brief: Les loups de retour gagnent 2 de Vigueur.

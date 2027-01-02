@@ -1358,8 +1358,8 @@ KgH11:
   UpgradedDescription: "Les morsures infligent 3 dégâts supplémentaires par autre loup présent.\nAppelez 1 loup.\nNon cumulable."
 KgH12:
   Name: "Au pas"
-  Description: "Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.\n|Bascule lunaire|.\nNon cumulable."
-  UpgradedDescription: "Avec 2 loups ou plus ayant la même Vigueur, les loups envoyés mordent une fois de plus.\n|Bascule lunaire|.\nNon cumulable."
+  Description: "S’il y a au moins 2 loups en jeu et que l’écart entre la Vigueur la plus haute et la plus basse ne dépasse pas 1, les loups envoyés mordent une fois de plus.\n|Bascule lunaire|.\nNon cumulable."
+  UpgradedDescription: "S’il y a au moins 2 loups en jeu et que l’écart entre la Vigueur la plus haute et la plus basse ne dépasse pas 1, les loups envoyés mordent une fois de plus.\n|Bascule lunaire|.\nNon cumulable."
 KgH13:
   Name: "Suivre la cadence"
   Description: "Les loups de retour gagnent 2 de Vigueur.\nRappelez 1 loup.\nNon cumulable."
@@ -1402,8 +1402,8 @@ KgH21:
   UpgradedDescription: "Lorsqu'une carte jouée depuis la main envoie ou retire 1 loup, choisissez lequel.\nNon cumulable."
 KgH22:
   Name: "Meute grandissante"
-  Description: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire.\nNon cumulable."
-  UpgradedDescription: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat. Sans effet avec Loup solitaire.\nNon cumulable."
+  Description: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat.\nInjouable tant que Loup solitaire est actif.\nNon cumulable."
+  UpgradedDescription: "Limite de base de 4 loups. Appelez 2 loups.\nAprès le deuxième envoi du tour, rappelez 1 loup et donnez à tous les loups 2 de Vigueur pour ce combat.\nInjouable tant que Loup solitaire est actif.\nNon cumulable."
 KgH23:
   Name: "Coup fatal"
   Description: "Le premier loup envoyé avec au moins 10 de Vigueur chaque tour mord une fois de plus.\nEntrez activement en Pleine lune.\nNon cumulable."
@@ -1450,8 +1450,8 @@ KgH33:
   UpgradedDescription: "Le premier loup envoyé chaque tour laisse un double en |Contre| avec la même Vigueur. Il n'occupe aucun emplacement et disparaît au début de votre prochain tour.\nNon cumulable."
 KgH34:
   Name: "Rassemblement lunaire"
-  Description: "Augmentez la limite de loups de 1 (max. 5) jusqu’au début de votre prochain tour.\nAppelez 1 loup. Les loups présents gagnent 2 de Vigueur."
-  UpgradedDescription: "Augmentez la limite de loups de 1 (max. 5) jusqu’au début de votre prochain tour.\nAppelez 1 loup. Les loups présents gagnent 2 de Vigueur."
+  Description: "Augmentez la limite de loups de 1 (max. 5) jusqu’au début de votre prochain tour.\nAppelez 1 loup. Les loups présents gagnent 2 de Vigueur.\nInjouable tant que Loup solitaire est actif."
+  UpgradedDescription: "Augmentez la limite de loups de 1 (max. 5) jusqu’au début de votre prochain tour.\nAppelez 1 loup. Les loups présents gagnent 2 de Vigueur.\nInjouable tant que Loup solitaire est actif."
 KgH35:
   Name: "Morsures déchirantes"
   Description: "Envoyez 1 loup mordre la cible 2 fois.\nVigueur minimale de 6 pour ces morsures."

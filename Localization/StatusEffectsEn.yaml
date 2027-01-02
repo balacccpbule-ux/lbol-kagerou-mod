@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "On active phase entry, all present wolves gain 1 Might."
 KgMoonShiftRule:
   Name: Moonshift
-  Description: '{ManualMoonForecast}
-
-    Advance by the chosen distance and gain only the destination reward. Without a phase, establish a random starting phase.'
-  Brief: '{ManualMoonForecast}
-
-    Advance by the chosen distance and gain only the destination reward. Without a phase, establish a random starting phase.'
+  Description: "{ManualMoonForecast}\nAdvance by the chosen distance and gain only the destination reward. Without a phase, establish a random starting phase.\nEach active Moonshift counts once, regardless of distance."
+  Brief: "{ManualMoonForecast}\nAdvance by the chosen distance and gain only the destination reward. Without a phase, establish a random starting phase.\nEach active Moonshift counts once, regardless of distance."
 KgAbilityR26:
   Name: "Boundless Moonshadow"
   Description: "At the start of each of your turns, enter |Full Moon|.\nAll |Wolf Fur| costs 0 this combat.\nWhenever you play a |Wolf Fur|, gain 1 |Spirit|."
@@ -467,11 +463,11 @@ KgMalletChampionStatus:
 KgHuntingPack:
   Name: "Shadow Wolf"
   Brief: "Only wolves in attack stance can be sent. They bite for their Might, then leave.\nFirepower increases each wolf’s Might.\nRecall 1 each turn at base Might. Gold marks the next wolf."
-  Description: "Here {Waiting}/{PackSize} · Limit {PackCap} · Available {AvailableWolves}\nOnly wolves in attack stance can be sent. They bite for their Might, then leave.\nFirepower increases each wolf’s Might.\nRecall 1 each turn at base Might. Gold marks the next wolf.\n|Counter| Cannot be sent. When an enemy attack would cost life, block up to the wolf’s Might, deal its Might to the attacker, then leave."
+  Description: "Here {Waiting}/{PackSize} · Limit {PackCap} · Available {AvailableWolves}\nOnly wolves in attack stance can be sent. They bite for their Might, then leave.\nFirepower increases each wolf’s Might.\nRecall 1 each turn at base Might. Gold marks the next wolf.\n|Counter| Cannot be sent. If an enemy attack would still cost life after Graze, Block and Barrier, prevent up to the wolf’s Might in damage. It deals its Might to the attacker and leaves."
 KgWolfGuardRule:
   Name: "Counter"
-  Brief: "Cannot be sent. When an enemy attack would cost life, block up to the wolf’s Might, deal its Might to the attacker, then leave."
-  Description: "Cannot be sent. When an enemy attack would cost life, block up to the wolf’s Might, deal its Might to the attacker, then leave."
+  Brief: "Cannot be sent. If an enemy attack would still cost life after Graze, Block and Barrier, prevent up to the wolf’s Might in damage. It deals its Might to the attacker and leaves."
+  Description: "Cannot be sent. If an enemy attack would still cost life after Graze, Block and Barrier, prevent up to the wolf’s Might in damage. It deals its Might to the attacker and leaves."
 KgInscription:
   Name: "Inscription"
   Brief: "Each phase holds 1 mark, or 2 with the Twin Moon Mirror. The oldest mark is replaced when full."
@@ -526,8 +522,8 @@ KgAbilityH11:
   Description: "Bites deal 3 extra damage per other wolf present."
 KgAbilityH12:
   Name: "In Step"
-  Brief: "With 2 or more wolves all at equal Might, sent wolves bite once more."
-  Description: "With 2 or more wolves all at equal Might, sent wolves bite once more."
+  Brief: "Sent wolves bite once more if at least 2 wolves are in play and the highest and lowest Might differ by at most 1."
+  Description: "Sent wolves bite once more if at least 2 wolves are in play and the highest and lowest Might differ by at most 1."
 KgAbilityH13:
   Name: "Keep Up"
   Brief: "Returning wolves gain 2 Might."

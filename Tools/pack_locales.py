@@ -82,7 +82,7 @@ for n,lang in enumerate(('ZhHans','ZhHant','En','Ja','Ko')):
 
  brief+='\n'+t('火力提高狼影的威。;Firepower increases each wolf’s Might.;火力の分だけ狼影の威が増える。;화력만큼 늑대의 위력이 증가한다.')
  guardTitle=t('防反;Counter;防御反撃;방어 반격')
- guardRule=t('不能主动派遣。敌方攻击将使你失去生命时，抵挡至多等同于威的伤害，对攻击者造成等同于威的伤害后离场。;Cannot be sent. When an enemy attack would cost life, block up to the wolf’s Might, deal its Might to the attacker, then leave.;派遣できない。敵の攻撃でライフを失う時、威までのダメージを防ぎ、攻撃者に威に等しいダメージを与えて離れる。;출격할 수 없다. 적의 공격으로 체력을 잃을 때 위력만큼 피해를 막고 공격자에게 위력만큼 피해를 준 후 떠난다.')
+ guardRule=t('不能主动派遣。闪避、格挡和护盾结算后，若敌方攻击仍会使你失去生命，抵挡至多等同于威的伤害，对攻击者造成等同于威的伤害后离场。;Cannot be sent. If an enemy attack would still cost life after Graze, Block and Barrier, prevent up to the wolf’s Might in damage. It deals its Might to the attacker and leaves.;派遣できない。グレイズ、ブロック、バリアの後も敵の攻撃でライフを失う場合、威までのダメージを防ぎ、攻撃者に威に等しいダメージを与えて離れる。;출격할 수 없다. 그레이즈, 방어, 보호막 적용 후에도 적의 공격으로 체력을 잃을 경우 위력만큼 피해를 막고 공격자에게 위력만큼 피해를 준 후 떠난다.')
  old_rules.append([wild_rules[n],phases])
  # Retired IDs remain loadable from decks. The old mechanic has no status or card links.
  for slot in ('KgU16','KgR15'):cards[slot]=const(**both(archived))

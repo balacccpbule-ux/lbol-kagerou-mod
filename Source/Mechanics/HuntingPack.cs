@@ -21,6 +21,7 @@ namespace KagerouPrototype {
     internal bool CanExpand=>!Knows(1)&&Capacity<Limit;
     bool sent;
     int dispatches,watchRecalls;
+    internal int DispatchCount=>dispatches;
     readonly int[] turnMight=new int[Limit];
     internal bool RotateWatch(){
         if(!Knows(29)||watchRecalls>=2)return false;
@@ -43,7 +44,9 @@ namespace KagerouPrototype {
         if(!Live())yield break;
         if(attacker.IsAlive){
             Strike(slot,attacker,StrikeKind.Counter);
-            yield return new DamageAction(owner,attacker,KgImaizumiKagerou.WolfHit(attacker,CounterDamage(might)));
+            var reply=new DamageAction(owner,attacker,KgImaizumiKagerou.WolfHit(attacker,CounterDamage(might)));
+            yield return reply;
+            if(owner is KgImaizumiKagerou player)player.RecordCounter(slot,reply);
         }else Brace(slot);
         if(!Live())yield break;
         if(Claim(28))yield return new CastBlockShieldAction(owner,5,0,BlockShieldType.Direct);
@@ -157,10 +160,25 @@ namespace KagerouPrototype {
         return p;
     }
     int? remoteBonus;
+    internal void SetRemoteAssistReady(){
+        if(!remoteBonus.HasValue)throw new InvalidOperationException("Display view required");
+        talents.Add(FollowUp);
+    }
+    // Keep a hovering ally's tooltip stable on identical keepalives. Compare
+    // only wire-visible state; neither snapshot is attached to live combat.
+    internal bool SameRemoteView(MoonPack other){
+        if(other==null||!remoteBonus.HasValue||remoteBonus!=other.remoteBonus||
+           Capacity!=other.Capacity||Count!=other.Count||Next!=other.Next||
+           EchoSource!=other.EchoSource||burst!=other.burst||AmbushBites!=other.AmbushBites||
+           CanAssist!=other.CanAssist||!talents.SetEquals(other.talents))return false;
+        for(int i=0;i<ActorLimit;i++)
+            if(powers[i]!=other.powers[i]||PresentationState(i)!=other.PresentationState(i))return false;
+        return true;
+    }
     internal int FireBonus=>remoteBonus??MightGain(Math.Max(0,firepower?.Invoke()??0));
     internal int Effective(int i)=>powers[i]+FireBonus;
-    internal string Display(int i){
-        int f=FireBonus;
+    internal string Display(int i)=>DisplayWithBonus(i,FireBonus);
+    internal string DisplayWithBonus(int i,int f){
         return f>0?$"{powers[i]}(+{f})":powers[i].ToString();
     }
     internal bool Present(int i)=>i>=0&&(i<Count||i==Echo)&&here[i];
@@ -262,7 +280,7 @@ namespace KagerouPrototype {
         int n=Ready;
         int might=Effective(i);
         int damage=might+(Knows(11)?3*(n-1):0);
-        bool pair=Knows(12)&&n>=2&&powers[Best(true)]==powers[Best(false)];
+        bool pair=Knows(12)&&n>=2&&powers[Best(true)]-powers[Best(false)]<=1;
         lethal=Knows(23)&&!burst&&might>=10;
         hits=1+(pair?1:0)+(lethal?1:0)+AmbushBites;
         return damage;
@@ -339,7 +357,8 @@ namespace KagerouPrototype {
         if(!Pack.CanSend(i))yield break;
         int damage=Pack.Send(i,out int hits,out bool dodge)+biteBonus;
         hits+=extraBites;
-        Record("wolf_sent",i.ToString(),damage);Pack.Strike(i,target);UpdatePack();
+        if(balancePath!=null)RecordCore("wolf_sent",i.ToString(),damage,packInfo:new PackRecord{slot=i,plannedBites=hits,dispatches=Pack.DispatchCount});
+        Pack.Strike(i,target);UpdatePack();
         for(int j=0;j<hits&&!Battle.BattleShouldEnd&&IsAlive;j++){
             var victims=(sweep||firstOnly&&j==0)?Battle.AllAliveEnemies.Cast<Unit>().ToArray():new[]{target};
             foreach(var v in victims)if(v.IsAlive&&!Battle.BattleShouldEnd)

@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "Al entrar activamente en una fase, los lobos presentes ganan 1 de Poderío."
 KgMoonShiftRule:
   Name: Cambio lunar
-  Description: '{ManualMoonForecast}
-
-    Avanza la distancia elegida y obtén solo la recompensa del destino. Sin fase, establece una fase inicial al azar.'
-  Brief: '{ManualMoonForecast}
-
-    Avanza la distancia elegida y obtén solo la recompensa del destino. Sin fase, establece una fase inicial al azar.'
+  Description: "{ManualMoonForecast}\nAvanza la distancia elegida y obtén solo la recompensa del destino. Sin fase, establece una fase inicial al azar.\nCada Cambio lunar activo cuenta una vez, sin importar la distancia."
+  Brief: "{ManualMoonForecast}\nAvanza la distancia elegida y obtén solo la recompensa del destino. Sin fase, establece una fase inicial al azar.\nCada Cambio lunar activo cuenta una vez, sin importar la distancia."
 KgAbilityR26:
   Name: Sombra lunar sin límites
   Description: 'Al inicio de cada uno de tus turnos, entra en |Luna llena|.
@@ -479,19 +475,11 @@ KgHuntingPack:
     El Poder aumenta el Poderío de cada lobo.
 
     Reclama 1 cada turno con Poderío base. El dorado marca al siguiente lobo.'
-  Description: 'Aquí {Waiting}/{PackSize} · Límite {PackCap} · Disponibles {AvailableWolves}
-
-    Solo pueden enviarse lobos en postura de ataque. Muerden según su Poderío y se marchan.
-
-    El Poder aumenta el Poderío de cada lobo.
-
-    Reclama 1 cada turno con Poderío base. El dorado marca al siguiente lobo.
-
-    |Contraataque| No puede enviarse. Cuando un ataque enemigo fuera a costar vida, bloquea hasta el Poderío del lobo, inflige su Poderío al atacante y se marcha.'
+  Description: "Aquí {Waiting}/{PackSize} · Límite {PackCap} · Disponibles {AvailableWolves}\nSolo pueden enviarse lobos en postura de ataque. Muerden según su Poderío y se marchan.\nEl Poder aumenta el Poderío de cada lobo.\nReclama 1 cada turno con Poderío base. El dorado marca al siguiente lobo.\n|Contraataque| No puede enviarse. Tras esquiva, bloqueo y barrera, cuando un ataque enemigo fuera a costar vida, bloquea hasta el Poderío del lobo, inflige su Poderío al atacante y se marcha."
 KgWolfGuardRule:
   Name: Contraataque
-  Brief: No puede enviarse. Cuando un ataque enemigo fuera a costar vida, bloquea hasta el Poderío del lobo, inflige su Poderío al atacante y se marcha.
-  Description: No puede enviarse. Cuando un ataque enemigo fuera a costar vida, bloquea hasta el Poderío del lobo, inflige su Poderío al atacante y se marcha.
+  Brief: "No puede enviarse. Tras esquiva, bloqueo y barrera, cuando un ataque enemigo fuera a costar vida, bloquea hasta el Poderío del lobo, inflige su Poderío al atacante y se marcha."
+  Description: "No puede enviarse. Tras esquiva, bloqueo y barrera, cuando un ataque enemigo fuera a costar vida, bloquea hasta el Poderío del lobo, inflige su Poderío al atacante y se marcha."
 KgInscription:
   Name: Inscripción
   Brief: Cada fase guarda 1 marca, o 2 con el Espejo de luna gemela. La marca más antigua se reemplaza al llenarse.
@@ -546,8 +534,8 @@ KgAbilityH11:
   Description: "Los mordiscos infligen 3 de daño extra por cada otro lobo presente."
 KgAbilityH12:
   Name: Al paso
-  Brief: Con 2 o más lobos con el mismo Poderío, los lobos enviados muerden una vez más.
-  Description: Con 2 o más lobos con el mismo Poderío, los lobos enviados muerden una vez más.
+  Brief: Si hay al menos 2 lobos en juego y la diferencia entre el mayor y el menor Poderío es de 1 o menos, los lobos enviados muerden una vez más.
+  Description: Si hay al menos 2 lobos en juego y la diferencia entre el mayor y el menor Poderío es de 1 o menos, los lobos enviados muerden una vez más.
 KgAbilityH13:
   Name: Seguir el ritmo
   Brief: Los lobos que regresan ganan 2 de Poderío.

@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Threading.Tasks;
+using BepInEx.Configuration;
 using System.Text;
 using HarmonyLib;
 using LBoL.Base;
@@ -28,6 +30,20 @@ namespace KagerouPrototype
         private readonly List<Entry> entries = new List<Entry>();
         private readonly Dictionary<CardUsingEventArgs,Entry> pending = new Dictionary<CardUsingEventArgs,Entry>();
         private static BattleTurnReport active;
+        private static ConfigEntry<bool> enabled,otherMarisa;
+        private static Task writer=Task.CompletedTask;
+        internal static void Configure(ConfigFile config){
+            if(string.IsNullOrEmpty(Environment.GetEnvironmentVariable("KAGEROU_TEST_OUTPUT"))){
+                enabled=config.Bind("Diagnostics","TurnReport",true,"Collect Ctrl+Shift+C and last-turn.txt next battle.");
+                otherMarisa=config.Bind("Diagnostics","ReportOtherMarisaBattles",false,"Include Marisa battles without Kagerou or her cards.");
+            }
+            Application.quitting+=Flush;
+        }
+        internal static void Flush()=>writer.GetAwaiter().GetResult();
+        internal static bool Enabled=>enabled?.Value??true;
+        // Per battle. Re-entrant cards keep separate snapshots until resolution.
+        readonly Stack<Dictionary<string,int>> available=new();
+        readonly Dictionary<(string,string),string> labels=new();
         private static string completed;
         private int turn, overflow;
         private bool disabled;
@@ -40,25 +56,33 @@ namespace KagerouPrototype
         {
             var b=__instance.Battle;
             if (b==null) return;
+            active=null;completed=null;
+            if(!Enabled)return;
             string test=Environment.GetEnvironmentVariable("KAGEROU_TEST_OUTPUT");
             if (!string.IsNullOrEmpty(test) && Environment.GetEnvironmentVariable("KAGEROU_HAND_SLICE")!="1" &&
                 Environment.GetEnvironmentVariable("KAGEROU_TURN_POLISH")!="1" && string.IsNullOrEmpty(Environment.GetEnvironmentVariable("KAGEROU_TURN_LOG_BENCH"))) return;
-            if (!(b.Player is KgImaizumiKagerou) && !b.EnemyGroup.Any(e=>e.Id=="Marisa"||e.Id==Plugin.CharacterId) &&
+            if (!(b.Player is KgImaizumiKagerou) && !b.EnemyGroup.Any(e=>e.Id==Plugin.CharacterId||(otherMarisa?.Value==true&&e.Id=="Marisa")) &&
                 !__instance.BaseDeck.Any(c=>c.GetType().Assembly==typeof(Plugin).Assembly)) return;
             active=new BattleTurnReport(b,string.IsNullOrEmpty(test)?RealPath:Path.Combine(test,"turn-feedback","last-turn.txt"));
             completed=null;
         }
 
+        internal static void Detach(BattleController owner)
+        {
+            if (ReferenceEquals(active?.battle,owner)) active=null;
+        }
+
         private BattleTurnReport(BattleController b,string destination)
         {
             battle=b;savePath=destination;
-            b.Player.TurnStarting.AddHandler(Safe<UnitEventArgs>(_=>StartTurn()),GameEventPriority.Highest);
+            var subscriptions=BattleSubscriptions.For(b);
+            subscriptions.HandleEvent(b.Player.TurnStarting,Safe<UnitEventArgs>(_=>StartTurn()),GameEventPriority.Highest);
             b.CardUsing.AddHandler(Safe<CardUsingEventArgs>(e=>Begin(e,false)),GameEventPriority.Highest);
             b.CardPlaying.AddHandler(Safe<CardUsingEventArgs>(e=>Begin(e,true)),GameEventPriority.Highest);
             b.CardUsingCanceled.AddHandler(Safe<CardUsingEventArgs>(e=>End(e,true)),GameEventPriority.Lowest);
             b.CardUsed.AddHandler(Safe<CardUsingEventArgs>(e=>End(e,e.IsCanceled)),GameEventPriority.Lowest);
             b.CardPlayed.AddHandler(Safe<CardUsingEventArgs>(e=>End(e,e.IsCanceled)),GameEventPriority.Lowest);
-            b.Player.TurnEnded.AddHandler(Safe<UnitEventArgs>(_=>FinishTurn()),GameEventPriority.Lowest);
+            subscriptions.HandleEvent(b.Player.TurnEnded,Safe<UnitEventArgs>(_=>FinishTurn()),GameEventPriority.Lowest);
             b.BattleEnding.AddHandler(Safe<GameEventArgs>(_=>FinishTurn()),GameEventPriority.Highest);
             b.BattleEnded.AddHandler(_=>{if(ReferenceEquals(active,this))active=null;},GameEventPriority.Lowest);
         }
@@ -72,17 +96,26 @@ namespace KagerouPrototype
         {
             turn=battle.Player.TurnCounter;entries.Clear();pending.Clear();overflow=0;finished=null;
         }
-        private static Dictionary<string,int> Stats(Unit u)
+        private Dictionary<string,int> Stats(Unit u)
         {
-            var values=new Dictionary<string,int> {
-                [T("生命","生命","HP","ライフ","체력")]=u.Hp,
-                [T("格挡","格擋","Block","ブロック","방어")]=u.Block,
-                [T("护盾","護盾","Barrier","バリア","보호막")]=u.Shield,
-                [T("合计火力","合計火力","Total Firepower","合計火力","총 화력")]=u.TotalFirepower
-            };
-            foreach(var s in u.StatusEffects)
-                values[s.Name+" ["+s.Id+"]"]=s.HasLevel?s.Level:s.HasDuration?s.Duration:s.HasCount?s.Count:1;
+            var values=available.Count>0?available.Pop():new Dictionary<string,int>(12);
+            values[T("生命","生命","HP","ライフ","체력")]=u.Hp;
+            values[T("格挡","格擋","Block","ブロック","방어")]=u.Block;
+            values[T("护盾","護盾","Barrier","バリア","보호막")]=u.Shield;
+            values[T("合计火力","合計火力","Total Firepower","合計火力","총 화력")]=u.TotalFirepower;
+            foreach(var s in u.StatusEffects){
+                var key=(s.Id,s.Name);
+                if(!labels.TryGetValue(key,out var label)){
+                    if(labels.Count>=256)labels.Clear();
+                    labels[key]=label=key.Item2+" ["+key.Item1+"]";
+                }
+                values[label]=s.HasLevel?s.Level:s.HasDuration?s.Duration:s.HasCount?s.Count:1;
+            }
             return values;
+        }
+        void Recycle(Dictionary<string,int> snapshot){
+            snapshot.Clear();
+            if(available.Count<32)available.Push(snapshot);
         }
         private void Begin(CardUsingEventArgs e,bool automatic)
         {
@@ -100,22 +133,29 @@ namespace KagerouPrototype
         {
             if(!pending.TryGetValue(e,out var row))return;
             pending.Remove(e);
-            if(canceled||!row.Executed){entries.Remove(row);return;}
+            if(canceled||!row.Executed){
+                foreach(var values in row.Before.Values)Recycle(values);
+                entries.Remove(row);return;
+            }
             ResolveLine(row);
         }
-        private static void ResolveLine(Entry row)
+        private void ResolveLine(Entry row)
         {
             var text=new StringBuilder(row.Label);
             foreach(var pair in row.Before)
             {
-                var after=Stats(pair.Key);var changes=new List<string>();
-                foreach(var key in pair.Value.Keys.Union(after.Keys)){
-                    pair.Value.TryGetValue(key,out int before);after.TryGetValue(key,out int now);
-                    if(before!=now)changes.Add(key+" "+before+"→"+now);
+                var after=Stats(pair.Key);bool any=false;
+                void Change(string key,int before,int now){
+                    if(before==now)return;
+                    if(!any)text.Append("\n  ").Append(pair.Key.Name).Append("  ");
+                    else text.Append(", ");
+                    text.Append(key).Append(' ').Append(before).Append('→').Append(now);any=true;
                 }
-                if(changes.Count>0)text.Append("\n  ").Append(pair.Key.Name).Append("  ").Append(string.Join(", ",changes));
+                foreach(var kv in pair.Value){after.TryGetValue(kv.Key,out int now);Change(kv.Key,kv.Value,now);}
+                foreach(var kv in after)if(!pair.Value.ContainsKey(kv.Key))Change(kv.Key,0,kv.Value);
+                Recycle(after);Recycle(pair.Value);
             }
-            row.Result=text.ToString();row.Before=null;
+            row.Result=text.ToString();row.Before=null;row.Card=null;
         }
         private string Format(bool partial)
         {
@@ -133,12 +173,20 @@ namespace KagerouPrototype
             if(turn<=0||finished!=null)return;
             foreach(var entry in pending.Values)if(entry.Executed)ResolveLine(entry);
             pending.Clear();finished=Format(false);completed=finished;
+            Enqueue(savePath,finished);
+        }
+        // Only immutable text and path leave Unity's thread. Serialize replacements
+        // so a slow old turn cannot overwrite a newer report.
+        static void Enqueue(string path,string text){
+            writer=writer.ContinueWith(_=>WriteReport(path,text),TaskScheduler.Default);
+        }
+        static void WriteReport(string savePath,string finished){
             string temp=savePath+"."+Guid.NewGuid().ToString("N")+".tmp";
             try {
                 Directory.CreateDirectory(Path.GetDirectoryName(savePath));File.WriteAllText(temp,finished,new UTF8Encoding(false));
                 if(File.Exists(savePath))File.Replace(temp,savePath,null);else File.Move(temp,savePath);
             } catch(Exception ex) { Debug.LogWarning("[Kagerou turn report] "+ex.Message); }
-            finally {try{if(File.Exists(temp))File.Delete(temp);}catch(IOException){}}
+            finally {try{if(File.Exists(temp))File.Delete(temp);}catch(Exception ex)when(ex is IOException||ex is UnauthorizedAccessException){}}
         }
         public static string Latest()
         {
@@ -172,7 +220,7 @@ namespace KagerouPrototype
         {
             BattleLogOutput.FlushWhenIdle();
             var k=Keyboard.current;
-            if(Application.isFocused && k!=null && k.ctrlKey.isPressed && k.shiftKey.isPressed && k.cKey.wasPressedThisFrame &&
+            if(BattleTurnReport.Enabled && Application.isFocused && k!=null && k.ctrlKey.isPressed && k.shiftKey.isPressed && k.cKey.wasPressedThisFrame &&
                 LBoL.Presentation.GameMaster.Instance?.CurrentGameRun?.Battle!=null){
                 BattleTurnReport.Copy(out notice);until=Time.unscaledTime+1.5f;
             }

@@ -1358,8 +1358,8 @@ KgH11:
   UpgradedDescription: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir.\n1 kurt çağır.\nBirikmez."
 KgH12:
   Name: "Aynı Adımda"
-  Description: "Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.\n|Ay Dönüşü|.\nBirikmez."
-  UpgradedDescription: "Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.\n|Ay Dönüşü|.\nBirikmez."
+  Description: "Sahada en az 2 kurt varsa ve en yüksek Güç ile en düşük Güç arasındaki fark en fazla 1 ise gönderilen kurtlar bir kez daha ısırır.\n|Ay Dönüşü|.\nBirikmez."
+  UpgradedDescription: "Sahada en az 2 kurt varsa ve en yüksek Güç ile en düşük Güç arasındaki fark en fazla 1 ise gönderilen kurtlar bir kez daha ısırır.\n|Ay Dönüşü|.\nBirikmez."
 KgH13:
   Name: "Ayak Uydur"
   Description: "Dönen kurtlar 2 Güç kazanır.\n1 kurt geri çağır.\nBirikmez."
@@ -1402,8 +1402,8 @@ KgH21:
   UpgradedDescription: "Elden oynanan bir kart 1 kurt gönderip geri çektiğinde hangisi olduğunu seç.\nBirikmez."
 KgH22:
   Name: "Büyüyen Sürü"
-  Description: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir.\nBirikmez."
-  UpgradedDescription: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver. Yalnız Kurt ile etkisizdir.\nBirikmez."
+  Description: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver.\nYalnız Kurt etkinken oynanamaz.\nBirikmez."
+  UpgradedDescription: "Temel kurt sınırı 4 olur. 2 kurt çağır.\nHer tur ikinci gönderimden sonra 1 kurdu geri çağır ve bu savaş için tüm kurtlara 2 Güç ver.\nYalnız Kurt etkinken oynanamaz.\nBirikmez."
 KgH23:
   Name: "Öldürücü Darbe"
   Description: "Her tur en az 10 Güçle gönderilen ilk kurt bir kez daha ısırır.\nAktif olarak Dolunaya gir.\nBirikmez."
@@ -1450,8 +1450,8 @@ KgH33:
   UpgradedDescription: "Her tur gönderilen ilk kurt aynı Güçte bir |Karşılık| kopyası bırakır. Yer kaplamaz ve sonraki turunun başında kaybolur.\nBirikmez."
 KgH34:
   Name: "Mehtap Toplanışı"
-  Description: "Bir sonraki turunun başına kadar kurt sınırını 1 artır (en fazla 5).\n1 kurt çağır. Mevcut kurtlar 2 Güç kazanır."
-  UpgradedDescription: "Bir sonraki turunun başına kadar kurt sınırını 1 artır (en fazla 5).\n1 kurt çağır. Mevcut kurtlar 2 Güç kazanır."
+  Description: "Bir sonraki turunun başına kadar kurt sınırını 1 artır (en fazla 5).\n1 kurt çağır. Mevcut kurtlar 2 Güç kazanır.\nYalnız Kurt etkinken oynanamaz."
+  UpgradedDescription: "Bir sonraki turunun başına kadar kurt sınırını 1 artır (en fazla 5).\n1 kurt çağır. Mevcut kurtlar 2 Güç kazanır.\nYalnız Kurt etkinken oynanamaz."
 KgH35:
   Name: "Parçalayan Isırıklar"
   Description: "Hedefi 2 kez ısırması için 1 kurt gönder.\nBu ısırıklar için Güç en az 6 sayılır."

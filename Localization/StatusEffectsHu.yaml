@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "Aktív fázisváltáskor, a jelenlévő farkasok 1 Erőt kapnak."
 KgMoonShiftRule:
   Name: Holdváltás
-  Description: '{ManualMoonForecast}
-
-    Lépj előre a választott távolsággal és csak a céljutalmat kapd meg. Fázis nélkül véletlenszerű kezdőfázist állít be.'
-  Brief: '{ManualMoonForecast}
-
-    Lépj előre a választott távolsággal és csak a céljutalmat kapd meg. Fázis nélkül véletlenszerű kezdőfázist állít be.'
+  Description: "{ManualMoonForecast}\nLépj előre a választott távolsággal és csak a céljutalmat kapd meg. Fázis nélkül véletlenszerű kezdőfázist állít be.\nMinden aktív Holdváltás egyszer számít, a távolságtól függetlenül."
+  Brief: "{ManualMoonForecast}\nLépj előre a választott távolsággal és csak a céljutalmat kapd meg. Fázis nélkül véletlenszerű kezdőfázist állít be.\nMinden aktív Holdváltás egyszer számít, a távolságtól függetlenül."
 KgAbilityR26:
   Name: Határtalan holdárny
   Description: 'Minden köröd elején lépj |Telihold|-ba.
@@ -479,19 +475,11 @@ KgHuntingPack:
     A Tűzerő növeli minden farkas Erejét.
 
     Hívj vissza 1-et körönként alap Erővel. Az arany jelöli a következő farkast.'
-  Description: 'Itt {Waiting}/{PackSize} · Korlát {PackCap} · Elérhető {AvailableWolves}
-
-    Csak támadóállású farkasok küldhetők. Erejükkel harapnak, majd távoznak.
-
-    A Tűzerő növeli minden farkas Erejét.
-
-    Hívj vissza 1-et körönként alap Erővel. Az arany jelöli a következő farkast.
-
-    |Ellentámadás| Nem küldhető. Ha ellenséges támadás életvesztést okozna, a farkas Erejéig blokkol, az Erejét a támadóra méri, majd távozik.'
+  Description: "Itt {Waiting}/{PackSize} · Korlát {PackCap} · Elérhető {AvailableWolves}\nCsak támadóállású farkasok küldhetők. Erejükkel harapnak, majd távoznak.\nA Tűzerő növeli minden farkas Erejét.\nHívj vissza 1-et körönként alap Erővel. Az arany jelöli a következő farkast.\n|Ellentámadás| Nem küldhető. Kitérés, blokk és védőpajzs után, ha ellenséges támadás életvesztést okozna, a farkas Erejéig blokkol, az Erejét a támadóra méri, majd távozik."
 KgWolfGuardRule:
   Name: Ellentámadás
-  Brief: Nem küldhető. Ha ellenséges támadás életvesztést okozna, a farkas Erejéig blokkol, az Erejét a támadóra méri, majd távozik.
-  Description: Nem küldhető. Ha ellenséges támadás életvesztést okozna, a farkas Erejéig blokkol, az Erejét a támadóra méri, majd távozik.
+  Brief: "Nem küldhető. Kitérés, blokk és védőpajzs után, ha ellenséges támadás életvesztést okozna, a farkas Erejéig blokkol, az Erejét a támadóra méri, majd távozik."
+  Description: "Nem küldhető. Kitérés, blokk és védőpajzs után, ha ellenséges támadás életvesztést okozna, a farkas Erejéig blokkol, az Erejét a támadóra méri, majd távozik."
 KgInscription:
   Name: Felirat
   Brief: Minden fázis 1 jelet tárol (Ikerhold tükörrel 2-t). Ha megtelt, a legrégebbi lecserélődik.
@@ -546,8 +534,8 @@ KgAbilityH11:
   Description: "A harapások minden más jelenlévő farkas után 3 extra sebzést okoznak."
 KgAbilityH12:
   Name: Lépést tartva
-  Brief: Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.
-  Description: Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.
+  Brief: Ha legalább 2 farkas van a pályán, és a legnagyobb és legkisebb Erő különbsége legfeljebb 1, az elküldött farkasok még egyszer harapnak.
+  Description: Ha legalább 2 farkas van a pályán, és a legnagyobb és legkisebb Erő különbsége legfeljebb 1, az elküldött farkasok még egyszer harapnak.
 KgAbilityH13:
   Name: Tartsd a tempót
   Brief: A visszatérő farkasok 2 Erőt kapnak.

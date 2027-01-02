@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "Evreye aktif olarak girdiğinde, mevcut kurtlar 1 Güç kazanır."
 KgMoonShiftRule:
   Name: Ay Kayışı
-  Description: '{ManualMoonForecast}
-
-    Seçilen mesafe kadar ilerle ve yalnızca varış ödülünü al. Evre yoksa rastgele başlangıç evresi belirle.'
-  Brief: '{ManualMoonForecast}
-
-    Seçilen mesafe kadar ilerle ve yalnızca varış ödülünü al. Evre yoksa rastgele başlangıç evresi belirle.'
+  Description: "{ManualMoonForecast}\nSeçilen mesafe kadar ilerle ve yalnızca varış ödülünü al. Evre yoksa rastgele başlangıç evresi belirle.\nHer etkin Ay Kayışı mesafeden bağımsız olarak bir kez sayılır."
+  Brief: "{ManualMoonForecast}\nSeçilen mesafe kadar ilerle ve yalnızca varış ödülünü al. Evre yoksa rastgele başlangıç evresi belirle.\nHer etkin Ay Kayışı mesafeden bağımsız olarak bir kez sayılır."
 KgAbilityR26:
   Name: Sınırsız Ay Gölgesi
   Description: 'Her turunun başında |Dolunay| evresine gir.
@@ -479,19 +475,11 @@ KgHuntingPack:
     Ateşgücü her kurdun Gücünü artırır.
 
     Her tur taban Güçle 1 tanesini geri çağır. Altın renk sıradaki kurdu işaretler.'
-  Description: 'Burada {Waiting}/{PackSize} · Sınır {PackCap} · Uygun {AvailableWolves}
-
-    Yalnızca saldırı duruşundaki kurtlar gönderilebilir. Güçleri kadar ısırır ve ayrılırlar.
-
-    Ateşgücü her kurdun Gücünü artırır.
-
-    Her tur taban Güçle 1 tanesini geri çağır. Altın renk sıradaki kurdu işaretler.
-
-    |Karşılık| Gönderilemez. Bir düşman saldırısı can kaybettireceğinde kurdun Gücü kadarını engeller, saldırgana Gücü kadar vurur ve ayrılır.'
+  Description: "Burada {Waiting}/{PackSize} · Sınır {PackCap} · Uygun {AvailableWolves}\nYalnızca saldırı duruşundaki kurtlar gönderilebilir. Güçleri kadar ısırır ve ayrılırlar.\nAteşgücü her kurdun Gücünü artırır.\nHer tur taban Güçle 1 tanesini geri çağır. Altın renk sıradaki kurdu işaretler.\n|Karşılık| Gönderilemez. Sıyrılma, blok ve bariyer sonrası, bir düşman saldırısı can kaybettireceğinde kurdun Gücü kadarını engeller, saldırgana Gücü kadar vurur ve ayrılır."
 KgWolfGuardRule:
   Name: Karşılık
-  Brief: Gönderilemez. Bir düşman saldırısı can kaybettireceğinde kurdun Gücü kadarını engeller, saldırgana Gücü kadar vurur ve ayrılır.
-  Description: Gönderilemez. Bir düşman saldırısı can kaybettireceğinde kurdun Gücü kadarını engeller, saldırgana Gücü kadar vurur ve ayrılır.
+  Brief: "Gönderilemez. Sıyrılma, blok ve bariyer sonrası, bir düşman saldırısı can kaybettireceğinde kurdun Gücü kadarını engeller, saldırgana Gücü kadar vurur ve ayrılır."
+  Description: "Gönderilemez. Sıyrılma, blok ve bariyer sonrası, bir düşman saldırısı can kaybettireceğinde kurdun Gücü kadarını engeller, saldırgana Gücü kadar vurur ve ayrılır."
 KgInscription:
   Name: Nakış
   Brief: Her evre 1 işaret tutar (İkiz Ay Aynasıyla 2). Dolduğunda en eski işaret değişir.
@@ -546,8 +534,8 @@ KgAbilityH11:
   Description: "Isırıklar mevcut diğer her kurt başına 3 ek hasar verir."
 KgAbilityH12:
   Name: Aynı Adımda
-  Brief: Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
-  Description: Aynı Güce sahip 2 veya daha fazla kurt varken gönderilen kurtlar bir kez daha ısırır.
+  Brief: Sahada en az 2 kurt varsa ve en yüksek Güç ile en düşük Güç arasındaki fark en fazla 1 ise gönderilen kurtlar bir kez daha ısırır.
+  Description: Sahada en az 2 kurt varsa ve en yüksek Güç ile en düşük Güç arasındaki fark en fazla 1 ise gönderilen kurtlar bir kez daha ısırır.
 KgAbilityH13:
   Name: Ayak Uydur
   Brief: Dönen kurtlar 2 Güç kazanır.

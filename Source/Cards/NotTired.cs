@@ -46,7 +46,7 @@ namespace KagerouPrototype
 
     public sealed class KgAbilityU59Def : KgStatusTemplate
     {
-        protected override string StatusArt => "icon-U51-hold-out";
+        protected override string StatusArt => FullCardArt.For("U59", "art-20261210-U59");
         public override StatusEffectConfig MakeConfig()
         {
             var config = base.MakeConfig();

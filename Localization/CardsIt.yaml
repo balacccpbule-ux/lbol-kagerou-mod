@@ -1358,8 +1358,8 @@ KgH11:
   UpgradedDescription: "I morsi infliggono 3 danni extra per ogni altro lupo presente.\nChiama 1 lupo.\nNon cumulabile."
 KgH12:
   Name: "Al passo"
-  Description: "Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.\n|Ribaltamento lunare|.\nNon cumulabile."
-  UpgradedDescription: "Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.\n|Ribaltamento lunare|.\nNon cumulabile."
+  Description: "Con almeno 2 lupi in campo e una differenza di 1 o meno tra la Forza massima e minima, i lupi inviati mordono una volta in più.\n|Ribaltamento lunare|.\nNon cumulabile."
+  UpgradedDescription: "Con almeno 2 lupi in campo e una differenza di 1 o meno tra la Forza massima e minima, i lupi inviati mordono una volta in più.\n|Ribaltamento lunare|.\nNon cumulabile."
 KgH13:
   Name: "Tenere il passo"
   Description: "I lupi che rientrano ottengono 2 Forza.\nRichiama 1 lupo.\nNon cumulabile."
@@ -1402,8 +1402,8 @@ KgH21:
   UpgradedDescription: "Quando una carta giocata dalla mano invia o ritira 1 lupo, scegli quale.\nNon cumulabile."
 KgH22:
   Name: "Branco crescente"
-  Description: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario.\nNon cumulabile."
-  UpgradedDescription: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento. Nessun effetto con Lupo solitario.\nNon cumulabile."
+  Description: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento.\nNon giocabile con Lupo solitario attivo.\nNon cumulabile."
+  UpgradedDescription: "Limite base di 4 lupi. Chiama 2 lupi.\nDopo il secondo invio di ogni turno, richiama 1 lupo e dai a tutti i lupi 2 Forza per questo combattimento.\nNon giocabile con Lupo solitario attivo.\nNon cumulabile."
 KgH23:
   Name: "Colpo mortale"
   Description: "Il primo lupo inviato con almeno 10 Forza ogni turno morde una volta in più.\nEntra attivamente in Luna piena.\nNon cumulabile."
@@ -1450,8 +1450,8 @@ KgH33:
   UpgradedDescription: "Il primo lupo inviato ogni turno lascia un sosia in |Contrattacco| con la stessa Forza. Non occupa slot e svanisce all'inizio del prossimo turno.\nNon cumulabile."
 KgH34:
   Name: "Raduno lunare"
-  Description: "Aumenta il limite di lupi di 1 (max 5) fino all’inizio del tuo prossimo turno.\nChiama 1 lupo. I lupi presenti ottengono 2 Forza."
-  UpgradedDescription: "Aumenta il limite di lupi di 1 (max 5) fino all’inizio del tuo prossimo turno.\nChiama 1 lupo. I lupi presenti ottengono 2 Forza."
+  Description: "Aumenta il limite di lupi di 1 (max 5) fino all’inizio del tuo prossimo turno.\nChiama 1 lupo. I lupi presenti ottengono 2 Forza.\nNon giocabile con Lupo solitario attivo."
+  UpgradedDescription: "Aumenta il limite di lupi di 1 (max 5) fino all’inizio del tuo prossimo turno.\nChiama 1 lupo. I lupi presenti ottengono 2 Forza.\nNon giocabile con Lupo solitario attivo."
 KgH35:
   Name: "Morsi strazianti"
   Description: "Invia 1 lupo a mordere il bersaglio 2 volte.\nPer questi morsi, la Forza minima è 6."

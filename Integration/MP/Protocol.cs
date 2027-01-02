@@ -11,6 +11,9 @@ namespace KagerouMpCompat {
  [Serializable] public sealed class ViewSnapshot {
   public int Protocol=WireProtocol.Current,Sequence;public string Version=Plugin.Version,Epoch;
   public bool InCombat,MoonMode,HasMantle,Triangle;
+  // Optional outer scalar. Old v10 readers ignore it and the bounded binary
+  // records remain byte-compatible. No talent or action is granted to a player.
+  public bool FollowUpReady;
   public string FuryMana;
   public string NeedleProgress;
   public string MoonMomentumProgress;
@@ -33,6 +36,7 @@ namespace KagerouMpCompat {
   [NonSerialized] public MoonLevelDetails[] Levels;
   [NonSerialized] public CardView[] Cards;
   public void Pack(){
+   FollowUpReady=Hunt?.Wolves?.CanAssist==true;
    using(var stream=new MemoryStream())using(var w=new BinaryWriter(stream,Encoding.UTF8,true)){
     w.Write(Levels?.Length??0);foreach(var x in Levels??Array.Empty<MoonLevelDetails>()){w.Write(x.PermanentLevel);w.Write(x.BattleBonus);w.Write(x.InfiniteRotation);w.Write(x.MemoryBonus);w.Write(x.Cap);w.Write(x.OrdinaryCap);w.Write(x.TemporaryBonus);w.Write(x.RotationBonus);}
     w.Write(Cards?.Length??0);foreach(var c in Cards??Array.Empty<CardView>()){w.Write(c.Key);w.Write(c.Id);w.Write(c.Cost);w.Write(c.Upgraded);w.Write(c.Zone);w.Write(c.Summoned);w.Write(c.Fumo);w.Write(c.Call);w.Write(c.PermanentCall);w.Write(c.Dispatch);
@@ -50,7 +54,12 @@ namespace KagerouMpCompat {
     for(int i=0;i<n;i++){var c=new CardView{Key=r.ReadString(),Id=r.ReadString(),Cost=r.ReadString(),Upgraded=r.ReadBoolean(),Zone=r.ReadInt32(),Summoned=r.ReadBoolean(),Fumo=r.ReadBoolean(),Call=r.ReadBoolean(),PermanentCall=r.ReadBoolean()};
      c.Dispatch=r.ReadBoolean();
      c.Loyalty=r.ReadInt32();if(c.Loyalty<0||c.Loyalty>9)return false;int k=r.ReadInt32();if(k<0||k>10)return false;c.Values=new NumericView[k];for(int j=0;j<k;j++)c.Values[j]=new NumericView{Key=r.ReadString(),Value=r.ReadString()};Cards[i]=c;}
-    return HuntView.Read(r,MoonMode,InCombat,out Hunt)&&stream.Position==stream.Length;
+    if(!HuntView.Read(r,MoonMode,InCombat,out Hunt)||stream.Position!=stream.Length)return false;
+    if(FollowUpReady){
+     if(Hunt?.Wolves==null||!InCombat)return false;
+     Hunt.Wolves.SetRemoteAssistReady();
+    }
+    return true;
    }}catch(ArgumentException){return false;}catch(FormatException){return false;}catch(IOException){return false;}
   }
  }

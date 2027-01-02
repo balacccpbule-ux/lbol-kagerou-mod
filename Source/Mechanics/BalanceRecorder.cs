@@ -29,6 +29,13 @@ namespace KagerouPrototype {
    public bool enemyPhase,upgraded,infiniteRotation;
    public string[] deck,hand,draw,discard,exile,enemies,exhibits;
   }
+  // Optional subrecord keeps existing schema 3/4 readers and small event rows compatible.
+  [Serializable] private sealed class PackRecord {
+   public int version=1,slot=-1,plannedBites,dispatches,prevented,counterDamage,blocked,shielded;
+   public bool counterResolved;
+   public int capacity,next=-1,fireBonus,slots;
+   public int[] might,stance,marks,olderMarks;
+  }
   internal string RecordingRunId=Guid.NewGuid().ToString("N");
   // Observing the backing streams avoids invoking a modded RNG getter or taking a roll.
   static FieldInfo StreamField(string name)=>typeof(GameRunController).GetField("<"+name+">k__BackingField",BindingFlags.Instance|BindingFlags.NonPublic);
@@ -81,8 +88,14 @@ namespace KagerouPrototype {
     Record("battle_start");
    }catch(Exception e){Debug.LogWarning("[Kagerou BalanceLog] "+e.Message);CloseBalanceLog();}
   }
-  private void CloseBalanceLog(){balanceOutput?.Dispose();balanceOutput=null;balancePath=null;}
-  protected override void OnLeaveBattle(){CloseBalanceLog();base.OnLeaveBattle();}
+  private void CloseBalanceLog(){
+   var writer=balanceOutput;
+   balanceOutput=null;balancePath=null;
+   // Identity numbers are local to the stream. Retaining the card also retains
+   // its battle until the next logged fight, possibly past a change to Off.
+   recordedCards.Clear();
+   writer?.Dispose();
+  }
   internal void RecordSelection(Interaction choice){
    if(balancePath==null)return;
    var cards=choice is SelectCardInteraction select?select.SelectedCards:
@@ -96,6 +109,9 @@ namespace KagerouPrototype {
   }
   string CardIdentity(Card card)=>BattleCardKey(card)+"|"+card.InstanceId+":"+card.Id+(card.IsUpgraded?"+":"")+":"+card.Zone+(card.IsCopy?":copy":"");
   public void Record(string kind,string detail=null,int amount=0,bool upgraded=false,CardUsingEventArgs use=null,string[] selected=null,bool canceled=false,GameEventArgs evidence=null,string eventMana=null,Card eventCard=null){
+   RecordCore(kind,detail,amount,upgraded,use,selected,canceled,evidence,eventMana,eventCard);
+  }
+  private void RecordCore(string kind,string detail=null,int amount=0,bool upgraded=false,CardUsingEventArgs use=null,string[] selected=null,bool canceled=false,GameEventArgs evidence=null,string eventMana=null,Card eventCard=null,PackRecord packInfo=null){
    if(balancePath==null||Rules==null)return;
    try {
     bool checkpoint=kind=="battle_start"||kind=="turn_start"||kind=="turn_end"||kind=="battle_ending"||kind=="battle_end";
@@ -112,7 +128,7 @@ namespace KagerouPrototype {
      runId=RecordingRunId,sequence=++balanceSequence,stage=GameRun.CurrentStage?.Index??-1,
      act=GameRun.CurrentStation?.Act??-1,stationLevel=GameRun.CurrentStation?.Level??-1,group=Battle.EnemyGroup?.Id,mana=Battle.BattleMana.ToString(),baseMana=GameRun.BaseMana.ToString(),
      battleRng=full?StreamState(BattleStream):null,cardRng=full?StreamState(CardStream):null,shuffleRng=full?StreamState(ShuffleStream):null,identities=full?Battle.EnumerateAllCards().Select(CardIdentity).ToArray():null,
-     permanentMoonLevels=full?LunarProgress.Copy().Levels:null,selected=selected,canceled=use?.IsCanceled??evidence?.IsCanceled??canceled,
+     permanentMoonLevels=full?LunarProgress.Levels:null,selected=selected,canceled=use?.IsCanceled??evidence?.IsCanceled??canceled,
      cardKey=use?.Card==null?-1:BattleCardKey(use.Card),cardInstance=use?.Card.InstanceId??-1,targetIndex=use?.Selector?.Type==LBoL.Base.TargetType.SingleEnemy?use.Selector.SelectedEnemy?.RootIndex??-1:-1,payment=use?.ConsumingMana.ToString(),
      playerStatuses=full?StatusEffects.Select(e=>e.Id+":"+(e.HasLevel?e.Level:0)+":"+(e.HasDuration?e.Duration:0)).ToArray():null,
      outcome=kind=="battle_end"||kind=="battle_ending"?recordedOutcome??"unknown":null,
@@ -122,7 +138,25 @@ namespace KagerouPrototype {
      fatigue=Rules.ActiveFatigue,phase=Rules.Phase,moonLevel=Rules.MoonLevel,firepower=GetStatusEffect<LBoL.Core.StatusEffects.Firepower>()?.Level??0,tempFirepower=GetStatusEffect<LBoL.Core.StatusEffects.TempFirepower>()?.Level??0,moonExpires=Rules.MoonExpires,manualCount=Rules.ManualCount,enemyPhase=Rules.EnemyPhase,rotationCharges=Rules.RotationCharges,infiniteRotation=Rules.InfiniteRotation,
      deck=full?GameRun.BaseDeck.Select(c=>c.Id+(c.IsUpgraded?"+":"")).ToArray():null,hand=full?Battle.HandZone.Select(c=>c.Id).ToArray():null,
      draw=full?Battle.DrawZone.Select(c=>c.Id).ToArray():null,discard=full?Battle.DiscardZone.Select(c=>c.Id).ToArray():null,exile=full?Battle.ExileZone.Select(c=>c.Id).ToArray():null,enemies=full?Battle.AllAliveEnemies.Select(x=>x.Id+":"+x.Hp).ToArray():null};
-    balanceOutput.Append(JsonUtility.ToJson(r),checkpoint);
+    var json=JsonUtility.ToJson(r);
+    if(full&&MoonMode){
+     packInfo??=new PackRecord();
+     packInfo.slots=LunarProgress.Slots;
+     packInfo.marks=LunarProgress.Marks;packInfo.olderMarks=LunarProgress.OlderMarks;
+     var pack=Pack;
+     if(pack!=null){
+      packInfo.dispatches=pack.DispatchCount;
+      packInfo.capacity=pack.Capacity;packInfo.next=pack.Next;packInfo.fireBonus=pack.FireBonus;
+      // Positions 0..4 are real slots. Position 5 is the temporary echo.
+      packInfo.might=new int[MoonPack.ActorLimit];packInfo.stance=new int[MoonPack.ActorLimit];
+      for(int i=0;i<MoonPack.ActorLimit;i++){
+       packInfo.might[i]=i<pack.Count||pack.Present(i)?pack[i]:0;
+       packInfo.stance[i]=pack.PresentationState(i);
+      }
+     }
+    }
+    if(packInfo!=null)json=json.Substring(0,json.Length-1)+",\"wolf\":"+JsonUtility.ToJson(packInfo)+"}";
+    balanceOutput.Append(json,checkpoint);
    }catch(Exception e){Debug.LogWarning("[Kagerou BalanceLog] "+e.Message);CloseBalanceLog();}
   }
  }

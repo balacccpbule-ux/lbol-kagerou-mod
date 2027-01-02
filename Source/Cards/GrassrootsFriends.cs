@@ -184,13 +184,14 @@ namespace KagerouPrototype
         static void Postfix(GameRunController __instance) { if (__instance.Battle != null) For(__instance.Battle); }
         GrassrootsTurn(BattleController battle)
         {
-            battle.Player.TurnStarting.AddHandler(_ =>
+            var subscriptions = BattleSubscriptions.For(battle);
+            subscriptions.HandleEvent(battle.Player.TurnStarting, _ =>
             {
                 LastTurnLostLife = LostLife;
                 LostLife = 0;
                 Delivered = false;
             }, GameEventPriority.Highest);
-            battle.Player.DamageReceived.AddHandler(e =>
+            subscriptions.HandleEvent(battle.Player.DamageReceived, e =>
             {
                 if (!e.IsCanceled && e.Target == battle.Player && e.DamageInfo.Damage > 0)
                     LostLife += (int)Math.Ceiling(e.DamageInfo.Damage);

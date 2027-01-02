@@ -1358,8 +1358,8 @@ KgH11:
   UpgradedDescription: "Cú cắn gây thêm 3 sát thương cho mỗi sói khác có mặt.\nGọi 1 sói.\nKhông cộng dồn."
 KgH12:
   Name: "Đồng Điệu"
-  Description: "Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.\n|Đảo Trăng|.\nKhông cộng dồn."
-  UpgradedDescription: "Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.\n|Đảo Trăng|.\nKhông cộng dồn."
+  Description: "Khi có ít nhất 2 sói trên sân và chênh lệch giữa Uy Lực cao nhất và thấp nhất không quá 1, sói được phái cắn thêm một lần.\n|Đảo Trăng|.\nKhông cộng dồn."
+  UpgradedDescription: "Khi có ít nhất 2 sói trên sân và chênh lệch giữa Uy Lực cao nhất và thấp nhất không quá 1, sói được phái cắn thêm một lần.\n|Đảo Trăng|.\nKhông cộng dồn."
 KgH13:
   Name: "Bám Sát"
   Description: "Sói quay lại nhận 2 Uy Lực.\nTriệu hồi lại 1 sói.\nKhông cộng dồn."
@@ -1402,8 +1402,8 @@ KgH21:
   UpgradedDescription: "Khi lá bài đánh từ tay phái hoặc thu hồi 1 sói, hãy chọn con nào.\nKhông cộng dồn."
 KgH22:
   Name: "Bầy Sói Lớn Dần"
-  Description: "Giới hạn cơ bản là 4 sói. Gọi 2 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này. Không có tác dụng với Sói Cô Độc.\nKhông cộng dồn."
-  UpgradedDescription: "Giới hạn cơ bản là 4 sói. Gọi 2 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này. Không có tác dụng với Sói Cô Độc.\nKhông cộng dồn."
+  Description: "Giới hạn cơ bản là 4 sói. Gọi 2 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này.\nKhông thể chơi khi Sói Cô Độc có hiệu lực.\nKhông cộng dồn."
+  UpgradedDescription: "Giới hạn cơ bản là 4 sói. Gọi 2 sói.\nSau lần phái sói thứ hai mỗi lượt, gọi 1 sói về và tăng 2 Uy Lực cho mọi sói trong trận này.\nKhông thể chơi khi Sói Cô Độc có hiệu lực.\nKhông cộng dồn."
 KgH23:
   Name: "Đòn Kết Liễu"
   Description: "Con sói đầu tiên được phái với ít nhất 10 Uy Lực mỗi lượt cắn thêm một lần.\nChủ động vào Trăng Tròn.\nKhông cộng dồn."
@@ -1450,8 +1450,8 @@ KgH33:
   UpgradedDescription: "Con sói đầu tiên được phái mỗi lượt để lại 1 phân thân |Phản Đòn| cùng Uy Lực. Không chiếm chỗ và tan biến đầu lượt sau.\nKhông cộng dồn."
 KgH34:
   Name: "Tụ Họp Dưới Trăng"
-  Description: "Tăng giới hạn sói thêm 1 (tối đa 5) cho đến đầu lượt tiếp theo của bạn.\nGọi 1 sói. Sói đang có mặt nhận 2 Uy Lực."
-  UpgradedDescription: "Tăng giới hạn sói thêm 1 (tối đa 5) cho đến đầu lượt tiếp theo của bạn.\nGọi 1 sói. Sói đang có mặt nhận 2 Uy Lực."
+  Description: "Tăng giới hạn sói thêm 1 (tối đa 5) cho đến đầu lượt tiếp theo của bạn.\nGọi 1 sói. Sói đang có mặt nhận 2 Uy Lực.\nKhông thể chơi khi Sói Cô Độc có hiệu lực."
+  UpgradedDescription: "Tăng giới hạn sói thêm 1 (tối đa 5) cho đến đầu lượt tiếp theo của bạn.\nGọi 1 sói. Sói đang có mặt nhận 2 Uy Lực.\nKhông thể chơi khi Sói Cô Độc có hiệu lực."
 KgH35:
   Name: "Cắn Xé"
   Description: "Phái 1 sói cắn mục tiêu 2 lần.\nUy Lực tối thiểu cho các cú cắn này là 6."

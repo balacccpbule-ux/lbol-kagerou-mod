@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "Ao entrar ativamente em uma fase, os lobos presentes ganham 1 de Força."
 KgMoonShiftRule:
   Name: Desvio lunar
-  Description: '{ManualMoonForecast}
-
-    Avance a distância escolhida e receba apenas a recompensa do destino. Sem fase, define uma fase inicial aleatória.'
-  Brief: '{ManualMoonForecast}
-
-    Avance a distância escolhida e receba apenas a recompensa do destino. Sem fase, define uma fase inicial aleatória.'
+  Description: "{ManualMoonForecast}\nAvance a distância escolhida e receba apenas a recompensa do destino. Sem fase, define uma fase inicial aleatória.\nCada Desvio lunar ativo conta uma vez, seja qual for a distância."
+  Brief: "{ManualMoonForecast}\nAvance a distância escolhida e receba apenas a recompensa do destino. Sem fase, define uma fase inicial aleatória.\nCada Desvio lunar ativo conta uma vez, seja qual for a distância."
 KgAbilityR26:
   Name: Sombra lunar sem limites
   Description: 'No início de cada um dos seus turnos, entre em |Lua cheia|.
@@ -479,19 +475,11 @@ KgHuntingPack:
     Poder de Fogo aumenta a Força de cada lobo.
 
     Recolha 1 por turno com Força base. Dourado marca o próximo lobo.'
-  Description: 'Aqui {Waiting}/{PackSize} · Limite {PackCap} · Disponíveis {AvailableWolves}
-
-    Apenas lobos em postura de ataque podem ser enviados. Eles mordem pela sua Força e saem.
-
-    Poder de Fogo aumenta a Força de cada lobo.
-
-    Recolha 1 por turno com Força base. Dourado marca o próximo lobo.
-
-    |Contra-ataque| Não pode ser enviado. Quando um ataque inimigo custaria vida, bloqueia até a Força do lobo, causa sua Força ao atacante e sai.'
+  Description: "Aqui {Waiting}/{PackSize} · Limite {PackCap} · Disponíveis {AvailableWolves}\nApenas lobos em postura de ataque podem ser enviados. Eles mordem pela sua Força e saem.\nPoder de Fogo aumenta a Força de cada lobo.\nRecolha 1 por turno com Força base. Dourado marca o próximo lobo.\n|Contra-ataque| Não pode ser enviado. Após esquiva, bloqueio e barreira, quando um ataque inimigo custaria vida, bloqueia até a Força do lobo, causa sua Força ao atacante e sai."
 KgWolfGuardRule:
   Name: Contra-ataque
-  Brief: Não pode ser enviado. Quando um ataque inimigo custaria vida, bloqueia até a Força do lobo, causa sua Força ao atacante e sai.
-  Description: Não pode ser enviado. Quando um ataque inimigo custaria vida, bloqueia até a Força do lobo, causa sua Força ao atacante e sai.
+  Brief: "Não pode ser enviado. Após esquiva, bloqueio e barreira, quando um ataque inimigo custaria vida, bloqueia até a Força do lobo, causa sua Força ao atacante e sai."
+  Description: "Não pode ser enviado. Após esquiva, bloqueio e barreira, quando um ataque inimigo custaria vida, bloqueia até a Força do lobo, causa sua Força ao atacante e sai."
 KgInscription:
   Name: Inscrição
   Brief: Cada fase guarda 1 marca, ou 2 com o Espelho da lua gêmea. A marca mais antiga é substituída quando cheia.
@@ -546,8 +534,8 @@ KgAbilityH11:
   Description: "Mordidas causam 3 de dano extra por outro lobo presente."
 KgAbilityH12:
   Name: No passo
-  Brief: Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.
-  Description: Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.
+  Brief: Se houver pelo menos 2 lobos em campo e a diferença entre a maior e a menor Força for de até 1, os lobos enviados mordem mais uma vez.
+  Description: Se houver pelo menos 2 lobos em campo e a diferença entre a maior e a menor Força for de até 1, os lobos enviados mordem mais uma vez.
 KgAbilityH13:
   Name: Acompanhar
   Brief: Lobos que retornam ganham 2 de Força.

@@ -1358,8 +1358,8 @@ KgH11:
   UpgradedDescription: "A harapások minden más jelenlévő farkas után 3 extra sebzést okoznak.\nHívj 1 farkast.\nNem halmozódik."
 KgH12:
   Name: "Lépést tartva"
-  Description: "Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.\n|Holdfordulat|.\nNem halmozódik."
-  UpgradedDescription: "Legalább 2 egyenlő Erejű farkasnál az elküldött farkasok még egyszer harapnak.\n|Holdfordulat|.\nNem halmozódik."
+  Description: "Ha legalább 2 farkas van a pályán, és a legnagyobb és legkisebb Erő különbsége legfeljebb 1, az elküldött farkasok még egyszer harapnak.\n|Holdfordulat|.\nNem halmozódik."
+  UpgradedDescription: "Ha legalább 2 farkas van a pályán, és a legnagyobb és legkisebb Erő különbsége legfeljebb 1, az elküldött farkasok még egyszer harapnak.\n|Holdfordulat|.\nNem halmozódik."
 KgH13:
   Name: "Tartsd a tempót"
   Description: "A visszatérő farkasok 2 Erőt kapnak.\nHívj vissza 1 farkast.\nNem halmozódik."
@@ -1402,8 +1402,8 @@ KgH21:
   UpgradedDescription: "Ha egy kézből kijátszott lap 1 farkast küld vagy von vissza, te választod ki, melyiket.\nNem halmozódik."
 KgH22:
   Name: "Növekvő falka"
-  Description: "Az alapkorlát 4 farkas. Hívj 2 farkast.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra. Magányos farkassal nincs hatása.\nNem halmozódik."
-  UpgradedDescription: "Az alapkorlát 4 farkas. Hívj 2 farkast.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra. Magányos farkassal nincs hatása.\nNem halmozódik."
+  Description: "Az alapkorlát 4 farkas. Hívj 2 farkast.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra.\nAktív Magányos farkas mellett nem játszható ki.\nNem halmozódik."
+  UpgradedDescription: "Az alapkorlát 4 farkas. Hívj 2 farkast.\nA kör második kiküldése után 1 farkas visszatér, és minden farkas 2 Erőt kap erre a harcra.\nAktív Magányos farkas mellett nem játszható ki.\nNem halmozódik."
 KgH23:
   Name: "Halálos csapás"
   Description: "A körönként legalább 10 Erővel először elküldött farkas még egyszer harap.\nLépj aktívan Teliholdba.\nNem halmozódik."
@@ -1450,8 +1450,8 @@ KgH33:
   UpgradedDescription: "Körönként az első elküldött farkas egy azonos Erejű |Ellentámadás| mását hagyja hátra. Nem foglal helyet, és következő köröd elején elhalványul.\nNem halmozódik."
 KgH34:
   Name: "Holdfényes gyülekező"
-  Description: "A következő köröd kezdetéig növeld a farkaskorlátot 1-gyel (legfeljebb 5-ig).\nHívj 1 farkast. A jelenlévő farkasok 2 Erőt kapnak."
-  UpgradedDescription: "A következő köröd kezdetéig növeld a farkaskorlátot 1-gyel (legfeljebb 5-ig).\nHívj 1 farkast. A jelenlévő farkasok 2 Erőt kapnak."
+  Description: "A következő köröd kezdetéig növeld a farkaskorlátot 1-gyel (legfeljebb 5-ig).\nHívj 1 farkast. A jelenlévő farkasok 2 Erőt kapnak.\nAktív Magányos farkas mellett nem játszható ki."
+  UpgradedDescription: "A következő köröd kezdetéig növeld a farkaskorlátot 1-gyel (legfeljebb 5-ig).\nHívj 1 farkast. A jelenlévő farkasok 2 Erőt kapnak.\nAktív Magányos farkas mellett nem játszható ki."
 KgH35:
   Name: "Tépő harapások"
   Description: "Küldj 1 farkast, hogy 2-szer harapja meg a célpontot.\nE harapásokhoz az Erő legalább 6."

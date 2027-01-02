@@ -7,11 +7,12 @@ using LBOLMP.UI;
 using UnityEngine;
 namespace KagerouMpCompat {
  internal static class PortraitBridge {
-  static readonly FieldInfo headsField=AccessTools.Field(typeof(MpPortraits),"Heads");
+  static FieldInfo headsField;
   static Sprite previous,installed;
   static bool hadPrevious;
   static Dictionary<string,Sprite> Heads=>(Dictionary<string,Sprite>)headsField.GetValue(null);
   internal static void Install(Harmony harmony){
+   headsField=AccessTools.Field(typeof(MpPortraits),"Heads");
    if(headsField==null)throw new MissingFieldException("MP portrait cache is unavailable");
    harmony.Patch(AccessTools.Method(typeof(MpPortraits),nameof(MpPortraits.Warm)),postfix:new HarmonyMethod(typeof(PortraitBridge),nameof(Refresh)));
    Refresh();

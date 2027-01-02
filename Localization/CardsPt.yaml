@@ -1358,8 +1358,8 @@ KgH11:
   UpgradedDescription: "Mordidas causam 3 de dano extra por outro lobo presente.\nChame 1 lobo.\nNão acumula."
 KgH12:
   Name: "No passo"
-  Description: "Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.\n|Virada lunar|.\nNão acumula."
-  UpgradedDescription: "Com 2 ou mais lobos todos com a mesma Força, lobos enviados mordem mais uma vez.\n|Virada lunar|.\nNão acumula."
+  Description: "Se houver pelo menos 2 lobos em campo e a diferença entre a maior e a menor Força for de até 1, os lobos enviados mordem mais uma vez.\n|Virada lunar|.\nNão acumula."
+  UpgradedDescription: "Se houver pelo menos 2 lobos em campo e a diferença entre a maior e a menor Força for de até 1, os lobos enviados mordem mais uma vez.\n|Virada lunar|.\nNão acumula."
 KgH13:
   Name: "Acompanhar"
   Description: "Lobos que retornam ganham 2 de Força.\nRecolha 1 lobo.\nNão acumula."
@@ -1402,8 +1402,8 @@ KgH21:
   UpgradedDescription: "Quando uma carta jogada da mão envia ou recua 1 lobo, escolha qual.\nNão acumula."
 KgH22:
   Name: "Matilha crescente"
-  Description: "Limite base de 4 lobos. Chame 2 lobos.\nApós o segundo envio de cada turno, traga 1 lobo de volta e dê a todos os lobos 2 de Força neste combate. Sem efeito com Lobo solitário.\nNão acumula."
-  UpgradedDescription: "Limite base de 4 lobos. Chame 2 lobos.\nApós o segundo envio de cada turno, traga 1 lobo de volta e dê a todos os lobos 2 de Força neste combate. Sem efeito com Lobo solitário.\nNão acumula."
+  Description: "Limite base de 4 lobos. Chame 2 lobos.\nApós o segundo envio de cada turno, traga 1 lobo de volta e dê a todos os lobos 2 de Força neste combate.\nNão pode ser jogada com Lobo solitário ativo.\nNão acumula."
+  UpgradedDescription: "Limite base de 4 lobos. Chame 2 lobos.\nApós o segundo envio de cada turno, traga 1 lobo de volta e dê a todos os lobos 2 de Força neste combate.\nNão pode ser jogada com Lobo solitário ativo.\nNão acumula."
 KgH23:
   Name: "Golpe fatal"
   Description: "O primeiro lobo enviado com pelo menos 10 de Força a cada turno morde mais uma vez.\nEntre ativamente em Lua cheia.\nNão acumula."
@@ -1450,8 +1450,8 @@ KgH33:
   UpgradedDescription: "O primeiro lobo enviado a cada turno deixa um duplo em |Contra-ataque| com a mesma Força. Não ocupa espaço e desaparece no início do seu próximo turno.\nNão acumula."
 KgH34:
   Name: "Reunião ao luar"
-  Description: "Aumente o limite de lobos em 1 (máx. 5) até o início do seu próximo turno.\nChame 1 lobo. Os lobos presentes ganham 2 de Força."
-  UpgradedDescription: "Aumente o limite de lobos em 1 (máx. 5) até o início do seu próximo turno.\nChame 1 lobo. Os lobos presentes ganham 2 de Força."
+  Description: "Aumente o limite de lobos em 1 (máx. 5) até o início do seu próximo turno.\nChame 1 lobo. Os lobos presentes ganham 2 de Força.\nNão pode ser jogada com Lobo solitário ativo."
+  UpgradedDescription: "Aumente o limite de lobos em 1 (máx. 5) até o início do seu próximo turno.\nChame 1 lobo. Os lobos presentes ganham 2 de Força.\nNão pode ser jogada com Lobo solitário ativo."
 KgH35:
   Name: "Mordidas dilacerantes"
   Description: "Envie 1 lobo para morder o alvo 2 vezes.\nForça mínima de 6 para essas mordidas."

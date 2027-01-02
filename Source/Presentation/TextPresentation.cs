@@ -101,12 +101,24 @@ namespace KagerouPrototype {
   }
  }
  public static class KgTextStyle {
+  // Only the final, already substituted string is cached. Don't retain cards or battles.
+  [ThreadStatic] static Dictionary<(string,int,object),string> recent;
   public static string Plain(string s)=>Regex.Replace(Regex.Replace(s??"",@"<sprite=""(?:Base)?ManaSprite"" name=""([^""]+)"">","[$1]"),"<[^>]+>","").Replace("\u2006","");
   // Applied after substitution, only to this mod's descriptions. Tags are kept
   // byte-for-byte so colors, mana icons and friend skill prefixes stay native.
   public static string Format(string s){
    if(string.IsNullOrEmpty(s))return s;
    s=KgManaIcons.Format(s);
+   if(s.Length>2048)return FormatResolved(s);
+   var key=(s,(int)Localization.CurrentLocale,(object)GlobalConfig.NormalColor);
+   recent??=new Dictionary<(string,int,object),string>();
+   if(recent.TryGetValue(key,out var value))return value;
+   value=FormatResolved(s);
+   if(recent.Count>=192)recent.Clear();
+   recent[key]=value;
+   return value;
+  }
+  static string FormatResolved(string s){
    var pieces=Regex.Split(s,"(<[^>]+>)");int colorDepth=0;
    for(int i=0;i<pieces.Length;i++){
     if(i%2==1){if(pieces[i].StartsWith("<color=",StringComparison.OrdinalIgnoreCase)||pieces[i].StartsWith("<#"))colorDepth++;else if(pieces[i].Equals("</color>",StringComparison.OrdinalIgnoreCase))colorDepth=Math.Max(0,colorDepth-1);continue;}

@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "Khi chủ động vào một pha, sói đang có mặt nhận 1 Uy Lực."
 KgMoonShiftRule:
   Name: Chuyển Pha
-  Description: '{ManualMoonForecast}
-
-    Tiến theo khoảng cách đã chọn và chỉ nhận thưởng điểm đến. Chưa có pha thì vào ngẫu nhiên pha đầu.'
-  Brief: '{ManualMoonForecast}
-
-    Tiến theo khoảng cách đã chọn và chỉ nhận thưởng điểm đến. Chưa có pha thì vào ngẫu nhiên pha đầu.'
+  Description: "{ManualMoonForecast}\nTiến theo khoảng cách đã chọn và chỉ nhận thưởng điểm đến. Chưa có pha thì vào ngẫu nhiên pha đầu.\nMỗi lần chủ động Chuyển Pha chỉ tính một lần dù đi bao nhiêu ô."
+  Brief: "{ManualMoonForecast}\nTiến theo khoảng cách đã chọn và chỉ nhận thưởng điểm đến. Chưa có pha thì vào ngẫu nhiên pha đầu.\nMỗi lần chủ động Chuyển Pha chỉ tính một lần dù đi bao nhiêu ô."
 KgAbilityR26:
   Name: Bóng Trăng Vô Tận
   Description: 'Đầu mỗi lượt của bạn, vào |Trăng Tròn|.
@@ -479,19 +475,11 @@ KgHuntingPack:
     Hỏa Lực tăng Uy Lực của mỗi sói.
 
     Triệu hồi lại 1 mỗi lượt với Uy Lực cơ bản. Màu vàng đánh dấu sói kế tiếp.'
-  Description: 'Tại đây {Waiting}/{PackSize} · Giới hạn {PackCap} · Sẵn sàng {AvailableWolves}
-
-    Chỉ có thể phái sói ở thế tấn công. Chúng cắn theo Uy Lực rồi rời đi.
-
-    Hỏa Lực tăng Uy Lực của mỗi sói.
-
-    Triệu hồi lại 1 mỗi lượt với Uy Lực cơ bản. Màu vàng đánh dấu sói kế tiếp.
-
-    |Phản Đòn| Không thể phái đi. Khi đòn địch sắp gây mất máu, chặn tối đa bằng Uy Lực sói, gây Uy Lực lên kẻ tấn công rồi rời đi.'
+  Description: "Tại đây {Waiting}/{PackSize} · Giới hạn {PackCap} · Sẵn sàng {AvailableWolves}\nChỉ có thể phái sói ở thế tấn công. Chúng cắn theo Uy Lực rồi rời đi.\nHỏa Lực tăng Uy Lực của mỗi sói.\nTriệu hồi lại 1 mỗi lượt với Uy Lực cơ bản. Màu vàng đánh dấu sói kế tiếp.\n|Phản Đòn| Không thể phái đi. Sau né tránh, đỡ đòn và lá chắn, khi đòn địch sắp gây mất máu, chặn tối đa bằng Uy Lực sói, gây Uy Lực lên kẻ tấn công rồi rời đi."
 KgWolfGuardRule:
   Name: Phản Đòn
-  Brief: Không thể phái đi. Khi đòn địch sắp gây mất máu, chặn tối đa bằng Uy Lực sói, gây Uy Lực lên kẻ tấn công rồi rời đi.
-  Description: Không thể phái đi. Khi đòn địch sắp gây mất máu, chặn tối đa bằng Uy Lực sói, gây Uy Lực lên kẻ tấn công rồi rời đi.
+  Brief: "Không thể phái đi. Sau né tránh, đỡ đòn và lá chắn, khi đòn địch sắp gây mất máu, chặn tối đa bằng Uy Lực sói, gây Uy Lực lên kẻ tấn công rồi rời đi."
+  Description: "Không thể phái đi. Sau né tránh, đỡ đòn và lá chắn, khi đòn địch sắp gây mất máu, chặn tối đa bằng Uy Lực sói, gây Uy Lực lên kẻ tấn công rồi rời đi."
 KgInscription:
   Name: Khắc Ấn
   Brief: Mỗi pha giữ 1 dấu ấn (hoặc 2 với Gương Song Nguyệt). Đầy thì dấu cũ nhất bị thay.
@@ -546,8 +534,8 @@ KgAbilityH11:
   Description: "Cú cắn gây thêm 3 sát thương cho mỗi sói khác có mặt."
 KgAbilityH12:
   Name: Đồng Điệu
-  Brief: Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.
-  Description: Khi có từ 2 sói trở lên cùng Uy Lực, sói được phái cắn thêm một lần.
+  Brief: Khi có ít nhất 2 sói trên sân và chênh lệch giữa Uy Lực cao nhất và thấp nhất không quá 1, sói được phái cắn thêm một lần.
+  Description: Khi có ít nhất 2 sói trên sân và chênh lệch giữa Uy Lực cao nhất và thấp nhất không quá 1, sói được phái cắn thêm một lần.
 KgAbilityH13:
   Name: Bám Sát
   Brief: Sói quay lại nhận 2 Uy Lực.

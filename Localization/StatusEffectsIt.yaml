@@ -276,12 +276,8 @@ KgMoonMemory:
   Brief: "Quando entri attivamente in una fase, i lupi presenti ottengono 1 Forza."
 KgMoonShiftRule:
   Name: Cambio lunare
-  Description: '{ManualMoonForecast}
-
-    Avanza della distanza scelta e ottieni solo la ricompensa della meta. Senza fase, imposta una fase iniziale casuale.'
-  Brief: '{ManualMoonForecast}
-
-    Avanza della distanza scelta e ottieni solo la ricompensa della meta. Senza fase, imposta una fase iniziale casuale.'
+  Description: "{ManualMoonForecast}\nAvanza della distanza scelta e ottieni solo la ricompensa della meta. Senza fase, imposta una fase iniziale casuale.\nOgni Cambio lunare attivo conta una volta, indipendentemente dalla distanza."
+  Brief: "{ManualMoonForecast}\nAvanza della distanza scelta e ottieni solo la ricompensa della meta. Senza fase, imposta una fase iniziale casuale.\nOgni Cambio lunare attivo conta una volta, indipendentemente dalla distanza."
 KgAbilityR26:
   Name: Ombra lunare sconfinata
   Description: 'All''inizio di ogni tuo turno, entra in |Luna piena|.
@@ -479,19 +475,11 @@ KgHuntingPack:
     Potenza aumenta la Forza di ogni lupo.
 
     Richiamane 1 ogni turno a Forza base. L''oro indica il prossimo lupo.'
-  Description: 'Qui {Waiting}/{PackSize} · Limite {PackCap} · Disponibili {AvailableWolves}
-
-    Solo i lupi in posizione d''attacco possono essere inviati. Mordono per la loro Forza e se ne vanno.
-
-    Potenza aumenta la Forza di ogni lupo.
-
-    Richiamane 1 ogni turno a Forza base. L''oro indica il prossimo lupo.
-
-    |Contrattacco| Non può essere inviato. Quando un attacco nemico farebbe perdere vita, blocca fino alla Forza del lupo, infligge la sua Forza all''attaccante e se ne va.'
+  Description: "Qui {Waiting}/{PackSize} · Limite {PackCap} · Disponibili {AvailableWolves}\nSolo i lupi in posizione d'attacco possono essere inviati. Mordono per la loro Forza e se ne vanno.\nPotenza aumenta la Forza di ogni lupo.\nRichiamane 1 ogni turno a Forza base. L'oro indica il prossimo lupo.\n|Contrattacco| Non può essere inviato. Dopo schivata, blocco e barriera, quando un attacco nemico farebbe perdere vita, blocca fino alla Forza del lupo, infligge la sua Forza all'attaccante e se ne va."
 KgWolfGuardRule:
   Name: Contrattacco
-  Brief: Non può essere inviato. Quando un attacco nemico farebbe perdere vita, blocca fino alla Forza del lupo, infligge la sua Forza all'attaccante e se ne va.
-  Description: Non può essere inviato. Quando un attacco nemico farebbe perdere vita, blocca fino alla Forza del lupo, infligge la sua Forza all'attaccante e se ne va.
+  Brief: "Non può essere inviato. Dopo schivata, blocco e barriera, quando un attacco nemico farebbe perdere vita, blocca fino alla Forza del lupo, infligge la sua Forza all'attaccante e se ne va."
+  Description: "Non può essere inviato. Dopo schivata, blocco e barriera, quando un attacco nemico farebbe perdere vita, blocca fino alla Forza del lupo, infligge la sua Forza all'attaccante e se ne va."
 KgInscription:
   Name: Iscrizione
   Brief: Ogni fase contiene 1 marchio, o 2 con lo Specchio della luna gemella. Il più vecchio viene sostituito quando è pieno.
@@ -546,8 +534,8 @@ KgAbilityH11:
   Description: "I morsi infliggono 3 danni extra per ogni altro lupo presente."
 KgAbilityH12:
   Name: Al passo
-  Brief: Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.
-  Description: Con 2 o più lupi con pari Forza, i lupi inviati mordono una volta in più.
+  Brief: Con almeno 2 lupi in campo e una differenza di 1 o meno tra la Forza massima e minima, i lupi inviati mordono una volta in più.
+  Description: Con almeno 2 lupi in campo e una differenza di 1 o meno tra la Forza massima e minima, i lupi inviati mordono una volta in più.
 KgAbilityH13:
   Name: Tenere il passo
   Brief: I lupi che rientrano ottengono 2 Forza.

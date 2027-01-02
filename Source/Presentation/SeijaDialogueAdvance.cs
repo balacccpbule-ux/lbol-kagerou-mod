@@ -13,7 +13,6 @@ namespace KagerouPrototype {
  internal static class SeijaDialogueAdvance {
   static readonly ConditionalWeakTable<PerformAction,object> lines=new ConditionalWeakTable<PerformAction,object>();
   static readonly FieldInfo chatField=AccessTools.Field(typeof(UnitView),"_chatWidget"),cloudField=AccessTools.Field(typeof(ChatWidget),"chatCloud"),textField=AccessTools.Field(typeof(ChatWidget),"text");
-  static readonly MethodInfo kill=AccessTools.Method(AccessTools.TypeByName("DG.Tweening.DOTween"),"Kill",new[]{typeof(object),typeof(bool)});
   internal static PerformAction Track(PerformAction action){lines.Add(action,new object());return action;}
   internal static bool Focused()=>Application.isFocused;
   internal static bool Pressed(bool focused,bool includeMouse=true){
@@ -30,7 +29,8 @@ namespace KagerouPrototype {
    var text=textField.GetValue(widget) as Graphic;
    // Do not close unrelated native text that may have replaced this line.
    if(text==null||(string)AccessTools.Property(text.GetType(),"text").GetValue(text)!=expected)return;
-   kill.Invoke(null,new object[]{widget,false});
+   // DOTween is a game reference already. Do not scan every loaded assembly on the first PerformAction.
+   DG.Tweening.DOTween.Kill(widget,false);
    foreach(var graphic in new[]{cloudField.GetValue(widget) as Graphic,text})if(graphic){var c=graphic.color;c.a=0;graphic.color=c;}
   }
   static IEnumerator Play(PerformAction.ChatArgs args){
@@ -52,7 +52,7 @@ namespace KagerouPrototype {
   [HarmonyPatch(typeof(GameDirector),"PerformViewer")]
   static class Viewer {
    static bool Prefix(PerformAction action,ref IEnumerator __result){
-    if(!lines.TryGetValue(action,out _)||!(action.Args is PerformAction.ChatArgs chat))return true;
+    if(!(action.Args is PerformAction.ChatArgs chat)||!lines.TryGetValue(action,out _))return true;
     __result=Play(chat);return false;
    }
   }

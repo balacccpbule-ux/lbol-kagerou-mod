@@ -48,6 +48,8 @@ namespace KagerouPrototype {
     }
     string OrderReason=>Command>=14&&Command<=16?
       Wolf055Text.Pick("当前月相无法刻入此印","當前月相無法刻入此印","Cannot inscribe this mark here","今の月相には刻めない","현재 월상에 새길 수 없습니다"):
+      (Command==22||Command==34)&&Player?.Pack?.Knows(1)==true?
+      Wolf055Text.Pick("孤狼时无法打出。","孤狼時無法打出。","Unplayable while Lone Wolf is active.","一匹狼の間は使用できない。","고독한 늑대 상태에서는 사용할 수 없다."):
       Command==34?Wolf055Text.Pick("无法再增加狼影上限","無法再增加狼影上限","Cannot raise the wolf limit","狼影の上限を増やせない","늑대 상한을 늘릴 수 없습니다"):
       Command==26||Command==27||Command==18||Command==19||Command==35?
       Wolf055Text.Pick("没有可派遣的狼影","沒有可派遣的狼影","No wolf available","派遣できる狼影がいない","출격 가능한 늑대가 없습니다"):

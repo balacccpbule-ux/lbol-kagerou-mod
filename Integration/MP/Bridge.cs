@@ -40,6 +40,7 @@ namespace KagerouMpCompat {
   static MethodInfo ownerOf,setOwner,queue,format,formatNumber;
   static PropertyInfo formatWrapper;
   static FieldInfo formatEntity;
+  static FieldInfo watchersField;
   static ManualLogSource log;
   static Bridge instance;
   static readonly Func<bool> MultiplayerBalance=()=>MpApi.IsMultiplayer;
@@ -61,6 +62,8 @@ namespace KagerouMpCompat {
    if(instance!=null)return;
    log=logger;
    var mp=typeof(MpApi).Assembly;
+   // The bridge can be inspected in SP. Resolve optional MP types only after Install.
+   watchersField=AccessTools.Field(typeof(MpHandInspect),"Watchers");
    var owner=mp.GetType("LBOLMP.Session.MpCardOwner",true);
    ownerOf=owner.GetMethod("OwnerOf",All);setOwner=owner.GetMethod("Set",All);
    queue=typeof(MpBattleSync).GetMethod("QueueReplicated",All,null,new[]{typeof(BattleController),typeof(BattleAction),typeof(string)},null);
@@ -145,6 +148,9 @@ namespace KagerouMpCompat {
     Views[id].At=float.NegativeInfinity;RefreshMirrors(id,null);SyncRemoteModel(id);
    }
    var p=GameMaster.Instance?.CurrentGameRun?.Player as KgImaizumiKagerou;if(p==null)return;
+   // Connecting or alone: continue the hello/expiry logic, but don't build
+   // and serialize a 512-row view with no peer able to consume it.
+   if(!Peers.Keys.Any(Compatible)){lastViewJson=null;return;}
    try{
     var view=Capture(p);view.Sequence=0;string json=JsonUtility.ToJson(view);
     if(json==lastViewJson&&Time.unscaledTime-lastViewSend<1)return;
@@ -169,7 +175,9 @@ namespace KagerouMpCompat {
    if(msg==null||!Present(sender))return;
    bool fresh=!Peers.TryGetValue(sender,out var old);
    Peers[sender]=msg;
-   if(!fresh&&(msg.Version!=old.Version||msg.Protocol!=old.Protocol))InvalidatePeer(sender);
+   bool changed=!fresh&&(msg.Version!=old.Version||msg.Protocol!=old.Protocol);
+   if(changed)InvalidatePeer(sender);
+   if((fresh||changed)&&instance!=null)instance.lastViewJson=null;
    if(fresh)MpApi.SendTo(sender,Prefix+"hello",new Hello());
   }
   static string CardStem(Card c)=>c.Id+"|"+c.IsUpgraded+"|"+(int)c.Zone;
@@ -180,16 +188,18 @@ namespace KagerouMpCompat {
    snapshot.FurNeedleLocation=(int)FurChasePreview.For(p);
    snapshot.ImprintSeen=p.MoonPairs?.Seen??0;snapshot.ImprintCompleted=p.MoonPairs?.Completed??0;snapshot.ImprintCopies=r?.EnemyPhase==false?p.Ability("R14"):0;
    snapshot.ChasePower=p.Ability("R24");snapshot.ChaseDistance=p.MoonChaseDistance;snapshot.WolfResourceUsed=r?.WolfResourceUsed??0;snapshot.MoonExtraTurnUsed=r?.MoonExtraTurnUsed??false;snapshot.WolfCount=r?.WolfCount??0;snapshot.WolfDefenseAmount=KgVisibleState.WolfDefensePreview(p);
-   bool watching=((HashSet<int>)AccessTools.Field(typeof(MpHandInspect),"Watchers").GetValue(null)).Count>0;
+   bool watching=watchersField?.GetValue(null) is HashSet<int> viewers&&viewers.Count>0;
    IEnumerable<Card> cards=b!=null?b.HandZone:p.GameRun.BaseDeck;
    if(b!=null&&watching)cards=b.HandZone.Concat(b.DrawZone).Concat(b.DiscardZone).Concat(b.ExileZone).Concat(p.GameRun.BaseDeck);
    var counts=new Dictionary<string,int>();var views=new List<CardView>();
+   var arguments=new object[2];
    snapshot.NeedleProgress=p.GetStatusEffect<KgAbilityU43>()?.Progress??"";
    snapshot.MoonMomentumProgress=p.GetStatusEffect<KgAbilityU45>()?.Progress??"";
    foreach(var card in cards){
     string stem=CardStem(card);int n=counts.TryGetValue(stem,out int old)?old:0;counts[stem]=n+1;
     if(card.GetType().Assembly!=typeof(Plugin).Assembly&&!KgSummonImprints.Has(card)&&!KgDispatchImprints.Has(card))continue;
     var values=new List<NumericView>();
+    object wrapper=null;
     foreach(string key in NumericKeys){
      if((key=="SummonShield"||key=="PassiveShield"||key=="ActiveBlock"||key=="UltimateShield")&&card.Id!="KgU28")continue;
      if(key=="JournalMaxHp"&&card.Id!="KgU48")continue;
@@ -200,7 +210,8 @@ namespace KagerouMpCompat {
      if(key=="GrazeStrikePreview"&&card.Id!="KgU06")continue;
      if(key=="Damage"&&!card.Config.Damage.HasValue)continue;if(key=="Block"&&!card.Config.Block.HasValue)continue;if(key=="Shield"&&!card.Config.Shield.HasValue)continue;
      if((key=="ActiveDamage"||key=="UltimateDamage"||key=="PassiveDamage"||key=="SecondActiveDamage")&&!(card is KgFriendCard))continue;
-     string value=(string)format.Invoke(formatWrapper.GetValue(card),new object[]{key,null});if(SafeNumber.IsMatch(value))values.Add(new NumericView{Key=key,Value=value});
+     arguments[0]=key;arguments[1]=null;
+     string value=(string)format.Invoke(wrapper??=formatWrapper.GetValue(card),arguments);if(SafeNumber.IsMatch(value))values.Add(new NumericView{Key=key,Value=value});
     }
     views.Add(new CardView{Key=stem+"|"+n,Id=card.Id,Upgraded=card.IsUpgraded,Zone=(int)card.Zone,Cost=card.Cost.ToString(),Summoned=card.Summoned,Loyalty=Math.Max(0,card.Loyalty),Fumo=p.HasExhibit<KgYuukaFumo>(),Call=KgSummonImprints.Has(card),PermanentCall=KgSummonImprints.Permanent(card),Dispatch=KgDispatchImprints.Has(card),Values=values.ToArray()});
     if(views.Count==512)break;
